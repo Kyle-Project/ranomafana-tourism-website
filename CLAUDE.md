@@ -101,6 +101,14 @@ hero's "Plan your visit" button now shows on every screen), and the footer line 
 roman. Don't bring back light display serifs, big rounded cards, numbered section
 labels or slogan headings. A one-page experiment in another style is in `redesign/`
 (never published; not part of the site).
+The copy pass the same day kept every fact and Kyle's own lines, and changed only what
+read as stock: the Getting here route titles now say the route ("Taxi-brousse, about
+2½ hours", not "The short hop"), "The sweet spots" is "The best months", the labels
+"Find your way in" and "Follow your Ariary" are "Itineraries" and "Fees and spending",
+and the moral that closed `ecoText2` ("Hire local and buy local…", already said in the
+welcome) is gone, in all four languages. Listing descriptions were read and left as
+they are: they are specific and plain. Write new copy the same way: say what is there
+and what it costs, with no cute titles, payoff lines or closing morals.
 
 **Hallmark polish, 24 Nov 2026** (Kyle: "ensure it looks designed and not
 generated"). Fixed in place, layout and words kept: headings are roman throughout (an
