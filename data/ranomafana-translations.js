@@ -6159,10 +6159,10 @@ const LISTING_TRANSLATIONS = {
   "itineraries": {
     "one-day-highlights": {
       "badge": {
-        "en": "1-DAY HIGHLIGHTS",
-        "fr": "L’ESSENTIEL EN 1 JOUR",
-        "de": "HÖHEPUNKTE AN 1 TAG",
-        "mg": "NY TSARA INDRINDRA AO ANATIN'NY ANDRO 1"
+        "en": "1-day highlights",
+        "fr": "L’essentiel en 1 jour",
+        "de": "Höhepunkte an 1 Tag",
+        "mg": "Ny tsara indrindra ao anatin'ny andro 1"
       },
       "title": {
         "en": "Rainforest & Thermal Bath Day",
@@ -6213,10 +6213,10 @@ const LISTING_TRANSLATIONS = {
     },
     "two-day-classic": {
       "badge": {
-        "en": "2-DAY CLASSIC",
-        "fr": "LE CLASSIQUE EN 2 JOURS",
-        "de": "KLASSIKER IN 2 TAGEN",
-        "mg": "NY MAHAZATRA AO ANATIN'NY ANDRO 2"
+        "en": "2-day classic",
+        "fr": "Le classique en 2 jours",
+        "de": "Klassiker in 2 Tagen",
+        "mg": "Ny mahazatra ao anatin'ny andro 2"
       },
       "title": {
         "en": "Ranomafana in Two Days",
@@ -6276,10 +6276,10 @@ const LISTING_TRANSLATIONS = {
     },
     "three-day-deep": {
       "badge": {
-        "en": "3-DAY IMMERSION",
-        "fr": "IMMERSION EN 3 JOURS",
-        "de": "3 TAGE EINTAUCHEN",
-        "mg": "FILENTEHANA ANDRO 3"
+        "en": "3-day immersion",
+        "fr": "Immersion en 3 jours",
+        "de": "3 Tage eintauchen",
+        "mg": "Filentehana andro 3"
       },
       "title": {
         "en": "Deep Rainforest & Community",
@@ -6329,7 +6329,7 @@ const LISTING_TRANSLATIONS = {
       }
     },
     "birders-two-day": {
-      "badge": { "en": "BIRDING", "fr": "ORNITHOLOGIE", "de": "VOGELBEOBACHTUNG", "mg": "FIJERENA VORONA" },
+      "badge": { "en": "Birding", "fr": "Ornithologie", "de": "Vogelbeobachtung", "mg": "Fijerena vorona" },
       "title": {
         "en": "Birders' Two Days",
         "fr": "Deux jours pour les ornithologues",
@@ -6384,10 +6384,10 @@ const LISTING_TRANSLATIONS = {
     },
     "rainy-day": {
       "badge": {
-        "en": "RAINY DAY · NO PARK TICKET",
-        "fr": "JOUR DE PLUIE · SANS BILLET DU PARC",
-        "de": "REGENTAG · OHNE PARKTICKET",
-        "mg": "ANDRO MISY ORANA · TSY MILA TAPAKILAN'NY VALAN-JAVABOAHARY"
+        "en": "Rainy day · no park ticket",
+        "fr": "Jour de pluie · sans billet du parc",
+        "de": "Regentag · ohne Parkticket",
+        "mg": "Andro misy orana · tsy mila tapakilan'ny valan-javaboahary"
       },
       "title": {
         "en": "When It Rains",
@@ -6456,10 +6456,10 @@ const LISTING_TRANSLATIONS = {
     },
     "half-day-no-park": {
       "badge": {
-        "en": "HALF DAY · NO PARK TICKET",
-        "fr": "DEMI-JOURNÉE · SANS BILLET DU PARC",
-        "de": "HALBER TAG · OHNE PARKTICKET",
-        "mg": "ANTSASAK'ANDRO · TSY MILA TAPAKILAN'NY VALAN-JAVABOAHARY"
+        "en": "Half day · no park ticket",
+        "fr": "Demi-journée · sans billet du parc",
+        "de": "Halber Tag · ohne Parkticket",
+        "mg": "Antsasak'andro · tsy mila tapakilan'ny valan-javaboahary"
       },
       "title": {
         "en": "Village, Falls & Springs",
@@ -6510,10 +6510,10 @@ const LISTING_TRANSLATIONS = {
     },
     "family-day": {
       "badge": {
-        "en": "FAMILY FRIENDLY",
-        "fr": "EN FAMILLE",
-        "de": "FAMILIENFREUNDLICH",
-        "mg": "HO AN'NY FIANAKAVIANA"
+        "en": "Family friendly",
+        "fr": "En famille",
+        "de": "Familienfreundlich",
+        "mg": "Ho an'ny fianakaviana"
       },
       "title": {
         "en": "A Day With Children",

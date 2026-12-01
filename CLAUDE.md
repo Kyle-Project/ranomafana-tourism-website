@@ -84,9 +84,23 @@ that way unless Kyle asks otherwise.
 The look comes from the **"Ranomafana Website Redesign"** canvas
 (<https://claude.ai/artifact/MSaEKCrvxqyspHBypzwoc3>), applied in October 2026.
 "Deep Forest": near-black greens, one gold (`--gold`) for every action, one ember
-(`--ember`) for small labels; Fraunces (light, large) over Figtree. Colours are CSS
+(`--ember`) for small labels. Colours are CSS
 custom properties at the top of the `<style>` block — use them rather than new hex
 values (every colour in the rules is a token now, shades and print colours included).
+
+**Less AI-looking, 1 Dec 2026** (Kyle: "make it seem less ai. but keep the color
+scale"). Colours unchanged. Type is now Source Serif 4 (regular 400 for big titles,
+semibold 600 for the rest; no light weights) over Source Sans 3, in `index.html` and
+`404.html`, replacing Fraunces over Figtree. Corners are 6px (4px on small parts);
+pills and circles kept. Headings are plain and say what the section holds, with no
+slogan full stops ("Where to stay", not "Sleep at the forest's edge."; Kyle's own
+lines, such as "Welcome to Ranomafana!" and the hero, kept). The home layers lost
+their "01 ·" numbers and timeline rail, the "In 1986…" band's figures are reading
+size, the hero's "Descend" button and the side "Trip planner" tab are gone (the
+hero's "Plan your visit" button now shows on every screen), and the footer line is
+roman. Don't bring back light display serifs, big rounded cards, numbered section
+labels or slogan headings. A one-page experiment in another style is in `redesign/`
+(never published; not part of the site).
 
 **Hallmark polish, 24 Nov 2026** (Kyle: "ensure it looks designed and not
 generated"). Fixed in place, layout and words kept: headings are roman throughout (an
@@ -153,11 +167,11 @@ plan into `#itineraryDetail`. Alongside the six, `renderHome()`, `renderPark()`,
 
 ### Pages
 
-Twenty-six `<section id="page-x" class="page-view">` elements, one shown at a time by
+Twenty-seven `<section id="page-x" class="page-view">` elements, one shown at a time by
 `switchPage(id)`: `home`, `why`, `stay`, `eat`, `do`, `park`, `birdwatching`, `itineraries`, `getting-here`,
 `when`, `know`, `events`, `blog`, `gallery`, `services`,
 `development-plan`, `investors`, `contact`, `ranomafana`, `commune`, `gendarmerie`,
-`hospital`, `public-documents`, and four section overviews: `explore`, `plan`,
+`hospital`, `post-office`, `public-documents`, and four section overviews: `explore`, `plan`,
 `services`, `documents`.
 **Header tabs and sections** (23 Oct 2026). Kyle: "for the upper tab list About,
 Hotels, Restaurants, Activities, Events calendar. The other activities and subheadings
@@ -192,7 +206,7 @@ Everything else is at the foot of the site: the footer's five columns are Explor
 (Hotels, Restaurants, Activities, Ranomafana National Park, Events calendar, Stories —
 the same six as Explore's tab bar and overview cards; Kyle, 26 Oct 2026, asked for the
 park there), Plan (the four
-planning pages and Hiring a guide), About, Municipal services (commune, gendarmerie, hospital) and
+planning pages and Hiring a guide), About, Municipal services (commune, gendarmerie, hospital, post office) and
 Documents (development-plan, investors, public-documents). The phone menu
 holds only Home and the five header tabs (Kyle, 26 Oct 2026: "only show main
 headers") — no sub-pages; don't add them back. The phone bottom bar is Home, About,
@@ -229,6 +243,29 @@ town hall, Monday–Friday 09:00–11:30 and 14:00–16:30, the mayor Jose Rabem
 (`COMMUNE_PHOTOS`, also in the Photo gallery under Village & culture; originals in
 `photo-originals/2026-11-18 Commune/`). The Gendarmerie and hospital still show an
 "on its way" note. Never fill the Gendarmerie or hospital with unconfirmed numbers.
+**Post office** (`#post-office`, 30 Nov 2026, Kyle: "a new post office tab at the
+bottom of the page… include western union as a way for tourists to get money. very
+important! It is a critical support service"): the fourth Municipal services page, in
+its tab bar, its overview and the footer's Municipal services column ("Post office &
+Western Union"). Paositra Malagasy's Ranomafana Centre branch: a Western Union and Ria
+agent. The page leads with "Short of cash? Western Union is here." and three steps to
+collect money, then the office's card (a `municipalData` row, section `post-office`,
+phone +261 34 00 994 96 from a note written for Kyle), five service cards (Western
+Union, Ria, Paositra Money, Paositra Rapida, postcards) and three photos
+(`POST_PHOTOS`; the Western Union one sits beside the steps, so the grid leaves it out;
+all four join the Photo gallery under Village & culture). Facts come from the office's
+own signs and posters (originals in `photo-originals/2026-11-30 Post office/`) and
+from paositramalagasy.mg, read 30 Nov 2026: Ranomafana Centre is on its list of 70
+Western Union paying offices, its usual hours (Mon–Fri 09:00–18:00, Sat 08:00–12:00;
+shown as Paositra Malagasy's, not confirmed for Ranomafana), the papers asked for, Ria
+in 160+ countries and Rapida's "grands axes". The site and poster disagree on how many
+offices pay Ria (50+ / 150+), so no number is given. The office's card has a `mapPin`
+(Kyle's Google Maps link, 30 Nov 2026): `renderServices()` draws a map and an "Open
+in Google Maps" link (`openInMaps`) for any `municipalData` row with one. Two links make it easy to find: under "Cash only" in the home page's
+"Before you go" strip (`bygCashLink`) and a gold-edged box in Know before you go's
+Money section (`moneyKnowWu`). Its own hours, and whether it sends as well as receives,
+are not known; don't add them until Kyle has them (section 7 of
+`PHOTO-AND-DATA-GAPS.md`).
 **Documents** (23 Oct 2026): `development-plan`
 (Ranomafana Development Plan) and `investors` (Investor information) share a tab bar (the Regional Tourism Plan page was removed 12 Nov 2026 at Kyle's request),
 and a fourth footer column, "Documents", beside Explore, Plan and About (with a link to
@@ -236,7 +273,15 @@ the Commune's public documents too). Each lists the `documentData` rows whose
 `section` names it; until then it says the document is on its way. Write nothing about
 the plans' contents on the site: the documents themselves are the source.
 **`contact`** (23 Oct 2026, Kyle: "merge the team and the contact tab under contact")
-was the About page (`about`): the "Email the team" box first, then the team. Drawer
+was the About page (`about`): the "Email the team" box first, then **PCDT-R's office**
+(1 Dec 2026, Kyle: "these are the main contacts for the website and tourism development
+in Ranomafana"): its logo, a line on the platform, the president (Rabemiafara José
+Manarintsoa) and two vice-presidents (Andriambinintsoa Prisca Oliva, Rakotomalala Dieu
+Donal) with their phones, and pcdt.ranomafana312@gmail.com, all from the office's own
+card (copy in `photo-originals/2026-12-01 PCDT-R/`; the logo, cut from it, is also
+`images/logo-pcdt-r.png`, the PCDT-R partner tile). Names keep the card's order,
+surname first. The president's name matches the mayor's (Commune page), but the card
+gives a different number; both stay as their sources give them. Then the team. Drawer
 and footer have one "Contact" link to it; `PAGE_ALIAS` (and `ALIAS` in `404.html`)
 sends old `#about` / `…/about` links there. "About page" below means this page. `gallery`
 and `services` were added on 23 Oct 2026 at Kyle's request (a partner's list of five
@@ -285,7 +330,10 @@ Each listing and story pop-up has its own address too: `#stay/setam-lodge`,
 script). Opening one swaps the address in place (no extra back-button step), closing
 it puts the page's address back, and a link to it opens that page with the pop-up.
 Each of these pop-ups has a Share button (the phone's share menu, or a copied link,
-with `?lang=` for the current language). The **slug is the link**, so don't rename
+with `?lang=` for the current language). Since 1 Dec 2026 (guest UX review) each
+pop-up puts Phone / WhatsApp / Email buttons under its description
+(`quickContact()`, only for details the listing has), and its close button stays in
+reach while it scrolls. The **slug is the link**, so don't rename
 the slug of a listing that is already online.
 
 The first language a visitor sees is, in order: `?lang=fr` (or `de`, `mg`) in the
@@ -1030,8 +1078,9 @@ cite them by code. Phase 1 (F1–F4, F9, F10, A1, A2, A7, B3) was done on 22–2
 **The rest of the review, 23 Oct 2026** (Kyle: "fix all bugs and check all
 recommendations"):
 - **Settings at the top of the data file:** `TEAM_EMAIL` (every "Ask/Email the
-  team" link, through `data-team-mail` in the markup; still ask@valb.io until Kyle
-  confirms Centre ValBio answers for the guide — review F5) and `EXCHANGE` (one
+  team" link, through `data-team-mail` in the markup; since 1 Dec 2026 PCDT-R's
+  pcdt.ranomafana312@gmail.com, on Kyle's word that PCDT-R is the main contact for
+  the website — review F5, settled; it was Centre ValBio's ask@valb.io) and `EXCHANGE` (one
   dated XE mid-market rate, for the "≈ €11 · $12" guide beside fees and the
   exchange-rate note; `npm run check` warns when it is six months old).
 - **Peace Corps:** the logo is a local copy (`images/peace-corps-logo-white.svg`)
@@ -1075,8 +1124,7 @@ LinkedIn addresses; logo files for the Commune, Vatovavy Region, Ministry of Tou
 Regional Tourism Office and each PCDT-R member (and their exact names); the
 Commune's services and any public documents to post.
 
-Still waiting on Kyle (the review's questions and partner work): who answers the
-team inbox (F5), Peace Corps logo approval (F6), Search Console sign-in and sitemap
+Still waiting on Kyle (the review's questions and partner work): Peace Corps logo approval (F6), Search Console sign-in and sitemap
 submission, a domain (A5), local facts for Know before you go (nearest cash machine,
 phone signal, clinic, emergency numbers, tipping), what the community fee pays for
 (C3), confirming the two weekly events (F8), coordinates or access notes for the rest

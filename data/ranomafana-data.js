@@ -76,8 +76,11 @@ const PLACEHOLDER_STAY = "images/ranomafana-primary.jpg";
 const PLACEHOLDER_NATURE = "images/great-ranomafana-nature-shot.jpg";
 
 /* The team's email address. Every "Email the team" and "Ask the team" link on
-   the site points here, so this is the one place to change it. */
-const TEAM_EMAIL = "ask@valb.io";
+   the site points here, so this is the one place to change it. Since 1 Dec 2026 it
+   is the PCDT-R office's address, from its own card (Kyle: "these are the main
+   contacts for the website and tourism development in Ranomafana"). It was
+   Centre ValBio's ask@valb.io until then. */
+const TEAM_EMAIL = "pcdt.ranomafana312@gmail.com";
 
 /* The rough euro and dollar guide shown beside Ariary prices ("≈ 11 € · 12 $").
    One dated rate, not a live feed. Update it now and then from xe.com (the
@@ -1973,7 +1976,7 @@ const doData = [
 const itineraryData = [
   {
     slug: "one-day-highlights",
-    badge: "1-DAY HIGHLIGHTS",
+    badge: "1-day highlights",
     title: "Rainforest & Thermal Bath Day",
     days: 1,
     level: "Easy",
@@ -1990,7 +1993,7 @@ const itineraryData = [
   },
   {
     slug: "two-day-classic",
-    badge: "2-DAY CLASSIC",
+    badge: "2-day classic",
     title: "Ranomafana in Two Days",
     days: 2,
     level: "Moderate",
@@ -2008,7 +2011,7 @@ const itineraryData = [
   },
   {
     slug: "three-day-deep",
-    badge: "3-DAY IMMERSION",
+    badge: "3-day immersion",
     title: "Deep Rainforest & Community",
     days: 3,
     level: "Demanding",
@@ -2025,7 +2028,7 @@ const itineraryData = [
   },
   {
     slug: "birders-two-day",
-    badge: "BIRDING",
+    badge: "Birding",
     title: "Birders' Two Days",
     days: 2,
     level: "Moderate",
@@ -2042,7 +2045,7 @@ const itineraryData = [
   },
   {
     slug: "half-day-no-park",
-    badge: "HALF DAY · NO PARK TICKET",
+    badge: "Half day · no park ticket",
     title: "Village, Falls & Springs",
     days: 0.5,
     level: "Easy",
@@ -2059,7 +2062,7 @@ const itineraryData = [
   },
   {
     slug: "family-day",
-    badge: "FAMILY FRIENDLY",
+    badge: "Family friendly",
     title: "A Day With Children",
     days: 1,
     level: "Easy",
@@ -2076,7 +2079,7 @@ const itineraryData = [
   },
   {
     slug: "rainy-day",
-    badge: "RAINY DAY · NO PARK TICKET",
+    badge: "Rainy day · no park ticket",
     title: "When It Rains",
     days: 1,
     level: "Easy",
@@ -2441,6 +2444,32 @@ const municipalData = [
       email: ""
     },
     sourceNote: "Kyle, 18 Nov 2026: the mayor and deputy mayor's numbers and the opening days and hours (he wrote the deputy's as +261 034 90 404 60; the 0 is dropped after +261). Photos of the town hall, Kyle, 18 Nov 2026."
+  },
+  {
+    slug: "post-office",
+    section: "post-office",
+    title: {
+      en: "Paositra Malagasy, Ranomafana Centre",
+      fr: "Paositra Malagasy, Ranomafana Centre",
+      de: "Paositra Malagasy, Ranomafana Centre",
+      mg: "Paositra Malagasy, Ranomafana Centre"
+    },
+    desc: {
+      en: "The national post office’s Ranomafana branch: the yellow-and-red building behind a white picket fence, under the Paositra Malagasy sign. It is a Western Union agent, and pays out Ria transfers too.",
+      fr: "L’agence de Ranomafana de la poste nationale : le bâtiment jaune et rouge derrière une palissade blanche, sous le panneau Paositra Malagasy. Elle est agent Western Union et paie aussi les transferts Ria.",
+      de: "Die Filiale der staatlichen Post in Ranomafana: das gelb-rote Gebäude hinter einem weißen Lattenzaun, unter dem Schild der Paositra Malagasy. Sie ist eine Western-Union-Stelle und zahlt auch Ria-Überweisungen aus.",
+      mg: "Ny sampan’ny Paositra Malagasy ao Ranomafana: ilay trano mavo sy mena ao ambadiky ny fefy fotsy, eo ambanin’ny takelaka Paositra Malagasy. Mpiara-miasa amin’ny Western Union izy, ary mandoa ny vola alefa amin’ny Ria koa."
+    },
+    where: {
+      en: "Ranomafana centre, in the village",
+      fr: "Ranomafana centre, dans le village",
+      de: "Ranomafana-Zentrum, im Ort",
+      mg: "Ranomafana afovoany, ao an-tanàna"
+    },
+    mapPin: "-21.2598125,47.4552031",
+    hours: "",
+    contact: { phone: "+261 34 00 994 96", email: "" },
+    sourceNote: "Kyle, 30 Nov 2026: photos of the office, its Western Union signs and its posters (Ria, Paositra Money, Paositra Rapida, international addressing), and the number handwritten for him as \"Paositra Malagasy Ranomafana Centre 034 00 994 96\". Hours not yet known. Originals in photo-originals/2026-11-30 Post office/. mapPin: Kyle's Google Maps link of 30 Nov 2026, Google's own place \"Post & telecommunication service of Ranomafana centre\"."
   }
 ];
 

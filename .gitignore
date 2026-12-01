@@ -21,3 +21,10 @@ desktop.ini
 
 # Hallmark linter records
 .hallmark/
+
+# The redesign experiment: keep the page and its photos, not the checker's
+# browser profile, screenshots or the copied design kit (a plugin's files)
+redesign/.taste-skill/
+redesign/shots/
+redesign/assets/
+graphify-out/

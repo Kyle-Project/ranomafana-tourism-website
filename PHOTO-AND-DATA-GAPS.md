@@ -940,6 +940,26 @@ Still open, Kyle:
 - Wi-Fi: the leaflet says free; your notes said it reaches some rooms. The site says both.
 - Is the 2024 rate sheet still current?
 
+### Post office (sent 30 Nov 2026)
+
+Four of the five photos are on the new Post office page (`#post-office`): the sign
+outside, the Western Union door, the posters board and the international addressing
+poster. The fifth, the handwritten note, gave the number (034 00 994 96) and is kept
+only in `photo-originals/2026-11-30 Post office/`. Questions for you:
+
+- **Opening hours in Ranomafana.** Paositra Malagasy's website gives its usual hours
+  (Mon–Fri 09:00–18:00, Sat 08:00–12:00, read 30 Nov 2026); the page shows those but
+  says Ranomafana's own are not confirmed and to call ahead. Do they hold here?
+- ~~Where it is~~: done 30 Nov 2026, from your Google Maps link (a map and an "Open
+  in Google Maps" link on the office's card).
+- **Western Union: receive only, or send too?** The signs and the website only talk
+  about receiving, so that is all the site says.
+- **Ria.** The poster says Ria is paid at 150+ offices, the website says 50+, so the
+  page gives no number.
+- **Paid out in Ariary only**, or euros/dollars too? Is there a limit per day?
+- **Is there a cash machine in Ranomafana?** If not, the site can say plainly that
+  the post office is the way to get money in town.
+
 ### Photos you can get without a camera
 
 Some slots are of public wildlife and landscape, not businesses — the lemurs, the
@@ -1009,9 +1029,10 @@ nytanana-hotel-ranomafana.mg · manjahotel.com · varibolo.com · olonala.org
 The review (<https://claude.ai/artifact/Wm3UVW8U6hhzFoMpiJL2Ep>) is now worked into
 the site wherever the facts were already known. These need you or a partner:
 
-- **Team inbox.** Every "Ask the team" link still goes to Centre ValBio's
-  ask@valb.io. Does CVB answer for the guide? If not, give me the address to use
-  (it is one line, `TEAM_EMAIL`, at the top of the data file).
+- **Team inbox — settled 1 Dec 2026.** Every "Ask the team" link now goes to
+  PCDT-R's office, pcdt.ranomafana312@gmail.com (from its card; you said PCDT-R is
+  the main contact for the website). Its president, two vice-presidents and their
+  phones are on the Contact page. Worth checking: someone at PCDT-R reads that inbox.
 - **Peace Corps.** The footer now carries a disclaimer and a local copy of the logo.
   Ask Peace Corps Madagascar whether the logo may be used and whether they want
   other wording.

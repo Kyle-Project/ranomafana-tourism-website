@@ -143,7 +143,9 @@ the design canvas — see "Stories and the design canvas" in `CLAUDE.md`.
 ## Settings and newer fields (23 October 2026)
 
 - **`TEAM_EMAIL`**, at the top of the data file: the address behind every "Ask the
-  team" and "Email the team" link. Change it there and nowhere else.
+  team" and "Email the team" link. Change it there and nowhere else. Since 1 Dec
+  2026 it is PCDT-R's office. (The same address is written once more, as the office's
+  own line on the Contact page, in `index.html`.)
 - **`EXCHANGE`**, next to it: Ariary per euro and per dollar, with the month
   (`asOf`). It drives the rough "≈ 11 € · 12 $" guide beside fees. Update it from
   xe.com (mid-market rate) now and then; `npm run check` warns after six months.

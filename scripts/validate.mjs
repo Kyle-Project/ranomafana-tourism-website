@@ -259,7 +259,7 @@ for (const b of DATA.blog ?? []) {
     if (slugs.has(m.slug)) err(`${where}: slug "${m.slug}" is used twice`);
     slugs.add(m.slug);
     if (!text(m.title)) err(`${where} needs a title (text, or { en, fr, de, mg })`);
-    if (!['commune', 'gendarmerie', 'hospital'].includes(m.section)) err(`${where} needs section: "commune", "gendarmerie" or "hospital" (the page it is listed on)`);
+    if (!['commune', 'gendarmerie', 'hospital', 'post-office'].includes(m.section)) err(`${where} needs section: "commune", "gendarmerie", "hospital" or "post-office" (the page it is listed on)`);
     if (!m.sourceNote) warn(`${where} has no sourceNote — say who at the Commune confirmed it, and when`);
   }
   const DOCS = path.join(ROOT, 'documents');
