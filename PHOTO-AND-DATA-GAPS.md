@@ -979,7 +979,8 @@ vaccinations Thu 08:00–12:00) and "free" come from the door notices. Questions
   work done there is free; the site repeats that as the notice's words.
 - **Night and weekend emergencies:** is anyone on call? Where is the nearest hospital
   for something serious (Ifanadiana? Fianarantsoa?) — the site says nothing until you know.
-- **Where it is:** a Google Maps pin, like the post office's, would add a map to the card.
+- ~~Where it is~~: done 2 Dec 2026, from your Google Maps link (a map and an "Open in
+  Google Maps" link on the card).
 - **The main-building photo** shows people waiting on the veranda (small, mostly from
   the side). Fine to show?
 - **The 147 hotline** (violence and abuse, from the poster): worth a line in Know before

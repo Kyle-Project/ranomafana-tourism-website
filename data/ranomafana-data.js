@@ -2431,8 +2431,9 @@ const municipalData = [
       de: "Patienten: Montag bis Freitag, 8:00–16:00 Uhr. Jugendliche: mittwochs, 14:00–16:00 Uhr. Impfungen: donnerstags vormittags, 8:00–12:00 Uhr.",
       mg: "Marary: Alatsinainy ka hatramin’ny Zoma, 8:00–16:00. Tanora: isaky ny Alarobia, 14:00–16:00. Vaksiny: isaky ny Alakamisy maraina, 8:00–12:00."
     },
+    mapPin: "-21.258156,47.455042",
     contact: { phone: "", email: "" },
-    sourceNote: "Kyle's photos of 2 Dec 2026: the signs (Ministère de la Santé Publique, Service de District de la Santé Publique Ifanadiana, CSB II Ranomafana \"Ami des jeunes\"), the door notices (patients Mon–Fri 08:00–16:00; young people Wednesdays 14:00–16:00; vaccinations Thursday mornings 08:00–12:00; \"Maimaimpoana ny asa atao ato\", the work done here is free) and the \"Plan de repérage\" site plan. No phone number or map pin yet. The polio campaign's handwritten contacts on one board are a campaign's, not the centre's, so they are not used. Originals in photo-originals/2026-12-02 Health centre/."
+    sourceNote: "mapPin: Kyle's Google Maps link of 2 Dec 2026. Kyle's photos of 2 Dec 2026: the signs (Ministère de la Santé Publique, Service de District de la Santé Publique Ifanadiana, CSB II Ranomafana \"Ami des jeunes\"), the door notices (patients Mon–Fri 08:00–16:00; young people Wednesdays 14:00–16:00; vaccinations Thursday mornings 08:00–12:00; \"Maimaimpoana ny asa atao ato\", the work done here is free) and the \"Plan de repérage\" site plan. No phone number yet. The polio campaign's handwritten contacts on one board are a campaign's, not the centre's, so they are not used. Originals in photo-originals/2026-12-02 Health centre/."
   }
 ];
 

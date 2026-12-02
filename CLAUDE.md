@@ -257,7 +257,8 @@ Niveau II, Ministry of Public Health, Ifanadiana district), not a hospital; the 
 Kyle's word "Hospital" and the card says what it is. One `municipalData` row (section
 `hospital`): hours and "free" from its door notices (patients Mon–Fri 08:00–16:00, young
 people Wed 14:00–16:00, vaccinations Thu 08:00–12:00; "Maimaimpoana ny asa atao ato"),
-rooms from its site plan. No phone or map pin yet. Seven photos (`HEALTH_PHOTOS`,
+rooms from its site plan. Its `mapPin` is Kyle's Google Maps link (2 Dec 2026); no
+phone yet. Seven photos (`HEALTH_PHOTOS`,
 `renderHealthPhotos()`, also in the Photo gallery under Village & culture), the main
 building as the banner; originals in `photo-originals/2026-12-02 Health centre/`.
 Left out on purpose: the doctor's portrait notice, the polio campaign's handwritten
