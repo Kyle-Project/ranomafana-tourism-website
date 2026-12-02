@@ -2997,6 +2997,150 @@
       }
     },
     {
+      "slug": "voi-ambohimagneva",
+      "name": "VOI Ambohimagneva Community Reserve",
+      "category": "Community conservation",
+      "price": "Entry 35,000 Ar per person (Malagasy visitors 2,000 Ar), plus a guide from 35,000 Ar per group of 1–4",
+      "rating": "—",
+      "duration": "Half day",
+      "status": "coming-soon",
+      "img": "images/voi-ambohimagneva-waterfall-ambony.jpg",
+      "verified": false,
+      "photoNeeded": false,
+      "sourceNote": "Project in development, not yet a published visitor attraction. Replaces the earlier 'Reserve Ambohimaneva' entry. Photos added 2026-09-12 from a site visit, and four more waterfall photos on 2026-10-11 (Kyle confirmed they were taken here). Two tree-frog photos and a waterfall from Kyle on 2026-10-20; the frogs are not named. That visitor fees go directly to the village and its people is from Kyle, 20 Oct 2026. Spelling corrected to 'Ambohimagneva' 2026-09-12 per Kyle. Map pin from 'Ambohimaneva Reserve' on Google Maps (checked 23 Oct 2026): a park listing with its own photo and phone number, where the forest starts on the north edge of town, so probably the way in; 'roughly 3 km from town' may describe the walk to the circuits. A Google search for the listing's name pinned the national park offices. The phone (034 31 153 32) is that Google listing's; Kyle confirmed it is correct on 23 Oct 2026. Kyle also settled the size that day as 75 hectares; the VOI Ambohimagneva review pack in his source folder says 120. Entry and guide fees from the reserve's own fee sign, as copied into Kyle's brochure review pack (VOI_Ambohimagneva_Review_Pack.docx, source folder), added 27 Oct 2026; no website for the reserve was found. Kyle confirmed the same day that these fees are current. Two cells on the sign are blank (night entry for researchers, filming at night). Five wildlife photos from Kyle on 2026-11-01 (a boa, a moth, a longhorn beetle, a mantis, a freshwater crab); none is named to species, as the photos don't make them certain.",
+      "mapPin": "-21.2563,47.4570",
+      "entryFees": [
+        {
+          "for": "intl",
+          "who": "Foreign visitor, day or night",
+          "price": "35,000 Ar"
+        },
+        {
+          "for": "mg",
+          "who": "Malagasy visitor, day or night",
+          "price": "2,000 Ar"
+        },
+        {
+          "for": "mg",
+          "who": "Malagasy student, day / night",
+          "price": "1,500 / 5,000 Ar"
+        },
+        {
+          "for": "intl",
+          "who": "Foreign researcher",
+          "price": "25,000 Ar"
+        },
+        {
+          "for": "mg",
+          "who": "Malagasy researcher",
+          "price": "12,000 Ar"
+        },
+        {
+          "for": "all",
+          "who": "Filming, per day",
+          "price": "100,000 Ar"
+        }
+      ],
+      "guideFees": [
+        {
+          "for": "all",
+          "walk": "Picnic circuit · 2 hours",
+          "price": "40,000 Ar"
+        },
+        {
+          "for": "all",
+          "walk": "Cascade–EVA circuit · 3 hours",
+          "price": "60,000 Ar"
+        },
+        {
+          "for": "all",
+          "walk": "Lemur circuit · 4 hours",
+          "price": "75,000 Ar"
+        },
+        {
+          "for": "all",
+          "walk": "Varicia circuit · 5 hours",
+          "price": "90,000 Ar"
+        },
+        {
+          "for": "all",
+          "walk": "Tracking circuit",
+          "price": "150,000 Ar"
+        },
+        {
+          "for": "all",
+          "walk": "Night circuit",
+          "price": "35,000 Ar"
+        },
+        {
+          "for": "mg",
+          "walk": "Malagasy students and researchers, day / night",
+          "price": "15,000 / 20,000 Ar"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "images/voi-ambohimagneva-waterfall-ambony.jpg",
+          "alt": "Tall waterfall inside the reserve at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-boa.jpg",
+          "alt": "A large boa crossing a muddy path at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-waterfall-visitor.jpg",
+          "alt": "A visitor with arms outstretched in front of a waterfall at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-leaf-tailed-gecko.jpg",
+          "alt": "Mossy leaf-tailed gecko camouflaged on a branch at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-cascade-pool.jpg",
+          "alt": "A mossy cascade spilling into a forest pool at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-moth.jpg",
+          "alt": "A large pink-and-orange moth with eyespots, resting on moss at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-valley-view.jpg",
+          "alt": "View over the valley near VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-tree-frogs.jpg",
+          "alt": "Several tree frogs resting together on a branch in front of the waterfall at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-longhorn-beetle.jpg",
+          "alt": "A red, white-spotted longhorn beetle on a broken stem at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-guide-adrien.jpg",
+          "alt": "Guide Adrien on the boardwalk trail at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-mantis.jpg",
+          "alt": "A brown mantis on a visitor's hand at VOI Ambohimagneva"
+        },
+        {
+          "src": "images/voi-ambohimagneva-crab.jpg",
+          "alt": "A small freshwater crab on a wet rock at VOI Ambohimagneva"
+        }
+      ],
+      "desc": "A 75-hectare reserve bordering the national park, run by the local community association (the VOI) under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
+      "tips": [
+        "Access on foot, roughly 3 km from town",
+        "Contact them first: visitor access is still being set up"
+      ],
+      "contact": {
+        "phone": "+261 34 31 153 32",
+        "email": "",
+        "website": "",
+        "social": ""
+      }
+    },
+    {
       "slug": "voi-mitsinjo",
       "name": "VOI Mitsinjo Reserve",
       "category": "Community conservation",
@@ -3217,6 +3361,127 @@
       "contact": {
         "phone": "",
         "email": "",
+        "website": "",
+        "social": ""
+      }
+    },
+    {
+      "slug": "centre-valbio-tour",
+      "name": "Centre ValBio Research Campus Tour",
+      "category": "Research & conservation",
+      "price": "Contact for visit rates",
+      "rating": "4.4 (Tripadvisor, 13 reviews)",
+      "duration": "1–2 hours",
+      "status": "open",
+      "img": "images/cvb-front-entrance-shot.jpg",
+      "verified": true,
+      "asOf": "2026-10",
+      "sourceNote": "Founding (2003, Dr Patricia Wright), staffing, talks, trainings and tours from Kyle's notes (received 11 Oct 2026).",
+      "desc": "Guided tour of the research station near the park entrance, founded in 2003 by primatologist Dr Patricia Wright and run today by Malagasy and American researchers and staff — labs, ongoing lemur and reforestation projects, and the story of how the park came to be protected. The centre also hosts regular talks on its research.",
+      "tips": [
+        "All visits must be arranged one day in advance",
+        "Ask about the research talks",
+        "More on visiting at the Centre ValBio website"
+      ],
+      "contact": {
+        "phone": "+261 34 13 581 71",
+        "email": "ask@valb.io",
+        "website": "https://www.stonybrook.edu/commcms/centre-valbio/",
+        "social": "https://www.facebook.com/CentreValBio"
+      }
+    },
+    {
+      "slug": "ranomafana-arboretum",
+      "name": "Ranomafana Arboretum",
+      "category": "Garden",
+      "price": "20,000 Ar per person (Malagasy adults 2,000 Ar)",
+      "rating": "3.9 (Tripadvisor, 23 reviews)",
+      "duration": "About 1 hour",
+      "status": "open",
+      "img": "images/ranomafana-arboretum-flora.jpg",
+      "verified": true,
+      "asOf": "2026-11",
+      "photoNeeded": false,
+      "sourceNote": "Entry, night-visit, picnic and filming fees from the price board at the entrance (“Arboretum MFEE Ranomafana – Affichage de prix”, dated 11 Feb 2026, signed by the president of the C.GAV and the mayor), photographed by Kyle on 1 Nov 2026; it replaces the 10,000 Ar (guide included) in Kyle's notes of 11 Oct 2026, and says nothing about guides. History (first 36 native tree species planted June 1994 with Eucalyptus robusta and Pinus kesiya; laid out as an arboretum in 2005), the 2 km east of the town centre, the species counts, the nursery and the picnic chalet from the arboretum's own flier and history sheet (same day). This settles the old conflicts: the year is 1994 for the first planting (Kyle's notes said founded 1991), and the distance 2 km (his notes said 4 km). Founder, guided loop, fruits, chameleon feeding and animals from Kyle's notes. Phones and email from the price board (the flier gives two of the same numbers); the painted roadside sign also shows 033 62 077 42 and 034 23 408 73, left off because the newer board and flier don't list them. Photos Kyle's, 1 Nov 2026.",
+      "entryFees": [
+        {
+          "for": "intl",
+          "who": "Foreign visitor or resident",
+          "price": "20,000 Ar"
+        },
+        {
+          "for": "mg",
+          "who": "Malagasy adult",
+          "price": "2,000 Ar"
+        },
+        {
+          "for": "mg",
+          "who": "Malagasy student",
+          "price": "1,000 Ar"
+        },
+        {
+          "for": "all",
+          "who": "Night visit",
+          "price": "30,000 Ar"
+        },
+        {
+          "for": "all",
+          "who": "Picnic, per group, on top of entry (1–8 people to 50 or more)",
+          "price": "3,000–12,000 Ar"
+        },
+        {
+          "for": "all",
+          "who": "Filming, with written permission, on top of entry",
+          "price": "50,000 Ar"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "images/ranomafana-arboretum-flora.jpg",
+          "alt": "Traveller's palms and a roofed shelter on a grassy hillside, Ranomafana Arboretum"
+        },
+        {
+          "src": "images/ranomafana-arboretum-valley-view.jpg",
+          "alt": "A stone table and bench on the lawn, looking out over the green hills of the valley, Ranomafana Arboretum"
+        },
+        {
+          "src": "images/ranomafana-arboretum-path.jpg",
+          "alt": "A path between palms, past small labelled signs, Ranomafana Arboretum"
+        },
+        {
+          "src": "images/ranomafana-arboretum-woodland-path.jpg",
+          "alt": "A shaded path through young trees, with a stone bench, Ranomafana Arboretum"
+        },
+        {
+          "src": "images/ranomafana-arboretum-trees-board.jpg",
+          "alt": "The “Famous and amazing trees” board, in Malagasy, English and French, beside a path, Ranomafana Arboretum"
+        },
+        {
+          "src": "images/ranomafana-arboretum-nursery.jpg",
+          "alt": "Rows of young trees in a nursery, shaded by palm fronds, Ranomafana Arboretum"
+        },
+        {
+          "src": "images/ranomafana-arboretum-building.jpg",
+          "alt": "Stone steps up to the green Arboretum building, Ranomafana Arboretum"
+        },
+        {
+          "src": "images/ranomafana-arboretum-entrance.jpg",
+          "alt": "The painted Arboretum sign by the road, with a tree, a chameleon and phone numbers, Ranomafana Arboretum"
+        }
+      ],
+      "desc": "The arboretum, 2 km east of the town centre on the RN25, was founded by Dan Turk: its first 36 native tree species were planted in June 1994, and it was laid out as an arboretum in 2005. It now holds more than 250 species of native tree, more than 65 native palms and more than 200 selected varieties of fruit tree, each with an information plaque, and a nursery that raises palms. A guide speaking English, French and Malagasy leads a loop of the grounds, with views over the valley, unusual fruits to try, and lowland streaked tenrecs, chameleons, butterflies and frogs along the way. A chalet and wide lawns make it a good place for a picnic.",
+      "tips": [
+        "2 km east of the town centre: a two-minute drive or an easy 20-minute walk",
+        "Expect the guided loop to take an hour or more",
+        "Be ready to feed a giant Parson's chameleon an insect snack",
+        "Night visits too (30,000 Ar per person)",
+        "Bring a picnic: there is a chalet and plenty of lawn",
+        "Gentle walking — suits varied mobility",
+        "Good option in heavy rain or on a rest day"
+      ],
+      "contact": {
+        "phone": "+261 34 99 164 66 / +261 34 90 404 60 / +261 38 11 411 36",
+        "email": "arboretum.rmfna@gmail.com",
         "website": "",
         "social": ""
       }
@@ -3502,127 +3767,6 @@
       }
     },
     {
-      "slug": "ranomafana-arboretum",
-      "name": "Ranomafana Arboretum",
-      "category": "Garden",
-      "price": "20,000 Ar per person (Malagasy adults 2,000 Ar)",
-      "rating": "3.9 (Tripadvisor, 23 reviews)",
-      "duration": "About 1 hour",
-      "status": "open",
-      "img": "images/ranomafana-arboretum-flora.jpg",
-      "verified": true,
-      "asOf": "2026-11",
-      "photoNeeded": false,
-      "sourceNote": "Entry, night-visit, picnic and filming fees from the price board at the entrance (“Arboretum MFEE Ranomafana – Affichage de prix”, dated 11 Feb 2026, signed by the president of the C.GAV and the mayor), photographed by Kyle on 1 Nov 2026; it replaces the 10,000 Ar (guide included) in Kyle's notes of 11 Oct 2026, and says nothing about guides. History (first 36 native tree species planted June 1994 with Eucalyptus robusta and Pinus kesiya; laid out as an arboretum in 2005), the 2 km east of the town centre, the species counts, the nursery and the picnic chalet from the arboretum's own flier and history sheet (same day). This settles the old conflicts: the year is 1994 for the first planting (Kyle's notes said founded 1991), and the distance 2 km (his notes said 4 km). Founder, guided loop, fruits, chameleon feeding and animals from Kyle's notes. Phones and email from the price board (the flier gives two of the same numbers); the painted roadside sign also shows 033 62 077 42 and 034 23 408 73, left off because the newer board and flier don't list them. Photos Kyle's, 1 Nov 2026.",
-      "entryFees": [
-        {
-          "for": "intl",
-          "who": "Foreign visitor or resident",
-          "price": "20,000 Ar"
-        },
-        {
-          "for": "mg",
-          "who": "Malagasy adult",
-          "price": "2,000 Ar"
-        },
-        {
-          "for": "mg",
-          "who": "Malagasy student",
-          "price": "1,000 Ar"
-        },
-        {
-          "for": "all",
-          "who": "Night visit",
-          "price": "30,000 Ar"
-        },
-        {
-          "for": "all",
-          "who": "Picnic, per group, on top of entry (1–8 people to 50 or more)",
-          "price": "3,000–12,000 Ar"
-        },
-        {
-          "for": "all",
-          "who": "Filming, with written permission, on top of entry",
-          "price": "50,000 Ar"
-        }
-      ],
-      "gallery": [
-        {
-          "src": "images/ranomafana-arboretum-flora.jpg",
-          "alt": "Traveller's palms and a roofed shelter on a grassy hillside, Ranomafana Arboretum"
-        },
-        {
-          "src": "images/ranomafana-arboretum-valley-view.jpg",
-          "alt": "A stone table and bench on the lawn, looking out over the green hills of the valley, Ranomafana Arboretum"
-        },
-        {
-          "src": "images/ranomafana-arboretum-path.jpg",
-          "alt": "A path between palms, past small labelled signs, Ranomafana Arboretum"
-        },
-        {
-          "src": "images/ranomafana-arboretum-woodland-path.jpg",
-          "alt": "A shaded path through young trees, with a stone bench, Ranomafana Arboretum"
-        },
-        {
-          "src": "images/ranomafana-arboretum-trees-board.jpg",
-          "alt": "The “Famous and amazing trees” board, in Malagasy, English and French, beside a path, Ranomafana Arboretum"
-        },
-        {
-          "src": "images/ranomafana-arboretum-nursery.jpg",
-          "alt": "Rows of young trees in a nursery, shaded by palm fronds, Ranomafana Arboretum"
-        },
-        {
-          "src": "images/ranomafana-arboretum-building.jpg",
-          "alt": "Stone steps up to the green Arboretum building, Ranomafana Arboretum"
-        },
-        {
-          "src": "images/ranomafana-arboretum-entrance.jpg",
-          "alt": "The painted Arboretum sign by the road, with a tree, a chameleon and phone numbers, Ranomafana Arboretum"
-        }
-      ],
-      "desc": "The arboretum, 2 km east of the town centre on the RN25, was founded by Dan Turk: its first 36 native tree species were planted in June 1994, and it was laid out as an arboretum in 2005. It now holds more than 250 species of native tree, more than 65 native palms and more than 200 selected varieties of fruit tree, each with an information plaque, and a nursery that raises palms. A guide speaking English, French and Malagasy leads a loop of the grounds, with views over the valley, unusual fruits to try, and lowland streaked tenrecs, chameleons, butterflies and frogs along the way. A chalet and wide lawns make it a good place for a picnic.",
-      "tips": [
-        "2 km east of the town centre: a two-minute drive or an easy 20-minute walk",
-        "Expect the guided loop to take an hour or more",
-        "Be ready to feed a giant Parson's chameleon an insect snack",
-        "Night visits too (30,000 Ar per person)",
-        "Bring a picnic: there is a chalet and plenty of lawn",
-        "Gentle walking — suits varied mobility",
-        "Good option in heavy rain or on a rest day"
-      ],
-      "contact": {
-        "phone": "+261 34 99 164 66 / +261 34 90 404 60 / +261 38 11 411 36",
-        "email": "arboretum.rmfna@gmail.com",
-        "website": "",
-        "social": ""
-      }
-    },
-    {
-      "slug": "centre-valbio-tour",
-      "name": "Centre ValBio Research Campus Tour",
-      "category": "Research & conservation",
-      "price": "Contact for visit rates",
-      "rating": "4.4 (Tripadvisor, 13 reviews)",
-      "duration": "1–2 hours",
-      "status": "open",
-      "img": "images/cvb-front-entrance-shot.jpg",
-      "verified": true,
-      "asOf": "2026-10",
-      "sourceNote": "Founding (2003, Dr Patricia Wright), staffing, talks, trainings and tours from Kyle's notes (received 11 Oct 2026).",
-      "desc": "Guided tour of the research station near the park entrance, founded in 2003 by primatologist Dr Patricia Wright and run today by Malagasy and American researchers and staff — labs, ongoing lemur and reforestation projects, and the story of how the park came to be protected. The centre also hosts regular talks on its research.",
-      "tips": [
-        "All visits must be arranged one day in advance",
-        "Ask about the research talks",
-        "More on visiting at the Centre ValBio website"
-      ],
-      "contact": {
-        "phone": "+261 34 13 581 71",
-        "email": "ask@valb.io",
-        "website": "https://www.stonybrook.edu/commcms/centre-valbio/",
-        "social": "https://www.facebook.com/CentreValBio"
-      }
-    },
-    {
       "slug": "studio-olonala",
       "name": "Studio oloNala",
       "category": "Art & culture",
@@ -3874,150 +4018,6 @@
         "website": "",
         "social": "",
         "note": "Facebook: Namorona FARM. The first number takes WhatsApp."
-      }
-    },
-    {
-      "slug": "voi-ambohimagneva",
-      "name": "VOI Ambohimagneva Community Reserve",
-      "category": "Community conservation",
-      "price": "Entry 35,000 Ar per person (Malagasy visitors 2,000 Ar), plus a guide from 35,000 Ar per group of 1–4",
-      "rating": "—",
-      "duration": "Half day",
-      "status": "coming-soon",
-      "img": "images/voi-ambohimagneva-waterfall-ambony.jpg",
-      "verified": false,
-      "photoNeeded": false,
-      "sourceNote": "Project in development, not yet a published visitor attraction. Replaces the earlier 'Reserve Ambohimaneva' entry. Photos added 2026-09-12 from a site visit, and four more waterfall photos on 2026-10-11 (Kyle confirmed they were taken here). Two tree-frog photos and a waterfall from Kyle on 2026-10-20; the frogs are not named. That visitor fees go directly to the village and its people is from Kyle, 20 Oct 2026. Spelling corrected to 'Ambohimagneva' 2026-09-12 per Kyle. Map pin from 'Ambohimaneva Reserve' on Google Maps (checked 23 Oct 2026): a park listing with its own photo and phone number, where the forest starts on the north edge of town, so probably the way in; 'roughly 3 km from town' may describe the walk to the circuits. A Google search for the listing's name pinned the national park offices. The phone (034 31 153 32) is that Google listing's; Kyle confirmed it is correct on 23 Oct 2026. Kyle also settled the size that day as 75 hectares; the VOI Ambohimagneva review pack in his source folder says 120. Entry and guide fees from the reserve's own fee sign, as copied into Kyle's brochure review pack (VOI_Ambohimagneva_Review_Pack.docx, source folder), added 27 Oct 2026; no website for the reserve was found. Kyle confirmed the same day that these fees are current. Two cells on the sign are blank (night entry for researchers, filming at night). Five wildlife photos from Kyle on 2026-11-01 (a boa, a moth, a longhorn beetle, a mantis, a freshwater crab); none is named to species, as the photos don't make them certain.",
-      "mapPin": "-21.2563,47.4570",
-      "entryFees": [
-        {
-          "for": "intl",
-          "who": "Foreign visitor, day or night",
-          "price": "35,000 Ar"
-        },
-        {
-          "for": "mg",
-          "who": "Malagasy visitor, day or night",
-          "price": "2,000 Ar"
-        },
-        {
-          "for": "mg",
-          "who": "Malagasy student, day / night",
-          "price": "1,500 / 5,000 Ar"
-        },
-        {
-          "for": "intl",
-          "who": "Foreign researcher",
-          "price": "25,000 Ar"
-        },
-        {
-          "for": "mg",
-          "who": "Malagasy researcher",
-          "price": "12,000 Ar"
-        },
-        {
-          "for": "all",
-          "who": "Filming, per day",
-          "price": "100,000 Ar"
-        }
-      ],
-      "guideFees": [
-        {
-          "for": "all",
-          "walk": "Picnic circuit · 2 hours",
-          "price": "40,000 Ar"
-        },
-        {
-          "for": "all",
-          "walk": "Cascade–EVA circuit · 3 hours",
-          "price": "60,000 Ar"
-        },
-        {
-          "for": "all",
-          "walk": "Lemur circuit · 4 hours",
-          "price": "75,000 Ar"
-        },
-        {
-          "for": "all",
-          "walk": "Varicia circuit · 5 hours",
-          "price": "90,000 Ar"
-        },
-        {
-          "for": "all",
-          "walk": "Tracking circuit",
-          "price": "150,000 Ar"
-        },
-        {
-          "for": "all",
-          "walk": "Night circuit",
-          "price": "35,000 Ar"
-        },
-        {
-          "for": "mg",
-          "walk": "Malagasy students and researchers, day / night",
-          "price": "15,000 / 20,000 Ar"
-        }
-      ],
-      "gallery": [
-        {
-          "src": "images/voi-ambohimagneva-waterfall-ambony.jpg",
-          "alt": "Tall waterfall inside the reserve at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-boa.jpg",
-          "alt": "A large boa crossing a muddy path at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-waterfall-visitor.jpg",
-          "alt": "A visitor with arms outstretched in front of a waterfall at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-leaf-tailed-gecko.jpg",
-          "alt": "Mossy leaf-tailed gecko camouflaged on a branch at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-cascade-pool.jpg",
-          "alt": "A mossy cascade spilling into a forest pool at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-moth.jpg",
-          "alt": "A large pink-and-orange moth with eyespots, resting on moss at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-valley-view.jpg",
-          "alt": "View over the valley near VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-tree-frogs.jpg",
-          "alt": "Several tree frogs resting together on a branch in front of the waterfall at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-longhorn-beetle.jpg",
-          "alt": "A red, white-spotted longhorn beetle on a broken stem at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-guide-adrien.jpg",
-          "alt": "Guide Adrien on the boardwalk trail at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-mantis.jpg",
-          "alt": "A brown mantis on a visitor's hand at VOI Ambohimagneva"
-        },
-        {
-          "src": "images/voi-ambohimagneva-crab.jpg",
-          "alt": "A small freshwater crab on a wet rock at VOI Ambohimagneva"
-        }
-      ],
-      "desc": "A 75-hectare reserve bordering the national park, run by the local community association (the VOI) under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
-      "tips": [
-        "Access on foot, roughly 3 km from town",
-        "Contact them first: visitor access is still being set up"
-      ],
-      "contact": {
-        "phone": "+261 34 31 153 32",
-        "email": "",
-        "website": "",
-        "social": ""
       }
     }
   ],
