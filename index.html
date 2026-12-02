@@ -1045,6 +1045,7 @@
     /* PCDT-R's office on the Contact page. The logo carries its own cream ground. */
     .pcdt-head { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 40px; align-items: center; }
     .pcdt-logo { width: 100%; height: auto; border-radius: 6px; }
+    .gend-badge { width: 200px; max-width: 60%; height: auto; }
     .pcdt-card { gap: 8px; }
     .pcdt-card h3 { font-size: 26px; }
     .pcdt-card a, .pcdt-mail a { font-weight: 600; color: var(--gold); }
@@ -2316,7 +2317,7 @@
           </article>
           <article class="info-card">
             <h3 data-i18n="safetyTitle">Safety</h3>
-            <p data-i18n="safetyText">Ranomafana itself is calm, but advice for Madagascar can change quickly. Read your government’s latest travel advice when you book, and again before you leave.</p>
+            <p data-i18n="safetyText">Ranomafana itself is calm, but advice for Madagascar can change quickly. Read your government’s latest travel advice when you book, and again before you leave. In an emergency, call the Gendarmerie on 119.</p>
           </article>
         </div>
         <h3 id="kn-adv-h" class="display d-44" data-i18n="adviceHeading">Official travel advice</h3>
@@ -2858,11 +2859,12 @@
         <div class="wrap page-hero-inner">
           <nav class="crumbs" aria-label="Breadcrumb" data-i18n-aria-label="ariaBreadcrumb"><a href="#home" data-i18n="crumbHome">Home</a> / <a href="#services" data-i18n="navServices">Municipal services</a> / <span data-i18n="tabGendarmerie">Gendarmerie</span></nav>
           <h1 id="gendarmerie-h" class="page-title" data-i18n="tabGendarmerie">Gendarmerie</h1>
-          <p class="page-intro" data-i18n="gendarmerieIntro">The Gendarmerie nationale is the police force in rural Madagascar, Ranomafana included. Its post, hours and contacts will be listed here.</p>
+          <p class="page-intro" data-i18n="gendarmerieIntro">The Gendarmerie nationale is the police force in rural Madagascar, Ranomafana included. Its emergency number is 119; the Ranomafana post’s address and hours will be listed here.</p>
         </div>
       </div>
 
       <section class="wrap stack g-24" style="padding-top: 56px; padding-bottom: 40px;" aria-labelledby="gendarmerie-h">
+        <img class="gend-badge" src="images/madagascar-64-years-badge.png" alt="Gold badge for Madagascar’s 64 years of independence, 1960–2024, with the national flag" width="400" height="368" loading="lazy" data-i18n-alt="altGendBadge">
         <div class="card-row" data-service-section="gendarmerie"></div>
         <div class="soon-box" data-service-empty="gendarmerie" hidden>
           <p data-i18n="gendarmerieEmpty">The Gendarmerie’s details have not been confirmed yet, so none are shown. In an emergency, your guide or your hotel can help you reach it.</p>
@@ -3424,7 +3426,7 @@
         healthText: "See a travel clinic or your doctor a few weeks before you go, and ask about malaria and the vaccinations advised for Madagascar.",
         healthLink: "Health advice for Madagascar",
         safetyTitle: "Safety",
-        safetyText: "Ranomafana itself is calm, but advice for Madagascar can change quickly. Read your government’s latest travel advice when you book, and again before you leave.",
+        safetyText: "Ranomafana itself is calm, but advice for Madagascar can change quickly. Read your government’s latest travel advice when you book, and again before you leave. In an emergency, call the Gendarmerie on 119.",
         adviceHeading: "Official travel advice",
         adviceUk: "United Kingdom: GOV.UK travel advice (in English)",
         adviceUs: "United States: CDC health advice (in English)",
@@ -3737,6 +3739,7 @@
         pcdtVicePresident: "Vice-president",
         pcdtEmail: "Email the office:", pcdtEmailBtn: "Email PCDT-R",
         altPcdtLogo: "PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altGendBadge: "Gold badge for Madagascar’s 64 years of independence, 1960–2024, with the national flag",
         ariaHome: "Ranomafana — home",
         ariaMainNav: "Main",
         ariaOpenMenu: "Open menu",
@@ -3814,7 +3817,7 @@
         altCommuneMeeting: "The town hall’s meeting room, its wall painted with the crest of the Commune and the logos of its partners",
         altCommuneBoard: "The Commune’s public notice board under a green roof, with benches in front",
         altCommuneBox: "A locked box at the town hall for complaints and suggestions",
-        gendarmerieIntro: "The Gendarmerie nationale is the police force in rural Madagascar, Ranomafana included. Its post, hours and contacts will be listed here.",
+        gendarmerieIntro: "The Gendarmerie nationale is the police force in rural Madagascar, Ranomafana included. Its emergency number is 119; the Ranomafana post’s address and hours will be listed here.",
         gendarmerieEmpty: "The Gendarmerie’s details have not been confirmed yet, so none are shown. In an emergency, your guide or your hotel can help you reach it.",
         hospitalIntro: "Ranomafana’s public health centre, the CSB II, is in the village. It sees patients Monday to Friday, and a notice on its door says the care is free.",
         hospitalEmpty: "The hospital’s details have not been confirmed yet, so none are shown. If you fall ill, your guide or your hotel can take you there.",
@@ -4119,7 +4122,7 @@
         healthText: "Consultez un centre de vaccinations internationales ou votre médecin quelques semaines avant le départ, et renseignez-vous sur le paludisme et les vaccins conseillés pour Madagascar.",
         healthLink: "Conseils santé pour Madagascar (en anglais)",
         safetyTitle: "Sécurité",
-        safetyText: "Ranomafana est un endroit calme, mais les conseils pour Madagascar peuvent changer vite. Lisez les derniers conseils de votre gouvernement au moment de réserver, puis à nouveau avant de partir.",
+        safetyText: "Ranomafana est un endroit calme, mais les conseils pour Madagascar peuvent changer vite. Lisez les derniers conseils de votre gouvernement au moment de réserver, puis à nouveau avant de partir. En cas d’urgence, appelez la Gendarmerie au 119.",
         adviceHeading: "Conseils officiels aux voyageurs",
         adviceUk: "Royaume-Uni : conseils GOV.UK (en anglais)",
         adviceUs: "États-Unis : conseils santé du CDC (en anglais)",
@@ -4424,6 +4427,7 @@
         pcdtVicePresident: "Vice-président(e)",
         pcdtEmail: "Écrire au bureau :", pcdtEmailBtn: "Écrire au PCDT-R",
         altPcdtLogo: "Logo du PCDT-R : Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altGendBadge: "Insigne doré des 64 ans de l’indépendance de Madagascar, 1960–2024, avec le drapeau national",
         ariaHome: "Ranomafana — accueil",
         ariaMainNav: "Navigation principale",
         ariaOpenMenu: "Ouvrir le menu",
@@ -4501,7 +4505,7 @@
         altCommuneMeeting: "La salle de réunion de la mairie, son mur peint aux armes de la Commune et aux logos de ses partenaires",
         altCommuneBoard: "Le panneau d’affichage public de la Commune sous un toit vert, avec des bancs devant",
         altCommuneBox: "Une boîte fermée à clé, à la mairie, pour les plaintes et les suggestions",
-        gendarmerieIntro: "La Gendarmerie nationale assure la police dans les zones rurales de Madagascar, dont Ranomafana. Son poste, ses horaires et ses contacts seront indiqués ici.",
+        gendarmerieIntro: "La Gendarmerie nationale assure la police dans les zones rurales de Madagascar, dont Ranomafana. Son numéro d’urgence est le 119 ; l’adresse et les horaires du poste de Ranomafana seront indiqués ici.",
         gendarmerieEmpty: "Les coordonnées de la Gendarmerie ne sont pas encore confirmées, aucune n’est donc indiquée. En cas d’urgence, votre guide ou votre hôtel peut vous aider à la joindre.",
         hospitalIntro: "Le centre de santé public de Ranomafana, le CSB II, est dans le village. Il reçoit les patients du lundi au vendredi, et un avis sur sa porte indique que les soins sont gratuits.",
         hospitalEmpty: "Les coordonnées de l’hôpital ne sont pas encore confirmées, aucune n’est donc indiquée. Si vous tombez malade, votre guide ou votre hôtel peut vous y conduire.",
@@ -4805,7 +4809,7 @@
         healthText: "Lassen Sie sich einige Wochen vor der Reise reisemedizinisch beraten und fragen Sie nach Malaria und den für Madagaskar empfohlenen Impfungen.",
         healthLink: "Gesundheitshinweise für Madagaskar (auf Englisch)",
         safetyTitle: "Sicherheit",
-        safetyText: "Ranomafana selbst ist ruhig, aber die Hinweise für Madagaskar können sich schnell ändern. Lesen Sie die aktuellen Reisehinweise Ihrer Regierung bei der Buchung und noch einmal vor der Abreise.",
+        safetyText: "Ranomafana selbst ist ruhig, aber die Hinweise für Madagaskar können sich schnell ändern. Lesen Sie die aktuellen Reisehinweise Ihrer Regierung bei der Buchung und noch einmal vor der Abreise. Im Notfall rufen Sie die Gendarmerie unter 119 an.",
         adviceHeading: "Offizielle Reisehinweise",
         adviceUk: "Vereinigtes Königreich: GOV.UK (auf Englisch)",
         adviceUs: "USA: Gesundheitshinweise der CDC (auf Englisch)",
@@ -5110,6 +5114,7 @@
         pcdtVicePresident: "Vizepräsident(in)",
         pcdtEmail: "E-Mail an das Büro:", pcdtEmailBtn: "E-Mail an PCDT-R",
         altPcdtLogo: "Logo von PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altGendBadge: "Goldenes Abzeichen zu 64 Jahren Unabhängigkeit Madagaskars, 1960–2024, mit der Nationalflagge",
         ariaHome: "Ranomafana – Startseite",
         ariaMainNav: "Hauptnavigation",
         ariaOpenMenu: "Menü öffnen",
@@ -5187,7 +5192,7 @@
         altCommuneMeeting: "Der Sitzungssaal des Rathauses, die Wand bemalt mit dem Wappen der Gemeinde und den Logos ihrer Partner",
         altCommuneBoard: "Die öffentliche Anschlagtafel der Gemeinde unter einem grünen Dach, davor Bänke",
         altCommuneBox: "Ein abgeschlossener Kasten im Rathaus für Beschwerden und Vorschläge",
-        gendarmerieIntro: "Die Gendarmerie nationale ist die Polizei im ländlichen Madagaskar, auch in Ranomafana. Ihr Posten, ihre Zeiten und Kontakte werden hier stehen.",
+        gendarmerieIntro: "Die Gendarmerie nationale ist die Polizei im ländlichen Madagaskar, auch in Ranomafana. Ihr Notruf ist 119; Adresse und Zeiten des Postens in Ranomafana werden hier stehen.",
         gendarmerieEmpty: "Die Angaben zur Gendarmerie sind noch nicht bestätigt und werden deshalb nicht gezeigt. Im Notfall hilft Ihnen Ihr Guide oder Ihr Hotel, sie zu erreichen.",
         hospitalIntro: "Das öffentliche Gesundheitszentrum von Ranomafana, das CSB II, liegt im Ort. Es behandelt Patienten von Montag bis Freitag, und laut einem Aushang an der Tür ist die Behandlung kostenlos.",
         hospitalEmpty: "Die Angaben zum Krankenhaus sind noch nicht bestätigt und werden deshalb nicht gezeigt. Wenn Sie krank werden, bringt Sie Ihr Guide oder Ihr Hotel dorthin.",
@@ -5491,7 +5496,7 @@
         healthText: "Manatona toeram-pitsaboana ho an'ny mpandeha na ny dokoteranao herinandro vitsivitsy alohan'ny handehananao, ary manontania momba ny tazomoka sy ny vakisiny atoro ho an'i Madagasikara.",
         healthLink: "Torohevitra ara-pahasalamana (amin'ny teny anglisy)",
         safetyTitle: "Filaminana",
-        safetyText: "Milamina i Ranomafana, saingy mety hiova haingana ny torohevitra momba an'i Madagasikara. Vakio ny torohevitra farany avy amin'ny governemantanao rehefa mamandrika ianao, ary indray alohan'ny hiaingananao.",
+        safetyText: "Milamina i Ranomafana, saingy mety hiova haingana ny torohevitra momba an'i Madagasikara. Vakio ny torohevitra farany avy amin'ny governemantanao rehefa mamandrika ianao, ary indray alohan'ny hiaingananao. Raha misy maika, antsoy ny Zandarimariam-pirenena amin'ny 119.",
         adviceHeading: "Torohevitra ofisialy ho an'ny mpandeha",
         adviceUk: "Royaume-Uni: GOV.UK (amin'ny teny anglisy)",
         adviceUs: "Etazonia: torohevitra ara-pahasalamana CDC (amin'ny teny anglisy)",
@@ -5797,6 +5802,7 @@
         pcdtVicePresident: "Filoha lefitra",
         pcdtEmail: "Manoratra any amin'ny birao:", pcdtEmailBtn: "Mandefasa mailaka any amin'ny PCDT-R",
         altPcdtLogo: "Sary famantarana ny PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altGendBadge: "Mari-pamantarana volamena ho an’ny faha-64 taonan’ny fahaleovantenan’i Madagasikara, 1960–2024, miaraka amin’ny sainam-pirenena",
         ariaHome: "Ranomafana — fandraisana",
         ariaMainNav: "Fitetezana lehibe",
         ariaOpenMenu: "Sokafy ny menio",
@@ -5874,7 +5880,7 @@
         altCommuneMeeting: "Ny efitrano fivoriana ao amin’ny Lapan’ny Tanàna, voaloko amin’ny tandindon’ny Kaominina sy ny sarin’ireo mpiara-miasa aminy ny rindrina",
         altCommuneBoard: "Ny takelaka fanaovana filazana ho an’ny besinimaro an’ny Kaominina, eo ambanin’ny tafo maitso, misy dabilio eo anoloana",
         altCommuneBox: "Boaty mihidy ao amin’ny Lapan’ny Tanàna hametrahana fitarainana sy soso-kevitra",
-        gendarmerieIntro: "Ny Zandarimariam-pirenena no polisy any ambanivohitr'i Madagasikara, anisan'izany i Ranomafana. Ho voatanisa eto ny toerana misy azy, ny ora ary ny fifandraisana.",
+        gendarmerieIntro: "Ny Zandarimariam-pirenena no polisy any ambanivohitr'i Madagasikara, anisan'izany i Ranomafana. 119 ny laharana maika; ho voatanisa eto ny adiresy sy ny oran’ny toby ao Ranomafana.",
         gendarmerieEmpty: "Mbola tsy voamarina ny momba ny Zandarimariam-pirenena, ka tsy misy aseho. Raha misy maika, afaka manampy anao hifandray aminy ny mpitari-dalanao na ny hotelinao.",
         hospitalIntro: "Ao an-tanàna ny toeram-pitsaboana ho an’ny daholobe ao Ranomafana, ny CSB II. Mandray marary izy Alatsinainy ka hatramin’ny Zoma, ary voalaza amin’ny taratasy eo am-baravarany fa maimaimpoana ny fitsaboana.",
         hospitalEmpty: "Mbola tsy voamarina ny momba ny hopitaly, ka tsy misy aseho. Raha marary ianao, afaka mitondra anao any ny mpitari-dalanao na ny hotelinao.",

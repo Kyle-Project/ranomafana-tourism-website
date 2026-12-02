@@ -2405,6 +2405,31 @@ const municipalData = [
     sourceNote: "Kyle, 30 Nov 2026: photos of the office, its Western Union signs and its posters (Ria, Paositra Money, Paositra Rapida, international addressing), and the number handwritten for him as \"Paositra Malagasy Ranomafana Centre 034 00 994 96\". Hours not yet known. Originals in photo-originals/2026-11-30 Post office/. mapPin: Kyle's Google Maps link of 30 Nov 2026, Google's own place \"Post & telecommunication service of Ranomafana centre\"."
   },
   {
+    slug: "gendarmerie-emergency",
+    section: "gendarmerie",
+    title: {
+      en: "Gendarmerie emergency number: 119",
+      fr: "Numéro d’urgence de la Gendarmerie : 119",
+      de: "Notruf der Gendarmerie: 119",
+      mg: "Laharana maika an’ny Zandarimariam-pirenena: 119"
+    },
+    desc: {
+      en: "In an emergency, call the Gendarmerie on 119. The Ranomafana post’s address, hours and own phone number are not confirmed yet.",
+      fr: "En cas d’urgence, appelez la Gendarmerie au 119. L’adresse, les horaires et le numéro du poste de Ranomafana ne sont pas encore confirmés.",
+      de: "Im Notfall rufen Sie die Gendarmerie unter 119 an. Adresse, Zeiten und eigene Telefonnummer des Postens in Ranomafana sind noch nicht bestätigt.",
+      mg: "Raha misy maika, antsoy ny Zandarimariam-pirenena amin’ny 119. Mbola tsy voamarina ny adiresy, ny ora ary ny laharan-telefaonin’ny toby ao Ranomafana."
+    },
+    where: "",
+    hours: "",
+    contact: {
+      phones: [
+        { label: { en: "Emergency", fr: "Urgence", de: "Notruf", mg: "Maika" }, number: "119" }
+      ],
+      email: ""
+    },
+    sourceNote: "Kyle, 2 Dec 2026: the emergency number 119. The badge he sent the same day, Madagascar's 64th independence anniversary emblem (1960–2024), is shown on the Gendarmerie page at his request (images/madagascar-64-years-badge.png); it is not the Gendarmerie's own logo."
+  },
+  {
     slug: "health-centre",
     section: "hospital",
     title: {

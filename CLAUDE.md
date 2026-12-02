@@ -249,8 +249,7 @@ town hall, Monday–Friday 09:00–11:30 and 14:00–16:30, the mayor Jose Rabem
 (+261 32 91 327 11) and the deputy mayor (+261 34 90 404 60), as `contact.phones`
 (each with a label, one per line); under it, "The town hall", six of Kyle's photos
 (`COMMUNE_PHOTOS`, also in the Photo gallery under Village & culture; originals in
-`photo-originals/2026-11-18 Commune/`). The Gendarmerie and hospital still show an
-"on its way" note. Never fill the Gendarmerie or hospital with unconfirmed numbers.
+`photo-originals/2026-11-18 Commune/`). The Gendarmerie has only its 119 emergency number (below). Never fill the Gendarmerie or hospital with unconfirmed numbers.
 **Hospital** (`#hospital`, 2 Dec 2026, Kyle: "add these photos and information about
 the hospital"): Ranomafana's public health centre is a CSB II (Centre de Santé de Base
 Niveau II, Ministry of Public Health, Ifanadiana district), not a hospital; the tab keeps
@@ -262,8 +261,14 @@ phone yet. Seven photos (`HEALTH_PHOTOS`,
 `renderHealthPhotos()`, also in the Photo gallery under Village & culture), the main
 building as the banner; originals in `photo-originals/2026-12-02 Health centre/`.
 Left out on purpose: the doctor's portrait notice, the polio campaign's handwritten
-numbers and the 147 poster. Questions in section 7 of `PHOTO-AND-DATA-GAPS.md`. The
-Gendarmerie still shows its "on its way" note.
+numbers and the 147 poster. Questions in section 7 of `PHOTO-AND-DATA-GAPS.md`.
+**Gendarmerie** (2 Dec 2026, Kyle): one `municipalData` row (section `gendarmerie`) giving
+the emergency number **119** (Kyle's word), also at the end of Know before you go's Safety
+text and in the page intro, in all four languages. The post's address, hours and own phone
+are not known. Above the card is the badge Kyle sent as "the Gendarmerie logo"
+(`images/madagascar-64-years-badge.png`, corners made transparent): it is in fact Madagascar's
+64th independence anniversary emblem (1960–2024), used at his request, and its alt text says
+what it shows. Swap it if the Gendarmerie's own logo arrives.
 **Post office** (`#post-office`, 30 Nov 2026, Kyle: "a new post office tab at the
 bottom of the page… include western union as a way for tourists to get money. very
 important! It is a critical support service"): the fourth Municipal services page, in
