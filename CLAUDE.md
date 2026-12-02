@@ -251,6 +251,18 @@ town hall, Monday–Friday 09:00–11:30 and 14:00–16:30, the mayor Jose Rabem
 (`COMMUNE_PHOTOS`, also in the Photo gallery under Village & culture; originals in
 `photo-originals/2026-11-18 Commune/`). The Gendarmerie and hospital still show an
 "on its way" note. Never fill the Gendarmerie or hospital with unconfirmed numbers.
+**Hospital** (`#hospital`, 2 Dec 2026, Kyle: "add these photos and information about
+the hospital"): Ranomafana's public health centre is a CSB II (Centre de Santé de Base
+Niveau II, Ministry of Public Health, Ifanadiana district), not a hospital; the tab keeps
+Kyle's word "Hospital" and the card says what it is. One `municipalData` row (section
+`hospital`): hours and "free" from its door notices (patients Mon–Fri 08:00–16:00, young
+people Wed 14:00–16:00, vaccinations Thu 08:00–12:00; "Maimaimpoana ny asa atao ato"),
+rooms from its site plan. No phone or map pin yet. Seven photos (`HEALTH_PHOTOS`,
+`renderHealthPhotos()`, also in the Photo gallery under Village & culture), the main
+building as the banner; originals in `photo-originals/2026-12-02 Health centre/`.
+Left out on purpose: the doctor's portrait notice, the polio campaign's handwritten
+numbers and the 147 poster. Questions in section 7 of `PHOTO-AND-DATA-GAPS.md`. The
+Gendarmerie still shows its "on its way" note.
 **Post office** (`#post-office`, 30 Nov 2026, Kyle: "a new post office tab at the
 bottom of the page… include western union as a way for tourists to get money. very
 important! It is a critical support service"): the fourth Municipal services page, in

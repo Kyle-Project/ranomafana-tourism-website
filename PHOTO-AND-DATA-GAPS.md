@@ -960,6 +960,31 @@ only in `photo-originals/2026-11-30 Post office/`. Questions for you:
 - **Is there a cash machine in Ranomafana?** If not, the site can say plainly that
   the post office is the way to get money in town.
 
+### Health centre, CSB II (sent 2 Dec 2026)
+
+Seven of the ten photos are on the Hospital page (`#hospital`), resized to 1600 px:
+the gateway, the main building (also the page's banner), the entrance sign, the
+"CSB II Ami des jeunes" wall sign, the cobbled lane, the vaccination door and the site
+plan. Left out, kept only in `photo-originals/2026-12-02 Health centre/`: the door
+notice with the doctor's portrait (its hours are used; the portrait is a person's face
+posted for patients, not for a website), the polio-campaign board (its handwritten
+numbers are a campaign's, not the centre's) and the 147 violence-hotline poster. The
+portrait notice (`1.jpg`) and the campaign board (`2.jpg`) stay on your computer only:
+`.gitignore` keeps them out of the public repo (your choice, 2 Dec 2026).
+The card's hours (patients Mon–Fri 08:00–16:00, young people Wed 14:00–16:00,
+vaccinations Thu 08:00–12:00) and "free" come from the door notices. Questions for you:
+
+- **A phone number** for the centre, or for emergencies out of hours? None is shown.
+- **Is the care free for visitors too**, or only for residents? The notice says the
+  work done there is free; the site repeats that as the notice's words.
+- **Night and weekend emergencies:** is anyone on call? Where is the nearest hospital
+  for something serious (Ifanadiana? Fianarantsoa?) — the site says nothing until you know.
+- **Where it is:** a Google Maps pin, like the post office's, would add a map to the card.
+- **The main-building photo** shows people waiting on the veranda (small, mostly from
+  the side). Fine to show?
+- **The 147 hotline** (violence and abuse, from the poster): worth a line in Know before
+  you go's emergency numbers, once the others are confirmed?
+
 ### Photos you can get without a camera
 
 Some slots are of public wildlife and landscape, not businesses — the lemurs, the

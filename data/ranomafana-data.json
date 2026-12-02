@@ -4568,6 +4568,39 @@
         "email": ""
       },
       "sourceNote": "Kyle, 30 Nov 2026: photos of the office, its Western Union signs and its posters (Ria, Paositra Money, Paositra Rapida, international addressing), and the number handwritten for him as \"Paositra Malagasy Ranomafana Centre 034 00 994 96\". Hours not yet known. Originals in photo-originals/2026-11-30 Post office/. mapPin: Kyle's Google Maps link of 30 Nov 2026, Google's own place \"Post & telecommunication service of Ranomafana centre\"."
+    },
+    {
+      "slug": "health-centre",
+      "section": "hospital",
+      "title": {
+        "en": "CSB II Ranomafana (health centre)",
+        "fr": "CSB II Ranomafana (centre de santé)",
+        "de": "CSB II Ranomafana (Gesundheitszentrum)",
+        "mg": "CSB II Ranomafana (toeram-pitsaboana)"
+      },
+      "desc": {
+        "en": "Ranomafana’s public health centre, a Centre de Santé de Base Niveau II of the Ministry of Public Health (Ifanadiana district). Its site plan shows two consulting rooms, a pharmacy, a delivery room and maternity ward, a children’s room, a vaccination room and a ward with beds. A notice on the door says the care given here is free (“Maimaimpoana ny asa atao ato”).",
+        "fr": "Le centre de santé public de Ranomafana, un Centre de Santé de Base Niveau II du ministère de la Santé publique (district d’Ifanadiana). Son plan montre deux salles de consultation, une pharmacie, une salle d’accouchement et une maternité, une salle de pédiatrie, une salle de vaccination et une salle d’hospitalisation. Un avis sur la porte indique que les soins y sont gratuits (« Maimaimpoana ny asa atao ato »).",
+        "de": "Das öffentliche Gesundheitszentrum von Ranomafana, ein Centre de Santé de Base Niveau II des Gesundheitsministeriums (Distrikt Ifanadiana). Sein Lageplan zeigt zwei Sprechzimmer, eine Apotheke, einen Kreißsaal mit Wöchnerinnenstation, einen Kinderraum, einen Impfraum und eine Station mit Betten. Ein Aushang an der Tür sagt, dass die Behandlung hier kostenlos ist („Maimaimpoana ny asa atao ato“).",
+        "mg": "Ny toeram-pitsaboana ho an’ny daholobe ao Ranomafana, Centre de Santé de Base Niveau II an’ny Ministeran’ny Fahasalamam-bahoaka (distrikan’i Ifanadiana). Ny drafitry ny toerana dia mampiseho efitra fizahana roa, fivarotam-panafody, efitra fiterahana sy fitsaboana reny, efitra ho an’ny ankizy, efitra fanaovam-baksiny ary efitra fandriana ho an’ny marary. Voalaza amin’ny taratasy eo am-baravarana fa « Maimaimpoana ny asa atao ato »."
+      },
+      "where": {
+        "en": "In the village, through the gate under the “Centre de Santé de Base Niveau II Ranomafana” sign",
+        "fr": "Dans le village, par le portail sous le panneau « Centre de Santé de Base Niveau II Ranomafana »",
+        "de": "Im Ort, durch das Tor unter dem Schild „Centre de Santé de Base Niveau II Ranomafana“",
+        "mg": "Ao an-tanàna, miditra amin’ny vavahady eo ambanin’ny takelaka « Centre de Santé de Base Niveau II Ranomafana »"
+      },
+      "hours": {
+        "en": "Patients: Monday to Friday, 08:00–16:00. Young people: Wednesdays, 14:00–16:00. Vaccinations: Thursday mornings, 08:00–12:00.",
+        "fr": "Patients : du lundi au vendredi, 8 h – 16 h. Jeunes : le mercredi, 14 h – 16 h. Vaccinations : le jeudi matin, 8 h – 12 h.",
+        "de": "Patienten: Montag bis Freitag, 8:00–16:00 Uhr. Jugendliche: mittwochs, 14:00–16:00 Uhr. Impfungen: donnerstags vormittags, 8:00–12:00 Uhr.",
+        "mg": "Marary: Alatsinainy ka hatramin’ny Zoma, 8:00–16:00. Tanora: isaky ny Alarobia, 14:00–16:00. Vaksiny: isaky ny Alakamisy maraina, 8:00–12:00."
+      },
+      "contact": {
+        "phone": "",
+        "email": ""
+      },
+      "sourceNote": "Kyle's photos of 2 Dec 2026: the signs (Ministère de la Santé Publique, Service de District de la Santé Publique Ifanadiana, CSB II Ranomafana \"Ami des jeunes\"), the door notices (patients Mon–Fri 08:00–16:00; young people Wednesdays 14:00–16:00; vaccinations Thursday mornings 08:00–12:00; \"Maimaimpoana ny asa atao ato\", the work done here is free) and the \"Plan de repérage\" site plan. No phone number or map pin yet. The polio campaign's handwritten contacts on one board are a campaign's, not the centre's, so they are not used. Originals in photo-originals/2026-12-02 Health centre/."
     }
   ],
   "documents": [],
