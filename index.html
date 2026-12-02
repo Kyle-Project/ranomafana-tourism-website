@@ -824,6 +824,12 @@
     .money-row h3 { font-size: 18px; font-weight: 600; line-height: 1.4; }
     .money-row p { margin-top: 4px; font-size: 16px; line-height: 1.6; color: var(--fern); }
     @media (max-width: 640px) { .money-row { grid-template-columns: minmax(0, 1fr); } }
+    /* Post office: links to Paositra Malagasy's own pages, and the offices nearby */
+    .info-card h3 .text-link, .post-near h3 .text-link { font-size: inherit; font-weight: inherit; }
+    .post-near .money-row h3 { font-family: var(--serif); font-size: 24px; }
+    .post-near .money-row .km { display: block; margin-top: 2px; font-size: 15px; color: var(--lichen); font-family: var(--sans); font-weight: 400; }
+    .post-near .money-row .meta { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; color: var(--lichen); }
+    .post-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
     .park-photos { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 200px 200px; grid-auto-rows: 200px; gap: 12px; }
     .park-photos > :first-child { grid-row: span 2; }
     .park-photo { position: relative; border-radius: 6px; overflow: hidden; background: var(--ph); }
@@ -1035,12 +1041,7 @@
     @media (max-width: 720px) { .cost-table th, .cost-table td { padding-left: 18px; padding-right: 18px; } }
 
     /* About */
-    .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
-    .team-card { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 18px; align-items: center; background: var(--under); border: 1px solid var(--moss); border-radius: 6px; padding: 20px; }
-    .headshot { width: 92px; height: 92px; border-radius: 50%; border: 1px dashed var(--moss-3); background: var(--ph); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 13px; font-weight: 700; color: var(--lichen); }
-    .team-card h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; }
     .team-role { font-size: 13px; font-weight: 700; color: var(--ember); }
-    .team-card p { font-size: 14px; line-height: 1.55; color: var(--lichen); margin-top: 6px; }
     /* PCDT-R's office on the Contact page. The logo carries its own cream ground. */
     .pcdt-head { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 40px; align-items: center; }
     .pcdt-logo { width: 100%; height: auto; border-radius: 6px; }
@@ -2912,14 +2913,14 @@
           <div class="stack g-16">
             <h2 id="post-wu-h" class="display d-56" data-i18n="postWuHeading">Short of cash? Western Union is here.</h2>
             <p class="lede" data-i18n="postWuText">The post office is a Western Union agent: its signs say “Mandraisa vola eto”, receive money here, and Ranomafana Centre is on Paositra Malagasy’s own list of its Western Union paying offices. If you run short of cash, a friend or relative at home can send you money by Western Union, and you collect it at the counter.</p>
-            <p data-i18n="postWuCall" data-i18n-html>Paositra Malagasy’s usual hours are Monday to Friday 09:00–18:00 and Saturday 08:00–12:00, but Ranomafana’s own are not confirmed, so call ahead: <a class="text-link" href="tel:+261340099496">034 00 994 96</a>.</p>
+            <p data-i18n="postWuCall" data-i18n-html>Ranomafana’s own hours are not confirmed. Paositra Malagasy’s map gives its other offices in the region Monday to Friday 08:00–12:00 and 14:00–16:30 and Saturday 08:00–11:30, closed at lunch, so call ahead: <a class="text-link" href="tel:+261340099496">034 00 994 96</a>.</p>
           </div>
           <div class="post-photo"><img src="images/post-office-western-union.jpg" alt="Western Union signs at the post office door: “Mandraisa vola eto”, receive money here" data-i18n-alt="altPostWu" loading="lazy"></div>
         </div>
         <ol class="steps" aria-label="How to collect money by Western Union" data-i18n-aria-label="postStepsLabel">
           <li><span class="num">01</span><strong data-i18n="postStep1Title">The sender sends it</strong><span data-i18n="postStep1Text">By Western Union, to be collected in Madagascar, in your name exactly as it is written in your passport.</span></li>
           <li><span class="num">02</span><strong data-i18n="postStep2Title">You get the number</strong><span data-i18n="postStep2Text">The sender passes you the transfer’s tracking number (the MTCN).</span></li>
-          <li><span class="num">03</span><strong data-i18n="postStep3Title">Collect it here</strong><span data-i18n="postStep3Text">Bring your passport and that number to the post office counter in Ranomafana. Depending on the amount and where it comes from, you may be asked for more papers.</span></li>
+          <li><span class="num">03</span><strong data-i18n="postStep3Title">Collect it here</strong><span data-i18n="postStep3Text">Bring your passport and that number to the post office counter in Ranomafana. Depending on the amount and where it comes from, you may also be asked for a certificate of residence or a signed statement.</span></li>
         </ol>
       </section>
 
@@ -2934,34 +2935,59 @@
       <section class="wrap stack g-24" style="padding-top: 40px; padding-bottom: 24px;" aria-labelledby="post-sv-h">
         <h2 id="post-sv-h" class="display d-44" data-i18n="postServicesHeading">What you can do there</h2>
         <div class="card-row">
+          <!-- Each service's name opens its own page on paositramalagasy.mg (Kyle, 2 Dec 2026). -->
           <article class="info-card">
-            <h3>Western Union</h3>
+            <h3><a class="text-link" href="https://www.paositramalagasy.mg/product/western_union" target="_blank" rel="noopener">Western Union</a></h3>
             <p data-i18n="postSvWu">Collect money sent to you from anywhere in the world. Bring your passport and the tracking number (MTCN).</p>
           </article>
           <article class="info-card">
-            <h3>Ria Money Transfer</h3>
+            <h3><a class="text-link" href="https://www.paositramalagasy.mg/product/ria" target="_blank" rel="noopener">Ria Money Transfer</a></h3>
             <p data-i18n="postSvRia">Collect money sent by Ria, an international transfer service in more than 160 countries. Bring a valid passport (or a Malagasy ID card) and your Ria PIN code.</p>
           </article>
           <article class="info-card">
-            <h3>Paositra Money</h3>
+            <h3><a class="text-link" href="https://www.paositramalagasy.mg/product/global_transfert" target="_blank" rel="noopener">Global Transfert</a> · <a class="text-link" href="https://www.paositramalagasy.mg/product/posTransfer" target="_blank" rel="noopener">PosTransfer</a></h3>
+            <p data-i18n="postSvGlobal">Two more ways to receive money from abroad, paid at the same 70 offices as Western Union, Ranomafana Centre among them: Global Transfert for money from France and Réunion, PosTransfer for money from any country. Bring your passport and the code the sender gives you.</p>
+          </article>
+          <article class="info-card">
+            <h3><a class="text-link" href="https://www.paositramalagasy.mg/product/paositra_money" target="_blank" rel="noopener">Paositra Money</a></h3>
             <p data-i18n="postSvMoney">Send and receive money within Madagascar with the post office’s own app. Collecting money at a post office is free, and the app also pays bills such as Jirama’s (water and electricity).</p>
           </article>
           <article class="info-card">
-            <h3>Paositra Rapida</h3>
+            <h3><a class="text-link" href="https://www.paositramalagasy.mg/product/takalo" target="_blank" rel="noopener">Takalo</a></h3>
+            <p data-i18n="postSvTakalo">Paositra Malagasy’s currency exchange buys and sells euros and US dollars, and posts its rates every day on its website. Its page doesn’t say which offices change money, so ask at the Ranomafana counter before you count on it.</p>
+          </article>
+          <article class="info-card">
+            <h3><a class="text-link" href="https://www.paositramalagasy.mg/product/paositra_rapida" target="_blank" rel="noopener">Paositra Rapida</a></h3>
             <p data-i18n="postSvRapida">Express letters, parcels and goods along Madagascar’s main routes, sent every day and tracked. Its poster promises delivery the next day (J+1).</p>
+          </article>
+          <article class="info-card">
+            <h3><a class="text-link" href="https://www.paositramalagasy.mg/product/ems_mailaka" target="_blank" rel="noopener">EMS Mailaka</a></h3>
+            <p data-i18n="postSvEms">Express letters, documents and parcels to 192 countries, tracked. Letters and documents go from every office; parcels go from 13 offices only, the nearest Fianarantsoa RP and Manakara Sud.</p>
           </article>
           <article class="info-card">
             <h3 data-i18n="postSvMailTitle">Postcards and letters</h3>
             <p data-i18n="postSvMail">Send a postcard home. The poster at the counter shows how to write an address abroad: the name, the street, the postcode and town, then the country on a line of its own, with no blank lines and nothing underlined.</p>
           </article>
         </div>
+        <p class="post-links"><a class="text-link" href="https://www.paositramalagasy.mg/#simulation" target="_blank" rel="noopener" data-i18n="postTrackLink">Track a letter or parcel</a> <a class="text-link" href="https://www.paositramalagasy.mg/" target="_blank" rel="noopener" data-i18n="postSiteLink">Paositra Malagasy’s website</a></p>
+      </section>
+
+      <!-- Offices nearby (2 Dec 2026). Names, phones, hours and positions from Paositra Malagasy's
+           own map of its offices (uMap 573038, linked from paositramalagasy.mg/nos_agence); Western
+           Union from its list of 70 paying offices; EMS from the EMS Mailaka page. Ranomafana itself
+           is not on that map. POST_NEARBY in the script; each name opens the office on that map. -->
+      <section class="wrap stack g-24" style="padding-top: 40px; padding-bottom: 24px;" aria-labelledby="post-near-h">
+        <h2 id="post-near-h" class="display d-44" data-i18n="postNearHeading">Other post offices nearby</h2>
+        <p class="lede" data-i18n="postNearText">If the Ranomafana office is closed, or you are moving on, these are the nearest Paositra Malagasy offices. Paositra Malagasy’s map gives them all the same hours: Monday to Friday 08:00–12:00 and 14:00–16:30, Saturday 08:00–11:30. Each name opens the office on that map.</p>
+        <div class="money-rows post-near" id="postNearby"></div>
+        <p class="post-links"><a class="text-link" href="https://www.paositramalagasy.mg/nos_agence" target="_blank" rel="noopener" data-i18n="postNearAll">Every office, on Paositra Malagasy’s map</a> <a class="text-link" href="https://www.paositramalagasy.mg/product/western_union" target="_blank" rel="noopener" data-i18n="postNearWuList">The 70 Western Union paying offices</a></p>
       </section>
 
       <section class="wrap stack g-24" style="padding-top: 40px; padding-bottom: 48px;" aria-labelledby="post-photos-h">
         <h2 id="post-photos-h" class="display d-44" data-i18n="postPhotosHeading">At the post office</h2>
         <div class="town-photos" id="postPhotos"></div>
       </section>
-      <p class="wrap page-note" data-i18n="postSources" data-i18n-html>Sources: the post office’s own signs and posters, photographed in November 2026; its phone number, given by the office the same month; and Paositra Malagasy’s website, <a class="text-link" href="https://www.paositramalagasy.mg/" target="_blank" rel="noopener">paositramalagasy.mg</a> (usual hours, the Western Union and Ria pages, read on 30 November 2026). The head office answers on 034 00 990 26 and at paositra@paositramalagasy.mg.</p>
+      <p class="wrap page-note" data-i18n="postSources" data-i18n-html>Sources: the post office’s own signs and posters, photographed in November 2026; its phone number, given by the office the same month; and Paositra Malagasy’s website, <a class="text-link" href="https://www.paositramalagasy.mg/" target="_blank" rel="noopener">paositramalagasy.mg</a> (the Western Union and Ria pages, read on 30 November 2026; the Global Transfert, PosTransfer, Paositra Money, Takalo and EMS Mailaka pages and its map of offices, read on 2 December 2026). The head office answers on 034 00 990 26 and at paositra@paositramalagasy.mg.</p>
     </section>
 
     <!-- ========================================================= DOCUMENTS -->
@@ -3042,25 +3068,16 @@
         <div class="wrap page-hero-inner">
           <nav class="crumbs" aria-label="Breadcrumb" data-i18n-aria-label="ariaBreadcrumb"><a href="#home" data-i18n="crumbHome">Home</a> / <a href="#ranomafana" data-i18n="footerAbout">About</a> / <span data-i18n="footerContact">Contact</span></nav>
           <h1 id="ct-h" class="page-title" data-i18n="contactHeading">Contact the team</h1>
-          <p class="page-intro" data-i18n="contactIntro">Questions about getting here, guides or where to stay? Write to the people who made this guide.</p>
+          <p class="page-intro" data-i18n="contactIntro">PCDT-R is responsible for this guide and for tourism development in Ranomafana. Questions about getting here, guides or where to stay? Contact its office.</p>
         </div>
       </div>
-      <section class="wrap" style="padding-top: 56px; padding-bottom: 40px;">
-        <div class="cta-box">
-          <div class="stack g-16 cta-copy">
-            <h2 class="display d-56" data-i18n="planCtaHeading" data-i18n-html>Plan with people who <em>live here.</em></h2>
-            <p class="lede" data-i18n="planCtaText">Peace Corps Volunteer Kyle Schmidt made this guide with local partners. Ask us about getting here, guides or where to stay.</p>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn-gold btn-lg" href="mailto:pcdt.ranomafana312@gmail.com?subject=Ranomafana%20team%20contact" data-team-mail="Ranomafana team contact" data-i18n="emailTeamBtn">Email the team</a>
-          </div>
-        </div>
-      </section>
       <!-- PCDT-R's office, from its own card (Kyle, 1 Dec 2026: "these are the main
            contacts for the website and tourism development in Ranomafana"). The card is
            in photo-originals/2026-12-01 PCDT-R/; the logo is cut from it. Names are
-           written in the card's order, surname first. -->
-      <section class="wrap stack g-24" style="padding-top: 24px; padding-bottom: 40px;" aria-labelledby="pcdt-h">
+           written in the card's order, surname first. Since 2 Dec 2026 the page holds
+           PCDT-R only (Kyle: "focus only on the PCDT, they are the responsible"); the
+           team section and the "Plan with people who live here" box were taken off. -->
+      <section class="wrap stack g-24" style="padding-top: 56px; padding-bottom: 64px;" aria-labelledby="pcdt-h">
         <div class="pcdt-head">
           <img class="pcdt-logo" src="images/logo-pcdt-r.png" alt="PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable" width="640" height="298" loading="lazy" data-i18n-alt="altPcdtLogo">
           <div class="stack g-16">
@@ -3073,19 +3090,10 @@
           <article class="info-card pcdt-card"><p class="team-role" data-i18n="pcdtVicePresident">Vice-president</p><h3>Andriambinintsoa Prisca Oliva</h3><a href="tel:+261341183218">+261 34 11 832 18</a></article>
           <article class="info-card pcdt-card"><p class="team-role" data-i18n="pcdtVicePresident">Vice-president</p><h3>Rakotomalala Dieu Donal</h3><a href="tel:+261340479524">+261 34 04 795 24</a></article>
         </div>
-        <p class="pcdt-mail"><span data-i18n="pcdtEmail">Email the office:</span> <a href="mailto:pcdt.ranomafana312@gmail.com">pcdt.ranomafana312@gmail.com</a></p>
-      </section>
-      <section class="wrap stack g-24" style="padding-top: 24px; padding-bottom: 64px;" aria-labelledby="team-h">
-        <h2 id="team-h" class="display d-56" data-i18n="teamHeading">The people behind the guide</h2>
-        <p class="lede" data-i18n="teamText">This guide was made by Peace Corps Volunteer Kyle Schmidt, with funding from PIC3 and support from PCDT-R and the Commune of Ranomafana.</p>
-        <!-- Team profiles: hidden until real names and photos arrive (review F3, 22 Oct 2026).
-             Fill in the four cards, then delete the word "hidden" to show them. -->
-        <div class="team-grid" hidden>
-          <article class="team-card"><div class="headshot" data-i18n="teamHeadshot">Headshot</div><div><h3 data-i18n="teamNameTbc">Name to come</h3><p class="team-role" data-i18n="teamRole1">Tourism team lead</p><p data-i18n="teamBio1">A short introduction to this team member’s work and connection to Ranomafana.</p></div></article>
-          <article class="team-card"><div class="headshot" data-i18n="teamHeadshot">Headshot</div><div><h3 data-i18n="teamNameTbc">Name to come</h3><p class="team-role" data-i18n="teamRole2">Community liaison</p><p data-i18n="teamBio2">Community partnerships, local knowledge and visitor support.</p></div></article>
-          <article class="team-card"><div class="headshot" data-i18n="teamHeadshot">Headshot</div><div><h3 data-i18n="teamNameTbc">Name to come</h3><p class="team-role" data-i18n="teamRole3">Visitor information</p><p data-i18n="teamBio3">Helping visitors plan their trips.</p></div></article>
-          <article class="team-card"><div class="headshot" data-i18n="teamHeadshot">Headshot</div><div><h3 data-i18n="teamNameTbc">Name to come</h3><p class="team-role" data-i18n="teamRole4">Digital &amp; partnerships</p><p data-i18n="teamBio4">Keeping this guide up to date and working with local partners.</p></div></article>
+        <div class="btn-row">
+          <a class="btn btn-gold btn-lg" href="mailto:pcdt.ranomafana312@gmail.com?subject=Ranomafana%20contact" data-team-mail="Ranomafana contact" data-i18n="pcdtEmailBtn">Email PCDT-R</a>
         </div>
+        <p class="pcdt-mail"><span data-i18n="pcdtEmail">Email the office:</span> <a href="mailto:pcdt.ranomafana312@gmail.com">pcdt.ranomafana312@gmail.com</a></p>
       </section>
     </section>
 
@@ -3715,21 +3723,12 @@
         num3Text: "people live in Ranomafana, many working in its hotels, restaurants and shops",
         ecoText4: "Without visitors, neither the town nor MNP can work as they should. The pandemic devastated ecotourism across Madagascar: in Ranomafana it took work and income from the guides, hotels, restaurants and shops that depend on visitors, and strained MNP’s conservation work.",
         ecoText5: "Your visit is a small part of helping this community recover what the pandemic took, and you are very welcome here.",
-        teamText: "This guide was made by Peace Corps Volunteer Kyle Schmidt, with funding from PIC3 and support from PCDT-R and the Commune of Ranomafana.",
         pcdtHeading: "PCDT-R, Ranomafana’s tourism platform",
         pcdtText: "The Plateforme de Concertation et de Développement Touristique de Ranomafana works for “une destination durable”: a destination that lasts. Its office is the main contact for this guide and for tourism development in Ranomafana.",
         pcdtPresident: "President",
         pcdtVicePresident: "Vice-president",
-        pcdtEmail: "Email the office:",
+        pcdtEmail: "Email the office:", pcdtEmailBtn: "Email PCDT-R",
         altPcdtLogo: "PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
-        teamRole1: "Tourism team lead",
-        teamBio1: "A short introduction to this team member’s work and connection to Ranomafana.",
-        teamRole2: "Community liaison",
-        teamBio2: "Community partnerships, local knowledge and visitor support.",
-        teamRole3: "Visitor information",
-        teamBio3: "Helping visitors plan their trips.",
-        teamRole4: "Digital & partnerships",
-        teamBio4: "Keeping this guide up to date and working with local partners.",
         ariaHome: "Ranomafana — home",
         ariaMainNav: "Main",
         ariaOpenMenu: "Open menu",
@@ -3819,14 +3818,14 @@
         postIntro: "Paositra Malagasy, the national post office, in the village centre: collect money sent from abroad by Western Union, post letters and parcels, and send money within Madagascar.",
         postWuHeading: "Short of cash? Western Union is here",
         postWuText: "The post office is a Western Union agent: its signs say “Mandraisa vola eto”, receive money here, and Ranomafana Centre is on Paositra Malagasy’s own list of its Western Union paying offices. If you run short of cash, a friend or relative at home can send you money by Western Union, and you collect it at the counter.",
-        postWuCall: "Paositra Malagasy’s usual hours are Monday to Friday 09:00–18:00 and Saturday 08:00–12:00, but Ranomafana’s own are not confirmed, so call ahead: <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
+        postWuCall: "Ranomafana’s own hours are not confirmed. Paositra Malagasy’s map gives its other offices in the region Monday to Friday 08:00–12:00 and 14:00–16:30 and Saturday 08:00–11:30, closed at lunch, so call ahead: <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
         postStepsLabel: "How to collect money by Western Union",
         postStep1Title: "The sender sends it",
         postStep1Text: "By Western Union, to be collected in Madagascar, in your name exactly as it is written in your passport.",
         postStep2Title: "You get the number",
         postStep2Text: "The sender passes you the transfer’s tracking number (the MTCN).",
         postStep3Title: "Collect it here",
-        postStep3Text: "Bring your passport and that number to the post office counter in Ranomafana. Depending on the amount and where it comes from, you may be asked for more papers.",
+        postStep3Text: "Bring your passport and that number to the post office counter in Ranomafana. Depending on the amount and where it comes from, you may also be asked for a certificate of residence or a signed statement.",
         postOfficeHeading: "The office",
         postEmpty: "The post office’s details will be listed here.",
         postServicesHeading: "What you can do there",
@@ -3836,8 +3835,25 @@
         postSvRapida: "Express letters, parcels and goods along Madagascar’s main routes, sent every day and tracked. Its poster promises delivery the next day (J+1).",
         postSvMailTitle: "Postcards and letters",
         postSvMail: "Send a postcard home. The poster at the counter shows how to write an address abroad: the name, the street, the postcode and town, then the country on a line of its own, with no blank lines and nothing underlined.",
+        postSvGlobal: "Two more ways to receive money from abroad, paid at the same 70 offices as Western Union, Ranomafana Centre among them: Global Transfert for money from France and Réunion, PosTransfer for money from any country. Bring your passport and the code the sender gives you.",
+        postSvTakalo: "Paositra Malagasy’s currency exchange buys and sells euros and US dollars, and posts its rates every day on its website. Its page doesn’t say which offices change money, so ask at the Ranomafana counter before you count on it.",
+        postSvEms: "Express letters, documents and parcels to 192 countries, tracked. Letters and documents go from every office; parcels go from 13 offices only, the nearest Fianarantsoa RP and Manakara Sud.",
+        postTrackLink: "Track a letter or parcel",
+        postSiteLink: "Paositra Malagasy’s website",
+        postNearHeading: "Other post offices nearby",
+        postNearText: "If the Ranomafana office is closed, or you are moving on, these are the nearest Paositra Malagasy offices. Paositra Malagasy’s map gives them all the same hours: Monday to Friday 08:00–12:00 and 14:00–16:30, Saturday 08:00–11:30. Each name opens the office on that map.",
+        postNearAll: "Every office, on Paositra Malagasy’s map",
+        postNearWuList: "The 70 Western Union paying offices",
+        postNearKm: "{km} km by road",
+        postNearNoWu: "No Western Union",
+        postNearEms: "Parcels abroad (EMS)",
+        postNearIfanadiana: "The district town, east along the RN25 towards the coast.",
+        postNearKianjavato: "Further east along the RN25, towards the coast.",
+        postNearFianarantsoa: "The main post office in Fianarantsoa, the nearest city, to the west.",
+        postNearMananjary: "On the Indian Ocean, at the far end of the RN25.",
+        postNearManakara: "On the coast south of Mananjary, at the end of the bus route from Antananarivo through Ranomafana.",
         postPhotosHeading: "At the post office",
-        postSources: "Sources: the post office’s own signs and posters, photographed in November 2026; its phone number, given by the office the same month; and Paositra Malagasy’s website, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (usual hours, the Western Union and Ria pages, read on 30 November 2026). The head office answers on 034 00 990 26 and at paositra@paositramalagasy.mg.",
+        postSources: "Sources: the post office’s own signs and posters, photographed in November 2026; its phone number, given by the office the same month; and Paositra Malagasy’s website, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (the Western Union and Ria pages, read on 30 November 2026; the Global Transfert, PosTransfer, Paositra Money, Takalo and EMS Mailaka pages and its map of offices, read on 2 December 2026). The head office answers on 034 00 990 26 and at paositra@paositramalagasy.mg.",
         altPostSign: "The Paositra Malagasy sign outside the post office in Ranomafana, with forested hills behind",
         altPostWu: "Western Union signs at the post office door: “Mandraisa vola eto”, receive money here",
         altPostBoard: "Posters inside the post office for its services: savings books, Ria Money Transfer, Paositra Money, Paositra Rapida parcels and how to address a letter abroad",
@@ -3860,8 +3876,8 @@
         docsToDownload: "Documents to download",
         docSectionEmpty: "This document has not been published here yet. It will be available to download on this page.",
         investorsEmpty: "Investor documents will be published here. Until then, the team can put you in touch with the right people.",
-        contactHeading: "Contact the team",
-        contactIntro: "Questions about getting here, guides or where to stay? Write to the people who made this guide.",
+        contactHeading: "Contact PCDT-R",
+        contactIntro: "PCDT-R is responsible for this guide and for tourism development in Ranomafana. Questions about getting here, guides or where to stay? Contact its office.",
         galleryLiked: "Your likes",
         galleryLikeNote: "Tap ♥ on the photos you like best: they come first in the slideshow. Your likes are kept on this device.",
         galleryLike: "Like this photo",
@@ -3927,8 +3943,6 @@
         serviceHours: "Hours",
         serviceContact: "Contact",
         docDownload: "Download",
-        teamHeadshot: "Headshot",
-        teamNameTbc: "Name to come",
         reviewOne: "{n} review",
         reviewMany: "{n} reviews",
         catNationalPark: "National park",
@@ -4387,21 +4401,12 @@
         num3Text: "habitants à Ranomafana, dont beaucoup travaillent dans ses hôtels, restaurants et boutiques",
         ecoText4: "Sans visiteurs, ni la ville ni MNP ne peuvent fonctionner comme il le faudrait. La pandémie a dévasté l’écotourisme dans tout Madagascar : à Ranomafana, elle a privé de travail et de revenus les guides, les hôtels, les restaurants et les boutiques qui vivent des visiteurs, et fragilisé le travail de conservation de MNP.",
         ecoText5: "Votre visite est une contribution modeste mais bien réelle pour aider cette communauté à retrouver ce que la pandémie lui a pris. Votre présence compte, et vous êtes ici le bienvenu.",
-        teamText: "Ce guide a été réalisé par Kyle Schmidt, volontaire du Peace Corps, grâce au financement du PIC3 et avec le soutien du PCDT-R et de la Commune de Ranomafana.",
         pcdtHeading: "Le PCDT-R, la plateforme touristique de Ranomafana",
         pcdtText: "La Plateforme de Concertation et de Développement Touristique de Ranomafana œuvre pour « une destination durable ». Son bureau est le principal contact pour ce guide et pour le développement touristique de Ranomafana.",
         pcdtPresident: "Président",
         pcdtVicePresident: "Vice-président(e)",
-        pcdtEmail: "Écrire au bureau :",
+        pcdtEmail: "Écrire au bureau :", pcdtEmailBtn: "Écrire au PCDT-R",
         altPcdtLogo: "Logo du PCDT-R : Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
-        teamRole1: "Responsable de l’équipe tourisme",
-        teamBio1: "Une courte présentation du travail de ce membre de l’équipe et de son lien avec Ranomafana.",
-        teamRole2: "Relations avec la communauté",
-        teamBio2: "Partenariats communautaires, connaissance du terrain et accompagnement des visiteurs.",
-        teamRole3: "Information des visiteurs",
-        teamBio3: "Aider les visiteurs à préparer des voyages sûrs, respectueux et mémorables.",
-        teamRole4: "Numérique et partenariats",
-        teamBio4: "Tenir ce guide à jour et travailler avec les partenaires locaux.",
         ariaHome: "Ranomafana — accueil",
         ariaMainNav: "Navigation principale",
         ariaOpenMenu: "Ouvrir le menu",
@@ -4491,14 +4496,14 @@
         postIntro: "Paositra Malagasy, la poste nationale, au centre du village : retirez l’argent envoyé de l’étranger par Western Union, postez lettres et colis, et envoyez de l’argent à Madagascar.",
         postWuHeading: "À court d’argent ? Western Union est ici",
         postWuText: "Le bureau de poste est agent Western Union : ses panneaux disent « Mandraisa vola eto », recevez de l’argent ici, et Ranomafana Centre figure sur la liste des agences de paiement Western Union de la Paositra Malagasy. Si vous manquez d’argent liquide, un proche peut vous en envoyer par Western Union, et vous le retirez au guichet.",
-        postWuCall: "Les horaires habituels de la Paositra Malagasy sont du lundi au vendredi, 9 h – 18 h, et le samedi, 8 h – 12 h, mais ceux de Ranomafana ne sont pas confirmés : appelez avant de venir, au <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
+        postWuCall: "Les horaires de Ranomafana ne sont pas confirmés. La carte de la Paositra Malagasy donne à ses autres bureaux de la région du lundi au vendredi 8 h – 12 h et 14 h – 16 h 30, et le samedi 8 h – 11 h 30, fermés à midi : appelez avant de venir, au <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
         postStepsLabel: "Retirer de l’argent par Western Union",
         postStep1Title: "L’expéditeur l’envoie",
         postStep1Text: "Par Western Union, à retirer à Madagascar, à votre nom, écrit exactement comme dans votre passeport.",
         postStep2Title: "Vous recevez le numéro",
         postStep2Text: "L’expéditeur vous transmet le numéro de suivi du transfert (le MTCN).",
         postStep3Title: "Retirez-le ici",
-        postStep3Text: "Présentez votre passeport et ce numéro au guichet de la poste de Ranomafana. Selon le montant et sa provenance, d’autres pièces peuvent être demandées.",
+        postStep3Text: "Présentez votre passeport et ce numéro au guichet de la poste de Ranomafana. Selon le montant et sa provenance, un certificat de résidence ou une déclaration sur l’honneur peuvent aussi être demandés.",
         postOfficeHeading: "Le bureau",
         postEmpty: "Les coordonnées du bureau de poste seront indiquées ici.",
         postServicesHeading: "Ce que vous pouvez y faire",
@@ -4508,8 +4513,25 @@
         postSvRapida: "Courrier, colis et marchandises en express sur les grands axes de Madagascar, envoyés chaque jour et suivis. Son affiche promet une livraison le lendemain (J+1).",
         postSvMailTitle: "Cartes postales et lettres",
         postSvMail: "Envoyez une carte postale chez vous. L’affiche au guichet montre comment écrire une adresse à l’étranger : le nom, la rue, le code postal et la ville, puis le pays sur sa propre ligne, sans ligne vide et sans rien souligner.",
+        postSvGlobal: "Deux autres façons de recevoir de l’argent de l’étranger, payées dans les mêmes 70 bureaux que Western Union, dont Ranomafana Centre : Global Transfert pour l’argent venant de France et de La Réunion, PosTransfer pour l’argent venant de tout pays. Munissez-vous de votre passeport et du code que l’expéditeur vous donne.",
+        postSvTakalo: "Le service de change de la Paositra Malagasy achète et vend des euros et des dollars américains, et publie ses cours chaque jour sur son site. Sa page ne dit pas quels bureaux font le change : renseignez-vous au guichet de Ranomafana avant d’y compter.",
+        postSvEms: "Lettres, documents et colis en express vers 192 pays, avec suivi. Lettres et documents partent de tous les bureaux ; les colis ne partent que de 13 bureaux, les plus proches étant Fianarantsoa RP et Manakara Sud.",
+        postTrackLink: "Suivre une lettre ou un colis",
+        postSiteLink: "Le site de la Paositra Malagasy",
+        postNearHeading: "Autres bureaux de poste à proximité",
+        postNearText: "Si le bureau de Ranomafana est fermé, ou si vous poursuivez votre route, voici les bureaux de la Paositra Malagasy les plus proches. Sa carte leur donne à tous les mêmes horaires : du lundi au vendredi 8 h – 12 h et 14 h – 16 h 30, le samedi 8 h – 11 h 30. Chaque nom ouvre le bureau sur cette carte.",
+        postNearAll: "Tous les bureaux, sur la carte de la Paositra Malagasy",
+        postNearWuList: "Les 70 bureaux payeurs Western Union",
+        postNearKm: "{km} km par la route",
+        postNearNoWu: "Pas de Western Union",
+        postNearEms: "Colis vers l’étranger (EMS)",
+        postNearIfanadiana: "Le chef-lieu du district, à l’est sur la RN25, vers la côte.",
+        postNearKianjavato: "Plus loin à l’est sur la RN25, vers la côte.",
+        postNearFianarantsoa: "La poste principale de Fianarantsoa, la ville la plus proche, à l’ouest.",
+        postNearMananjary: "Sur l’océan Indien, au bout de la RN25.",
+        postNearManakara: "Sur la côte au sud de Mananjary, terminus du bus qui vient d’Antananarivo par Ranomafana.",
         postPhotosHeading: "À la poste",
-        postSources: "Sources : les panneaux et affiches du bureau de poste, photographiés en novembre 2026 ; son numéro, donné par le bureau le même mois ; et le site de la Paositra Malagasy, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (horaires habituels, pages Western Union et Ria, consultées le 30 novembre 2026). Le siège répond au 034 00 990 26 et à paositra@paositramalagasy.mg.",
+        postSources: "Sources : les panneaux et affiches du bureau de poste, photographiés en novembre 2026 ; son numéro, donné par le bureau le même mois ; et le site de la Paositra Malagasy, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (pages Western Union et Ria, consultées le 30 novembre 2026 ; pages Global Transfert, PosTransfer, Paositra Money, Takalo et EMS Mailaka et carte des bureaux, consultées le 2 décembre 2026). Le siège répond au 034 00 990 26 et à paositra@paositramalagasy.mg.",
         altPostSign: "Le panneau Paositra Malagasy devant la poste de Ranomafana, avec des collines boisées derrière",
         altPostWu: "Panneaux Western Union à la porte de la poste : « Mandraisa vola eto », recevez de l’argent ici",
         altPostBoard: "Affiches des services dans la poste : livrets d’épargne, Ria Money Transfer, Paositra Money, colis Paositra Rapida et adressage international",
@@ -4532,8 +4554,8 @@
         docsToDownload: "Documents à télécharger",
         docSectionEmpty: "Ce document n’est pas encore publié ici. Il pourra être téléchargé sur cette page.",
         investorsEmpty: "Les documents pour les investisseurs seront publiés ici. D’ici là, l’équipe peut vous mettre en relation avec les bonnes personnes.",
-        contactHeading: "Contacter l’équipe",
-        contactIntro: "Des questions sur l’accès, les guides ou l’hébergement ? Écrivez aux personnes qui ont fait ce guide.",
+        contactHeading: "Contacter le PCDT-R",
+        contactIntro: "Le PCDT-R est responsable de ce guide et du développement touristique de Ranomafana. Des questions sur l’accès, les guides ou l’hébergement ? Contactez son bureau.",
         galleryLiked: "Vos coups de cœur",
         galleryLikeNote: "Touchez ♥ sur vos photos préférées : elles passent en premier dans le diaporama. Vos coups de cœur restent sur cet appareil.",
         galleryLike: "Aimer cette photo",
@@ -4599,8 +4621,6 @@
         serviceHours: "Horaires",
         serviceContact: "Contact",
         docDownload: "Télécharger",
-        teamHeadshot: "Photo",
-        teamNameTbc: "Nom à venir",
         reviewOne: "{n} avis",
         reviewMany: "{n} avis",
         catNationalPark: "Parc national",
@@ -5058,21 +5078,12 @@
         num3Text: "Menschen leben in Ranomafana, viele arbeiten in Hotels, Restaurants und Läden",
         ecoText4: "Ohne Besucher können weder der Ort noch MNP so arbeiten, wie sie sollten. Die Pandemie hat den Ökotourismus in ganz Madagaskar verwüstet: In Ranomafana nahm sie den Guides, Hotels, Restaurants und Läden, die von Besuchern leben, Arbeit und Einkommen und belastete die Naturschutzarbeit von MNP.",
         ecoText5: "Ihr Besuch ist ein kleiner, aber wirklich bedeutsamer Beitrag dazu, dass diese Gemeinschaft zurückgewinnt, was die Pandemie ihr genommen hat. Ihre Anwesenheit wird geschätzt, und Sie sind hier herzlich willkommen.",
-        teamText: "Diesen Führer hat der Peace-Corps-Freiwillige Kyle Schmidt erstellt, finanziert von PIC3 und unterstützt von PCDT-R und der Gemeinde Ranomafana.",
         pcdtHeading: "PCDT-R, die Tourismusplattform von Ranomafana",
         pcdtText: "Die Plateforme de Concertation et de Développement Touristique de Ranomafana arbeitet für „une destination durable“: ein Reiseziel, das Bestand hat. Ihr Büro ist der Hauptkontakt für diesen Führer und für die touristische Entwicklung von Ranomafana.",
         pcdtPresident: "Präsident",
         pcdtVicePresident: "Vizepräsident(in)",
-        pcdtEmail: "E-Mail an das Büro:",
+        pcdtEmail: "E-Mail an das Büro:", pcdtEmailBtn: "E-Mail an PCDT-R",
         altPcdtLogo: "Logo von PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
-        teamRole1: "Leitung Tourismusteam",
-        teamBio1: "Eine kurze Vorstellung der Arbeit dieses Teammitglieds und seiner Verbindung zu Ranomafana.",
-        teamRole2: "Verbindung zur Gemeinde",
-        teamBio2: "Gemeindepartnerschaften, Ortskenntnis und Unterstützung für Besucher.",
-        teamRole3: "Besucherinformation",
-        teamBio3: "Hilft Besuchern, sichere, respektvolle und unvergessliche Reisen zu planen.",
-        teamRole4: "Digitales und Partnerschaften",
-        teamBio4: "Hält diesen Führer aktuell und arbeitet mit Partnern vor Ort.",
         ariaHome: "Ranomafana – Startseite",
         ariaMainNav: "Hauptnavigation",
         ariaOpenMenu: "Menü öffnen",
@@ -5162,14 +5173,14 @@
         postIntro: "Paositra Malagasy, die staatliche Post, im Ortszentrum: Geld aus dem Ausland per Western Union abholen, Briefe und Pakete aufgeben und Geld innerhalb Madagaskars senden.",
         postWuHeading: "Knapp bei Kasse? Western Union gibt es hier",
         postWuText: "Die Post ist eine Western-Union-Stelle: Ihre Schilder sagen „Mandraisa vola eto“, hier Geld empfangen, und Ranomafana Centre steht auf der Liste der Western-Union-Auszahlstellen der Paositra Malagasy. Wenn Ihnen das Bargeld ausgeht, kann Ihnen jemand von zu Hause Geld per Western Union schicken, und Sie holen es am Schalter ab.",
-        postWuCall: "Die üblichen Öffnungszeiten der Paositra Malagasy sind Montag bis Freitag 9:00–18:00 und Samstag 8:00–12:00 Uhr; die in Ranomafana sind nicht bestätigt, rufen Sie also vorher an: <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
+        postWuCall: "Die Öffnungszeiten in Ranomafana sind nicht bestätigt. Die Karte der Paositra Malagasy gibt ihren anderen Filialen in der Region Montag bis Freitag 8:00–12:00 und 14:00–16:30 Uhr und Samstag 8:00–11:30 Uhr, mittags geschlossen; rufen Sie also vorher an: <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
         postStepsLabel: "Geld per Western Union abholen",
         postStep1Title: "Jemand schickt es",
         postStep1Text: "Per Western Union, zur Abholung in Madagaskar, auf Ihren Namen, genau wie er im Reisepass steht.",
         postStep2Title: "Sie bekommen die Nummer",
         postStep2Text: "Der Absender gibt Ihnen die Kontrollnummer der Überweisung (die MTCN).",
         postStep3Title: "Hier abholen",
-        postStep3Text: "Bringen Sie Ihren Reisepass und diese Nummer zum Schalter der Post in Ranomafana. Je nach Betrag und Herkunftsland können weitere Unterlagen verlangt werden.",
+        postStep3Text: "Bringen Sie Ihren Reisepass und diese Nummer zum Schalter der Post in Ranomafana. Je nach Betrag und Herkunftsland können auch eine Wohnsitzbescheinigung oder eine eidesstattliche Erklärung verlangt werden.",
         postOfficeHeading: "Die Filiale",
         postEmpty: "Die Angaben zur Post werden hier stehen.",
         postServicesHeading: "Was Sie dort erledigen können",
@@ -5179,8 +5190,25 @@
         postSvRapida: "Express-Briefe, -Pakete und -Waren entlang der Hauptstrecken Madagaskars, täglich verschickt und verfolgbar. Ihr Plakat verspricht Zustellung am nächsten Tag (J+1).",
         postSvMailTitle: "Postkarten und Briefe",
         postSvMail: "Schicken Sie eine Postkarte nach Hause. Das Plakat am Schalter zeigt, wie man eine Adresse im Ausland schreibt: Name, Straße, Postleitzahl und Ort, dann das Land in einer eigenen Zeile, ohne Leerzeilen und ohne Unterstreichungen.",
+        postSvGlobal: "Zwei weitere Wege, Geld aus dem Ausland zu empfangen, ausgezahlt in denselben 70 Filialen wie Western Union, darunter Ranomafana Centre: Global Transfert für Geld aus Frankreich und La Réunion, PosTransfer für Geld aus jedem Land. Bringen Sie Ihren Reisepass und den Code mit, den Ihnen der Absender gibt.",
+        postSvTakalo: "Die Wechselstube der Paositra Malagasy kauft und verkauft Euro und US-Dollar und veröffentlicht ihre Kurse täglich auf ihrer Website. Welche Filialen Geld wechseln, steht dort nicht: Fragen Sie am Schalter in Ranomafana, bevor Sie sich darauf verlassen.",
+        postSvEms: "Expressbriefe, Dokumente und Pakete in 192 Länder, mit Sendungsverfolgung. Briefe und Dokumente gehen von jeder Filiale ab, Pakete nur von 13 Filialen, die nächsten sind Fianarantsoa RP und Manakara Sud.",
+        postTrackLink: "Brief oder Paket verfolgen",
+        postSiteLink: "Website der Paositra Malagasy",
+        postNearHeading: "Weitere Postfilialen in der Nähe",
+        postNearText: "Wenn die Filiale in Ranomafana geschlossen ist oder Sie weiterreisen, sind dies die nächsten Filialen der Paositra Malagasy. Ihre Karte gibt allen dieselben Öffnungszeiten: Montag bis Freitag 8:00–12:00 und 14:00–16:30 Uhr, Samstag 8:00–11:30 Uhr. Jeder Name öffnet die Filiale auf dieser Karte.",
+        postNearAll: "Alle Filialen auf der Karte der Paositra Malagasy",
+        postNearWuList: "Die 70 Western-Union-Auszahlstellen",
+        postNearKm: "{km} km auf der Straße",
+        postNearNoWu: "Kein Western Union",
+        postNearEms: "Pakete ins Ausland (EMS)",
+        postNearIfanadiana: "Der Hauptort des Distrikts, östlich an der RN25 in Richtung Küste.",
+        postNearKianjavato: "Weiter östlich an der RN25, in Richtung Küste.",
+        postNearFianarantsoa: "Die Hauptpost von Fianarantsoa, der nächsten Stadt, im Westen.",
+        postNearMananjary: "Am Indischen Ozean, am Ende der RN25.",
+        postNearManakara: "An der Küste südlich von Mananjary, Endstation des Busses von Antananarivo über Ranomafana.",
         postPhotosHeading: "Bei der Post",
-        postSources: "Quellen: die Schilder und Plakate der Post, fotografiert im November 2026; ihre Telefonnummer, im selben Monat von der Filiale angegeben; und die Website der Paositra Malagasy, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (übliche Öffnungszeiten, die Seiten zu Western Union und Ria, gelesen am 30. November 2026). Die Zentrale ist unter 034 00 990 26 und paositra@paositramalagasy.mg erreichbar.",
+        postSources: "Quellen: die Schilder und Plakate der Post, fotografiert im November 2026; ihre Telefonnummer, im selben Monat von der Filiale angegeben; und die Website der Paositra Malagasy, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (die Seiten zu Western Union und Ria, gelesen am 30. November 2026; die Seiten zu Global Transfert, PosTransfer, Paositra Money, Takalo und EMS Mailaka und ihre Karte der Filialen, gelesen am 2. Dezember 2026). Die Zentrale ist unter 034 00 990 26 und paositra@paositramalagasy.mg erreichbar.",
         altPostSign: "Das Schild der Paositra Malagasy vor der Post in Ranomafana, dahinter bewaldete Hügel",
         altPostWu: "Western-Union-Schilder an der Tür der Post: „Mandraisa vola eto“, hier Geld empfangen",
         altPostBoard: "Plakate in der Post zu ihren Diensten: Sparbücher, Ria Money Transfer, Paositra Money, Pakete mit Paositra Rapida und Adressen ins Ausland",
@@ -5203,8 +5231,8 @@
         docsToDownload: "Dokumente zum Herunterladen",
         docSectionEmpty: "Dieses Dokument ist hier noch nicht veröffentlicht. Es steht dann auf dieser Seite zum Herunterladen bereit.",
         investorsEmpty: "Die Dokumente für Investoren werden hier veröffentlicht. Bis dahin vermittelt Ihnen das Team gern die richtigen Ansprechpartner.",
-        contactHeading: "Das Team kontaktieren",
-        contactIntro: "Fragen zu Anreise, Guides oder Unterkünften? Schreiben Sie den Menschen, die diesen Führer gemacht haben.",
+        contactHeading: "PCDT-R kontaktieren",
+        contactIntro: "PCDT-R ist für diesen Führer und für die touristische Entwicklung von Ranomafana verantwortlich. Fragen zu Anreise, Guides oder Unterkünften? Wenden Sie sich an das Büro.",
         galleryLiked: "Ihre Favoriten",
         galleryLikeNote: "Tippen Sie bei Ihren Lieblingsfotos auf ♥: Sie kommen in der Diashow zuerst. Ihre Favoriten bleiben auf diesem Gerät gespeichert.",
         galleryLike: "Foto mögen",
@@ -5270,8 +5298,6 @@
         serviceHours: "Zeiten",
         serviceContact: "Kontakt",
         docDownload: "Herunterladen",
-        teamHeadshot: "Porträt",
-        teamNameTbc: "Name folgt",
         reviewOne: "{n} Bewertung",
         reviewMany: "{n} Bewertungen",
         catNationalPark: "Nationalpark",
@@ -5730,21 +5756,12 @@
         num3Text: "olona no mipetraka ao Ranomafana, maro amin'izy ireo no miasa ao amin'ny hotely, trano fisakafoana ary fivarotana",
         ecoText4: "Raha tsy misy mpitsidika dia tsy afaka miasa araka ny tokony ho izy na ny tanàna na ny MNP. Nanimba ny fizahan-tany maharitra manerana an'i Madagasikara ny areti-mifindra: tao Ranomafana dia nahavery asa sy fidiram-bola ireo mpitari-dalana, hotely, trano fisakafoana ary fivarotana miankina amin'ny mpitsidika, ary nanahirana ny asa fiarovana ataon'ny MNP izany.",
         ecoText5: "Anjara kely nefa tena manan-danja amin'ny fanampiana ity fiaraha-monina ity hamerina izay nalain'ny areti-mifindra ny fitsidihanao. Ankasitrahana ny fahatongavanao, ary tena tongasoa ianao eto.",
-        teamText: "Nataon'i Kyle Schmidt, mpilatsaka an-tsitrapo ao amin'ny Peace Corps, ity torolàlana ity, novatsian'ny PIC3 vola ary notohanan'ny PCDT-R sy ny Kaominina Ranomafana.",
         pcdtHeading: "PCDT-R, sehatra ara-pizahan-tany ao Ranomafana",
         pcdtText: "Miasa ho an'ny « une destination durable » ny Plateforme de Concertation et de Développement Touristique de Ranomafana: toerana fizahan-tany maharitra. Ny biraony no fifandraisana voalohany ho an'ity torolàlana ity sy ho an'ny fampandrosoana ny fizahan-tany ao Ranomafana.",
         pcdtPresident: "Filoha",
         pcdtVicePresident: "Filoha lefitra",
-        pcdtEmail: "Manoratra any amin'ny birao:",
+        pcdtEmail: "Manoratra any amin'ny birao:", pcdtEmailBtn: "Mandefasa mailaka any amin'ny PCDT-R",
         altPcdtLogo: "Sary famantarana ny PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
-        teamRole1: "Mpitarika ny ekipan'ny fizahan-tany",
-        teamBio1: "Fampahafantarana fohy ny asan'ity mpikambana ao amin'ny ekipa ity sy ny fifandraisany amin'i Ranomafana.",
-        teamRole2: "Mpampifandray amin'ny fiaraha-monina",
-        teamBio2: "Fiaraha-miasa amin'ny fiaraha-monina, fahalalana ny eto an-toerana ary fanampiana ny mpitsidika.",
-        teamRole3: "Fampahalalana ho an'ny mpitsidika",
-        teamBio3: "Manampy ny mpitsidika hikarakara dia azo antoka, manaja ary tsy hay hadinoina.",
-        teamRole4: "Nomerika sy fiaraha-miasa",
-        teamBio4: "Manavao ity torolàlana ity ary miara-miasa amin'ireo mpiara-miasa eto an-toerana.",
         ariaHome: "Ranomafana — fandraisana",
         ariaMainNav: "Fitetezana lehibe",
         ariaOpenMenu: "Sokafy ny menio",
@@ -5834,14 +5851,14 @@
         postIntro: "Paositra Malagasy, eo afovoan-tanàna: maka vola alefa avy any ivelany amin’ny Western Union, mandefa taratasy sy entana, ary mandefa vola manerana an’i Madagasikara.",
         postWuHeading: "Tsy ampy vola? Eto ny Western Union",
         postWuText: "Mpiara-miasa amin’ny Western Union ny paositra: « Mandraisa vola eto » no voasoratra eo amin’ny takelany, ary ao anatin’ny lisitry ny masoivoho Paositra Malagasy mandoa Western Union i Ranomafana Centre. Raha lany ny volanao, afaka mandefa vola ho anao amin’ny Western Union ny havana na namana any an-tranonao, ary alainao eo amin’ny varavarankely izany.",
-        postWuCall: "Ny ora fisokafan’ny Paositra Malagasy matetika dia Alatsinainy ka hatramin’ny Zoma 9:00–18:00 ary Sabotsy 8:00–12:00, saingy tsy voamarina ny an’i Ranomafana, ka antsoy aloha: <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
+        postWuCall: "Tsy voamarina ny ora fisokafan’ny paositra ao Ranomafana. Ny saritanin’ny Paositra Malagasy dia manome ny birao hafa ao amin’ny faritra Alatsinainy ka hatramin’ny Zoma 8:00–12:00 sy 14:00–16:30 ary Sabotsy 8:00–11:30, mihidy amin’ny atoandro, ka antsoy aloha: <a class=\"text-link\" href=\"tel:+261340099496\">034 00 994 96</a>.",
         postStepsLabel: "Ahoana no fakana vola amin’ny Western Union",
         postStep1Title: "Mandefa ilay mpandefa",
         postStep1Text: "Amin’ny Western Union, ho alaina eto Madagasikara, amin’ny anaranao araka ny voasoratra ao amin’ny pasipaoronao.",
         postStep2Title: "Mahazo ny laharana ianao",
         postStep2Text: "Omen’ilay mpandefa anao ny laharan’ilay fandefasana (ny MTCN).",
         postStep3Title: "Alaina eto",
-        postStep3Text: "Ento ny pasipaoronao sy io laharana io any amin’ny varavarankelin’ny paositra ao Ranomafana. Arakaraka ny habetsahan’ny vola sy ny niaviany, mety hangatahina taratasy hafa koa ianao.",
+        postStep3Text: "Ento ny pasipaoronao sy io laharana io any amin’ny varavarankelin’ny paositra ao Ranomafana. Arakaraka ny habetsahan’ny vola sy ny niaviany, mety hangatahina taratasy fanamarinana fonenana na fanambarana sonia koa ianao.",
         postOfficeHeading: "Ny birao",
         postEmpty: "Ho voatanisa eto ny momba ny paositra.",
         postServicesHeading: "Izay azonao atao ao",
@@ -5851,8 +5868,25 @@
         postSvRapida: "Taratasy, entana ary entam-barotra haingana amin’ny lalana lehibe manerana an’i Madagasikara, mandeha isan’andro ary azo arahina. Ny takelany dia milaza fa tonga ny ampitson’iny (J+1).",
         postSvMailTitle: "Karatra paositra sy taratasy",
         postSvMail: "Mandefasa karatra paositra any an-tranonao. Ny takelaka eo amin’ny varavarankely no mampiseho ny fanoratana adiresy any ivelany: ny anarana, ny lalana, ny kaody paositra sy ny tanàna, avy eo ny firenena amin’ny andalana manokana, tsy misy andalana foana ary tsy misy tsipiana.",
+        postSvGlobal: "Fomba roa hafa handraisana vola avy any ivelany, aloa ao amin’ireo birao 70 mitovy amin’ny Western Union, anisan’izany Ranomafana Centre: Global Transfert ho an’ny vola avy any Frantsa sy La Réunion, PosTransfer ho an’ny vola avy amin’ny firenena rehetra. Ento ny pasipaoronao sy ny kaody omen’ny mpandefa.",
+        postSvTakalo: "Mividy sy mivarotra euro sy dolara amerikanina ny fanakalozam-bolan’ny Paositra Malagasy, ary mamoaka ny sandany isan’andro ao amin’ny tranonkalany. Tsy voalazan’ny pejiny hoe birao inona no manakalo vola, ka anontanio eo amin’ny varavarankely ao Ranomafana aloha.",
+        postSvEms: "Taratasy, antontan-taratasy sy entana haingana mankany amin’ny firenena 192, azo arahina. Mandeha avy amin’ny birao rehetra ny taratasy sy antontan-taratasy; avy amin’ny birao 13 ihany ny entana, ary Fianarantsoa RP sy Manakara Sud no akaiky indrindra.",
+        postTrackLink: "Hanaraka taratasy na entana",
+        postSiteLink: "Tranonkalan’ny Paositra Malagasy",
+        postNearHeading: "Paositra hafa akaiky",
+        postNearText: "Raha mihidy ny paositra ao Ranomafana, na raha hanohy dia ianao, ireto no biraon’ny Paositra Malagasy akaiky indrindra. Ny saritaniny dia manome azy rehetra ora mitovy: Alatsinainy ka hatramin’ny Zoma 8:00–12:00 sy 14:00–16:30, Sabotsy 8:00–11:30. Ny anarana tsirairay dia manokatra ny birao eo amin’io saritany io.",
+        postNearAll: "Ny birao rehetra, eo amin’ny saritanin’ny Paositra Malagasy",
+        postNearWuList: "Ireo birao 70 mandoa Western Union",
+        postNearKm: "{km} km amin’ny lalana",
+        postNearNoWu: "Tsy misy Western Union",
+        postNearEms: "Entana any ivelany (EMS)",
+        postNearIfanadiana: "Renivohitry ny distrika, atsinanana amin’ny RN25 mankany amin’ny morontsiraka.",
+        postNearKianjavato: "Atsinanana kokoa amin’ny RN25, mankany amin’ny morontsiraka.",
+        postNearFianarantsoa: "Ny paositra lehibe ao Fianarantsoa, tanàna lehibe akaiky indrindra, any andrefana.",
+        postNearMananjary: "Amoron’ny Ranomasimbe Indiana, eo amin’ny faran’ny RN25.",
+        postNearManakara: "Amoron-tsiraka atsimon’i Mananjary, faran’ny dian’ny fiara avy any Antananarivo mandalo an’i Ranomafana.",
         postPhotosHeading: "Ao amin’ny paositra",
-        postSources: "Loharano: ny takelaka sy ny afisin’ny paositra, nalaina sary tamin’ny Novambra 2026; ny laharana an-tariby nomen’ny birao tamin’io volana io; ary ny tranonkalan’ny Paositra Malagasy, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (ora fisokafana, pejy Western Union sy Ria, novakiana tamin’ny 30 Novambra 2026). Ny foibe dia azo antsoina amin’ny 034 00 990 26 sy paositra@paositramalagasy.mg.",
+        postSources: "Loharano: ny takelaka sy ny afisin’ny paositra, nalaina sary tamin’ny Novambra 2026; ny laharana an-tariby nomen’ny birao tamin’io volana io; ary ny tranonkalan’ny Paositra Malagasy, <a class=\"text-link\" href=\"https://www.paositramalagasy.mg/\" target=\"_blank\" rel=\"noopener\">paositramalagasy.mg</a> (pejy Western Union sy Ria, novakiana tamin’ny 30 Novambra 2026; pejy Global Transfert, PosTransfer, Paositra Money, Takalo sy EMS Mailaka ary ny saritanin’ny birao, novakiana tamin’ny 2 Desambra 2026). Ny foibe dia azo antsoina amin’ny 034 00 990 26 sy paositra@paositramalagasy.mg.",
         altPostSign: "Ny takelaka Paositra Malagasy eo anoloan’ny paositra ao Ranomafana, misy havoana misy ala ao aoriana",
         altPostWu: "Takelaka Western Union eo am-baravaran’ny paositra: « Mandraisa vola eto »",
         altPostBoard: "Afisy ao anatin’ny paositra momba ny tolotra: bokim-bola, Ria Money Transfer, Paositra Money, entana Paositra Rapida ary adiresy any ivelany",
@@ -5875,8 +5909,8 @@
         docsToDownload: "Antontan-taratasy azo alaina",
         docSectionEmpty: "Mbola tsy navoaka eto ity antontan-taratasy ity. Ho azo alaina eto amin'ity pejy ity izy.",
         investorsEmpty: "Hivoaka eto ny antontan-taratasy ho an'ny mpampiasa vola. Mandra-pahatongan'izany, afaka mampifandray anao amin'ireo olona mety ny ekipa.",
-        contactHeading: "Mifandraisa amin'ny ekipa",
-        contactIntro: "Manana fanontaniana momba ny fahatongavana, ny mpitari-dalana na ny toerana hatoriana? Manorata amin'ireo olona nanao ity torolàlana ity.",
+        contactHeading: "Mifandraisa amin'ny PCDT-R",
+        contactIntro: "Ny PCDT-R no tompon'andraikitra amin'ity torolàlana ity sy amin'ny fampandrosoana ny fizahan-tany ao Ranomafana. Manana fanontaniana momba ny fahatongavana, ny mpitari-dalana na ny toerana hatoriana? Mifandraisa amin'ny biraony.",
         galleryLiked: "Ireo tianao",
         galleryLikeNote: "Tsindrio ny ♥ amin'ireo sary tianao indrindra: izy ireo no aseho voalohany. Voatahiry ao amin'ity fitaovana ity ireo tianao.",
         galleryLike: "Tiako ity sary ity",
@@ -5942,8 +5976,6 @@
         serviceHours: "Ora",
         serviceContact: "Fifandraisana",
         docDownload: "Alaina",
-        teamHeadshot: "Sary",
-        teamNameTbc: "Anarana ho avy",
         reviewOne: "fanehoan-kevitra {n}",
         reviewMany: "fanehoan-kevitra {n}",
         catNationalPark: "Valan-javaboahary",
@@ -6214,6 +6246,7 @@
       renderCircuitPhotos();
       renderCommunePhotos();
       renderPostPhotos();
+      renderPostNearby();
       renderGallery();
       renderServices();
       renderDocuments();
@@ -7404,6 +7437,35 @@
       { src: 'images/post-office-international-addressing.jpg', alt: 'altPostAddress' },
     ];
     const postPhotoList = () => POST_PHOTOS.map((p) => ({ src: p.src, alt: t(p.alt) }));
+    /* Other Paositra Malagasy offices near Ranomafana (2 Dec 2026), from Paositra Malagasy's own
+       map of its offices (uMap 573038): name, phone, position. wu: on its list of 70 Western Union
+       paying offices. ems: sends EMS parcels abroad. km: by road from the Ranomafana office
+       (Fianarantsoa and Mananjary as the rest of the site gives them; the others by OpenStreetMap
+       routing). Each name opens the office on Paositra Malagasy's map. */
+    const POST_NEARBY = [
+      { name: 'Ifanadiana', note: 'postNearIfanadiana', km: 23, phone: '+261340099486', lat: -21.30355, lng: 47.636998, wu: false },
+      { name: 'Kianjavato', note: 'postNearKianjavato', km: 63, phone: '+261340099489', lat: -21.380274, lng: 47.868422, wu: false },
+      { name: 'Fianarantsoa RP', note: 'postNearFianarantsoa', km: 65, phone: '+261340099469', lat: -21.441849, lng: 47.092499, wu: true, ems: true },
+      { name: 'Mananjary', note: 'postNearMananjary', km: 139, phone: '+261340099493', lat: -21.234546, lng: 48.337771, wu: true },
+      { name: 'Manakara Sud', note: 'postNearManakara', km: 181, phone: '+261340099492', lat: -22.144589, lng: 48.007964, wu: false, ems: true },
+    ];
+    const POST_MAP = 'https://umap.openstreetmap.fr/fr/map/agence-paositra-malagasy-1_573038';
+    function renderPostNearby() {
+      const el = document.getElementById('postNearby');
+      if (!el) return;
+      const tel = (p) => p.replace(/^\+261(\d{2})(\d{2})(\d{3})(\d{2})$/, '0$1 $2 $3 $4');
+      el.innerHTML = POST_NEARBY.map((o) => `
+        <div class="money-row">
+          <h3><a class="text-link" href="${POST_MAP}#16/${o.lat}/${o.lng}" target="_blank" rel="noopener">${esc(o.name)}</a><span class="km">${esc(t('postNearKm').replace('{km}', o.km))}</span></h3>
+          <div>
+            <p>${esc(t(o.note))}</p>
+            <p class="meta"><a class="text-link" href="tel:${o.phone}">${tel(o.phone)}</a>${o.wu
+              ? `<a class="text-link" href="https://www.paositramalagasy.mg/product/western_union" target="_blank" rel="noopener">Western Union</a>`
+              : `<span>${esc(t('postNearNoWu'))}</span>`}${o.ems
+              ? `<a class="text-link" href="https://www.paositramalagasy.mg/product/ems_mailaka" target="_blank" rel="noopener">${esc(t('postNearEms'))}</a>` : ''}</p>
+          </div>
+        </div>`).join('');
+    }
     function renderPostPhotos() {
       // The Western Union photo is already shown beside the steps, so the grid leaves it out
       // (it stays in the pop-up and the Photo gallery).

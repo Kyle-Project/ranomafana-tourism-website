@@ -274,6 +274,18 @@ in Google Maps" link (`openInMaps`) for any `municipalData` row with one. Two li
 Money section (`moneyKnowWu`). Its own hours, and whether it sends as well as receives,
 are not known; don't add them until Kyle has them (section 7 of
 `PHOTO-AND-DATA-GAPS.md`).
+On 2 Dec 2026 (Kyle: "integrate information about the post office… all additional
+locations should be clickable… take you to the respective websites") the page was filled
+out from paositramalagasy.mg: each service card's name links to its own page there, with
+three new cards (Global Transfert · PosTransfer, Takalo, EMS Mailaka), and a new section,
+"Other post offices nearby" (`POST_NEARBY`, `renderPostNearby()`): Ifanadiana, Kianjavato,
+Fianarantsoa RP, Mananjary and Manakara Sud, each name opening the office on Paositra
+Malagasy's own uMap of its offices (573038, embedded on its `nos_agence` page; Ranomafana
+itself is not on it). Phones and hours come from that map; Western Union from its list of
+70 paying offices; EMS parcels from the EMS page. The 09:00–18:00 hours the page used to
+call "usual" are the head office's; the page now gives the region's offices' hours from the
+map (Mon–Fri 08:00–12:00, 14:00–16:30; Sat 08:00–11:30), still not confirmed for
+Ranomafana. Whether Ranomafana changes money (Takalo) isn't known; the card says to ask.
 **Documents** (23 Oct 2026): `development-plan`
 (Ranomafana Development Plan) and `investors` (Investor information) share a tab bar (the Regional Tourism Plan page was removed 12 Nov 2026 at Kyle's request),
 and a fourth footer column, "Documents", beside Explore, Plan and About (with a link to
@@ -281,7 +293,11 @@ the Commune's public documents too). Each lists the `documentData` rows whose
 `section` names it; until then it says the document is on its way. Write nothing about
 the plans' contents on the site: the documents themselves are the source.
 **`contact`** (23 Oct 2026, Kyle: "merge the team and the contact tab under contact")
-was the About page (`about`): the "Email the team" box first, then **PCDT-R's office**
+was the About page (`about`). Since 2 Dec 2026 it holds **PCDT-R only** (Kyle: "focus
+only on the PCDT, they are the responsible"): the title is "Contact PCDT-R", the intro
+says PCDT-R is responsible for the guide and for tourism development, and the "Plan with
+people who live here" box and the team section (credit line and hidden team cards) were
+taken off; don't add them back. It shows **PCDT-R's office**
 (1 Dec 2026, Kyle: "these are the main contacts for the website and tourism development
 in Ranomafana"): its logo, a line on the platform, the president (Rabemiafara José
 Manarintsoa) and two vice-presidents (Andriambinintsoa Prisca Oliva, Rakotomalala Dieu
@@ -289,7 +305,8 @@ Donal) with their phones, and pcdt.ranomafana312@gmail.com, all from the office'
 card (copy in `photo-originals/2026-12-01 PCDT-R/`; the logo, cut from it, is also
 `images/logo-pcdt-r.png`, the PCDT-R partner tile). Names keep the card's order,
 surname first. The president's name matches the mayor's (Commune page), but the card
-gives a different number; both stay as their sources give them. Then the team. Drawer
+gives a different number; both stay as their sources give them. An "Email PCDT-R"
+button (`data-team-mail`) sits under the three cards. Drawer
 and footer have one "Contact" link to it; `PAGE_ALIAS` (and `ALIAS` in `404.html`)
 sends old `#about` / `…/about` links there. "About page" below means this page. `gallery`
 and `services` were added on 23 Oct 2026 at Kyle's request (a partner's list of five
@@ -379,8 +396,9 @@ Field reference lives in `data/README.md`.
 
 **Credit the guide correctly.** It was made by Peace Corps Volunteer Kyle Schmidt,
 with funding from PIC3 and support from PCDT-R and the Commune of Ranomafana. That
-credit appears in the "Plan with people who live here" boxes (`planCtaText`), the
-About page and the footer (`footerCredit`), in all four languages. The footer is the
+credit appears in the "Plan with people who live here" boxes (`planCtaText`) and the
+footer (`footerCredit`), in all four languages (the Contact page dropped it on 2 Dec
+2026: it is PCDT-R only). The footer is the
 main place for it, kept to one short dot-separated line (Kyle, 11 Oct 2026: "make it
 succinct"); the home-page welcome does not carry it. Kyle had the first welcome
 paragraphs (which opened with the credit) removed on 11 Oct, then asked on 12 Oct for
@@ -1059,9 +1077,8 @@ did until 11 October 2026.
 
 Open editorial work is tracked in `PHOTO-AND-DATA-GAPS.md`: 8 unconfirmed listings,
 16 entries awaiting a real photograph (66 individual photo slots, all pre-wired),
-and the conflicts listed in its section 0. The team profiles on the About page are
-placeholders, hidden (`hidden` on `.team-grid`, with a note in the markup) until
-Kyle has names; the About page shows the credit line and the email box meanwhile. Kyle's notes had headings for a donation link and a town map with no
+and the conflicts listed in its section 0. The placeholder team profiles were removed
+from the Contact page on 2 Dec 2026 (it is PCDT-R only now). Kyle's notes had headings for a donation link and a town map with no
 content yet; nothing was added for them.
 
 **Review of 22 October 2026.** A tourism review and benchmark, the claude.ai
