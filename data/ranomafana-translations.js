@@ -3386,52 +3386,6 @@ const LISTING_TRANSLATIONS = {
         "mg": ["Coin d'or: ny ivelany", "Coin d'or: ny efitrano fisakafoana", "Coin d'or: sakafo iray"]
       }
     },
-    "park-entrance-restaurant": {
-      "name": {
-        "en": "Park Entrance Restaurant",
-        "fr": "Restaurant de l’entrée du parc",
-        "de": "Restaurant am Parkeingang",
-        "mg": "Trano fisakafoana eo am-bavahadin'ny valan-javaboahary"
-      },
-      "desc": {
-        "en": "Simple restaurant beside the national park reception — the practical lunch stop between a morning and an afternoon circuit. Expect around 15,000 Ar for a main dish.",
-        "fr": "Restaurant simple à côté de l’accueil du parc national — la halte pratique pour déjeuner entre un circuit du matin et un circuit de l’après-midi. Comptez environ 15 000 Ar pour un plat.",
-        "de": "Einfaches Restaurant neben dem Empfang des Nationalparks – der praktische Mittagshalt zwischen einem Rundweg am Vormittag und einem am Nachmittag. Rechnen Sie mit etwa 15.000 Ar für ein Hauptgericht.",
-        "mg": "Trano fisakafoana tsotra eo akaikin'ny fandraisana vahiny ao amin'ny valan-javaboahary — toerana mety hisakafoana antoandro eo anelanelan'ny lalana maraina sy ny lalana tolakandro. Eo amin'ny 15 000 Ar eo ho eo ny sakafo iray."
-      },
-      "highlights": {
-        "en": ["Walk-in lunch", "Cold drinks", "Right at the trailhead"],
-        "fr": ["Déjeuner sans réservation", "Boissons fraîches", "Au départ des sentiers"],
-        "de": ["Mittagessen ohne Reservierung", "Kalte Getränke", "Direkt am Ausgangspunkt der Wege"],
-        "mg": [
-          "Sakafo antoandro tsy mila famandrihana",
-          "Zava-pisotro mangatsiaka",
-          "Eo amin'ny fiaingan'ny lalana"
-        ]
-      },
-      "gallery[].alt": {
-        "en": [
-          "Park Entrance Restaurant frontage",
-          "Dining room at Park Entrance Restaurant",
-          "A dish at Park Entrance Restaurant"
-        ],
-        "fr": [
-          "Restaurant de l’entrée du parc : la devanture",
-          "Restaurant de l’entrée du parc : la salle",
-          "Restaurant de l’entrée du parc : un plat"
-        ],
-        "de": [
-          "Restaurant am Parkeingang: von außen",
-          "Restaurant am Parkeingang: der Gastraum",
-          "Restaurant am Parkeingang: ein Gericht"
-        ],
-        "mg": [
-          "Trano fisakafoana eo am-bavahadin'ny valan-javaboahary: ny ivelany",
-          "Trano fisakafoana eo am-bavahadin'ny valan-javaboahary: ny efitrano fisakafoana",
-          "Trano fisakafoana eo am-bavahadin'ny valan-javaboahary: sakafo iray"
-        ]
-      }
-    },
     "centre-valbio-dining": {
       "name": {
         "en": "Centre ValBio Dining",
@@ -5675,37 +5629,6 @@ const LISTING_TRANSLATIONS = {
         ]
       }
     },
-    "village-artisan-market": {
-      "name": {
-        "en": "Village Artisan Market",
-        "fr": "Marché artisanal du village",
-        "de": "Kunsthandwerksmarkt im Ort",
-        "mg": "Tsenan'ny asa-tanana ao an-tanàna"
-      },
-      "desc": {
-        "en": "Handwoven basketry, woodcarving, embroidery and local spices from producers around Ranomafana, sold at the village centre.",
-        "fr": "Vannerie tissée à la main, sculpture sur bois, broderie et épices locales de producteurs des environs de Ranomafana, vendues au centre du village.",
-        "de": "Handgeflochtene Körbe, Holzschnitzereien, Stickereien und lokale Gewürze von Erzeugern rund um Ranomafana, verkauft im Ortszentrum.",
-        "mg": "Harona tenona tanana, sokitra hazo, peta-kofehy ary zava-manitra avy amin'ireo mpamokatra manodidina an'i Ranomafana, amidy eo afovoan-tanàna."
-      },
-      "price": { "en": "Free entry", "fr": "Entrée libre", "de": "Eintritt frei", "mg": "Maimaim-poana ny fidirana" },
-      "duration": { "en": "1–2 hours", "fr": "1 à 2 heures", "de": "1–2 Stunden", "mg": "Adiny 1–2" },
-      "tips": {
-        "en": ["Bring small Ariary notes", "Ask before photographing stallholders"],
-        "fr": ["Prévoyez des petites coupures en ariary", "Demandez avant de photographier les marchands"],
-        "de": ["Kleine Ariary-Scheine mitbringen", "Fragen Sie, bevor Sie Standbetreiber fotografieren"],
-        "mg": ["Mitondrà vola ariary madinika", "Angataho alalana alohan'ny haka sary ny mpivarotra"]
-      },
-      "gallery[].alt": {
-        "en": ["Stalls at the Village Artisan Market", "Crafts at the Village Artisan Market"],
-        "fr": ["Les étals du marché artisanal du village", "L’artisanat du marché artisanal du village"],
-        "de": ["Stände auf dem Kunsthandwerksmarkt im Ort", "Kunsthandwerk auf dem Markt im Ort"],
-        "mg": [
-          "Ireo toeram-pivarotana ao amin'ny tsenan'ny asa-tanana ao an-tanàna",
-          "Asa-tanana ao amin'ny tsenan'ny asa-tanana ao an-tanàna"
-        ]
-      }
-    },
     "voi-ambohimagneva": {
       "name": {
         "en": "VOI Ambohimagneva Community Reserve",
@@ -6080,78 +6003,6 @@ const LISTING_TRANSLATIONS = {
           "Adrien, mpitari-dalana, eo amin'ny tetezana hazo ao VOI Ambohimagneva",
           "Bibikely mante volontany eo amin'ny tanan'ny mpitsidika, VOI Ambohimagneva",
           "Foza kely an-dranomamy eo amin'ny vato mando, VOI Ambohimagneva"
-        ]
-      }
-    },
-    "trail-ranomafana-2027": {
-      "desc": {
-        "en": "Trail Ranomafana comes back in 2027, organised by PCDT-R, Ranomafana's tourism platform. The dates are still to be confirmed. In 2026 runners and walkers covered 20 km on red-earth tracks through the forest and over the hills around the valley, on 30 August. Watch TV Plus Mananjary's report on the 2026 trail below.",
-        "fr": "Le Trail Ranomafana revient en 2027, organisé par le PCDT-R, la plateforme touristique de Ranomafana. Les dates restent à confirmer. En 2026, coureurs et marcheurs ont parcouru 20 km sur des pistes de terre rouge à travers la forêt et sur les collines autour de la vallée, le 30 août. Regardez ci-dessous le reportage de TV Plus Mananjary sur le trail 2026.",
-        "de": "Trail Ranomafana kommt 2027 wieder, veranstaltet von PCDT-R, der Tourismusplattform von Ranomafana. Die Termine stehen noch nicht fest. 2026 legten Läufer und Wanderer am 30. August 20 km auf roten Erdwegen durch den Wald und über die Hügel rund um das Tal zurück. Unten der Bericht von TV Plus Mananjary über den Trail 2026.",
-        "mg": "Hiverina amin'ny 2027 ny Trail Ranomafana, karakarain'ny PCDT-R, sehatra ara-pizahan-tany ao Ranomafana. Mbola hamarinina ny daty. Tamin'ny 2026, nandeha 20 km teny amin'ny lalana tany mena namakivaky ny ala sy ny havoana manodidina ny lohasaha ireo mpihazakazaka sy mpandeha an-tongotra, tamin'ny 30 Aogositra. Jereo eo ambany ny tatitry ny TV Plus Mananjary momba ny trail 2026."
-      },
-      "price": {
-        "en": "Entry details to be announced",
-        "fr": "Modalités d’inscription à venir",
-        "de": "Anmeldung und Startgeld folgen",
-        "mg": "Mbola hambara ny fepetra fidirana"
-      },
-      "duration": {
-        "en": "One day · dates to be confirmed",
-        "fr": "Une journée · dates à confirmer",
-        "de": "Ein Tag · Termine folgen",
-        "mg": "Iray andro · mbola hamarinina ny daty"
-      },
-      "tips": {
-        "en": [
-          "Dates, course and entry are still to be announced: they will be on the Events calendar as soon as they are set",
-          "The 2026 trail was 20 km on red-earth tracks, steep and muddy in places: bring shoes with grip"
-        ],
-        "fr": [
-          "Dates, parcours et inscription restent à annoncer : ils seront dans le calendrier des événements dès qu’ils seront fixés",
-          "Le trail 2026 faisait 20 km sur des pistes de terre rouge, raides et boueuses par endroits : prévoyez des chaussures qui accrochent"
-        ],
-        "de": [
-          "Termine, Strecke und Anmeldung werden noch bekannt gegeben: Sie stehen im Veranstaltungskalender, sobald sie feststehen",
-          "Der Trail 2026 war 20 km lang, auf roten Erdwegen, stellenweise steil und schlammig: Schuhe mit gutem Profil mitbringen"
-        ],
-        "mg": [
-          "Mbola hambara ny daty, ny lalana ary ny fidirana: ho hita ao amin'ny tetiandron'ny hetsika izy ireo raha vao voafaritra",
-          "20 km teny amin'ny lalana tany mena ny trail 2026, mideza sy feno fotaka amin'ny toerana sasany: mitondrà kiraro tsy mampihisaka"
-        ]
-      },
-      "gallery[].alt": {
-        "en": [
-          "Runners on a red-earth track through the forest, seen from a drone",
-          "Trail Ranomafana from the air: participants gather under the “Départ” banner beside the road, with a minibus parked alongside",
-          "Participants with their race numbers lined up under the Trail Ranomafana “Départ” banner",
-          "The trail’s red-earth track winding over a forested hill, with misty hills beyond",
-          "Four participants with race numbers on the trail, with green hills and cloud behind",
-          "Participants with their race numbers in front of the PCDT-R tents"
-        ],
-        "fr": [
-          "Des coureurs sur une piste de terre rouge à travers la forêt, vus d’un drone",
-          "Le Trail Ranomafana vu du ciel : les participants réunis sous la banderole « Départ » au bord de la route, un minibus garé à côté",
-          "Les participants avec leurs dossards, alignés sous la banderole « Départ » du Trail Ranomafana",
-          "La piste de terre rouge du trail serpentant sur une colline boisée, avec des collines dans la brume au loin",
-          "Quatre participantes avec leurs dossards sur le parcours, devant des collines vertes et des nuages",
-          "Les participants avec leurs dossards devant les tentes du PCDT-R"
-        ],
-        "de": [
-          "Läufer auf einem roten Erdweg durch den Wald, von einer Drohne aus gesehen",
-          "Trail Ranomafana von oben: Die Teilnehmer sammeln sich unter dem „Départ“-Banner am Straßenrand, daneben parkt ein Kleinbus",
-          "Teilnehmer mit Startnummern aufgereiht unter dem „Départ“-Banner von Trail Ranomafana",
-          "Der rote Erdweg des Trails windet sich über einen bewaldeten Hügel, dahinter Hügel im Dunst",
-          "Vier Teilnehmerinnen mit Startnummern auf der Strecke, dahinter grüne Hügel und Wolken",
-          "Teilnehmer mit Startnummern vor den Zelten von PCDT-R"
-        ],
-        "mg": [
-          "Mpihazakazaka eny amin'ny lalana tany mena mamakivaky ny ala, hita avy amin'ny drône",
-          "Trail Ranomafana hita avy any ambony: mivory eo ambanin'ny sorabaventy « Départ » amoron-dalana ireo mpandray anjara, misy minibus mijanona eo akaiky",
-          "Mpandray anjara manao ny laharany, milahatra eo ambanin'ny sorabaventy « Départ » an'ny Trail Ranomafana",
-          "Ny lalana tany mena an'ny trail miolikolika eny amin'ny havoana misy ala, misy havoana feno zavona any lavitra",
-          "Mpandray anjara efatra manao laharana eny an-dalana, misy havoana maitso sy rahona ao aoriana",
-          "Mpandray anjara manao ny laharany eo anoloan'ny lay an'ny PCDT-R"
         ]
       }
     }

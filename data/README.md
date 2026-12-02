@@ -81,7 +81,7 @@ pins, give it a `mapPin`.
 A thing to do with no fixed place (an event whose course isn't known yet) can carry
 `noMap: true` to leave the map out. A thing to do can also carry
 `film: { src: "videos/….mp4", poster: "images/….jpg" }`, played in its pop-up under
-the photos (Trail Ranomafana 2027 uses both).
+the photos.
 
 ## Stories (`blogData`)
 

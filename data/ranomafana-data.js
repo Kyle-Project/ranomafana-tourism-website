@@ -1192,26 +1192,6 @@ const eatData = [
     contact: { phone: "+261 34 31 318 09", email: "satsecretaire1@gmail.com", website: "", social: "" }
   },
   {
-    slug: "park-entrance-restaurant",
-    name: "Park Entrance Restaurant",
-    type: "snack",
-    rating: "—",
-    price: "$",
-    img: "images/placeholder-park-entrance-restaurant.jpg",
-    verified: true,
-    photoNeeded: true,
-    sourceNote: "Wikivoyage: unnamed restaurant near the park reception, around 15,000 Ar per main. Map pin at the park reception, where OpenStreetMap and Google Maps agree (checked 23 Oct 2026): a Google search for the name scattered thirteen pins across the valley.",
-    mapPin: "-21.2563,47.4212",   // the park reception; the name search scatters pins
-    gallery: [
-      { src: "images/park-entrance-restaurant-exterior.jpg", fallback: "images/placeholder-park-entrance-restaurant.jpg", alt: "Park Entrance Restaurant frontage" },
-      { src: "images/park-entrance-restaurant-dining.jpg", fallback: "images/placeholder-park-entrance-restaurant.jpg", alt: "Dining room at Park Entrance Restaurant" },
-      { src: "images/park-entrance-restaurant-dish.jpg", fallback: "images/placeholder-park-entrance-restaurant.jpg", alt: "A dish at Park Entrance Restaurant" }
-    ],
-    desc: "Simple restaurant beside the national park reception — the practical lunch stop between a morning and an afternoon circuit. Expect around 15,000 Ar for a main dish.",
-    highlights: ["Walk-in lunch", "Cold drinks", "Right at the trailhead"],
-    contact: { phone: "", email: "", website: "", social: "" }
-  },
-  {
     slug: "centre-valbio-dining",
     name: "Centre ValBio Dining",
     type: "malagasy",
@@ -1876,27 +1856,6 @@ const doData = [
     contact: { phone: "+261 34 56 907 95 / +261 33 11 803 64", whatsapp: "+261 34 56 907 95", email: "namorona.farm@gmail.com", website: "", social: "", note: "Facebook: Namorona FARM. The first number takes WhatsApp." }
   },
   {
-    slug: "village-artisan-market",
-    name: "Village Artisan Market",
-    category: "Market",
-    price: "Free entry",
-    rating: "—",
-    duration: "1–2 hours",
-    status: "open",
-    img: "images/placeholder-village-artisan-market.jpg",
-    verified: false,
-    photoNeeded: true,
-    sourceNote: "No published source confirms a weekly artisan market or its day. Kambana Résidence lists 'village market exploration' as a local activity, but the day and location still need confirming on the ground. Map pin at the village marketplace on OpenStreetMap (checked 23 Oct 2026): a Google search for the name landed in Antananarivo.",
-    mapPin: "-21.2601,47.4553",   // the village marketplace; the name search finds Antananarivo
-    gallery: [
-      { src: "images/village-artisan-market-stalls.jpg", fallback: "images/placeholder-village-artisan-market.jpg", alt: "Stalls at the Village Artisan Market" },
-      { src: "images/village-artisan-market-crafts.jpg", fallback: "images/placeholder-village-artisan-market.jpg", alt: "Crafts at the Village Artisan Market" }
-    ],
-    desc: "Handwoven basketry, woodcarving, embroidery and local spices from producers around Ranomafana, sold at the village centre.",
-    tips: ["Bring small Ariary notes", "Ask before photographing stallholders"],
-    contact: { phone: "", email: "", website: "", social: "" }
-  },
-  {
     slug: "voi-ambohimagneva",
     name: "VOI Ambohimagneva Community Reserve",
     category: "Community conservation",
@@ -1943,32 +1902,6 @@ const doData = [
     desc: "A 75-hectare reserve bordering the national park, run by the local community association (the VOI) under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
     tips: ["Access on foot, roughly 3 km from town", "Contact them first: visitor access is still being set up"],
     contact: { phone: "+261 34 31 153 32", email: "", website: "", social: "" }
-  },
-  {
-    slug: "trail-ranomafana-2027",
-    name: "Trail Ranomafana 2027",
-    category: "Community event",
-    price: "Entry details to be announced",
-    rating: "—",
-    duration: "One day · dates to be confirmed",
-    status: "open",
-    img: "images/trail-ranomafana-runners-forest.jpg",
-    verified: false,
-    photoNeeded: false,
-    noMap: true,   // no start point or course for 2027 yet, and a name search finds nothing useful
-    film: { src: "videos/trail-ranomafana-tv-report.mp4", poster: "images/trail-ranomafana-tv-report-poster.jpg" },
-    sourceNote: "Added 16 Nov 2026 at Kyle's request: a 2027 edition of Trail Ranomafana, dates to be confirmed. The 2026 facts (30 August 2026, 20 km, organised by PCDT-R) are from the banners in Kyle's photos and drone footage of the day. The film is TV Plus Mananjary's news report on the 2026 trail (credited on screen), which Kyle sent as a WhatsApp video (VID-20260909-WA0000, 9 Sep 2026), re-encoded to 640 px. Nothing about the 2027 course, distance or entry is known yet.",
-    desc: "Trail Ranomafana comes back in 2027, organised by PCDT-R, Ranomafana's tourism platform. The dates are still to be confirmed. In 2026 runners and walkers covered 20 km on red-earth tracks through the forest and over the hills around the valley, on 30 August. Watch TV Plus Mananjary's report on the 2026 trail below.",
-    tips: ["Dates, course and entry are still to be announced: they will be on the Events calendar as soon as they are set", "The 2026 trail was 20 km on red-earth tracks, steep and muddy in places: bring shoes with grip"],
-    gallery: [
-      { src: "images/trail-ranomafana-runners-forest.jpg", alt: "Runners on a red-earth track through the forest, seen from a drone" },
-      { src: "images/trail-ranomafana-start-drone.jpg", alt: "Trail Ranomafana from the air: participants gather under the “Départ” banner beside the road, with a minibus parked alongside" },
-      { src: "images/trail-ranomafana-start-group.jpg", alt: "Participants with their race numbers lined up under the Trail Ranomafana “Départ” banner" },
-      { src: "images/trail-ranomafana-hill-track.jpg", alt: "The trail’s red-earth track winding over a forested hill, with misty hills beyond" },
-      { src: "images/trail-ranomafana-valley-walkers.jpg", alt: "Four participants with race numbers on the trail, with green hills and cloud behind" },
-      { src: "images/trail-ranomafana-finish.jpg", alt: "Participants with their race numbers in front of the PCDT-R tents" }
-    ],
-    contact: { phone: "", email: "", website: "", social: "" }
   }
 ];
 

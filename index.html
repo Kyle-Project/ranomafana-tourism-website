@@ -2411,7 +2411,7 @@
         <h2 id="trail-h" class="display d-56" data-i18n="trailHeading" data-i18n-html>Trail <em>Ranomafana</em></h2>
         <!-- The 2027 edition (Kyle, 16 Nov 2026: "dates to be confirmed"). The film is TV Plus
              Mananjary's news report on the 2026 trail, in Malagasy (WhatsApp video Kyle sent,
-             9 Sep 2026), with sound. The Things to do listing trail-ranomafana-2027 plays it too. -->
+             9 Sep 2026), with sound. -->
         <div class="split film" style="align-items: center;">
           <video class="film-wide" controls preload="none" playsinline width="640" height="360"
                  poster="images/trail-ranomafana-tv-report-poster.jpg"
@@ -6750,7 +6750,7 @@
         </div>` : ''}
         ${asOfNote(item)}
         ${item.noMap ? '' : mapHTML(english(item, 'name'), item.mapPin)}
-        <div class="m-actions">${item.slug === 'trail-ranomafana-2027' ? `<a class="btn btn-gold" href="#events">${esc(t('trailSeeEvents'))}</a>` : ''}${item.slug === PARK.slug ? `<a class="btn btn-gold" href="#park">${esc(t('openParkPage'))}</a>` : ''}${item.slug === 'birdwatching' ? `<a class="btn btn-gold" href="#birdwatching">${esc(t('birdLearnMore'))}</a>` : ''}${shareButton()}</div>`);
+        <div class="m-actions">${item.slug === PARK.slug ? `<a class="btn btn-gold" href="#park">${esc(t('openParkPage'))}</a>` : ''}${item.slug === 'birdwatching' ? `<a class="btn btn-gold" href="#birdwatching">${esc(t('birdLearnMore'))}</a>` : ''}${shareButton()}</div>`);
       markOpenItem('do', item.slug);
     }
 
