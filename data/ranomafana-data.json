@@ -983,42 +983,62 @@
       "slug": "la-palmeraie",
       "name": "La Palmeraie",
       "type": "guest",
-      "price": "Double 20,000 Ar · triple 30,000 Ar · family 40,000 Ar",
+      "price": "35,000–85,000 Ar / night",
       "toGate": 5.5,
       "rating": "3.5 (Petit Futé)",
-      "img": "images/placeholder-la-palmeraie.jpg",
-      "wifi": false,
+      "img": "images/la-palmeraie-exterior.jpg",
+      "wifi": true,
       "hotWater": true,
       "restaurant": false,
       "parking": false,
       "verified": true,
-      "photoNeeded": true,
-      "sourceNote": "Listed on Petit Futé as 'La Palmeraie', in the village centre behind the market. Kyle's folder recorded it as 'Hotel Palmarie' with a Namorona riverside description and a +261 34 08 341 55 phone — neither matches; treat the earlier entry as unreliable. Kyle's notes of 11 Oct 2026 list 'La Palmeraie' among the village hotelies (20,000–50,000 Ar, shared bathrooms, no Wi-Fi), which matches Petit Futé.",
+      "asOf": "2026-12",
+      "sourceNote": "Listed on Petit Futé as 'La Palmeraie', in the village centre behind the market. Kyle's folder recorded it as 'Hotel Palmarie' with a Namorona riverside description and a +261 34 08 341 55 phone — neither matches; treat the earlier entry as unreliable. Kyle's notes of 11 Oct 2026 list 'La Palmeraie' among the village hotelies (20,000–50,000 Ar, shared bathrooms, no Wi-Fi), which matches Petit Futé. Photos: Kyle, 3 Dec 2026 (8 used, as received, except the reception photo, resized to 1600 px; original in photo-originals/2026-12-03 La Palmeraie/). The 'Mandray MVola eto' stickers on the reception door and desk are the source of the MVola feature. Kyle confirmed on 3 Dec 2026 that all eight photos are La Palmeraie. Room rates (35,000–85,000 Ar, replacing Petit Futé's 20,000–40,000 Ar and the 20,000–50,000 Ar in his notes), Malagasy meals on request from 7,000 Ar, laundry (price on request), Wi-Fi, hot water, two rooms with their own shower and the rest using the outdoor washroom, and the phones +261 34 45 940 88 and +261 35 26 693 45 are from Kyle, 3 Dec 2026. The older +261 34 52 251 84 (Petit Futé) is kept after them. Left out: a second reception close-up, a courtyard photo showing a woman and two children, and a second view of the striped room.",
       "gallery": [
         {
           "src": "images/la-palmeraie-exterior.jpg",
-          "fallback": "images/placeholder-la-palmeraie.jpg",
-          "alt": "La Palmeraie exterior"
+          "alt": "The reception door with its painted La Palmeraie sign, on a stone-paved yard, with forested hills beyond"
+        },
+        {
+          "src": "images/la-palmeraie-path.jpg",
+          "alt": "A stone-paved path between shrubs and trees, La Palmeraie"
         },
         {
           "src": "images/la-palmeraie-room.jpg",
-          "fallback": "images/placeholder-la-palmeraie.jpg",
-          "alt": "Room at La Palmeraie"
+          "alt": "Three beds with striped sheets and rolled-up bedding, and a table with chairs, La Palmeraie"
         },
         {
-          "src": "images/la-palmeraie-restaurant.jpg",
-          "fallback": "images/placeholder-la-palmeraie.jpg",
-          "alt": "Restaurant or common area at La Palmeraie"
+          "src": "images/la-palmeraie-room-pink.jpg",
+          "alt": "A double bed and a single bed under a knotted mosquito net, with a doorway to a tiled washroom, La Palmeraie"
+        },
+        {
+          "src": "images/la-palmeraie-room-single.jpg",
+          "alt": "A bed with a floral cover under a mosquito net, on a red-painted floor, La Palmeraie"
         },
         {
           "src": "images/la-palmeraie-view.jpg",
-          "fallback": "images/placeholder-la-palmeraie.jpg",
-          "alt": "View from La Palmeraie"
+          "alt": "The garden behind La Palmeraie: papaya and banana trees, a washing line and forested hills"
+        },
+        {
+          "src": "images/la-palmeraie-veranda.jpg",
+          "alt": "A covered veranda with a wooden lattice gate, a table and a mosaic-tiled floor, La Palmeraie"
+        },
+        {
+          "src": "images/la-palmeraie-washroom.jpg",
+          "alt": "The outdoor washroom block, a shower with a bucket and a toilet behind white wooden doors, La Palmeraie"
         }
       ],
-      "desc": "Six budget rooms with shared toilets in the middle of the village, behind the market. Mosquito nets, outdoor hot showers, European-style toilets and a night watchman. A restaurant sits across the street.",
+      "meals": [
+        "Malagasy dishes on request, from 7,000 Ar"
+      ],
+      "features": [
+        "Two rooms with their own shower and toilet; the others use the outdoor washroom block",
+        "Laundry service (ask for the price)",
+        "MVola (mobile money) accepted at reception"
+      ],
+      "desc": "Budget rooms in the middle of the village, behind the market. Two have their own shower and toilet; the rest share an outdoor washroom block with hot showers. Mosquito nets, Wi-Fi and a night watchman. Malagasy dishes are cooked on request, and a restaurant sits across the street.",
       "contact": {
-        "phone": "+261 34 52 251 84",
+        "phone": "+261 34 45 940 88 / +261 35 26 693 45 / +261 34 52 251 84",
         "email": "",
         "website": "",
         "social": "",
@@ -1552,34 +1572,37 @@
       "price": "About 20,000–50,000 Ar / night",
       "toGate": 5.5,
       "rating": "—",
-      "img": "images/placeholder-coin-dor.jpg",
+      "img": "images/coin-dor-exterior.jpg",
       "wifi": false,
       "hotWater": true,
       "restaurant": true,
       "parking": false,
       "verified": true,
-      "photoNeeded": true,
-      "sourceNote": "Local listing from Kyle's own records — not present on Tripadvisor or Petit Futé. His notes of 11 Oct 2026 list it among the village 'hotelies' (hostels): 20,000–50,000 Ar, hot water, shared bathrooms, no Wi-Fi, meals only at the hotely downstairs. The price is the range he gave for all four.",
+      "sourceNote": "Local listing from Kyle's own records — not present on Tripadvisor or Petit Futé. His notes of 11 Oct 2026 list it among the village 'hotelies' (hostels): 20,000–50,000 Ar, hot water, shared bathrooms, no Wi-Fi, meals only at the hotely downstairs. The price is the range he gave for all four. Photos: Kyle, 3 Dec 2026 (6 used, as received; left out: a second view of the canopy room and the staircase). The second and third phone numbers are from the hotel's own balcony sign ('Hôtel Coin d'Or, Bar – Chambre – Karaoke'), in those photos.",
       "gallery": [
         {
           "src": "images/coin-dor-exterior.jpg",
-          "fallback": "images/placeholder-coin-dor.jpg",
-          "alt": "Coin d’or exterior"
+          "alt": "The three-storey Coin d’or on the main street, with washing on its balconies and a snack stall under a red awning in front"
+        },
+        {
+          "src": "images/coin-dor-sign.jpg",
+          "alt": "The sign on the balcony: Hôtel Coin d’or, Bar – Chambre – Karaoke, with two phone numbers"
         },
         {
           "src": "images/coin-dor-room.jpg",
-          "fallback": "images/placeholder-coin-dor.jpg",
-          "alt": "Room at Coin d’or"
+          "alt": "Two beds under a canopy and mosquito net, in a pink room with a barred window, Coin d’or"
+        },
+        {
+          "src": "images/coin-dor-bathroom.jpg",
+          "alt": "A blue-and-white tiled washroom with a shower and a basin, Coin d’or"
+        },
+        {
+          "src": "images/coin-dor-corridor.jpg",
+          "alt": "The upstairs corridor, with numbered doors, a wooden floor and a small table, Coin d’or"
         },
         {
           "src": "images/coin-dor-restaurant.jpg",
-          "fallback": "images/placeholder-coin-dor.jpg",
-          "alt": "Restaurant or common area at Coin d’or"
-        },
-        {
-          "src": "images/coin-dor-view.jpg",
-          "fallback": "images/placeholder-coin-dor.jpg",
-          "alt": "View from Coin d’or"
+          "alt": "The dining room, with white tablecloths, a loudspeaker on a shelf and a poster of dancers, Coin d’or"
         }
       ],
       "desc": "A small hotely (village hostel) in the centre, above its own restaurant, with shared bathrooms, hot water, karaoke and hearty local food.",
@@ -1589,7 +1612,7 @@
         "Meals at the hotely (local restaurant) downstairs"
       ],
       "contact": {
-        "phone": "+261 34 31 318 09",
+        "phone": "+261 34 31 318 09 / +261 33 37 469 40 / +261 34 73 858 38",
         "email": "satsecretaire1@gmail.com",
         "website": "",
         "social": ""
@@ -2442,19 +2465,17 @@
       "type": "snack",
       "rating": "—",
       "price": "$",
-      "img": "images/placeholder-coin-dor-restaurant.jpg",
+      "img": "images/coin-dor-restaurant.jpg",
       "verified": true,
-      "photoNeeded": true,
+      "sourceNote": "Photos: Kyle, 3 Dec 2026, shared with the Coin d’or stay listing. The dish slot is still waiting. The second and third phone numbers are from the hotel's own balcony sign.",
       "gallery": [
         {
-          "src": "images/coin-dor-restaurant-exterior.jpg",
-          "fallback": "images/placeholder-coin-dor-restaurant.jpg",
-          "alt": "Coin d’or frontage"
+          "src": "images/coin-dor-restaurant.jpg",
+          "alt": "The dining room, with white tablecloths, a loudspeaker on a shelf and a poster of dancers, Coin d’or"
         },
         {
-          "src": "images/coin-dor-restaurant-dining.jpg",
-          "fallback": "images/placeholder-coin-dor-restaurant.jpg",
-          "alt": "Dining room at Coin d’or"
+          "src": "images/coin-dor-exterior.jpg",
+          "alt": "The three-storey Coin d’or on the main street, with washing on its balconies and a snack stall under a red awning in front"
         },
         {
           "src": "images/coin-dor-restaurant-dish.jpg",
@@ -2469,7 +2490,7 @@
         "Late opening"
       ],
       "contact": {
-        "phone": "+261 34 31 318 09",
+        "phone": "+261 34 31 318 09 / +261 33 37 469 40 / +261 34 73 858 38",
         "email": "satsecretaire1@gmail.com",
         "website": "",
         "social": ""

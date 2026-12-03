@@ -1080,6 +1080,21 @@ dormitory; breakfast 15,000–25,000 Ar, mains 35,000 Ar, set menu 65,000 Ar (wa
 so the "Eating in Ranomafana" story now says 65,000–70,000 Ar) and park picnics. The
 restaurant's "Vegetarian on request" became "Vegetarian dishes on the menu".
 
+Kyle's 19 photos of **Coin d’or** and **La Palmeraie**, 3 Dec 2026, came as one batch
+and were split by what they show (used as received; La Palmeraie's reception photo resized):
+Coin d’or has six, its pink three-storey building on the main street as the card photo, and
+its restaurant listing shares the dining room (card) and frontage, `dish` still waiting; La
+Palmeraie has eight, its reception and hills as the card photo. The Coin d’or balcony sign
+added two phones (033 37 469 40, 034 73 858 38) to both its listings; La Palmeraie's MVola
+stickers gave it an "MVola accepted" feature. Left out: look-alikes and a courtyard photo
+with a woman and two children. Kyle confirmed the same day that all eight La Palmeraie
+photos are La Palmeraie, and gave its details: 35,000–85,000 Ar a night, Malagasy dishes on
+request from 7,000 Ar, laundry (ask the price), Wi-Fi, hot water, two rooms with their own
+shower and toilet (the rest use the outdoor block), and two phones (+261 34 45 940 88,
++261 35 26 693 45), listed before Petit Futé's older number. Open questions (Coin d’or's
+washrooms and sign numbers, La Palmeraie's old number) are in section 7 of
+`PHOTO-AND-DATA-GAPS.md`.
+
 The park office notice board (photo, 19 Oct 2026; copy in `photo-originals/2026-10-19
 Park office/`) confirms the entry and guide fees the site shows. It also posts new guide
 fees from **January 2027** (120,000 / 150,000 / 180,000 Ar, specialists 250,000 Ar),

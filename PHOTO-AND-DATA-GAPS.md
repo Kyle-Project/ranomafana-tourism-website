@@ -48,7 +48,8 @@ Sejour Hotel) so existing links and photo slots keep working.
 
 **La Palmeraie** (section 2): your notes list it among the village hotelies, which
 matches Petit Futé's budget rooms behind the market, not the old "riverside" entry.
-That looks resolved — say so and the warning can go.
+That looks resolved — say so and the warning can go. (Kyle's photos and details of
+3 Dec 2026 show the reception behind the market, so it is the same place.)
 
 ---
 
@@ -708,10 +709,8 @@ Exterior/approach · a made-up room · restaurant or common area · the view.
 | Listing | Files it is waiting for |
 |---|---|
 | **Kambana Résidence** | `kambana-residence-room.jpg` · `kambana-residence-restaurant.jpg` · `kambana-residence-view.jpg` (the exterior slot is in, 4 Nov 2026) |
-| **La Palmeraie** | `la-palmeraie-exterior.jpg` · `la-palmeraie-room.jpg` · `la-palmeraie-restaurant.jpg` · `la-palmeraie-view.jpg` |
 | **Ny Tanàna Hotel** | `ny-tanana-hotel-view.jpg` — the view from the hotel (the other slots are in, 1 Nov 2026) |
 | **Lemur Coffee Hotel** | `lemur-coffee-hotel-exterior.jpg` · `lemur-coffee-hotel-view.jpg` (the room and restaurant slots are in, 4 Nov 2026) |
-| **Coin d’or** | `coin-dor-exterior.jpg` · `coin-dor-room.jpg` · `coin-dor-restaurant.jpg` · `coin-dor-view.jpg` |
 | **Chez Liantsoa** | `chez-liantsoa-restaurant.jpg` · `chez-liantsoa-view.jpg` (the exterior and room slots are in, 18 Nov 2026) |
 | **Mirary Hotel** | `mirary-hotel-exterior.jpg` · `mirary-hotel-room.jpg` · `mirary-hotel-restaurant.jpg` · `mirary-hotel-view.jpg` |
 | **Chez Rose** | `chez-rose-exterior.jpg` · `chez-rose-room.jpg` · `chez-rose-restaurant.jpg` · `chez-rose-view.jpg` |
@@ -728,7 +727,7 @@ Frontage · dining room · a signature dish.
 | **Rianala Gite Restaurant** | `rianala-gite-restaurant-exterior.jpg` · `rianala-gite-restaurant-dining.jpg` · `rianala-gite-restaurant-dish.jpg` |
 | **Karibotel Restaurant** | `karibotel-restaurant-exterior.jpg` · `karibotel-restaurant-dish.jpg` (the dining room is in, 4 Nov 2026, shared with the hotel) |
 | **Ihary Hotel Restaurant** | `ihary-restaurant-exterior.jpg` · `ihary-restaurant-dish.jpg` (the dining room and bar are in, 18 Nov 2026, shared with the hotel) |
-| **Coin d’or** | `coin-dor-restaurant-exterior.jpg` · `coin-dor-restaurant-dining.jpg` · `coin-dor-restaurant-dish.jpg` |
+| **Coin d’or** | `coin-dor-restaurant-dish.jpg` (the frontage and dining room are in, 3 Dec 2026, shared with the hotel) |
 | **Park Entrance Restaurant** | `park-entrance-restaurant-exterior.jpg` · `park-entrance-restaurant-dining.jpg` · `park-entrance-restaurant-dish.jpg` |
 | **Ellie’s Snack** | `ellies-snack-exterior.jpg` · `ellies-snack-dining.jpg` · `ellies-snack-dish.jpg` |
 
@@ -985,6 +984,41 @@ vaccinations Thu 08:00–12:00) and "free" come from the door notices. Questions
   the side). Fine to show?
 - **The 147 hotline** (violence and abuse, from the poster): worth a line in Know before
   you go's emergency numbers, once the others are confirmed?
+
+### Coin d’or and La Palmeraie (sent 3 Dec 2026)
+
+19 photos, used as received (all already under 500 KB). They came as one batch, so
+they were sorted by what they show; **please check the split**:
+
+- **Coin d’or** (6): the pink three-storey building on the main street (card photo), its
+  balcony sign, a pink room with two beds under a canopy (its window grille has the same
+  leaf pattern as the balcony railings), a blue tiled washroom, the upstairs corridor and
+  the dining room with the speaker and dancers poster. The dining room and frontage are
+  also the Coin d’or restaurant's photos; its `dish` slot is still waiting. Left out: a
+  second view of the canopy room and the staircase.
+- **La Palmeraie** (8): the reception with its painted sign and the hills (card photo), the
+  paved path, the striped three-bed room, a pink room with a double and a single bed, a
+  room with a floral bed cover, the garden with papaya and banana trees, the veranda and
+  the outdoor shower and toilet block. Left out: a second reception close-up, a second view
+  of the striped room, and the courtyard photo with a woman and two children.
+- The balcony sign gives Coin d’or two more numbers, **033 37 469 40** and
+  **034 73 858 38**; both listings now show them after the old +261 34 31 318 09. Is the
+  old number still right?
+- The reception door and desk at La Palmeraie carry "Mandray MVola eto" stickers, so the
+  listing says MVola is accepted.
+
+**Answered by Kyle, 3 Dec 2026:** every La Palmeraie photo is La Palmeraie (he sent them
+again as one set). He also gave its details, now on the listing: rooms 35,000–85,000 Ar
+(was 20,000–40,000 Ar), Malagasy dishes on request from 7,000 Ar, laundry (ask the
+price), Wi-Fi, hot water, two rooms with their own shower and toilet and the rest using
+the outdoor block, and the phones +261 34 45 940 88 and +261 35 26 693 45. The old
++261 34 52 251 84 (Petit Futé) is kept after them.
+
+Still open:
+1. La Palmeraie: is the old **+261 34 52 251 84** still in use, or should it go? What does
+   each room type cost within 35,000–85,000 Ar (which price has its own shower)?
+2. Coin d’or: does the canopy room have its own washroom? Prices for those?
+3. The two numbers on the Coin d’or sign: hotel, bar, or both?
 
 ### Photos you can get without a camera
 

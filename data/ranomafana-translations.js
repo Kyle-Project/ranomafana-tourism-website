@@ -1277,16 +1277,16 @@ const LISTING_TRANSLATIONS = {
     },
     "la-palmeraie": {
       "desc": {
-        "en": "Six budget rooms with shared toilets in the middle of the village, behind the market. Mosquito nets, outdoor hot showers, European-style toilets and a night watchman. A restaurant sits across the street.",
-        "fr": "Six chambres à petit prix avec toilettes partagées, au cœur du village, derrière le marché. Moustiquaires, douches chaudes à l’extérieur, toilettes à l’européenne et gardien de nuit. Un restaurant se trouve en face.",
-        "de": "Sechs günstige Zimmer mit Gemeinschaftstoiletten mitten im Ort, hinter dem Markt. Moskitonetze, warme Außenduschen, Toiletten nach europäischer Art und ein Nachtwächter. Gegenüber liegt ein Restaurant.",
-        "mg": "Efitrano mora vidy enina misy kabone iombonana, eo afovoan'ny tanàna ao ambadiky ny tsena. Lay, fandroana rano mafana any ivelany, kabone maoderina ary mpiambina alina. Misy trano fisakafoana eo ampitan'ny lalana."
+        "en": "Budget rooms in the middle of the village, behind the market. Two have their own shower and toilet; the rest share an outdoor washroom block with hot showers. Mosquito nets, Wi-Fi and a night watchman. Malagasy dishes are cooked on request, and a restaurant sits across the street.",
+        "fr": "Chambres à petit prix au cœur du village, derrière le marché. Deux ont leur propre douche et toilettes ; les autres partagent un bloc sanitaire extérieur avec douches chaudes. Moustiquaires, Wi-Fi et gardien de nuit. Plats malgaches préparés sur demande, et un restaurant se trouve en face.",
+        "de": "Günstige Zimmer mitten im Ort, hinter dem Markt. Zwei haben eigene Dusche und Toilette; die übrigen teilen sich einen Waschraum im Freien mit warmen Duschen. Moskitonetze, WLAN und ein Nachtwächter. Madagassische Gerichte werden auf Wunsch gekocht, und gegenüber liegt ein Restaurant.",
+        "mg": "Efitrano mora vidy eo afovoan'ny tanàna, ao ambadiky ny tsena. Efitrano roa no manana fandroana sy kabone ao anatiny; ny hafa mampiasa ny fandroana sy kabone iombonana any ivelany, misy rano mafana. Lay, Wi-Fi ary mpiambina alina. Mahandro sakafo malagasy raha angatahina, ary misy trano fisakafoana eo ampitan'ny lalana."
       },
       "price": {
-        "en": "Double 20,000 Ar · triple 30,000 Ar · family 40,000 Ar",
-        "fr": "Double 20 000 Ar · triple 30 000 Ar · familiale 40 000 Ar",
-        "de": "Doppelzimmer 20.000 Ar · Dreibettzimmer 30.000 Ar · Familienzimmer 40.000 Ar",
-        "mg": "Roa olona 20 000 Ar · telo olona 30 000 Ar · fianakaviana 40 000 Ar"
+        "en": "35,000–85,000 Ar / night",
+        "fr": "35 000–85 000 Ar / nuit",
+        "de": "35.000–85.000 Ar / Nacht",
+        "mg": "35 000–85 000 Ar / alina"
       },
       "contact.note": {
         "en": "Au centre du village, derrière le marché.",
@@ -1294,30 +1294,58 @@ const LISTING_TRANSLATIONS = {
         "de": "Mitten im Ort, hinter dem Markt.",
         "mg": "Eo afovoan'ny tanàna, ao ambadiky ny tsena."
       },
+      "meals": {
+        "en": ["Malagasy dishes on request, from 7,000 Ar"],
+        "fr": ["Plats malgaches sur demande, à partir de 7 000 Ar"],
+        "de": ["Madagassische Gerichte auf Wunsch, ab 7.000 Ar"],
+        "mg": ["Sakafo malagasy raha angatahina, manomboka amin'ny 7 000 Ar"]
+      },
+      "features": {
+        "en": ["Two rooms with their own shower and toilet; the others use the outdoor washroom block", "Laundry service (ask for the price)", "MVola (mobile money) accepted at reception"],
+        "fr": ["Deux chambres avec douche et toilettes privées ; les autres utilisent le bloc sanitaire extérieur", "Service de blanchisserie (prix sur demande)", "MVola (paiement mobile) accepté à la réception"],
+        "de": ["Zwei Zimmer mit eigener Dusche und Toilette; die übrigen nutzen den Waschraum im Freien", "Wäscheservice (Preis auf Anfrage)", "MVola (mobiles Bezahlen) an der Rezeption"],
+        "mg": ["Efitrano roa misy fandroana sy kabone manokana; ny hafa mampiasa ny fandroana iombonana any ivelany", "Manasa lamba (anontanio ny vidiny)", "Azo andoavana amin'ny MVola eo amin'ny fandraisana"]
+      },
       "gallery[].alt": {
         "en": [
-          "La Palmeraie exterior",
-          "Room at La Palmeraie",
-          "Restaurant or common area at La Palmeraie",
-          "View from La Palmeraie"
+          "The reception door with its painted La Palmeraie sign, on a stone-paved yard, with forested hills beyond",
+          "A stone-paved path between shrubs and trees, La Palmeraie",
+          "Three beds with striped sheets and rolled-up bedding, and a table with chairs, La Palmeraie",
+          "A double bed and a single bed under a knotted mosquito net, with a doorway to a tiled washroom, La Palmeraie",
+          "A bed with a floral cover under a mosquito net, on a red-painted floor, La Palmeraie",
+          "The garden behind La Palmeraie: papaya and banana trees, a washing line and forested hills",
+          "A covered veranda with a wooden lattice gate, a table and a mosaic-tiled floor, La Palmeraie",
+          "The outdoor washroom block, a shower with a bucket and a toilet behind white wooden doors, La Palmeraie"
         ],
         "fr": [
-          "La Palmeraie : vue extérieure",
-          "La Palmeraie : une chambre",
-          "La Palmeraie : restaurant ou espace commun",
-          "La Palmeraie : la vue"
+          "La porte de la réception et son enseigne peinte La Palmeraie, sur une cour pavée, avec des collines boisées au loin",
+          "Une allée pavée entre arbustes et arbres, La Palmeraie",
+          "Trois lits aux draps rayés, la literie roulée, et une table avec des chaises, La Palmeraie",
+          "Un lit double et un lit simple sous une moustiquaire nouée, avec une porte vers une salle d’eau carrelée, La Palmeraie",
+          "Un lit au couvre-lit fleuri sous une moustiquaire, sur un sol peint en rouge, La Palmeraie",
+          "Le jardin derrière La Palmeraie : papayers et bananiers, une corde à linge et des collines boisées",
+          "Une véranda couverte avec un portillon en treillis de bois, une table et un sol en mosaïque, La Palmeraie",
+          "Le bloc sanitaire extérieur, une douche avec un seau et des toilettes derrière des portes en bois blanc, La Palmeraie"
         ],
         "de": [
-          "La Palmeraie: Außenansicht",
-          "La Palmeraie: ein Zimmer",
-          "La Palmeraie: Restaurant oder Gemeinschaftsbereich",
-          "La Palmeraie: die Aussicht"
+          "Die Tür der Rezeption mit dem gemalten Schild La Palmeraie, an einem gepflasterten Hof, dahinter bewaldete Hügel",
+          "Ein gepflasterter Weg zwischen Sträuchern und Bäumen, La Palmeraie",
+          "Drei Betten mit gestreiften Laken und eingerolltem Bettzeug, dazu ein Tisch mit Stühlen, La Palmeraie",
+          "Ein Doppelbett und ein Einzelbett unter einem geknoteten Moskitonetz, mit einer Tür zu einem gefliesten Waschraum, La Palmeraie",
+          "Ein Bett mit geblümter Decke unter einem Moskitonetz, auf rot gestrichenem Boden, La Palmeraie",
+          "Der Garten hinter La Palmeraie: Papaya- und Bananenbäume, eine Wäscheleine und bewaldete Hügel",
+          "Eine überdachte Veranda mit einem Holzgittertor, einem Tisch und Mosaikboden, La Palmeraie",
+          "Der Waschraum im Freien, eine Dusche mit Eimer und eine Toilette hinter weißen Holztüren, La Palmeraie"
         ],
         "mg": [
-          "La Palmeraie: ny ivelany",
-          "La Palmeraie: efitrano iray",
-          "La Palmeraie: trano fisakafoana na toerana iombonana",
-          "La Palmeraie: ny fijery"
+          "Ny varavaran'ny fandraisana misy ny soratra La Palmeraie voaloko, eo amin'ny tokotany voarafitra vato, misy havoana misy ala any ankoatra",
+          "Lalana voarafitra vato eo anelanelan'ny kirihitra sy hazo, La Palmeraie",
+          "Fandriana telo misy lamba voatsipika sy firakotra voahodina, ary latabatra misy seza, La Palmeraie",
+          "Fandriana roa olona sy fandriana iray olona eo ambanin'ny lay voafatotra, misy varavarana mankany amin'ny efitra fandroana misy taila, La Palmeraie",
+          "Fandriana misy firakotra misy voninkazo eo ambanin'ny lay, amin'ny tany voaloko mena, La Palmeraie",
+          "Ny zaridaina ao ambadiky ny La Palmeraie: papay sy akondro, tady fanahazana lamba ary havoana misy ala",
+          "Lavarangana misy tafo, misy vavahady hazo voaharatra, latabatra ary tany mozaika, La Palmeraie",
+          "Ny trano fandroana any ivelany, fandroana misy siny sy kabone ao ambadiky ny varavarana hazo fotsy, La Palmeraie"
         ]
       }
     },
@@ -2266,28 +2294,36 @@ const LISTING_TRANSLATIONS = {
       },
       "gallery[].alt": {
         "en": [
-          "Coin d’or exterior",
-          "Room at Coin d’or",
-          "Restaurant or common area at Coin d’or",
-          "View from Coin d’or"
+          "The three-storey Coin d’or on the main street, with washing on its balconies and a snack stall under a red awning in front",
+          "The sign on the balcony: Hôtel Coin d’or, Bar – Chambre – Karaoke, with two phone numbers",
+          "Two beds under a canopy and mosquito net, in a pink room with a barred window, Coin d’or",
+          "A blue-and-white tiled washroom with a shower and a basin, Coin d’or",
+          "The upstairs corridor, with numbered doors, a wooden floor and a small table, Coin d’or",
+          "The dining room, with white tablecloths, a loudspeaker on a shelf and a poster of dancers, Coin d’or"
         ],
         "fr": [
-          "Coin d’or : vue extérieure",
-          "Coin d’or : une chambre",
-          "Coin d’or : restaurant ou espace commun",
-          "Coin d’or : la vue"
+          "Le Coin d’or, trois étages sur la rue principale, du linge aux balcons et un étal de snacks sous un auvent rouge devant",
+          "L’enseigne au balcon : Hôtel Coin d’or, Bar – Chambre – Karaoké, avec deux numéros de téléphone",
+          "Deux lits sous un ciel de lit et une moustiquaire, dans une chambre rose à la fenêtre grillagée, Coin d’or",
+          "Une salle d’eau carrelée bleu et blanc, avec douche et lavabo, Coin d’or",
+          "Le couloir de l’étage, avec ses portes numérotées, un plancher et une petite table, Coin d’or",
+          "La salle, avec des nappes blanches, une enceinte sur une étagère et une affiche de danseurs, Coin d’or"
         ],
         "de": [
-          "Coin d’or: Außenansicht",
-          "Coin d’or: ein Zimmer",
-          "Coin d’or: Restaurant oder Gemeinschaftsbereich",
-          "Coin d’or: die Aussicht"
+          "Das dreistöckige Coin d’or an der Hauptstraße, mit Wäsche auf den Balkonen und einem Imbissstand unter rotem Vordach davor",
+          "Das Schild am Balkon: Hôtel Coin d’or, Bar – Chambre – Karaoke, mit zwei Telefonnummern",
+          "Zwei Betten unter einem Betthimmel mit Moskitonetz, in einem rosa Zimmer mit vergittertem Fenster, Coin d’or",
+          "Ein blau-weiß gefliester Waschraum mit Dusche und Waschbecken, Coin d’or",
+          "Der Flur im Obergeschoss, mit nummerierten Türen, Holzboden und einem kleinen Tisch, Coin d’or",
+          "Der Gastraum, mit weißen Tischdecken, einem Lautsprecher auf einem Brett und einem Plakat mit Tänzern, Coin d’or"
         ],
         "mg": [
-          "Coin d'or: ny ivelany",
-          "Coin d'or: efitrano iray",
-          "Coin d'or: trano fisakafoana na toerana iombonana",
-          "Coin d'or: ny fijery"
+          "Ny Coin d'or misy rihana telo eo amin'ny lalana lehibe, misy lamba mihahaka amin'ny lavarangana ary toeram-pivarotana kely eo ambanin'ny tafo mena eo anoloana",
+          "Ny takelaka eo amin'ny lavarangana: Hôtel Coin d'or, Bar – Chambre – Karaoke, misy laharana finday roa",
+          "Fandriana roa eo ambanin'ny lay, ao anaty efitrano mavokely misy varavarankely misy fefy vy, Coin d'or",
+          "Efitra fandroana misy taila manga sy fotsy, misy fandroana sy lavabo, Coin d'or",
+          "Ny lalantsara ambony rihana, misy varavarana misy laharana, tany hazo ary latabatra kely, Coin d'or",
+          "Ny efitrano fisakafoana, misy lamba latabatra fotsy, fanamafisam-peo eo amin'ny talantalana ary sarin'olona mandihy, Coin d'or"
         ]
       }
     },
@@ -3380,10 +3416,26 @@ const LISTING_TRANSLATIONS = {
         "mg": ["Sakafo malagasy", "Karaoke", "Misokatra hatramin'ny alina"]
       },
       "gallery[].alt": {
-        "en": ["Coin d’or frontage", "Dining room at Coin d’or", "A dish at Coin d’or"],
-        "fr": ["Coin d’or : la devanture", "Coin d’or : la salle", "Coin d’or : un plat"],
-        "de": ["Coin d’or: von außen", "Coin d’or: der Gastraum", "Coin d’or: ein Gericht"],
-        "mg": ["Coin d'or: ny ivelany", "Coin d'or: ny efitrano fisakafoana", "Coin d'or: sakafo iray"]
+        "en": [
+          "The dining room, with white tablecloths, a loudspeaker on a shelf and a poster of dancers, Coin d’or",
+          "The three-storey Coin d’or on the main street, with washing on its balconies and a snack stall under a red awning in front",
+          "A dish at Coin d’or"
+        ],
+        "fr": [
+          "La salle, avec des nappes blanches, une enceinte sur une étagère et une affiche de danseurs, Coin d’or",
+          "Le Coin d’or, trois étages sur la rue principale, du linge aux balcons et un étal de snacks sous un auvent rouge devant",
+          "Coin d’or : un plat"
+        ],
+        "de": [
+          "Der Gastraum, mit weißen Tischdecken, einem Lautsprecher auf einem Brett und einem Plakat mit Tänzern, Coin d’or",
+          "Das dreistöckige Coin d’or an der Hauptstraße, mit Wäsche auf den Balkonen und einem Imbissstand unter rotem Vordach davor",
+          "Coin d’or: ein Gericht"
+        ],
+        "mg": [
+          "Ny efitrano fisakafoana, misy lamba latabatra fotsy, fanamafisam-peo eo amin'ny talantalana ary sarin'olona mandihy, Coin d'or",
+          "Ny Coin d'or misy rihana telo eo amin'ny lalana lehibe, misy lamba mihahaka amin'ny lavarangana ary toeram-pivarotana kely eo ambanin'ny tafo mena eo anoloana",
+          "Coin d'or: sakafo iray"
+        ]
       }
     },
     "centre-valbio-dining": {
