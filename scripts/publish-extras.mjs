@@ -140,7 +140,7 @@ const small = new Set(smallFiles);
 // any script runs (the hero downloads at once).
 const withSmallPhotos = (text) => text.replace(/<img\b([^>]*?)\bsrc="images\/([^"]+)"([^>]*)>/g, (all, before, name, after) =>
   (small.has(name) && !/srcset=/.test(all)
-    ? `<img${before}src="images/${name}" srcset="images/w800/${name} 800w, images/${name} 1600w" sizes="(max-width: 720px) 100vw, 1200px"${after}>`
+    ? `<img${before}src="images/${name}" srcset="images/w320/${name} 320w, images/w800/${name} 800w, images/${name} 1600w" sizes="${/loading="lazy"/.test(all) ? 'auto, ' : ''}(max-width: 720px) 100vw, 1200px"${after}>`
     : all));
 
 // ------------------------------------------------------------- the pages

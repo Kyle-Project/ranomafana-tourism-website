@@ -2271,26 +2271,28 @@ const LISTING_TRANSLATIONS = {
     },
     "coin-dor": {
       "desc": {
-        "en": "A small hotely (village hostel) in the centre, above its own restaurant, with shared bathrooms, hot water, karaoke and hearty local food.",
-        "fr": "Petit hotely charmant et central — une auberge de village avec salles de bain partagées et eau chaude — au-dessus de son propre restaurant, avec karaoké et cuisine locale copieuse.",
-        "de": "Kleines, charmantes, zentral gelegenes Hotely – eine einfache Dorfherberge mit Gemeinschaftsbädern und Warmwasser – über dem eigenen Restaurant, mit Karaoke und herzhafter lokaler Küche.",
-        "mg": "Hotely kely mahafinaritra eo afovoan-tanàna — toerana tsotra hatoriana misy efitra fandroana iombonana sy rano mafana — eo ambonin'ny trano fisakafoany manokana, misy karaoke sy sakafo malagasy matsiro sady be."
+        "en": "A small hotely (village hostel) on the main street, above its own bar, restaurant and small grocery. Single and twin rooms each have their own shower and toilet. There is no hot water on tap, but staff will heat some for you. Malagasy dishes are cooked to order, and there is karaoke.",
+        "fr": "Petit hotely (auberge de village) sur la rue principale, au-dessus de son bar, de son restaurant et de sa petite épicerie. Chambres simples et twin, chacune avec douche et toilettes. Pas d’eau chaude au robinet, mais on vous en chauffe sur demande. Plats malgaches cuisinés à la commande, et karaoké.",
+        "de": "Kleines Hotely (einfache Dorfherberge) an der Hauptstraße, über der eigenen Bar, dem Restaurant und einem kleinen Laden. Einzel- und Zweibettzimmer haben je eigene Dusche und Toilette. Warmes Wasser gibt es nicht aus der Leitung, aber das Personal macht auf Wunsch welches warm. Malagassische Gerichte auf Bestellung, dazu Karaoke.",
+        "mg": "Hotely kely eo amin'ny lalana lehibe, eo ambonin'ny bar, trano fisakafoana ary epicerie kely azy. Samy manana fandroana sy kabone ao anatiny ny efitrano tokana sy roa fandriana. Tsy misy rano mafana avy amin'ny paompy, fa afaka hafanaina ho anao izany. Sakafo malagasy azo kaomandina, ary misy karaoke."
       },
       "price": {
-        "en": "About 20,000–50,000 Ar / night",
-        "fr": "Environ 20 000–50 000 Ar / nuit",
-        "de": "Etwa 20.000–50.000 Ar / Nacht",
-        "mg": "Eo ho eo amin'ny 20 000–50 000 Ar / alina"
+        "en": "30,000 Ar / night",
+        "fr": "30 000 Ar / nuit",
+        "de": "30.000 Ar / Nacht",
+        "mg": "30 000 Ar / alina"
+      },
+      "meals": {
+        "en": ["Malagasy dishes to order, 3,000–12,000 Ar"],
+        "fr": ["Plats malgaches à la commande, 3 000–12 000 Ar"],
+        "de": ["Malagassische Gerichte auf Bestellung, 3.000–12.000 Ar"],
+        "mg": ["Sakafo malagasy azo kaomandina, 3 000–12 000 Ar"]
       },
       "features": {
-        "en": ["Shared bathrooms", "No Wi-Fi", "Meals at the hotely (local restaurant) downstairs"],
-        "fr": ["Salles de bain partagées", "Pas de Wi-Fi", "Repas au hotely (restaurant local) du rez-de-chaussée"],
-        "de": ["Gemeinschaftsbäder", "Kein WLAN", "Mahlzeiten im Hotely (einfaches Lokal) im Erdgeschoss"],
-        "mg": [
-          "Efitra fandroana iombonana",
-          "Tsy misy Wi-Fi",
-          "Sakafo ao amin'ny hotely (trano fisakafoana tsotra) ambany rihana"
-        ]
+        "en": ["Single or twin rooms, each with its own shower and toilet", "No hot water on tap: staff heat water on request", "No Wi-Fi", "Bar and small grocery downstairs, open at all hours"],
+        "fr": ["Chambres simples ou twin, chacune avec douche et toilettes", "Pas d’eau chaude au robinet : on vous en chauffe sur demande", "Pas de Wi-Fi", "Bar et petite épicerie au rez-de-chaussée, ouverts à toute heure"],
+        "de": ["Einzel- oder Zweibettzimmer, je mit eigener Dusche und Toilette", "Kein warmes Wasser aus der Leitung: das Personal macht auf Wunsch welches warm", "Kein WLAN", "Bar und kleiner Laden im Erdgeschoss, rund um die Uhr geöffnet"],
+        "mg": ["Efitrano tokana na roa fandriana, samy misy fandroana sy kabone", "Tsy misy rano mafana avy amin'ny paompy: hafanaina raha angatahina", "Tsy misy Wi-Fi", "Bar sy epicerie kely ambany rihana, misokatra isak'ora"]
       },
       "gallery[].alt": {
         "en": [
@@ -3404,16 +3406,22 @@ const LISTING_TRANSLATIONS = {
     },
     "coin-dor-restaurant": {
       "desc": {
-        "en": "Central hotel-restaurant serving hearty local plates, with karaoke most evenings — the closest thing the village has to a night out.",
-        "fr": "Hôtel-restaurant central aux assiettes locales copieuses, avec karaoké la plupart des soirs — ce qui se rapproche le plus d’une sortie nocturne au village.",
-        "de": "Zentral gelegenes Hotel-Restaurant mit herzhaften lokalen Gerichten und fast jeden Abend Karaoke – das, was im Ort einem Ausgehabend am nächsten kommt.",
-        "mg": "Hotely sy trano fisakafoana eo afovoan-tanàna, manome sakafo malagasy matsiro sady be, misy karaoke saika isan-kariva — ny akaiky indrindra amin'ny fialam-boly amin'ny alina ao an-tanàna."
+        "en": "Hotel-restaurant on the main street in the centre, serving Malagasy dishes cooked to order, with a bar, a small grocery and karaoke. Open at all hours.",
+        "fr": "Hôtel-restaurant sur la rue principale, au centre, qui sert des plats malgaches cuisinés à la commande, avec bar, petite épicerie et karaoké. Ouvert à toute heure.",
+        "de": "Hotel-Restaurant an der Hauptstraße im Zentrum, mit malagassischen Gerichten auf Bestellung, Bar, kleinem Laden und Karaoke. Rund um die Uhr geöffnet.",
+        "mg": "Hotely sy trano fisakafoana eo amin'ny lalana lehibe afovoan-tanàna, manome sakafo malagasy azo kaomandina, misy bar, epicerie kely ary karaoke. Misokatra isak'ora."
       },
       "highlights": {
-        "en": ["Local plates", "Karaoke", "Late opening"],
-        "fr": ["Assiettes locales", "Karaoké", "Ouvert tard"],
-        "de": ["Lokale Gerichte", "Karaoke", "Lange geöffnet"],
-        "mg": ["Sakafo malagasy", "Karaoke", "Misokatra hatramin'ny alina"]
+        "en": ["Dishes to order", "Bar and karaoke", "Open at all hours"],
+        "fr": ["Plats à la commande", "Bar et karaoké", "Ouvert à toute heure"],
+        "de": ["Gerichte auf Bestellung", "Bar und Karaoke", "Rund um die Uhr geöffnet"],
+        "mg": ["Sakafo azo kaomandina", "Bar sy karaoke", "Misokatra isak'ora"]
+      },
+      "meals": {
+        "en": ["Malagasy dishes to order, 3,000–12,000 Ar"],
+        "fr": ["Plats malgaches à la commande, 3 000–12 000 Ar"],
+        "de": ["Malagassische Gerichte auf Bestellung, 3.000–12.000 Ar"],
+        "mg": ["Sakafo malagasy azo kaomandina, 3 000–12 000 Ar"]
       },
       "gallery[].alt": {
         "en": [

@@ -5,20 +5,26 @@
   <!-- PUBLISH-EXTRAS: when the site is published, scripts/publish-extras.mjs puts
        the page's address and the photo lists here. Nothing to edit by hand. -->
   <script>
-    /* Phone-sized photos. On the live site the publish step makes an 800 px copy
-       of each large photo (images/w800/) and lists them in window.SMALL_FILES;
-       every photo then offers the browser both sizes, and phones take the small
-       one. Run locally there is no list, and photos load as they are. */
+    /* Smaller photos. On the live site the publish step makes a 320 px and an 800 px
+       copy of each large photo (images/w320/, images/w800/) and lists them in
+       window.SMALL_FILES; every photo then offers the browser all three sizes, and
+       it takes the one that fits the space the photo fills. "auto" lets the browser
+       measure that space (Chrome, Edge); others read the widths after it, and the
+       small thumbnails say their own. Run locally there is no list, and photos load
+       as they are. (7 Dec 2026: before, every photo claimed 1200 px, so even the
+       gallery's thumbnails downloaded the full-size originals.) */
     (function () {
       var small = window.SMALL_FILES ? new Set(window.SMALL_FILES) : null;
+      var THUMBS = '.show-thumb, .gallery-thumbs .thumb, .mini-card-thumb';
       function offer(img) {
         if (!small) return;
         var src = img.getAttribute('src') || '';
         var name = src.indexOf('images/') === 0 ? src.slice(7) : '';
-        var want = name && small.has(name) ? 'images/w800/' + name + ' 800w, ' + src + ' 1600w' : '';
+        var want = name && small.has(name) ? 'images/w320/' + name + ' 320w, images/w800/' + name + ' 800w, ' + src + ' 1600w' : '';
         if ((img.getAttribute('srcset') || '') === want) return;
         if (!want) { img.removeAttribute('srcset'); return; }
-        img.sizes = '(max-width: 720px) 100vw, 1200px';
+        var thumb = img.closest && img.closest(THUMBS);
+        img.sizes = (img.getAttribute('loading') === 'lazy' ? 'auto, ' : '') + (thumb ? '120px' : '(max-width: 720px) 100vw, 1200px');
         img.srcset = want;
       }
       window.offerSmallPhoto = offer;
@@ -2416,7 +2422,7 @@
              9 Sep 2026), with sound. -->
         <div class="split film" style="align-items: center;">
           <video class="film-wide" controls preload="none" playsinline width="640" height="360"
-                 poster="images/trail-ranomafana-tv-report-poster.jpg"
+                 data-poster="images/trail-ranomafana-tv-report-poster.jpg"
                  aria-label="Film: TV Plus Mananjary's report on Trail Ranomafana 2026" data-i18n-aria-label="trailTvLabel">
             <source src="videos/trail-ranomafana-tv-report.mp4" type="video/mp4">
           </video>
@@ -2429,7 +2435,7 @@
         </div>
         <div class="split film" style="align-items: center;">
           <video class="film-wide" controls preload="none" playsinline muted width="960" height="540"
-                 poster="images/trail-ranomafana-runners-forest.jpg"
+                 data-poster="images/trail-ranomafana-runners-forest.jpg"
                  aria-label="Film: Trail Ranomafana from the air" data-i18n-aria-label="trailFilmLabel">
             <source src="videos/trail-ranomafana-2026.mp4" type="video/mp4">
           </video>
@@ -2561,7 +2567,7 @@
              nothing downloads until someone presses play. -->
         <div class="split film" style="align-items: center;">
           <video controls preload="none" playsinline width="640" height="338"
-                 poster="images/video-protect-the-forest-poster.jpg"
+                 data-poster="images/video-protect-the-forest-poster.jpg"
                  aria-label="Film: protect the forest from fire" data-i18n-aria-label="filmLabel">
             <source src="videos/protect-the-forest.mp4" type="video/mp4">
             <track kind="subtitles" srclang="en" label="English" src="videos/protect-the-forest.en.vtt" default>
@@ -2728,7 +2734,7 @@
              downloads until someone presses play. -->
         <div class="split film" style="align-items: center;">
           <video class="film-wide" controls preload="none" playsinline muted width="960" height="540"
-                 poster="images/ranomafana-village-aerial.jpg"
+                 data-poster="images/ranomafana-village-aerial.jpg"
                  aria-label="Film: Ranomafana from the air" data-i18n-aria-label="airFilmLabel">
             <source src="videos/ranomafana-from-the-air.mp4" type="video/mp4">
           </video>
@@ -6680,7 +6686,16 @@
           <ul class="info-list">${rows.map((row) => `<li>${icon(iconName)}<span>${esc(row)}</span></li>`).join('')}</ul>
         </div>` : '');
     // A listing's mapPin ("latitude,longitude") wins over a search for its name.
-    const mapHTML = (name, pin) => `<iframe class="map-frame" title="${esc(t('mapFor'))} ${esc(name)}" src="https://maps.google.com/maps?q=${encodeURIComponent(pin || name + ' Ranomafana Madagascar')}&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" allowfullscreen></iframe>`;
+    /* A map drawn into a page that may be hidden passes later: true. Chrome loads a
+       hidden map at once, "lazy" or not (each one is all of Google Maps), so it waits
+       in data-src until wakePage() sees its page open. A film's cover picture is the
+       same: browsers fetch every poster on load, so the pages' films carry
+       data-poster instead (7 Dec 2026). */
+    const mapHTML = (name, pin, later) => `<iframe class="map-frame" title="${esc(t('mapFor'))} ${esc(name)}" ${later ? 'data-src' : 'src'}="https://maps.google.com/maps?q=${encodeURIComponent(pin || name + ' Ranomafana Madagascar')}&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" allowfullscreen></iframe>`;
+    function wakePage() {
+      document.querySelectorAll('.page-view.active iframe[data-src]').forEach((f) => { f.src = f.dataset.src; f.removeAttribute('data-src'); });
+      document.querySelectorAll('.page-view.active video[data-poster]').forEach((v) => { v.poster = v.dataset.poster; v.removeAttribute('data-poster'); });
+    }
     /* Prices for an international guest or a Malagasy citizen (Kyle, 27 Oct 2026: "make
        the pricing clickable"). The switch sits on the park's fee box and on any activity
        with its own fee lists; the choice is remembered in this browser. */
@@ -7954,7 +7969,7 @@
             ${meta('serviceHours', esc(localText(m.hours)))}
             ${meta('serviceContact', contact)}
           </dl>
-          ${m.mapPin ? `${mapHTML(localText(m.title), m.mapPin)}
+          ${m.mapPin ? `${mapHTML(localText(m.title), m.mapPin, true)}
           <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(m.mapPin)}" target="_blank" rel="noopener">${esc(t('openInMaps'))}</a>` : ''}
         </article>`;
       };
@@ -7963,6 +7978,7 @@
         list.innerHTML = mine.map(card).join('');
         document.querySelector(`[data-service-empty="${list.dataset.serviceSection}"]`).hidden = mine.length > 0;
       });
+      wakePage();
 
       // The Commune's own public documents: rows with no section (or "public").
       const pub = docs.filter((d) => !d.section || d.section === 'public');
@@ -8125,6 +8141,7 @@
       closeModal('itemModal');
       document.querySelectorAll('.page-view').forEach((page) => page.classList.toggle('active', page.id === 'page-' + pageId));
       document.body.dataset.page = pageId;
+      wakePage();
 
       const group = NAV_GROUP[pageId] || pageId;
       document.body.classList.toggle('is-plan', group === 'plan');

@@ -758,13 +758,14 @@ const stayData = [
     slug: "coin-dor",
     name: "Coin d’or",
     type: "guest",
-    price: "About 20,000–50,000 Ar / night",
+    price: "30,000 Ar / night",
     toGate: 5.5,
     rating: "—",
     img: "images/coin-dor-exterior.jpg",
-    wifi: false, hotWater: true, restaurant: true, parking: false,
+    wifi: false, hotWater: false, restaurant: true, parking: false,
     verified: true,
-    sourceNote: "Local listing from Kyle's own records — not present on Tripadvisor or Petit Futé. His notes of 11 Oct 2026 list it among the village 'hotelies' (hostels): 20,000–50,000 Ar, hot water, shared bathrooms, no Wi-Fi, meals only at the hotely downstairs. The price is the range he gave for all four. Photos: Kyle, 3 Dec 2026 (6 used, as received; left out: a second view of the canopy room and the staircase). The second and third phone numbers are from the hotel's own balcony sign ('Hôtel Coin d'Or, Bar – Chambre – Karaoke'), in those photos.",
+    asOf: "2026-12",
+    sourceNote: "Local listing from Kyle's own records — not present on Tripadvisor or Petit Futé. His notes of 11 Oct 2026 list it among the village 'hotelies' (hostels): 20,000–50,000 Ar, hot water, shared bathrooms, no Wi-Fi, meals only at the hotely downstairs. The price is the range he gave for all four. Photos: Kyle, 3 Dec 2026 (6 used, as received; left out: a second view of the canopy room and the staircase). The second and third phone numbers are from the hotel's own balcony sign ('Hôtel Coin d'Or, Bar – Chambre – Karaoke'), in those photos. From Kyle, 3 Dec 2026: rooms 30,000 Ar, single or twin, each with its own shower and toilet (so no longer 'shared bathrooms'); no hot water on tap, but staff heat water on request (so hotWater is false, replacing his notes' 'hot water'); Malagasy dishes to order, 3,000–12,000 Ar; open at all hours; a bar and small grocery (épicerie). He gave +261 34 73 858 38 and rakotomalalajosue@gmail.com as its contacts: the number now comes first, and the email replaces satsecretaire1@gmail.com (source unrecorded). The old +261 34 31 318 09 was removed at Kyle's request, 3 Dec 2026. He sent the same photos again, confirming the split from La Palmeraie.",
     gallery: [
       { src: "images/coin-dor-exterior.jpg", alt: "The three-storey Coin d’or on the main street, with washing on its balconies and a snack stall under a red awning in front" },
       { src: "images/coin-dor-sign.jpg", alt: "The sign on the balcony: Hôtel Coin d’or, Bar – Chambre – Karaoke, with two phone numbers" },
@@ -773,9 +774,10 @@ const stayData = [
       { src: "images/coin-dor-corridor.jpg", alt: "The upstairs corridor, with numbered doors, a wooden floor and a small table, Coin d’or" },
       { src: "images/coin-dor-restaurant.jpg", alt: "The dining room, with white tablecloths, a loudspeaker on a shelf and a poster of dancers, Coin d’or" }
     ],
-    desc: "A small hotely (village hostel) in the centre, above its own restaurant, with shared bathrooms, hot water, karaoke and hearty local food.",
-    features: ["Shared bathrooms", "No Wi-Fi", "Meals at the hotely (local restaurant) downstairs"],
-    contact: { phone: "+261 34 31 318 09 / +261 33 37 469 40 / +261 34 73 858 38", email: "satsecretaire1@gmail.com", website: "", social: "" }
+    desc: "A small hotely (village hostel) on the main street, above its own bar, restaurant and small grocery. Single and twin rooms each have their own shower and toilet. There is no hot water on tap, but staff will heat some for you. Malagasy dishes are cooked to order, and there is karaoke.",
+    meals: ["Malagasy dishes to order, 3,000–12,000 Ar"],
+    features: ["Single or twin rooms, each with its own shower and toilet", "No hot water on tap: staff heat water on request", "No Wi-Fi", "Bar and small grocery downstairs, open at all hours"],
+    contact: { phone: "+261 34 73 858 38 / +261 33 37 469 40", email: "rakotomalalajosue@gmail.com", website: "", social: "" }
   },
   {
     slug: "akamasoa-guest-house",
@@ -1188,15 +1190,17 @@ const eatData = [
     price: "$",
     img: "images/coin-dor-restaurant.jpg",
     verified: true,
-    sourceNote: "Photos: Kyle, 3 Dec 2026, shared with the Coin d’or stay listing. The dish slot is still waiting. The second and third phone numbers are from the hotel's own balcony sign.",
+    asOf: "2026-12",
+    sourceNote: "Photos: Kyle, 3 Dec 2026, shared with the Coin d’or stay listing. The dish slot is still waiting. The second and third phone numbers are from the hotel's own balcony sign. From Kyle, 3 Dec 2026: Malagasy dishes to order, 3,000–12,000 Ar; open at all hours; a bar and small grocery; +261 34 73 858 38 and rakotomalalajosue@gmail.com as contacts (the email replaces satsecretaire1@gmail.com). The old +261 34 31 318 09 was removed at Kyle's request, 3 Dec 2026.",
     gallery: [
       { src: "images/coin-dor-restaurant.jpg", alt: "The dining room, with white tablecloths, a loudspeaker on a shelf and a poster of dancers, Coin d’or" },
       { src: "images/coin-dor-exterior.jpg", alt: "The three-storey Coin d’or on the main street, with washing on its balconies and a snack stall under a red awning in front" },
       { src: "images/coin-dor-restaurant-dish.jpg", fallback: "images/placeholder-coin-dor-restaurant.jpg", alt: "A dish at Coin d’or" }
     ],
-    desc: "Central hotel-restaurant serving hearty local plates, with karaoke most evenings — the closest thing the village has to a night out.",
-    highlights: ["Local plates", "Karaoke", "Late opening"],
-    contact: { phone: "+261 34 31 318 09 / +261 33 37 469 40 / +261 34 73 858 38", email: "satsecretaire1@gmail.com", website: "", social: "" }
+    desc: "Hotel-restaurant on the main street in the centre, serving Malagasy dishes cooked to order, with a bar, a small grocery and karaoke. Open at all hours.",
+    highlights: ["Dishes to order", "Bar and karaoke", "Open at all hours"],
+    meals: ["Malagasy dishes to order, 3,000–12,000 Ar"],
+    contact: { phone: "+261 34 73 858 38 / +261 33 37 469 40", email: "rakotomalalajosue@gmail.com", website: "", social: "" }
   },
   {
     slug: "centre-valbio-dining",

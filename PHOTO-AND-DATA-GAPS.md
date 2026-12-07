@@ -1017,8 +1017,15 @@ the outdoor block, and the phones +261 34 45 940 88 and +261 35 26 693 45. The o
 Still open:
 1. La Palmeraie: is the old **+261 34 52 251 84** still in use, or should it go? What does
    each room type cost within 35,000–85,000 Ar (which price has its own shower)?
-2. Coin d’or: does the canopy room have its own washroom? Prices for those?
-3. The two numbers on the Coin d’or sign: hotel, bar, or both?
+2. ~~Coin d’or's old number~~ — removed at your request, 3 Dec 2026. Both listings now
+   give +261 34 73 858 38 and +261 33 37 469 40, and rakotomalalajosue@gmail.com.
+
+**Answered by Kyle, 3 Dec 2026 (Coin d’or):** he sent the same six photos plus the two left
+out, confirming the split. Rooms are 30,000 Ar, single or twin, each with its own shower
+and toilet; no hot water on tap, but staff heat water on request; Malagasy dishes to order,
+3,000–12,000 Ar; a bar and small grocery, open at all hours. Both Coin d’or listings now
+say so ("shared bathrooms" and "hot water" from your notes of 11 Oct are gone). The second
+canopy-room view and the staircase are still left out as look-alikes.
 
 ### Photos you can get without a camera
 

@@ -35,8 +35,8 @@ readable on GitHub even though they are not part of the website.
 **Extras added at publish time (23 Oct 2026).** After copying those files, the
 workflow runs two scripts on the copy it is about to publish — never on this folder,
 so Kyle never runs them and nothing here changes:
-- `scripts/publish-photos.py` makes an 800 px copy of every JPEG/WebP wider than
-  900 px in `images/w800/`.
+- `scripts/publish-photos.py` makes a 320 px and an 800 px copy of every JPEG/WebP
+  wider than 900 px, in `images/w320/` and `images/w800/`.
 - `scripts/publish-extras.mjs` writes a copy of the page for each section
   (`…/stay/index.html` and so on, with `<base href="../">`, its own title,
   description, canonical address and `window.START_PAGE`), adds schema.org
@@ -47,7 +47,17 @@ so Kyle never runs them and nothing here changes:
 Both steps are `continue-on-error`: if one fails, the plain site is published as
 before. The page works without them — run locally there is no START_PAGE and no photo
 lists, so every photo slot is tried and photos load full size. Never reference
-`images/w800/` from the data or markup; it only exists on the live site. To try the
+`images/w320/` or `images/w800/` from the data or markup; they only exist on the
+live site.
+**Slow site, 7 Dec 2026** (Kyle: "images aren't showing and it is going very slow").
+Every photo's `sizes` said 1200 px, so browsers always took the full-size original,
+even for the gallery's 92 px thumbnails (one gallery visit: 146 photos, 45 MB). Now
+lazy photos say `sizes="auto, …"` (the browser measures the space), thumbnails say
+120px, and the 320 px copies exist for them (same visit: about 3 MB). Also, Chrome
+loads a map or a video poster in a hidden page at once, so every visit loaded Google
+Maps twice (Post office, Hospital) and four film covers: pages' maps are drawn with
+`mapHTML(…, true)` and their films carry `data-poster`, both filled by `wakePage()`
+when the page opens. Keep new maps and films on pages that way. To try the
 extras locally: copy the five items and the two folders into `_site/` (git ignores
 it), run both scripts on it, open `http://localhost:8137/_site/`, then delete it.
 
@@ -1091,8 +1101,12 @@ with a woman and two children. Kyle confirmed the same day that all eight La Pal
 photos are La Palmeraie, and gave its details: 35,000–85,000 Ar a night, Malagasy dishes on
 request from 7,000 Ar, laundry (ask the price), Wi-Fi, hot water, two rooms with their own
 shower and toilet (the rest use the outdoor block), and two phones (+261 34 45 940 88,
-+261 35 26 693 45), listed before Petit Futé's older number. Open questions (Coin d’or's
-washrooms and sign numbers, La Palmeraie's old number) are in section 7 of
++261 35 26 693 45), listed before Petit Futé's older number. Later that day Kyle gave Coin d’or's details (both
+listings): 30,000 Ar single or twin rooms, each with its own shower and toilet; no hot water
+on tap, but heated on request (so `hotWater: false`); dishes to order 3,000–12,000 Ar; a bar
+and small grocery open at all hours; and +261 34 73 858 38 (now first) and
+rakotomalalajosue@gmail.com (replacing satsecretaire1@gmail.com); the old +261 34 31 318 09 was
+removed at Kyle's request. Open questions (La Palmeraie's old number) are in section 7 of
 `PHOTO-AND-DATA-GAPS.md`.
 
 The park office notice board (photo, 19 Oct 2026; copy in `photo-originals/2026-10-19
