@@ -30,12 +30,14 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Two jobs, build then deploy (7 Dec 2026). With both in one job, deploy-pages
+# looked for the upload a split second after it was finished and sometimes found
+# nothing ("No artifacts named github-pages"), failing two publishes in a row:
+# github.com/actions/deploy-pages/issues/451. A separate job starts only once
+# the upload is fully stored.
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -68,5 +70,12 @@ jobs:
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
