@@ -1114,6 +1114,7 @@
     .film video { display: block; width: 100%; height: auto; aspect-ratio: 640 / 338; border-radius: 4px; background: var(--black); }
     .film video.film-wide { aspect-ratio: 16 / 9; }
     .map-credit a { color: var(--lichen); }
+    .gallery-credit { margin-top: 8px; }
     .why-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
     .why-card {
       display: flex; flex-direction: column; padding: 0; text-align: left; font: inherit; color: var(--mist); cursor: pointer;
@@ -3947,6 +3948,7 @@
         altTrailValley: "Four participants with race numbers on the trail, with green hills and cloud behind",
         altTrailFinish: "Participants with their race numbers in front of the PCDT-R tents",
         galleryFrom: "Taken at",
+        photoBy: "Photo:",
         galleryPrev: "Previous photo",
         galleryNext: "Next photo",
         gallerySlideshow: "Slideshow",
@@ -4635,6 +4637,7 @@
         altTrailValley: "Quatre participantes avec leurs dossards sur le parcours, devant des collines vertes et des nuages",
         altTrailFinish: "Les participants avec leurs dossards devant les tentes du PCDT-R",
         galleryFrom: "Prise à",
+        photoBy: "Photo :",
         galleryPrev: "Photo précédente",
         galleryNext: "Photo suivante",
         gallerySlideshow: "Diaporama",
@@ -5322,6 +5325,7 @@
         altTrailValley: "Vier Teilnehmerinnen mit Startnummern auf der Strecke, dahinter grüne Hügel und Wolken",
         altTrailFinish: "Teilnehmende mit Startnummern vor den Zelten von PCDT-R",
         galleryFrom: "Aufgenommen bei",
+        photoBy: "Foto:",
         galleryPrev: "Vorheriges Foto",
         galleryNext: "Nächstes Foto",
         gallerySlideshow: "Diashow",
@@ -6010,6 +6014,7 @@
         altTrailValley: "Mpandray anjara efatra manao ny laharany eny an-dalana, misy havoana maitso sy rahona ao aoriana",
         altTrailFinish: "Ireo mpandray anjara manao ny laharany eo anoloan'ny tranolay an'ny PCDT-R",
         galleryFrom: "Nalaina tao amin'ny",
+        photoBy: "Sary:",
         galleryPrev: "Sary teo aloha",
         galleryNext: "Sary manaraka",
         gallerySlideshow: "Fampisehoana sary",
@@ -6589,6 +6594,15 @@
        26 Oct 2026): once one real photo is in, every slot still waiting for its file
        is left out, and the first real photo leads. */
     const isPlaceholder = (src) => /(^|\/)placeholder-/.test(src || '') || src === PLACEHOLDER_STAY || src === PLACEHOLDER_NATURE;
+    /* A photo that is not the guide's own (a free-licensed one from Wikimedia
+       Commons) carries credit and creditUrl in its gallery entry. Showing the
+       credit is a licence condition, so it goes under the gallery, in the photo
+       gallery's caption and in its pop-up. */
+    function photoCredit(im) {
+      if (!im || !im.credit) return '';
+      const who = im.creditUrl ? `<a href="${esc(im.creditUrl)}" target="_blank" rel="noopener">${esc(im.credit)}</a>` : esc(im.credit);
+      return `${esc(t('photoBy'))} ${who}`;
+    }
     function galleryHTML(name, images, dropMissing = false) {
       images = (images || []).map((im) => (photoReady(im.src) ? im
         : im.fallback ? { ...im, src: im.fallback, fallback: '' } : (dropMissing ? null : im))).filter(Boolean);
@@ -6613,6 +6627,7 @@
             <button type="button" class="gallery-expand" onclick="openFeaturedPhoto(this)">${icon('external', 14)} ${esc(t('viewPhoto'))}</button>
           </div>
           ${thumbs}
+          ${images.some((im) => im.credit) ? `<p class="map-credit gallery-credit">${images.filter((im) => im.credit).map(photoCredit).join(' · ')}</p>` : ''}
         </div>`;
     }
 
@@ -7748,7 +7763,7 @@
           for (const g of photos) {
             if (!g.src || seen.has(g.src) || /placeholder-/.test(g.src) || !photoReady(g.src)) continue;
             seen.add(g.src);
-            out.push({ src: g.src, alt: g.alt || row.name, name: row.name, page: row.slug === PARK.slug ? 'park' : page, group });
+            out.push({ src: g.src, alt: g.alt || row.name, name: row.name, page: row.slug === PARK.slug ? 'park' : page, group, credit: g.credit, creditUrl: g.creditUrl });
           }
         }
       }
@@ -7865,7 +7880,7 @@
         <span class="show-label">${esc(p.name)}</span>`;
       document.getElementById('showLike').innerHTML = likeButton(p, 'gal-like');
       document.getElementById('showCaption').textContent = p.alt;
-      document.getElementById('showFrom').innerHTML = `${esc(t('galleryFrom'))} ${galleryFromLink(p)}`;
+      document.getElementById('showFrom').innerHTML = `${esc(t('galleryFrom'))} ${galleryFromLink(p)}${p.credit ? ' · ' + photoCredit(p) : ''}`;
       document.getElementById('showCount').textContent = `${i + 1} / ${n}`;
       // A fresh timer bar restarts the 6 seconds; when it fills, the next photo.
       document.getElementById('showTimer').innerHTML = '<span onanimationend="showSlide(showIndex + 1)"></span>';
@@ -7921,7 +7936,7 @@
         </div>
         <figure class="lightbox" id="lightbox" data-index="${i}">
           <img class="lightbox-img" src="${esc(p.src)}" alt="${esc(p.alt)}">
-          <figcaption class="lightbox-caption">${esc(p.alt)}</figcaption>
+          <figcaption class="lightbox-caption">${esc(p.alt)}${p.credit ? `<br><span class="map-credit">${photoCredit(p)}</span>` : ''}</figcaption>
           <div class="lightbox-nav">
             <span>${esc(t('galleryFrom'))} ${from}</span>
             <span class="btn-row">

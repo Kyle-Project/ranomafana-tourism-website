@@ -32,6 +32,15 @@ its last good version. Only `index.html`, `404.html`, `sitemap.xml`, `sw.js`,
 public (free GitHub Pages requires it), so notes, scripts and `photo-originals/` are
 readable on GitHub even though they are not part of the website.
 
+**Photo credits** (8 Dec 2026, Kyle: "review google for photos for hotel thermale and
+the basins there and add the photos to the site"). Photos from Google Images are
+someone else's and can't be used; only free-licensed ones were taken, from Wikimedia
+Commons: Station Thermale's two pools (`station-thermale-basins.jpg`, 2023) and Hotel
+Thermal's stone room blocks (`hotel-thermal-room-blocks.jpg`, 2024). These show the
+places themselves, not stand-ins. A gallery entry carries `credit` and `creditUrl`;
+`photoCredit()` prints them under the listing's photos, in the Photo gallery caption
+and in its pop-up (a licence condition). Record each in `images/PHOTO-CREDITS.md`.
+
 **Extras added at publish time (23 Oct 2026).** After copying those files, the
 workflow runs two scripts on the copy it is about to publish — never on this folder,
 so Kyle never runs them and nothing here changes:
@@ -1108,6 +1117,13 @@ and small grocery open at all hours; and +261 34 73 858 38 (now first) and
 rakotomalalajosue@gmail.com (replacing satsecretaire1@gmail.com); the old +261 34 31 318 09 was
 removed at Kyle's request. Open questions (La Palmeraie's old number) are in section 7 of
 `PHOTO-AND-DATA-GAPS.md`.
+
+Kyle's photos of **Elie Snack**, 8 Dec 2026: its two-page menu settled the name (the
+listing was "Ellie’s Snack"; the slug `ellies-snack` and slot files keep that spelling,
+because the link was online) and gave its dishes, prices and phone (+261 34 68 511 66).
+The old samosas/coconut cake/juice text was not on the menu and is gone. The menu pages
+are in; his frontage and coffee-and-tart photos are pre-wired as `ellies-snack-exterior.jpg`
+and `ellies-snack-dish.jpg` (alt text already written). Hours and location unknown.
 
 The park office notice board (photo, 19 Oct 2026; copy in `photo-originals/2026-10-19
 Park office/`) confirms the entry and guide fees the site shows. It also posts new guide

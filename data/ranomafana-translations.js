@@ -434,28 +434,32 @@ const LISTING_TRANSLATIONS = {
           "Aerial view of Hotel Thermal and the thermal complex",
           "Bedroom at Hotel Thermal",
           "Garden at Hotel Thermal",
-          "Landscaping at Hotel Thermal"
+          "Landscaping at Hotel Thermal",
+          "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges"
         ],
         "fr": [
           "Hotel Thermal : vue extérieure",
           "L’Hôtel Thermal et le complexe thermal vus du ciel",
           "Hotel Thermal : une chambre",
           "Hotel Thermal : le jardin",
-          "Hotel Thermal : les jardins"
+          "Hotel Thermal : les jardins",
+          "Deux des bâtiments de chambres en pierre de l’Hotel Thermal, couverts de lierre, au-dessus de haies taillées"
         ],
         "de": [
           "Hotel Thermal: Außenansicht",
           "Hotel Thermal und die Thermalanlage aus der Luft",
           "Hotel Thermal: ein Zimmer",
           "Hotel Thermal: der Garten",
-          "Hotel Thermal: die Gartenanlage"
+          "Hotel Thermal: die Gartenanlage",
+          "Zwei der efeubewachsenen Steinhäuser mit den Zimmern des Hotel Thermal, davor geschnittene Hecken"
         ],
         "mg": [
           "Hotel Thermal: ny ivelany",
           "Ny Hotel Thermal sy ny toeram-pandroana rano mafana jerena avy eny ambony",
           "Hotel Thermal: efitrano iray",
           "Hotel Thermal: ny zaridaina",
-          "Hotel Thermal: ny zaridaina"
+          "Hotel Thermal: ny zaridaina",
+          "Trano vato roa misy efitrano ao amin'ny Hotel Thermal, rakotra zavamaniry mandady, eo ambonin'ny fefy maitso voakarakara"
         ]
       }
     },
@@ -3503,25 +3507,99 @@ const LISTING_TRANSLATIONS = {
       }
     },
     "ellies-snack": {
-      "desc": {
-        "en": "Local snack bar for samosas, coconut cakes, coffee and fresh fruit juices.",
-        "fr": "Snack local pour les samoussas, les gâteaux à la noix de coco, le café et les jus de fruits frais.",
-        "de": "Einheimische Snackbar mit Samosas, Kokoskuchen, Kaffee und frischen Fruchtsäften.",
-        "mg": "Toerana fivarotana sakafo maivana: sambosy, mofo voanio, kafe ary ranom-boankazo vaovao."
-      },
-      "highlights": {
-        "en": ["Samosas", "Coconut cake", "Fresh juice"],
-        "fr": ["Samoussas", "Gâteau à la noix de coco", "Jus frais"],
-        "de": ["Samosas", "Kokoskuchen", "Frischer Saft"],
-        "mg": ["Sambosy", "Mofo voanio", "Ranom-boankazo vaovao"]
-      },
-      "gallery[].alt": {
-        "en": ["Ellie’s Snack frontage", "Dining room at Ellie’s Snack", "A dish at Ellie’s Snack"],
-        "fr": ["Ellie’s Snack : la devanture", "Ellie’s Snack : la salle", "Ellie’s Snack : un plat"],
-        "de": ["Ellie’s Snack: von außen", "Ellie’s Snack: der Gastraum", "Ellie’s Snack: ein Gericht"],
-        "mg": ["Ellie's Snack: ny ivelany", "Ellie's Snack: ny efitrano fisakafoana", "Ellie's Snack: sakafo iray"]
+        "desc": {
+          "en": "Snack restaurant up an outside staircase, above a small grocery. The menu runs from Chinese-style soups, mine-sao (fried noodles) and Cantonese rice to tacos, sandwiches, spaghetti, pizza, and steak or chicken with chips, plus breakfasts and hot drinks.",
+          "fr": "Petit restaurant à l’étage, par un escalier extérieur, au-dessus d’une petite épicerie. La carte va des soupes chinoises, du mine-sao (nouilles sautées) et du riz cantonais aux tacos, sandwichs, spaghettis, pizzas, steak ou poulet frites, avec des petits-déjeuners et des boissons chaudes.",
+          "de": "Kleines Snack-Restaurant im Obergeschoss, über eine Außentreppe, über einem kleinen Lebensmittelladen. Die Karte reicht von chinesischen Suppen, Mine-Sao (gebratene Nudeln) und kantonesischem Reis bis zu Tacos, Sandwiches, Spaghetti, Pizza sowie Steak oder Hähnchen mit Pommes, dazu Frühstück und heiße Getränke.",
+          "mg": "Toeram-pisakafoana kely any ambony rihana, miakatra amin'ny tohatra ivelany, eo ambonin'ny epicerie kely. Ny sakafo dia manomboka amin'ny lasopy sinoa, mine-sao ary vary kantoney ka hatramin'ny tacos, sandwich, spaghetti, pizza, ary steak na akoho miaraka amin'ny frites, miampy sakafo maraina sy zava-pisotro mafana."
+        },
+        "highlights": {
+          "en": [
+            "Mine-sao and soups",
+            "Breakfast from 6,000 Ar",
+            "Pizza to take away"
+          ],
+          "fr": [
+            "Mine-sao et soupes",
+            "Petit-déjeuner dès 6 000 Ar",
+            "Pizza à emporter"
+          ],
+          "de": [
+            "Mine-Sao und Suppen",
+            "Frühstück ab 6.000 Ar",
+            "Pizza zum Mitnehmen"
+          ],
+          "mg": [
+            "Mine-sao sy lasopy",
+            "Sakafo maraina manomboka amin'ny 6 000 Ar",
+            "Pizza azo entina"
+          ]
+        },
+        "meals": {
+          "en": [
+            "Soups 2,000–8,000 Ar · mine-sao 6,000–12,000 Ar · Cantonese rice 6,000–10,000 Ar",
+            "Tacos 8,000–10,000 Ar · sandwiches 6,000–10,000 Ar · spaghetti 7,000–10,000 Ar",
+            "Pizza 20,000 Ar (a box to take away is 2,000 Ar more)",
+            "Steak or chicken with chips 10,000 Ar, with spaghetti 12,000 Ar",
+            "Breakfast: simple 6,000 Ar, full 10,000 Ar",
+            "Coffee or tea 1,000–2,000 Ar · hot chocolate 3,000 Ar"
+          ],
+          "fr": [
+            "Soupes 2 000–8 000 Ar · mine-sao 6 000–12 000 Ar · riz cantonais 6 000–10 000 Ar",
+            "Tacos 8 000–10 000 Ar · sandwichs 6 000–10 000 Ar · spaghettis 7 000–10 000 Ar",
+            "Pizza 20 000 Ar (2 000 Ar de plus pour le carton à emporter)",
+            "Steak ou poulet frites 10 000 Ar, avec spaghettis 12 000 Ar",
+            "Petit-déjeuner : simple 6 000 Ar, complet 10 000 Ar",
+            "Café ou thé 1 000–2 000 Ar · chocolat chaud 3 000 Ar"
+          ],
+          "de": [
+            "Suppen 2.000–8.000 Ar · Mine-Sao 6.000–12.000 Ar · kantonesischer Reis 6.000–10.000 Ar",
+            "Tacos 8.000–10.000 Ar · Sandwiches 6.000–10.000 Ar · Spaghetti 7.000–10.000 Ar",
+            "Pizza 20.000 Ar (Karton zum Mitnehmen 2.000 Ar extra)",
+            "Steak oder Hähnchen mit Pommes 10.000 Ar, mit Spaghetti 12.000 Ar",
+            "Frühstück: einfach 6.000 Ar, komplett 10.000 Ar",
+            "Kaffee oder Tee 1.000–2.000 Ar · heiße Schokolade 3.000 Ar"
+          ],
+          "mg": [
+            "Lasopy 2 000–8 000 Ar · mine-sao 6 000–12 000 Ar · vary kantoney 6 000–10 000 Ar",
+            "Tacos 8 000–10 000 Ar · sandwich 6 000–10 000 Ar · spaghetti 7 000–10 000 Ar",
+            "Pizza 20 000 Ar (2 000 Ar fanampiny ny baoritra raha entina)",
+            "Steak na akoho miaraka amin'ny frites 10 000 Ar, miaraka amin'ny spaghetti 12 000 Ar",
+            "Sakafo maraina: tsotra 6 000 Ar, feno 10 000 Ar",
+            "Kafe na dite 1 000–2 000 Ar · sôkôla mafana 3 000 Ar"
+          ]
+        },
+        "gallery[].alt": {
+          "en": [
+            "The “Elie Snack” sign, with pictures of mine-sao, a burger, spaghetti and steak, above a small grocery, with a white staircase up to the restaurant",
+            "A cup of coffee and a slice of yellow tart on a white table at Elie Snack, with the drinks counter behind",
+            "Elie Snack's menu, page one: soups, tacos, spaghetti, pizza, mine-sao, sandwiches and hot drinks, with prices",
+            "Elie Snack's menu, page two: Cantonese rice, steak and chicken plates, side dishes and breakfasts, with prices",
+            "Dining room at Elie Snack"
+          ],
+          "fr": [
+            "L’enseigne « Elie Snack », avec des images de mine-sao, d’un burger, de spaghettis et d’un steak, au-dessus d’une petite épicerie, et l’escalier blanc qui monte au restaurant",
+            "Une tasse de café et une part de tarte jaune sur une table blanche chez Elie Snack, avec le comptoir des boissons derrière",
+            "La carte d’Elie Snack, page un : soupes, tacos, spaghettis, pizzas, mine-sao, sandwichs et boissons chaudes, avec les prix",
+            "La carte d’Elie Snack, page deux : riz cantonais, plats de steak et de poulet, accompagnements et petits-déjeuners, avec les prix",
+            "Elie Snack : la salle"
+          ],
+          "de": [
+            "Das Schild „Elie Snack“ mit Bildern von Mine-Sao, einem Burger, Spaghetti und Steak über einem kleinen Laden, mit der weißen Treppe hinauf zum Restaurant",
+            "Eine Tasse Kaffee und ein Stück gelber Kuchen auf einem weißen Tisch bei Elie Snack, dahinter die Getränketheke",
+            "Die Karte von Elie Snack, Seite eins: Suppen, Tacos, Spaghetti, Pizza, Mine-Sao, Sandwiches und heiße Getränke, mit Preisen",
+            "Die Karte von Elie Snack, Seite zwei: kantonesischer Reis, Steak- und Hähnchengerichte, Beilagen und Frühstück, mit Preisen",
+            "Elie Snack: der Gastraum"
+          ],
+          "mg": [
+            "Ny takelaka “Elie Snack”, misy sarin'ny mine-sao, burger, spaghetti ary steak, eo ambonin'ny epicerie kely, sy ny tohatra fotsy miakatra mankany amin'ny toeram-pisakafoana",
+            "Kafe iray kaopy sy mofo mamy mavo iray silaka eo ambony latabatra fotsy ao amin'ny Elie Snack, ary ny fivarotana zava-pisotro ao aoriana",
+            "Ny lisitry ny sakafon'ny Elie Snack, pejy voalohany: lasopy, tacos, spaghetti, pizza, mine-sao, sandwich ary zava-pisotro mafana, miaraka amin'ny vidiny",
+            "Ny lisitry ny sakafon'ny Elie Snack, pejy faharoa: vary kantoney, steak sy akoho, sakafo fanampiny ary sakafo maraina, miaraka amin'ny vidiny",
+            "Elie Snack: ny efitrano fisakafoana"
+          ]
+        }
       }
-    }
   },
   "do": {
     "ranomafana-national-park": {
@@ -4842,6 +4920,7 @@ const LISTING_TRANSLATIONS = {
       "gallery[].alt": {
         "en": [
           "The open-air thermal pool at Station Thermale, with the forested hills behind",
+          "The big pool and the small pool at Station Thermale, with the changing rooms behind",
           "The Station Thermale ticket booth, with its welcome sign, opening hours and prices",
           "Signposts at Station Thermale pointing to the massage room, pool, baths, restaurant and vaporium",
           "Stone steps down through the gardens to the Station Thermale buildings",
@@ -4852,6 +4931,7 @@ const LISTING_TRANSLATIONS = {
         ],
         "fr": [
           "La piscine thermale en plein air de la Station Thermale, avec les collines boisées derrière",
+          "Le grand et le petit bassin de la Station Thermale, avec les vestiaires derrière",
           "Le guichet de la Station Thermale, avec son panneau d’accueil, ses horaires et ses tarifs",
           "Les panneaux de la Station Thermale indiquant la salle de massage, la piscine, les bains, le restaurant et le vaporium",
           "Des marches de pierre descendant à travers les jardins vers les bâtiments de la Station Thermale",
@@ -4862,6 +4942,7 @@ const LISTING_TRANSLATIONS = {
         ],
         "de": [
           "Das Thermal-Freibecken der Station Thermale, dahinter die bewaldeten Hügel",
+          "Das große und das kleine Becken der Station Thermale, dahinter die Umkleiden",
           "Der Ticketschalter der Station Thermale mit Willkommensschild, Öffnungszeiten und Preisen",
           "Wegweiser in der Station Thermale zu Massageraum, Becken, Badekabinen, Restaurant und Dampfbad",
           "Steinstufen führen durch die Gärten hinunter zu den Gebäuden der Station Thermale",
@@ -4872,6 +4953,7 @@ const LISTING_TRANSLATIONS = {
         ],
         "mg": [
           "Ny dobo rano mafana any ivelany ao amin'ny Station Thermale, miaraka amin'ny havoana feno ala ao ambadika",
+          "Ny dobo lehibe sy ny dobo kely ao amin'ny Station Thermale, miaraka amin'ny efitrano fiovana akanjo ao ambadika",
           "Ny varavarankely fivarotana tapakila ao amin'ny Station Thermale, misy takelaka fandraisana, ora fisokafana ary vidiny",
           "Takelaka fanoroana lalana ao amin'ny Station Thermale mankany amin'ny efitrano fanorana, ny dobo, ny fandroana, ny trano fisakafoana ary ny vaporium",
           "Tohatra vato midina mamakivaky ny zaridaina mankany amin'ireo tranon'ny Station Thermale",

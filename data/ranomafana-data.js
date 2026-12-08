@@ -252,7 +252,8 @@ const stayData = [
       { src: "images/hotel-thermal-aerial.jpg", alt: "Aerial view of Hotel Thermal and the thermal complex" },
       { src: "images/hotel-thermal-room.jpg", alt: "Bedroom at Hotel Thermal" },
       { src: "images/hotel-thermal-garden.jpg", alt: "Garden at Hotel Thermal" },
-      { src: "images/hotel-thermal-landscaping.jpg", alt: "Landscaping at Hotel Thermal" }
+      { src: "images/hotel-thermal-landscaping.jpg", alt: "Landscaping at Hotel Thermal" },
+      { src: "images/hotel-thermal-room-blocks.jpg", alt: "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges", credit: "Harena61, CC BY-SA 4.0, cropped", creditUrl: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Thermal_de_Ranomafana.jpg" }
     ],
     contact: { phone: "+261 34 75 512 26 / +261 32 12 511 26", email: "thermal@lerelais.mg", website: "https://thermal-ranomafana.mg/en/home/", social: "https://www.facebook.com/thermalranomafana/", note: "63 km from Fianarantsoa." }
   },
@@ -1239,23 +1240,35 @@ const eatData = [
     contact: { phone: "", email: "", website: "", social: "", note: "Beside the RN25, just east of the village." }
   },
   {
-    slug: "ellies-snack",
-    name: "Ellie’s Snack",
+    slug: "ellies-snack",   // the slug keeps the old spelling: its link was already online
+    name: "Elie Snack",
     type: "snack",
     rating: "—",
     price: "$",
-    img: "images/placeholder-ellies-snack.jpg",
-    verified: false,
-    photoNeeded: true,
-    sourceNote: "Carried over from the original site draft. Nothing found under this name in any directory — confirm the name and that it is trading, or remove the listing.",
+    img: "images/ellies-snack-menu.jpg",
+    imgPosition: "center 15%",
+    verified: true,
+    asOf: "2026-12",
+    photoNeeded: false,
+    sourceNote: "Name, dishes, prices and phone from its own two-page menu ('Elie Snack - Ranomafana', undated), photographed by Kyle, 8 Dec 2026; it was 'Ellie's Snack' in the original site draft, whose samosas, coconut cakes and juices are not on the menu and were taken out. Kyle's frontage photo the same day shows the 'Elie Snack' sign upstairs, reached by an outside staircase, above a small grocery. The frontage and coffee-and-tart photos are pre-wired (exterior, dish slots). A third menu photo, a repeat of page 1, is in photo-originals/2026-12-08 Elie Snack/. Hours and exact location not known.",
     gallery: [
-      { src: "images/ellies-snack-exterior.jpg", fallback: "images/placeholder-ellies-snack.jpg", alt: "Ellie’s Snack frontage" },
-      { src: "images/ellies-snack-dining.jpg", fallback: "images/placeholder-ellies-snack.jpg", alt: "Dining room at Ellie’s Snack" },
-      { src: "images/ellies-snack-dish.jpg", fallback: "images/placeholder-ellies-snack.jpg", alt: "A dish at Ellie’s Snack" }
+      { src: "images/ellies-snack-exterior.jpg", fallback: "images/placeholder-ellies-snack.jpg", alt: "The “Elie Snack” sign, with pictures of mine-sao, a burger, spaghetti and steak, above a small grocery, with a white staircase up to the restaurant" },
+      { src: "images/ellies-snack-dish.jpg", fallback: "images/placeholder-ellies-snack.jpg", alt: "A cup of coffee and a slice of yellow tart on a white table at Elie Snack, with the drinks counter behind" },
+      { src: "images/ellies-snack-menu.jpg", alt: "Elie Snack's menu, page one: soups, tacos, spaghetti, pizza, mine-sao, sandwiches and hot drinks, with prices" },
+      { src: "images/ellies-snack-menu-2.jpg", alt: "Elie Snack's menu, page two: Cantonese rice, steak and chicken plates, side dishes and breakfasts, with prices" },
+      { src: "images/ellies-snack-dining.jpg", fallback: "images/placeholder-ellies-snack.jpg", alt: "Dining room at Elie Snack" }
     ],
-    desc: "Local snack bar for samosas, coconut cakes, coffee and fresh fruit juices.",
-    highlights: ["Samosas", "Coconut cake", "Fresh juice"],
-    contact: { phone: "", email: "", website: "", social: "" }
+    desc: "Snack restaurant up an outside staircase, above a small grocery. The menu runs from Chinese-style soups, mine-sao (fried noodles) and Cantonese rice to tacos, sandwiches, spaghetti, pizza, and steak or chicken with chips, plus breakfasts and hot drinks.",
+    highlights: ["Mine-sao and soups", "Breakfast from 6,000 Ar", "Pizza to take away"],
+    meals: [
+      "Soups 2,000–8,000 Ar · mine-sao 6,000–12,000 Ar · Cantonese rice 6,000–10,000 Ar",
+      "Tacos 8,000–10,000 Ar · sandwiches 6,000–10,000 Ar · spaghetti 7,000–10,000 Ar",
+      "Pizza 20,000 Ar (a box to take away is 2,000 Ar more)",
+      "Steak or chicken with chips 10,000 Ar, with spaghetti 12,000 Ar",
+      "Breakfast: simple 6,000 Ar, full 10,000 Ar",
+      "Coffee or tea 1,000–2,000 Ar · hot chocolate 3,000 Ar"
+    ],
+    contact: { phone: "+261 34 68 511 66", email: "", website: "", social: "" }
   }
 ];
 
@@ -1661,6 +1674,7 @@ const doData = [
     sourceNote: "Prices, opening hours and the Tuesday closure from the price and opening-hours board at the Station Thermale ticket booth, photographed by Kyle (received 11 Oct 2026): bath and pool 10,000 Ar foreigners / 2,000 Ar residents; baths 07:00–11:30 and 14:00–16:00; pool 06:00–12:00 and 13:30–16:30; pool closed every Tuesday ('Talata'); thermal cure 5,000 Ar; lodging for the sick ('hébergement pour les malades') 2,000 Ar; gîte residents 10,000 Ar per person per night (the foreigners' gîte price is faded and unreadable — about 50,000 Ar — so it is not published); relaxing massage 40,000 / 20,000 Ar. These replace the figures in his written notes (5,000 / 1,000 Ar, closed Wednesday, an evening session 19:00–21:00). Contact details removed 11 Oct 2026: the phone, email, website and Facebook page shown here were Hotel Thermal's, a different place; the pool's wall carries the Commune of Ranomafana's emblem. Rules, the private baths and the geothermal explanation from Kyle's notes (received 11 Oct 2026). They replace the Petit Futé hours (pool 06:00–18:00, baths 07:00–11:30 and 14:00–16:30), the 'sulphurous' description (his notes say the water has no sulphur smell) and 'swim cap for long hair' (his notes say everyone). The riverside restaurant was under construction 'as of 2023' in his notes. Photo removed 2026-09-12: was incorrectly using a Hotel Thermal photo — Station Thermale (the public bathhouse) and Hotel Thermal (the accommodation) are two different places.",
     gallery: [
       { src: "images/station-thermale-pool.jpg", alt: "The open-air thermal pool at Station Thermale, with the forested hills behind" },
+      { src: "images/station-thermale-basins.jpg", alt: "The big pool and the small pool at Station Thermale, with the changing rooms behind", credit: "Torbenbrinker, CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:RanomafanaThermalbad.jpg" },
       { src: "images/station-thermale-exterior.jpg", alt: "The Station Thermale ticket booth, with its welcome sign, opening hours and prices" },
       { src: "images/station-thermale-signpost.jpg", alt: "Signposts at Station Thermale pointing to the massage room, pool, baths, restaurant and vaporium" },
       { src: "images/station-thermale-path.jpg", alt: "Stone steps down through the gardens to the Station Thermale buildings" },

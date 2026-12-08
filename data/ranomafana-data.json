@@ -336,6 +336,12 @@
         {
           "src": "images/hotel-thermal-landscaping.jpg",
           "alt": "Landscaping at Hotel Thermal"
+        },
+        {
+          "src": "images/hotel-thermal-room-blocks.jpg",
+          "alt": "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges",
+          "credit": "Harena61, CC BY-SA 4.0, cropped",
+          "creditUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Thermal_de_Ranomafana.jpg"
         }
       ],
       "contact": {
@@ -2579,39 +2585,57 @@
     },
     {
       "slug": "ellies-snack",
-      "name": "Ellie’s Snack",
+      "name": "Elie Snack",
       "type": "snack",
       "rating": "—",
       "price": "$",
-      "img": "images/placeholder-ellies-snack.jpg",
-      "verified": false,
-      "photoNeeded": true,
-      "sourceNote": "Carried over from the original site draft. Nothing found under this name in any directory — confirm the name and that it is trading, or remove the listing.",
+      "img": "images/ellies-snack-menu.jpg",
+      "imgPosition": "center 15%",
+      "verified": true,
+      "asOf": "2026-12",
+      "photoNeeded": false,
+      "sourceNote": "Name, dishes, prices and phone from its own two-page menu ('Elie Snack - Ranomafana', undated), photographed by Kyle, 8 Dec 2026; it was 'Ellie's Snack' in the original site draft, whose samosas, coconut cakes and juices are not on the menu and were taken out. Kyle's frontage photo the same day shows the 'Elie Snack' sign upstairs, reached by an outside staircase, above a small grocery. The frontage and coffee-and-tart photos are pre-wired (exterior, dish slots). A third menu photo, a repeat of page 1, is in photo-originals/2026-12-08 Elie Snack/. Hours and exact location not known.",
       "gallery": [
         {
           "src": "images/ellies-snack-exterior.jpg",
           "fallback": "images/placeholder-ellies-snack.jpg",
-          "alt": "Ellie’s Snack frontage"
-        },
-        {
-          "src": "images/ellies-snack-dining.jpg",
-          "fallback": "images/placeholder-ellies-snack.jpg",
-          "alt": "Dining room at Ellie’s Snack"
+          "alt": "The “Elie Snack” sign, with pictures of mine-sao, a burger, spaghetti and steak, above a small grocery, with a white staircase up to the restaurant"
         },
         {
           "src": "images/ellies-snack-dish.jpg",
           "fallback": "images/placeholder-ellies-snack.jpg",
-          "alt": "A dish at Ellie’s Snack"
+          "alt": "A cup of coffee and a slice of yellow tart on a white table at Elie Snack, with the drinks counter behind"
+        },
+        {
+          "src": "images/ellies-snack-menu.jpg",
+          "alt": "Elie Snack's menu, page one: soups, tacos, spaghetti, pizza, mine-sao, sandwiches and hot drinks, with prices"
+        },
+        {
+          "src": "images/ellies-snack-menu-2.jpg",
+          "alt": "Elie Snack's menu, page two: Cantonese rice, steak and chicken plates, side dishes and breakfasts, with prices"
+        },
+        {
+          "src": "images/ellies-snack-dining.jpg",
+          "fallback": "images/placeholder-ellies-snack.jpg",
+          "alt": "Dining room at Elie Snack"
         }
       ],
-      "desc": "Local snack bar for samosas, coconut cakes, coffee and fresh fruit juices.",
+      "desc": "Snack restaurant up an outside staircase, above a small grocery. The menu runs from Chinese-style soups, mine-sao (fried noodles) and Cantonese rice to tacos, sandwiches, spaghetti, pizza, and steak or chicken with chips, plus breakfasts and hot drinks.",
       "highlights": [
-        "Samosas",
-        "Coconut cake",
-        "Fresh juice"
+        "Mine-sao and soups",
+        "Breakfast from 6,000 Ar",
+        "Pizza to take away"
+      ],
+      "meals": [
+        "Soups 2,000–8,000 Ar · mine-sao 6,000–12,000 Ar · Cantonese rice 6,000–10,000 Ar",
+        "Tacos 8,000–10,000 Ar · sandwiches 6,000–10,000 Ar · spaghetti 7,000–10,000 Ar",
+        "Pizza 20,000 Ar (a box to take away is 2,000 Ar more)",
+        "Steak or chicken with chips 10,000 Ar, with spaghetti 12,000 Ar",
+        "Breakfast: simple 6,000 Ar, full 10,000 Ar",
+        "Coffee or tea 1,000–2,000 Ar · hot chocolate 3,000 Ar"
       ],
       "contact": {
-        "phone": "",
+        "phone": "+261 34 68 511 66",
         "email": "",
         "website": "",
         "social": ""
@@ -3533,6 +3557,12 @@
         {
           "src": "images/station-thermale-pool.jpg",
           "alt": "The open-air thermal pool at Station Thermale, with the forested hills behind"
+        },
+        {
+          "src": "images/station-thermale-basins.jpg",
+          "alt": "The big pool and the small pool at Station Thermale, with the changing rooms behind",
+          "credit": "Torbenbrinker, CC BY-SA 4.0",
+          "creditUrl": "https://commons.wikimedia.org/wiki/File:RanomafanaThermalbad.jpg"
         },
         {
           "src": "images/station-thermale-exterior.jpg",

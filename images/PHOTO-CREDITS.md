@@ -1,0 +1,13 @@
+# Photo credits
+
+Photos on the site that are not the guide's own. Each is free-licensed, and the
+licence requires the credit to be shown: the site prints it under the listing's
+photos, in the Photo gallery caption and in its pop-up (`credit` / `creditUrl` on
+the gallery entry in `data/ranomafana-data.js`).
+
+| File | Shows | Photographer | Licence | Source |
+|---|---|---|---|---|
+| `station-thermale-basins.jpg` | Station Thermale's big and small pools, 28 Sep 2023 | Torbenbrinker | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:RanomafanaThermalbad.jpg> |
+| `hotel-thermal-room-blocks.jpg` | Hotel Thermal's stone room blocks, 20 Jul 2024 (sky cropped) | Harena61 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Thermal_de_Ranomafana.jpg> |
+
+Both were resized to 1600 / 1200 px for the site; added 8 Dec 2026.

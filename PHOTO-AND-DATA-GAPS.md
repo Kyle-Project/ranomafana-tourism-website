@@ -243,8 +243,9 @@ Everything below shows a "details unconfirmed" note on the page. (Mirary Hotel, 
 thermal massage and the Jirama Waterfall Hike came off this list in October 2026 —
 see sections 0 and 7.)
 
-1. **Ellie's Snack** — appears in no directory under this name. Confirm the name and
-   that it's trading, or delete the listing.
+1. ~~**Ellie's Snack**~~ — settled 8 Dec 2026: its own menu calls it **Elie Snack**, with
+   prices and a phone (+261 34 68 511 66). Still unknown: its hours and where it is (a
+   Google Maps pin would help).
 2. **Village Artisan Market** — no source confirms a weekly market or its day. The
    site currently says Saturday at the village centre.
 3. **Centre ValBio Conservation Series** — confirm the talks still run Wednesday
@@ -729,7 +730,7 @@ Frontage · dining room · a signature dish.
 | **Ihary Hotel Restaurant** | `ihary-restaurant-exterior.jpg` · `ihary-restaurant-dish.jpg` (the dining room and bar are in, 18 Nov 2026, shared with the hotel) |
 | **Coin d’or** | `coin-dor-restaurant-dish.jpg` (the frontage and dining room are in, 3 Dec 2026, shared with the hotel) |
 | **Park Entrance Restaurant** | `park-entrance-restaurant-exterior.jpg` · `park-entrance-restaurant-dining.jpg` · `park-entrance-restaurant-dish.jpg` |
-| **Ellie’s Snack** | `ellies-snack-exterior.jpg` · `ellies-snack-dining.jpg` · `ellies-snack-dish.jpg` |
+| **Elie Snack** | `ellies-snack-exterior.jpg` (your frontage photo of 8 Dec 2026) · `ellies-snack-dish.jpg` (your coffee-and-tart photo of 8 Dec 2026) · `ellies-snack-dining.jpg` — the two menu pages are in |
 
 ### Things to do — 2–4 frames each
 
