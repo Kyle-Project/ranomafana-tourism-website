@@ -24,7 +24,11 @@
         if ((img.getAttribute('srcset') || '') === want) return;
         if (!want) { img.removeAttribute('srcset'); return; }
         var thumb = img.closest && img.closest(THUMBS);
-        img.sizes = (img.getAttribute('loading') === 'lazy' ? 'auto, ' : '') + (thumb ? '120px' : '(max-width: 720px) 100vw, 1200px');
+        /* The home page's photo columns size each photo by its own shape; Chrome gives
+           "auto" photos a stand-in 300 × 150 box, which would squash them. */
+        var shot = img.closest && img.closest('.home-shot');
+        img.sizes = shot ? '(max-width: 520px) 50vw, 25vw'
+          : (img.getAttribute('loading') === 'lazy' ? 'auto, ' : '') + (thumb ? '120px' : '(max-width: 720px) 100vw, 1200px');
         img.srcset = want;
       }
       window.offerSmallPhoto = offer;
@@ -1347,6 +1351,21 @@
       .brand { min-height: 44px; }
     }
 
+    /* Photos from around Ranomafana (home). Columns keep each photo whole. */
+    .shots-key { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0; color: var(--sage); font-size: 14px; }
+    .shot-kind { display: inline-flex; align-items: center; gap: 7px; }
+    .shot-kind::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--mist); flex: none; }
+    .shot-kind--park::before { background: var(--leaf); }
+    .shot-kind--voi::before { background: var(--ember); }
+    .home-shots { columns: 4 240px; column-gap: 12px; }
+    .home-shot { position: relative; display: block; margin: 0 0 12px; break-inside: avoid; border-radius: 6px; overflow: hidden; background: var(--floor); color: var(--mist); text-decoration: none; }
+    .home-shot img { display: block; width: 100%; height: auto; transition: transform .4s ease; }
+    .home-shot:hover img { transform: scale(1.03); }
+    .home-shot:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .home-shot .shot-kind { position: absolute; left: 8px; bottom: 8px; max-width: calc(100% - 16px); padding: 5px 10px; border-radius: 999px;
+      background: color-mix(in srgb, var(--floor) 84%, transparent); color: var(--mist); font-size: 13px; line-height: 1.25; }
+    @media (max-width: 520px) { .home-shots { columns: 2; column-gap: 8px; } .home-shot { margin-bottom: 8px; } .home-shot .shot-kind { font-size: 12px; padding: 4px 8px; left: 6px; bottom: 6px; } }
+
     /* Whole photos (Kyle, 8 Dec 2026: "make sure none of the photos appear
        cropped"). Every content photo shows in full, centred on a dark panel,
        instead of being trimmed to fill its frame; this also overrides any
@@ -1618,6 +1637,24 @@
             <div class="layer-media zoom"><img src="images/station-thermale-pool.jpg" alt="The open-air pool at Station Thermale" data-i18n-alt="altThermalePool" loading="lazy" onerror="this.onerror=null; this.src=localImage('images/placeholder-station-thermale.jpg')"></div>
           </article>
         </div>
+      </section>
+
+      <!-- Photos from around Ranomafana (Kyle, 8 Dec 2026: "add some beautiful nature shots to
+           the home page with tags saying where they are from park, VOI, or somewhere else. only
+           have 1 drone shot", then "it should also include the main attractions such as the
+           swimming pool, park, and the other products"). HOME_SHOTS in the script; only one drone
+           still (the village from the air). Columns, so every photo shows whole. -->
+      <section class="wrap pad-b" aria-labelledby="sh-h">
+        <div class="section-head">
+          <h2 id="sh-h" class="display d-64" data-i18n="shotsHeading">Photos from around Ranomafana</h2>
+          <p class="lede" data-i18n="shotsIntro">Each photo says where it was taken. Tap one to read about the place.</p>
+          <p class="shots-key">
+            <span class="shot-kind shot-kind--park" data-i18n="shotsKindPark">National park</span>
+            <span class="shot-kind shot-kind--voi" data-i18n="shotsKindVoi">VOI community reserve</span>
+            <span class="shot-kind shot-kind--other" data-i18n="shotsKindOther">In and around the village</span>
+          </p>
+        </div>
+        <div class="home-shots" id="homeShots"></div>
       </section>
 
       <!-- What kind of traveller are you? -->
@@ -2792,6 +2829,23 @@
           </div>
         </div>
       </section>
+      <!-- The main attractions (Kyle, 8 Dec 2026: "for the about page add in some of the shots
+           for the home page and show the main products and attractions"). ABOUT_SHOTS in the
+           script: one photo per attraction, most of them the home page's, drawn like the home
+           page's tiles (renderShots()). -->
+      <section class="wrap stack g-24" style="padding-top: 56px;" aria-labelledby="rano-shots-h">
+        <h2 id="rano-shots-h" class="display d-44" data-i18n="aboutShotsHeading">What to see and do</h2>
+        <p class="lede" data-i18n="aboutShotsIntro">The main attractions in and around Ranomafana, each named on its photo. Tap one to read about it.</p>
+        <p class="shots-key">
+          <span class="shot-kind shot-kind--park" data-i18n="shotsKindPark">National park</span>
+          <span class="shot-kind shot-kind--voi" data-i18n="shotsKindVoi">VOI community reserve</span>
+          <span class="shot-kind shot-kind--other" data-i18n="shotsKindOther">In and around the village</span>
+        </p>
+        <div class="home-shots" id="aboutShots"></div>
+        <div class="btn-row">
+          <a class="btn btn-ghost" href="#do" data-i18n="doHeading">Things to do</a>
+        </div>
+      </section>
       <section class="wrap stack g-24" style="padding-top: 56px; padding-bottom: 24px;" aria-labelledby="rano-valley-h">
         <h2 id="rano-valley-h" class="display d-44" data-i18n="ranoPageHeading" data-i18n-html>The valley of <em>hot water</em></h2>
         <div class="card-row">
@@ -3101,26 +3155,6 @@
       </section>
     </section>
 
-    <section id="page-public-documents" class="page-view" aria-labelledby="public-documents-h">
-      <div class="page-hero page-hero--plan">
-        <img class="bg-photo" src="images/ranomafana-village.jpg" alt="" loading="lazy">
-        <div class="shade"></div>
-        <div class="wrap page-hero-inner">
-          <nav class="crumbs" aria-label="Breadcrumb" data-i18n-aria-label="ariaBreadcrumb"><a href="#home" data-i18n="crumbHome">Home</a> / <a href="#documents" data-i18n="docsGroup">Documents</a> / <span data-i18n="docsHeadingPlain">Public documents</span></nav>
-          <h1 id="public-documents-h" class="page-title" data-i18n="docsHeadingPlain">Public documents</h1>
-          <p class="page-intro" data-i18n="publicDocsIntro">Decrees, notices and other public documents from the Commune of Ranomafana, to download.</p>
-        </div>
-      </div>
-      <section class="wrap stack g-24" style="padding-top: 56px; padding-bottom: 64px;" aria-labelledby="pd-dl-h">
-        <span class="eyebrow" data-i18n="docsEyebrow">Downloads</span>
-        <h2 id="pd-dl-h" class="display d-56" data-i18n="docsToDownload">Documents to download</h2>
-        <ul class="doc-list" id="docList"></ul>
-        <div class="soon-box" id="docEmpty" hidden>
-          <p data-i18n="docsEmpty">No documents have been published yet. Decrees, notices and other public documents from the Commune will be listed here to download.</p>
-        </div>
-      </section>
-    </section>
-
     <!-- =========================================================== CONTACT -->
     <!-- The team and the contact details on one page (Kyle, 23 Oct 2026: "merge the
          team and the contact tab under contact"). It was #about until then; old
@@ -3215,7 +3249,6 @@
           <a class="footer-head" href="#documents" data-i18n="docsGroup">Documents</a>
           <a href="#development-plan" data-i18n="tabDevPlan">Ranomafana Development Plan</a>
           <a href="#investors" data-i18n="tabInvestors">Investor information</a>
-          <a href="#public-documents" data-i18n="docsHeadingPlain">Public documents</a>
         </nav>
       </div>
       <!-- More logos (Commune, Region, Ministry, PCDT-R…) come from PARTNER_LOGOS in the
@@ -3438,6 +3471,7 @@
         doorStay: "Stay", doorStaySub: "{stays} lodges, hotels & guesthouses", doorStayShort: "{stays} places",
         doorEat: "Eat", doorEatSub: "{eats} restaurants & snack bars", doorEatShort: "{eats} places",
         doorDo: "Do", doorDoSub: "{dos} trails, springs & visits", doorDoShort: "{dos} things",
+        shotsHeading: "Photos from around Ranomafana", shotsIntro: "Each photo says where it was taken. Tap one to read about the place.", shotsKindPark: "National park", shotsKindVoi: "VOI community reserve", shotsKindOther: "In and around the village", shotsTagPark: "Ranomafana National Park", shotsTagVillage: "Ranomafana from the air", shotsTagNamorona: "Namorona River", aboutShotsHeading: "What to see and do", aboutShotsIntro: "The main attractions in and around Ranomafana, each named on its photo. Tap one to read about it.",
         layersEyebrow: "Things to do", layersHeading: "From the canopy to the hot springs",
         layer1Label: "Canopy", layer1Title: "Lemurs in the canopy", layer1Short: "Lemurs",
         layer1Text: "Fourteen (14) species, including the golden bamboo lemur, discovered here in 1986 and the reason this forest is protected. The park opens at 07:00; mid-morning, when the lemurs settle in to feed, is the best time to go in.",
@@ -4139,6 +4173,7 @@
         doorStay: "Dormir", doorStaySub: "{stays} lodges, hôtels et maisons d’hôtes", doorStayShort: "{stays} adresses",
         doorEat: "Manger", doorEatSub: "{eats} restaurants et snacks", doorEatShort: "{eats} adresses",
         doorDo: "Faire", doorDoSub: "{dos} sentiers, sources et visites", doorDoShort: "{dos} idées",
+        shotsHeading: "Photos des environs de Ranomafana", shotsIntro: "Chaque photo indique où elle a été prise. Touchez-en une pour découvrir le lieu.", shotsKindPark: "Parc national", shotsKindVoi: "Réserve communautaire VOI", shotsKindOther: "Au village et alentour", shotsTagPark: "Parc national de Ranomafana", shotsTagVillage: "Ranomafana vu du ciel", shotsTagNamorona: "Rivière Namorona", aboutShotsHeading: "Que voir et que faire", aboutShotsIntro: "Les principaux sites de Ranomafana et des environs, chacun nommé sur sa photo. Touchez-en un pour en savoir plus.",
         layersEyebrow: "À faire", layersHeading: "De la canopée aux sources chaudes",
         layer1Label: "Canopée", layer1Title: "Les lémuriens dans la canopée", layer1Short: "Lémuriens",
         layer1Text: "Quatorze (14) espèces, dont l’hapalémur doré, découvert ici en 1986 et à l’origine de la protection de cette forêt. Le parc ouvre à 7 h ; le milieu de matinée, quand les lémuriens s’installent pour manger, est le meilleur moment pour y entrer.",
@@ -4831,6 +4866,7 @@
         doorStay: "Schlafen", doorStaySub: "{stays} Lodges, Hotels & Gästehäuser", doorStayShort: "{stays} Orte",
         doorEat: "Essen", doorEatSub: "{eats} Restaurants & Imbisse", doorEatShort: "{eats} Orte",
         doorDo: "Erleben", doorDoSub: "{dos} Wege, Quellen & Besuche", doorDoShort: "{dos} Ideen",
+        shotsHeading: "Fotos rund um Ranomafana", shotsIntro: "Jedes Foto zeigt, wo es entstanden ist. Tippen Sie auf eines, um mehr über den Ort zu lesen.", shotsKindPark: "Nationalpark", shotsKindVoi: "VOI-Gemeindereservat", shotsKindOther: "Im Ort und in der Umgebung", shotsTagPark: "Nationalpark Ranomafana", shotsTagVillage: "Ranomafana aus der Luft", shotsTagNamorona: "Fluss Namorona", aboutShotsHeading: "Sehen und erleben", aboutShotsIntro: "Die wichtigsten Sehenswürdigkeiten in und um Ranomafana, jede auf ihrem Foto benannt. Tippen Sie auf eine, um mehr zu lesen.",
         layersEyebrow: "Erleben", layersHeading: "Vom Kronendach bis zu den heißen Quellen",
         layer1Label: "Kronendach", layer1Title: "Lemuren im Kronendach", layer1Short: "Lemuren",
         layer1Text: "Vierzehn (14) Arten, darunter der Goldene Bambuslemur, 1986 hier entdeckt und der Grund, warum dieser Wald geschützt ist. Der Park öffnet um 7 Uhr; am besten gehen Sie am Vormittag hinein, wenn die Lemuren zum Fressen kommen.",
@@ -5523,6 +5559,7 @@
         doorStay: "Hatoriana", doorStaySub: "Lodge, hotely ary trano fandraisam-bahiny {stays}", doorStayShort: "Toerana {stays}",
         doorEat: "Hisakafoana", doorEatSub: "Trano fisakafoanana sy sakafo maivana {eats}", doorEatShort: "Toerana {eats}",
         doorDo: "Hatao", doorDoSub: "Lalana, loharano ary fitsidihana {dos}", doorDoShort: "Zavatra {dos}",
+        shotsHeading: "Sary manodidina an'i Ranomafana", shotsIntro: "Samy milaza ny toerana nakana azy ny sary tsirairay. Tsindrio ny iray raha hamaky momba ilay toerana.", shotsKindPark: "Valan-javaboahary", shotsKindVoi: "Tahiry iombonana VOI", shotsKindOther: "Ao an-tanàna sy ny manodidina", shotsTagPark: "Valan-javaboaharin'i Ranomafana", shotsTagVillage: "Ranomafana jerena avy eny ambony", shotsTagNamorona: "Renirano Namorona", aboutShotsHeading: "Izay hojerena sy hatao", aboutShotsIntro: "Ireo toerana tsara indrindra ao Ranomafana sy ny manodidina, samy voasoratra eo amin'ny sariny ny anarany. Tsindrio ny iray raha hamaky momba azy.",
         layersEyebrow: "Zavatra atao", layersHeading: "Avy eny an-tampon'ny hazo ka hatrany amin'ny rano mafana",
         layer1Label: "Tampon'ny ala", layer1Title: "Gidro eny an-tampon'ny hazo", layer1Short: "Gidro",
         layer1Text: "Karazany efatra ambin'ny folo (14), anisan'izany ny gidro volamena mpihinam-bolo, hita teto tamin'ny 1986 ary antony iarovana ity ala ity. Misokatra amin'ny 7 ora maraina ny valan-javaboahary; eo antenatenan'ny maraina, rehefa manomboka misakafo ny gidro, no fotoana tsara indrindra hidirana.",
@@ -7243,6 +7280,7 @@
       document.getElementById('paceKinds').innerHTML = PACE.map(([id, key]) =>
         `<button type="button" class="kind-btn" data-kind="${id}" aria-pressed="${id === paceChoice}" onclick="pickPace('${id}')">${esc(t(key))}</button>`).join('');
       renderPacePlan();
+      renderHomeShots();
 
       const stays = FEATURED_STAYS.map((slug) => bySlug(stayData, slug)).filter(Boolean);
       document.getElementById('stayFeature').innerHTML = stays.map((s, i) => {
@@ -7492,6 +7530,69 @@
         { key: 'whyRano3', cta: ['do:voi-ambohimagneva', 'whyCtaCommunity'], photos: ['images/voi-ambohimagneva-guide-adrien.jpg', 'images/cvb-world-lemur-day.jpg', 'images/ranomafana-national-park-trail.jpg', 'images/voi-ambohimagneva-waterfall-visitor.jpg'] }
       ] }
     };
+    /* Photos from around Ranomafana on the home page (Kyle, 8 Dec 2026). kind sets the tag's
+       dot: park, voi or other. A photo opens its listing (do) or its page (href). Only one
+       drone shot: the village from the air. Descriptions come from the listing galleries
+       (already translated) or the alt key given. */
+    const HOME_SHOTS = [
+      { src: 'images/voi-mitsinjo-waterfall.jpg', kind: 'voi', do: 'voi-mitsinjo' },
+      { src: 'images/ranomafana-national-park-cascade-boulders.jpg', kind: 'park' },
+      { src: 'images/station-thermale-pool.jpg', kind: 'other', do: 'station-thermale' },
+      { src: 'images/ranomafana-village-aerial.jpg', kind: 'other', href: '#ranomafana', place: 'shotsTagVillage', alt: 'altTownAerial' },
+      { src: 'images/ranomafana-national-park-waterfall-pool.jpg', kind: 'park' },
+      { src: 'images/night-walk-tree-frog.jpg', kind: 'other', do: 'night-walk' },
+      { src: 'images/voi-ambohimagneva-cascade-pool.jpg', kind: 'voi', do: 'voi-ambohimagneva' },
+      { src: 'images/jirama-waterfall-hike-falls.jpg', kind: 'other', do: 'jirama-waterfall-hike' },
+      { src: 'images/ranomafana-national-park-mossy-trunks.jpg', kind: 'park' },
+      { src: 'images/namorona-kayaking-launch.jpg', kind: 'other', do: 'namorona-kayaking' },
+      { src: 'images/ranomafana-arboretum-valley-view.jpg', kind: 'other', do: 'ranomafana-arboretum' },
+      { src: 'images/famiova-weaver-at-loom.jpg', kind: 'other', do: 'famiova-weavers' },
+      { src: 'images/voi-ambohimagneva-valley-view.jpg', kind: 'voi', do: 'voi-ambohimagneva' },
+      { src: 'images/ranomafana-national-park-cascade.jpg', kind: 'park' },
+      { src: 'images/cvb-buildings-night.jpg', kind: 'other', do: 'centre-valbio-tour' },
+      { src: 'images/namorona-river-cascades-mist.jpg', kind: 'other', href: '#ranomafana', place: 'shotsTagNamorona', alt: 'altTownNamorona' },
+      { src: 'images/namorona-farm-terraced-fields.jpg', kind: 'other', do: 'namorona-farm' },
+    ];
+    /* About Ranomafana's "What to see and do" (Kyle, 8 Dec 2026): one photo per main
+       attraction, most of them from HOME_SHOTS, in the same tiles. */
+    const ABOUT_SHOTS = [
+      { src: 'images/ranomafana-national-park-golden-bamboo-lemur.jpg', kind: 'park' },
+      { src: 'images/station-thermale-pool.jpg', kind: 'other', do: 'station-thermale' },
+      { src: 'images/voi-mitsinjo-waterfall.jpg', kind: 'voi', do: 'voi-mitsinjo' },
+      { src: 'images/night-walk-tree-frog.jpg', kind: 'other', do: 'night-walk' },
+      { src: 'images/ranomafana-national-park-cascade-boulders.jpg', kind: 'park' },
+      { src: 'images/voi-ambohimagneva-cascade-pool.jpg', kind: 'voi', do: 'voi-ambohimagneva' },
+      { src: 'images/ranomafana-national-park-paradise-flycatcher.jpg', kind: 'park', do: 'birdwatching' },
+      { src: 'images/jirama-waterfall-hike-falls.jpg', kind: 'other', do: 'jirama-waterfall-hike' },
+      { src: 'images/namorona-kayaking-launch.jpg', kind: 'other', do: 'namorona-kayaking' },
+      { src: 'images/cvb-buildings-night.jpg', kind: 'other', do: 'centre-valbio-tour' },
+      { src: 'images/ranomafana-arboretum-valley-view.jpg', kind: 'other', do: 'ranomafana-arboretum' },
+      { src: 'images/mahakaty-reserve-river-view.jpg', kind: 'other', do: 'mahakaty-reserve' },
+      { src: 'images/famiova-weaver-at-loom.jpg', kind: 'other', do: 'famiova-weavers' },
+      { src: 'images/park-entrance-craft-shop-goods.jpg', kind: 'other', do: 'park-entrance-craft-shop' },
+      { src: 'images/studio-olonala-frontage.jpg', kind: 'other', do: 'studio-olonala' },
+      { src: 'images/namorona-farm-terraced-fields.jpg', kind: 'other', do: 'namorona-farm' },
+    ];
+    function renderHomeShots() {
+      renderShots(HOME_SHOTS, 'homeShots');
+      renderShots(ABOUT_SHOTS, 'aboutShots');
+    }
+    function renderShots(list, id) {
+      const box = document.getElementById(id);
+      if (!box) return;
+      box.innerHTML = list.map((p) => {
+        const row = p.do ? bySlug(doData, p.do) : null;
+        const place = p.place ? t(p.place) : row ? row.name : p.kind === 'park' ? t('shotsTagPark') : '';
+        const alt = p.alt ? t(p.alt) : photoAlt(p.src) || place;
+        const href = p.href || (p.kind === 'park' ? '#park' : '#do');
+        const click = p.do ? ` onclick="return openDoBySlug('${p.do}')"` : '';
+        return `
+        <a class="home-shot" href="${href}"${click}>
+          <img src="${esc(p.src)}" alt="${esc(alt)}" loading="lazy" sizes="(max-width: 520px) 50vw, 25vw">
+          <span class="shot-kind shot-kind--${p.kind}">${esc(place)}</span>
+        </a>`;
+      }).join('');
+    }
     /* About Ranomafana's photos of the village and the valley (Kyle, 26 Oct 2026). */
     const TOWN_PHOTOS = [
       { src: 'images/ranomafana-village-rainbow.jpg', alt: 'altTownRainbow' },
@@ -8076,7 +8177,6 @@
     const LANGUAGE_NAME = { en: 'English', fr: 'Français', de: 'Deutsch', mg: 'Malagasy' };
     function renderServices() {
       const rows = typeof municipalData === 'undefined' ? [] : municipalData;
-      const docs = typeof documentData === 'undefined' ? [] : documentData;
       const meta = (label, value) => (value ? `<div><dt>${esc(t(label))}</dt><dd>${value}</dd></div>` : '');
       // Each page (The Commune, Gendarmerie, Hospital) lists the rows filed under it.
       const card = (m) => {
@@ -8108,10 +8208,6 @@
       });
       wakePage();
 
-      // The Commune's own public documents: rows with no section (or "public").
-      const pub = docs.filter((d) => !d.section || d.section === 'public');
-      document.getElementById('docList').innerHTML = docItems(pub);
-      document.getElementById('docEmpty').hidden = pub.length > 0;
     }
 
     /* One download row per document, newest first. */
@@ -8192,9 +8288,8 @@
       explore: { label: 'footerExplore', barOn: ['explore', 'blog'], pages: [['stay', 'navHotels', 'navHotels'], ['eat', 'navRestaurants', 'navRestaurants'], ['do', 'navActivities', 'navActivities'], ['park', 'tabParkFull', 'tabParkFull'], ['events', 'navEventsCal', 'navEventsCal'], ['blog', 'navBlog', 'navBlog']] },
       plan: { label: 'navPlan', pages: [['getting-here', 'tabGettingHere', 'tabGettingHere'], ['know', 'tabKnow', 'tabKnow']],
         more: [['itineraries', 'tabItineraries', 'tabItineraries'], ['when', 'tabWhen', 'tabWhen'], ['guides', 'tabGuides', 'guidesIntro']] },
-      services: { label: 'navServices', pages: [['commune', 'tabCommune', 'tabCommune'], ['gendarmerie', 'tabGendarmerie', 'tabGendarmerie'], ['hospital', 'tabHospital', 'tabHospital'], ['post-office', 'tabPostOffice', 'tabPostOffice']],
-        more: [['public-documents', 'docsHeadingPlain', 'docsPublicCard']] },
-      documents: { label: 'docsGroup', pages: [['development-plan', 'tabDevPlan', 'tabDevPlan'], ['investors', 'tabInvestors', 'tabInvestors'], ['public-documents', 'docsHeadingPlain', 'docsHeadingPlain']] }
+      services: { label: 'navServices', pages: [['commune', 'tabCommune', 'tabCommune'], ['gendarmerie', 'tabGendarmerie', 'tabGendarmerie'], ['hospital', 'tabHospital', 'tabHospital'], ['post-office', 'tabPostOffice', 'tabPostOffice']] },
+      documents: { label: 'docsGroup', pages: [['development-plan', 'tabDevPlan', 'tabDevPlan'], ['investors', 'tabInvestors', 'tabInvestors']] }
     };
     /* Once, at start-up: put the section's tab bar under the hero of the overview
        and of each of its pages. The labels carry data-i18n, so setLanguage()
@@ -8248,17 +8343,17 @@
     /* One page is shown at a time. The address bar carries the page as a hash
        (#stay, #park…) so the browser's back button and shared links work. */
 
-    const PAGES = ['home', 'why', 'stay', 'eat', 'do', 'park', 'birdwatching', 'itineraries', 'getting-here', 'when', 'know', 'events', 'blog', 'gallery', 'services', 'development-plan', 'investors', 'contact', 'explore', 'plan', 'documents', 'commune', 'gendarmerie', 'hospital', 'post-office', 'public-documents', 'ranomafana'];
+    const PAGES = ['home', 'why', 'stay', 'eat', 'do', 'park', 'birdwatching', 'itineraries', 'getting-here', 'when', 'know', 'events', 'blog', 'gallery', 'services', 'development-plan', 'investors', 'contact', 'explore', 'plan', 'documents', 'commune', 'gendarmerie', 'hospital', 'post-office', 'ranomafana'];
     // Pages that were renamed or merged: an old link opens the new page ({ old: 'new' }),
     // and SCROLL_TO names the part of that page to show.
-    const PAGE_ALIAS = { guides: 'park', about: 'ranomafana' };
+    const PAGE_ALIAS = { guides: 'park', about: 'ranomafana', 'public-documents': 'development-plan' };   // public-documents: removed 8 Dec 2026
     const SCROLL_TO = { guides: 'park-guide' };
     function scrollToPart(id) {
       const el = document.getElementById(id);
       if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }));
     }
     const NAV_GROUP = { ranomafana: 'about', why: 'about', gallery: 'about', contact: 'about', itineraries: 'do', when: 'events', commune: 'services', gendarmerie: 'services', hospital: 'services', 'post-office': 'services', park: 'do', birdwatching: 'do', plan: 'plan', 'getting-here': 'plan', know: 'plan' };
-    const PAGE_TITLE = { why: 'navWhy', stay: 'stayHeading', eat: 'eatHeading', do: 'doHeading', park: 'crumbPark', birdwatching: 'birdCrumb', itineraries: 'tabItineraries', 'getting-here': 'tabGettingHere', when: 'tabWhen', know: 'tabKnow', events: 'navEvents', blog: 'storiesHeading', gallery: 'navGallery', services: 'navServices', 'development-plan': 'tabDevPlan', investors: 'tabInvestors', contact: 'footerContact', explore: 'exploreHeading', plan: 'crumbPlan', documents: 'docsGroup', commune: 'tabCommune', gendarmerie: 'tabGendarmerie', hospital: 'tabHospital', 'post-office': 'tabPostOffice', 'public-documents': 'docsHeadingPlain', ranomafana: 'aboutHubHeading' };
+    const PAGE_TITLE = { why: 'navWhy', stay: 'stayHeading', eat: 'eatHeading', do: 'doHeading', park: 'crumbPark', birdwatching: 'birdCrumb', itineraries: 'tabItineraries', 'getting-here': 'tabGettingHere', when: 'tabWhen', know: 'tabKnow', events: 'navEvents', blog: 'storiesHeading', gallery: 'navGallery', services: 'navServices', 'development-plan': 'tabDevPlan', investors: 'tabInvestors', contact: 'footerContact', explore: 'exploreHeading', plan: 'crumbPlan', documents: 'docsGroup', commune: 'tabCommune', gendarmerie: 'tabGendarmerie', hospital: 'tabHospital', 'post-office': 'tabPostOffice', ranomafana: 'aboutHubHeading' };
     let currentPage = 'home';
 
     const setCurrent = (el, on) => (on ? el.setAttribute('aria-current', 'page') : el.removeAttribute('aria-current'));

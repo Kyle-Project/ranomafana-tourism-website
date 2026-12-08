@@ -2481,9 +2481,9 @@ const municipalData = [
 ];
 
 /* --------------------------------------------------- 8. PUBLIC DOCUMENTS */
-/* Files anyone can download: the Commune's public documents (Public documents
-   page) and the other Documents pages (Ranomafana
-   Development Plan, Investor information), chosen by `section`. Save the file in
+/* Files anyone can download, on the Documents pages (Ranomafana Development Plan,
+   Investor information), chosen by `section`. (The Public documents page was
+   removed on 8 Dec 2026.) Save the file in
    the documents/ folder (a PDF, as small as possible: connections here are
    slow) and add a row. npm run check fails if the file is missing. One row each:
    {
@@ -2493,8 +2493,7 @@ const municipalData = [
      category: "Decree",                // shown as a small label
      date: "2026-10",                   // year-month the document is dated
      language: "fr",                    // the document's own language: en, fr, de or mg
-     section: "public",                 // which page lists it: "public" (Public documents),
-                                        // "development-plan" or "investors"
+     section: "development-plan",       // which page lists it: "development-plan" or "investors"
      sourceNote: "Who provided it, and when"
    } */
 const documentData = [
@@ -2505,7 +2504,7 @@ const documentData = [
     category: { en: "Development plan", fr: "Plan de développement", de: "Entwicklungsplan", mg: "Drafitra fampandrosoana" },
     date: "2025-09",
     language: "en",
-    section: "public",
+    section: "development-plan",
     sourceNote: "Kyle, 8 Dec 2026: 'PDT Ranomana English.docx', converted to PDF with Word. A machine translation of the French (its first page carries the translator's banner). Dated from the file's own properties (10 Sep 2025)."
   },
   {
@@ -2515,7 +2514,7 @@ const documentData = [
     category: { en: "Development plan", fr: "Plan de développement", de: "Entwicklungsplan", mg: "Drafitra fampandrosoana" },
     date: "2025-09",
     language: "fr",
-    section: "public",
+    section: "development-plan",
     sourceNote: "Kyle, 8 Dec 2026: 'PDT Ranomafana French.docx', converted to PDF with Word. Dated from the file's own properties (10 Sep 2025)."
   }
 ];

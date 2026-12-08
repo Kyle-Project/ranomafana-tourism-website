@@ -176,8 +176,8 @@ All four sit in the data file; the comment above each shows its fields.
   `"hospital"` (the page it shows on). Only what has been confirmed.
 - **`documentData`** (section 8): files to download, kept in the `documents/` folder
   (see `documents/README.md`). `npm run check` fails if a listed file is missing.
-  Its `section` picks the page: `"public"` (or none) for Public documents,
-  `"development-plan"` or `"investors"` for the Documents pages.
+  Its `section` picks the page: `"development-plan"` or `"investors"`. (The
+  Public documents page was removed on 8 Dec 2026.)
 
 A title or description in the last two may be plain English or
 `{ en: "…", fr: "…", de: "…", mg: "…" }` for all four languages.

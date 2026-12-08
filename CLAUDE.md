@@ -204,11 +204,11 @@ plan into `#itineraryDetail`. Alongside the six, `renderHome()`, `renderPark()`,
 
 ### Pages
 
-Twenty-seven `<section id="page-x" class="page-view">` elements, one shown at a time by
+Twenty-six `<section id="page-x" class="page-view">` elements, one shown at a time by
 `switchPage(id)`: `home`, `why`, `stay`, `eat`, `do`, `park`, `birdwatching`, `itineraries`, `getting-here`,
 `when`, `know`, `events`, `blog`, `gallery`, `services`,
 `development-plan`, `investors`, `contact`, `ranomafana`, `commune`, `gendarmerie`,
-`hospital`, `post-office`, `public-documents`, and four section overviews: `explore`, `plan`,
+`hospital`, `post-office`, and four section overviews: `explore`, `plan`,
 `services`, `documents`.
 **Header tabs and sections** (23 Oct 2026). Kyle: "for the upper tab list About,
 Hotels, Restaurants, Activities, Events calendar. The other activities and subheadings
@@ -249,7 +249,7 @@ Everything else is at the foot of the site: the footer's five columns are Explor
 the same six as Explore's tab bar and overview cards; Kyle, 26 Oct 2026, asked for the
 park there), Plan (the four
 planning pages and Hiring a guide), About, Municipal services (commune, gendarmerie, hospital, post office) and
-Documents (development-plan, investors, public-documents). The phone menu
+Documents (development-plan, investors). The phone menu
 holds only Home and the five header tabs (Kyle, 26 Oct 2026: "only show main
 headers") — no sub-pages; don't add them back. The phone bottom bar is Home, About,
 Stay, Eat, Do, Events.
@@ -346,7 +346,12 @@ and a fourth footer column, "Documents", beside Explore, Plan and About (with a 
 the Commune's public documents too). Each lists the `documentData` rows whose
 `section` names it; until then it says the document is on its way. The Tourism
 Development Plan 2026–2030 (PDT, English and French, converted from Kyle's Word files
-on 8 Dec 2026) is filed under Public documents (`section: "public"`), as Kyle asked.
+on 8 Dec 2026) is on the Ranomafana Development Plan page (`section: "development-plan"`;
+Kyle, 8 Dec 2026: "change the location for the development plan to the ranomafana
+development plan folder then delete the public document tab"). The **Public documents
+page was removed** the same day: `#public-documents` links land on `development-plan`
+(`PAGE_ALIAS`, and `ALIAS` in `404.html`), and `npm run check` accepts only
+`development-plan` or `investors` as a document's `section`.
 The English is a machine translation: its first page carries an onlinedoctranslator.com banner. Write nothing about
 the plans' contents on the site: the documents themselves are the source.
 **`contact`** (23 Oct 2026, Kyle: "merge the team and the contact tab under contact")
@@ -470,6 +475,22 @@ keep the credit out of it. On 20 Oct 2026 he asked for a photo there: under the 
 sits the yellow footbridge into the park (`ranomafana-national-park-entrance.jpg`), with
 an inset of the greater bamboo lemur over its corner (`.welcome-photos`; descriptions
 `altWelcomeBridge` and `altWelcomeLemur`). No text was added with them.
+
+**Home photo columns** (8 Dec 2026, Kyle: "add some beautiful nature shots to the home page
+with tags saying where they are from park, VOI, or somewhere else. only have 1 drone shot",
+then "include the main attractions such as the swimming pool, park, and the other products"):
+"Photos from around Ranomafana", after the From-canopy-to-hot-springs layers. 17 photos already
+on the site (`HOME_SHOTS`, `renderHomeShots()`), each tagged with its place and a dot for its
+kind (green park, ember VOI, white elsewhere); a tap opens the listing or page. Only one drone
+shot (the village from the air): keep it that way. CSS columns show every photo whole; its
+images must not get `sizes="auto"` (Chrome squashes them to 300 × 150), so `offer()` skips it
+for `.home-shot`.
+The same day (Kyle: "for the about page add in some of the shots for the home page and show the
+main products and attractions") About Ranomafana got "What to see and do", after the village
+photos and before "The valley of hot water": one tile per main attraction (16, `ABOUT_SHOTS`,
+mostly the home page's photos), drawn by the same `renderShots()` and the same tags and key,
+with a "Things to do" button under it. A tile with a listing (`do`) is tagged with the
+listing's name, even when its kind is park (Birdwatching).
 
 **The case for Ranomafana is the site's message.** Kyle's rationale ("Why Ranomafana —
 Tourism Rationale", 15 Oct 2026) was worked into the site on 16 Oct 2026.
