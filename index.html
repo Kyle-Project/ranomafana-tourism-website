@@ -1055,6 +1055,8 @@
     .pcdt-card { gap: 8px; }
     .pcdt-card h3 { font-size: 26px; }
     .pcdt-card a, .pcdt-mail a { font-weight: 600; color: var(--gold); }
+    .pcdt-about p { font-size: 17px; line-height: 1.6; color: var(--fern); max-width: 68ch; }
+    .pcdt-about .text-link { align-self: flex-start; }
     .pcdt-mail { font-size: 16px; color: var(--fern); overflow-wrap: anywhere; }
     @media (max-width: 760px) { .pcdt-head { grid-template-columns: minmax(0, 1fr); gap: 20px; } .pcdt-logo { max-width: 360px; } }
 
@@ -1677,6 +1679,20 @@
           <a class="text-link" href="#blog"><span data-i18n="allStories">All stories</span></a>
         </div>
         <div class="story-cards" id="homeStories"></div>
+      </section>
+
+      <!-- PCDT-R, the tourism platform (Kyle, 8 Dec 2026: "add it to the home page and the
+           contact page"). Same text as the Contact page, same keys. -->
+      <section class="wrap pad-b" aria-labelledby="hp-pcdt-h">
+        <div class="pcdt-head">
+          <img class="pcdt-logo" src="images/logo-pcdt-r.png" alt="PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable" width="640" height="298" loading="lazy" data-i18n-alt="altPcdtLogo">
+          <div class="stack g-16 pcdt-about">
+            <h2 id="hp-pcdt-h" class="display d-56" data-i18n="pcdtHeading">PCDT-R, Ranomafana’s tourism platform</h2>
+            <p data-i18n="pcdtCommune">The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245&nbsp;km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.</p>
+            <p data-i18n="pcdtMission">The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.</p>
+            <a class="text-link" href="#contact"><span data-i18n="contactHeading">Contact PCDT-R</span></a>
+          </div>
+        </div>
       </section>
 
       <!-- Plan with people who live here -->
@@ -3102,6 +3118,12 @@
             <p class="lede" data-i18n="pcdtText">The Plateforme de Concertation et de Développement Touristique de Ranomafana works for “une destination durable”: a destination that lasts. Its office is the main contact for this guide and for tourism development in Ranomafana.</p>
           </div>
         </div>
+        <!-- PCDT-R's own text about Ranomafana and the platform (Kyle, 8 Dec 2026, sent in
+             French; also on the home page). Its 9,705 people is the Commune's 2018 census. -->
+        <div class="stack g-16 pcdt-about">
+          <p data-i18n="pcdtCommune">The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245&nbsp;km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.</p>
+          <p data-i18n="pcdtMission">The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.</p>
+        </div>
         <div class="card-row">
           <article class="info-card pcdt-card"><p class="team-role" data-i18n="pcdtPresident">President</p><h3>Rabemiafara José Manarintsoa</h3><a href="tel:+261348126025">+261 34 81 260 25</a></article>
           <article class="info-card pcdt-card"><p class="team-role" data-i18n="pcdtVicePresident">Vice-president</p><h3>Andriambinintsoa Prisca Oliva</h3><a href="tel:+261341183218">+261 34 11 832 18</a></article>
@@ -3746,6 +3768,8 @@
         pcdtVicePresident: "Vice-president",
         pcdtEmail: "Email the office:", pcdtEmailBtn: "Email PCDT-R",
         altPcdtLogo: "PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtCommune: "The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245 km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.",
+        pcdtMission: "The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.",
         altGendBadge: "Gold badge for Madagascar’s 64 years of independence, 1960–2024, with the national flag",
         ariaHome: "Ranomafana — home",
         ariaMainNav: "Main",
@@ -4433,6 +4457,8 @@
         pcdtVicePresident: "Vice-président(e)",
         pcdtEmail: "Écrire au bureau :", pcdtEmailBtn: "Écrire au PCDT-R",
         altPcdtLogo: "Logo du PCDT-R : Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtCommune: "Située dans le district d’Ifanadiana, région Vatovavy, au sud-est de Madagascar, la commune rurale de Ranomafana s’étend sur environ 245 km² et compte 9 705 habitants selon le recensement de 2018. Réputée pour son Parc national, sa biodiversité exceptionnelle, ses richesses culturelles et son patrimoine naturel, Ranomafana possède un fort potentiel touristique.",
+        pcdtMission: "Dans cette dynamique, la Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) constitue un espace de dialogue et de collaboration réunissant les acteurs publics, privés et communautaires. Elle œuvre à renforcer les synergies locales, à valoriser les initiatives du territoire et à promouvoir une vision commune : faire de Ranomafana une destination durable, inclusive et reconnue pour sa nature, sa culture et sa richesse scientifique.",
         altGendBadge: "Insigne doré des 64 ans de l’indépendance de Madagascar, 1960–2024, avec le drapeau national",
         ariaHome: "Ranomafana — accueil",
         ariaMainNav: "Navigation principale",
@@ -5119,6 +5145,8 @@
         pcdtVicePresident: "Vizepräsident(in)",
         pcdtEmail: "E-Mail an das Büro:", pcdtEmailBtn: "E-Mail an PCDT-R",
         altPcdtLogo: "Logo von PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtCommune: "Die Landgemeinde Ranomafana liegt im Distrikt Ifanadiana in der Region Vatovavy im Südosten Madagaskars. Sie umfasst rund 245 km² und zählte bei der Volkszählung 2018 9.705 Einwohner. Mit ihrem Nationalpark, ihrer außergewöhnlichen Artenvielfalt, ihrer Kultur und ihrem Naturerbe hat Ranomafana großes touristisches Potenzial.",
+        pcdtMission: "Die Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) ist ein Ort des Dialogs und der Zusammenarbeit für öffentliche, private und gemeinschaftliche Akteure. Sie stärkt das Zusammenwirken vor Ort, fördert Initiativen aus der Region und verfolgt ein gemeinsames Ziel: Ranomafana zu einem nachhaltigen, inklusiven Reiseziel zu machen, das für seine Natur, seine Kultur und seine Wissenschaft bekannt ist.",
         altGendBadge: "Goldenes Abzeichen zu 64 Jahren Unabhängigkeit Madagaskars, 1960–2024, mit der Nationalflagge",
         ariaHome: "Ranomafana – Startseite",
         ariaMainNav: "Hauptnavigation",
@@ -5806,6 +5834,8 @@
         pcdtVicePresident: "Filoha lefitra",
         pcdtEmail: "Manoratra any amin'ny birao:", pcdtEmailBtn: "Mandefasa mailaka any amin'ny PCDT-R",
         altPcdtLogo: "Sary famantarana ny PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtCommune: "Ao amin'ny distrikan'Ifanadiana, faritra Vatovavy, any atsimo atsinanan'i Madagasikara, ny kaominina ambanivohitra Ranomafana. Manodidina ny 245 km² ny velarany ary 9 705 ny mponina tamin'ny fanisam-bahoaka 2018. Noho ny Valan-javaboahary, ny zava-boahary tsy manam-paharoa, ny harena ara-kolontsaina ary ny lova voajanahary ao aminy, manana fahafahana lehibe amin'ny fizahan-tany i Ranomafana.",
+        pcdtMission: "Ny Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) dia sehatra fifanakalozan-kevitra sy fiaraha-miasa mampivondrona ny sehatra ofisialy, ny sehatra tsy miankina ary ny vondrom-piarahamonina. Miasa izy hanamafy ny fiaraha-miasa eo an-toerana, hanandratra ny hetsika avy amin'ny faritra, ary hampiroborobo fahitana iraisana: ny hahatonga an'i Ranomafana ho toerana fizahan-tany maharitra, misokatra ho an'ny rehetra, ary fantatra amin'ny zava-boahary, ny kolontsaina ary ny harena ara-tsiansa.",
         altGendBadge: "Mari-pamantarana volamena ho an’ny faha-64 taonan’ny fahaleovantenan’i Madagasikara, 1960–2024, miaraka amin’ny sainam-pirenena",
         ariaHome: "Ranomafana — fandraisana",
         ariaMainNav: "Fitetezana lehibe",
