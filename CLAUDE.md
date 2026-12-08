@@ -481,7 +481,10 @@ with tags saying where they are from park, VOI, or somewhere else. only have 1 d
 then "include the main attractions such as the swimming pool, park, and the other products"):
 "Photos from around Ranomafana", after the From-canopy-to-hot-springs layers. 17 photos already
 on the site (`HOME_SHOTS`, `renderHomeShots()`), each tagged with its place and a dot for its
-kind (green park, ember VOI, white elsewhere); a tap opens the listing or page. Only one drone
+kind (green park, ember VOI, white elsewhere). A tap opens the photo full screen
+(`#photoView`, `openPhotoView()`; Kyle, 8 Dec 2026: "the thumbnail should fill the full screen
+and show the location"), whole, with its place tag, description, arrows/swipe/arrow keys and a
+"Read about it" button to the listing or page; the About tiles open the same way. Only one drone
 shot (the village from the air): keep it that way. CSS columns show every photo whole; its
 images must not get `sizes="auto"` (Chrome squashes them to 300 × 150), so `offer()` skips it
 for `.home-shot`.

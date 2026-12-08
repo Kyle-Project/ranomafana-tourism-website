@@ -1364,6 +1364,26 @@
     .home-shot:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
     .home-shot .shot-kind { position: absolute; left: 8px; bottom: 8px; max-width: calc(100% - 16px); padding: 5px 10px; border-radius: 999px;
       background: color-mix(in srgb, var(--floor) 84%, transparent); color: var(--mist); font-size: 13px; line-height: 1.25; }
+    /* Full-screen photo (8 Dec 2026, Kyle: "the thumbnail should fill the full screen and
+       show the location"): a tapped home or About tile opens here, whole, with its place
+       and a link on to the listing or page. */
+    .photo-view { position: fixed; inset: 0; z-index: 3100; display: none; flex-direction: column; background: var(--black); color: var(--mist); }
+    .photo-view.active { display: flex; }
+    .pv-stage { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+    .pv-stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .pv-stage img.pv-wait { visibility: hidden; }
+    .pv-close { position: absolute; top: 12px; right: 12px; z-index: 2; background: var(--floor-a75); }
+    .pv-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--mist-a35);
+      background: var(--floor-a75); color: var(--mist); font-size: 22px; cursor: pointer; }
+    .pv-arrow:hover { border-color: var(--gold); color: var(--gold); }
+    .pv-arrow:focus-visible, .pv-close:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .pv-prev { left: 12px; } .pv-next { right: 12px; }
+    .pv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); background: var(--floor); border-top: 1px solid var(--moss); }
+    .pv-place { font-size: 17px; font-weight: 600; }
+    .pv-caption { flex: 1 1 280px; font-size: 15px; line-height: 1.45; color: var(--lichen); margin: 0; }
+    .pv-count { font-size: 14px; color: var(--muted); }
+    @media (max-width: 520px) { .pv-arrow { width: 40px; height: 40px; font-size: 18px; } .pv-prev { left: 6px; } .pv-next { right: 6px; } .pv-bar .btn { width: 100%; justify-content: center; } }
+    @media print { .photo-view { display: none !important; } }
     @media (max-width: 520px) { .home-shots { columns: 2; column-gap: 8px; } .home-shot { margin-bottom: 8px; } .home-shot .shot-kind { font-size: 12px; padding: 4px 8px; left: 6px; bottom: 6px; } }
 
     /* Whole photos (Kyle, 8 Dec 2026: "make sure none of the photos appear
@@ -3311,6 +3331,23 @@
     </div>
   </div>
 
+  <div class="photo-view" id="photoView" role="dialog" aria-modal="true" aria-labelledby="pvPlace" aria-hidden="true">
+    <div class="pv-stage" id="pvStage">
+      <img id="pvImg" src="" alt="">
+      <button class="icon-btn pv-close" type="button" onclick="closePhotoView()" aria-label="Close" data-i18n-aria-label="ariaClose">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+      <button class="pv-arrow pv-prev" type="button" onclick="stepPhotoView(-1)" aria-label="Previous photo" data-i18n-aria-label="galleryPrev">←</button>
+      <button class="pv-arrow pv-next" type="button" onclick="stepPhotoView(1)" aria-label="Next photo" data-i18n-aria-label="galleryNext">→</button>
+    </div>
+    <div class="pv-bar">
+      <span class="shot-kind pv-place" id="pvPlace"></span>
+      <p class="pv-caption" id="pvCaption"></p>
+      <span class="pv-count" id="pvCount"></span>
+      <a class="btn btn-gold" id="pvMore" href="#do"></a>
+    </div>
+  </div>
+
   <script src="data/ranomafana-data.js"></script>
   <script>
     /* =====================================================================
@@ -3471,7 +3508,7 @@
         doorStay: "Stay", doorStaySub: "{stays} lodges, hotels & guesthouses", doorStayShort: "{stays} places",
         doorEat: "Eat", doorEatSub: "{eats} restaurants & snack bars", doorEatShort: "{eats} places",
         doorDo: "Do", doorDoSub: "{dos} trails, springs & visits", doorDoShort: "{dos} things",
-        shotsHeading: "Photos from around Ranomafana", shotsIntro: "Each photo says where it was taken. Tap one to read about the place.", shotsKindPark: "National park", shotsKindVoi: "VOI community reserve", shotsKindOther: "In and around the village", shotsTagPark: "Ranomafana National Park", shotsTagVillage: "Ranomafana from the air", shotsTagNamorona: "Namorona River", aboutShotsHeading: "What to see and do", aboutShotsIntro: "The main attractions in and around Ranomafana, each named on its photo. Tap one to read about it.",
+        photoViewMore: "Read about it", shotsHeading: "Photos from around Ranomafana", shotsIntro: "Each photo says where it was taken. Tap one to see it full screen.", shotsKindPark: "National park", shotsKindVoi: "VOI community reserve", shotsKindOther: "In and around the village", shotsTagPark: "Ranomafana National Park", shotsTagVillage: "Ranomafana from the air", shotsTagNamorona: "Namorona River", aboutShotsHeading: "What to see and do", aboutShotsIntro: "The main attractions in and around Ranomafana, each named on its photo. Tap one to see it full screen.",
         layersEyebrow: "Things to do", layersHeading: "From the canopy to the hot springs",
         layer1Label: "Canopy", layer1Title: "Lemurs in the canopy", layer1Short: "Lemurs",
         layer1Text: "Fourteen (14) species, including the golden bamboo lemur, discovered here in 1986 and the reason this forest is protected. The park opens at 07:00; mid-morning, when the lemurs settle in to feed, is the best time to go in.",
@@ -4173,7 +4210,7 @@
         doorStay: "Dormir", doorStaySub: "{stays} lodges, hôtels et maisons d’hôtes", doorStayShort: "{stays} adresses",
         doorEat: "Manger", doorEatSub: "{eats} restaurants et snacks", doorEatShort: "{eats} adresses",
         doorDo: "Faire", doorDoSub: "{dos} sentiers, sources et visites", doorDoShort: "{dos} idées",
-        shotsHeading: "Photos des environs de Ranomafana", shotsIntro: "Chaque photo indique où elle a été prise. Touchez-en une pour découvrir le lieu.", shotsKindPark: "Parc national", shotsKindVoi: "Réserve communautaire VOI", shotsKindOther: "Au village et alentour", shotsTagPark: "Parc national de Ranomafana", shotsTagVillage: "Ranomafana vu du ciel", shotsTagNamorona: "Rivière Namorona", aboutShotsHeading: "Que voir et que faire", aboutShotsIntro: "Les principaux sites de Ranomafana et des environs, chacun nommé sur sa photo. Touchez-en un pour en savoir plus.",
+        photoViewMore: "En savoir plus", shotsHeading: "Photos des environs de Ranomafana", shotsIntro: "Chaque photo indique où elle a été prise. Touchez-en une pour la voir en plein écran.", shotsKindPark: "Parc national", shotsKindVoi: "Réserve communautaire VOI", shotsKindOther: "Au village et alentour", shotsTagPark: "Parc national de Ranomafana", shotsTagVillage: "Ranomafana vu du ciel", shotsTagNamorona: "Rivière Namorona", aboutShotsHeading: "Que voir et que faire", aboutShotsIntro: "Les principaux sites de Ranomafana et des environs, chacun nommé sur sa photo. Touchez-en un pour le voir en plein écran.",
         layersEyebrow: "À faire", layersHeading: "De la canopée aux sources chaudes",
         layer1Label: "Canopée", layer1Title: "Les lémuriens dans la canopée", layer1Short: "Lémuriens",
         layer1Text: "Quatorze (14) espèces, dont l’hapalémur doré, découvert ici en 1986 et à l’origine de la protection de cette forêt. Le parc ouvre à 7 h ; le milieu de matinée, quand les lémuriens s’installent pour manger, est le meilleur moment pour y entrer.",
@@ -4866,7 +4903,7 @@
         doorStay: "Schlafen", doorStaySub: "{stays} Lodges, Hotels & Gästehäuser", doorStayShort: "{stays} Orte",
         doorEat: "Essen", doorEatSub: "{eats} Restaurants & Imbisse", doorEatShort: "{eats} Orte",
         doorDo: "Erleben", doorDoSub: "{dos} Wege, Quellen & Besuche", doorDoShort: "{dos} Ideen",
-        shotsHeading: "Fotos rund um Ranomafana", shotsIntro: "Jedes Foto zeigt, wo es entstanden ist. Tippen Sie auf eines, um mehr über den Ort zu lesen.", shotsKindPark: "Nationalpark", shotsKindVoi: "VOI-Gemeindereservat", shotsKindOther: "Im Ort und in der Umgebung", shotsTagPark: "Nationalpark Ranomafana", shotsTagVillage: "Ranomafana aus der Luft", shotsTagNamorona: "Fluss Namorona", aboutShotsHeading: "Sehen und erleben", aboutShotsIntro: "Die wichtigsten Sehenswürdigkeiten in und um Ranomafana, jede auf ihrem Foto benannt. Tippen Sie auf eine, um mehr zu lesen.",
+        photoViewMore: "Mehr dazu", shotsHeading: "Fotos rund um Ranomafana", shotsIntro: "Jedes Foto zeigt, wo es entstanden ist. Tippen Sie auf eines, um es bildschirmfüllend zu sehen.", shotsKindPark: "Nationalpark", shotsKindVoi: "VOI-Gemeindereservat", shotsKindOther: "Im Ort und in der Umgebung", shotsTagPark: "Nationalpark Ranomafana", shotsTagVillage: "Ranomafana aus der Luft", shotsTagNamorona: "Fluss Namorona", aboutShotsHeading: "Sehen und erleben", aboutShotsIntro: "Die wichtigsten Sehenswürdigkeiten in und um Ranomafana, jede auf ihrem Foto benannt. Tippen Sie auf eine, um sie bildschirmfüllend zu sehen.",
         layersEyebrow: "Erleben", layersHeading: "Vom Kronendach bis zu den heißen Quellen",
         layer1Label: "Kronendach", layer1Title: "Lemuren im Kronendach", layer1Short: "Lemuren",
         layer1Text: "Vierzehn (14) Arten, darunter der Goldene Bambuslemur, 1986 hier entdeckt und der Grund, warum dieser Wald geschützt ist. Der Park öffnet um 7 Uhr; am besten gehen Sie am Vormittag hinein, wenn die Lemuren zum Fressen kommen.",
@@ -5559,7 +5596,7 @@
         doorStay: "Hatoriana", doorStaySub: "Lodge, hotely ary trano fandraisam-bahiny {stays}", doorStayShort: "Toerana {stays}",
         doorEat: "Hisakafoana", doorEatSub: "Trano fisakafoanana sy sakafo maivana {eats}", doorEatShort: "Toerana {eats}",
         doorDo: "Hatao", doorDoSub: "Lalana, loharano ary fitsidihana {dos}", doorDoShort: "Zavatra {dos}",
-        shotsHeading: "Sary manodidina an'i Ranomafana", shotsIntro: "Samy milaza ny toerana nakana azy ny sary tsirairay. Tsindrio ny iray raha hamaky momba ilay toerana.", shotsKindPark: "Valan-javaboahary", shotsKindVoi: "Tahiry iombonana VOI", shotsKindOther: "Ao an-tanàna sy ny manodidina", shotsTagPark: "Valan-javaboaharin'i Ranomafana", shotsTagVillage: "Ranomafana jerena avy eny ambony", shotsTagNamorona: "Renirano Namorona", aboutShotsHeading: "Izay hojerena sy hatao", aboutShotsIntro: "Ireo toerana tsara indrindra ao Ranomafana sy ny manodidina, samy voasoratra eo amin'ny sariny ny anarany. Tsindrio ny iray raha hamaky momba azy.",
+        photoViewMore: "Hamaky bebe kokoa", shotsHeading: "Sary manodidina an'i Ranomafana", shotsIntro: "Samy milaza ny toerana nakana azy ny sary tsirairay. Tsindrio ny iray raha hijery azy amin'ny efijery feno.", shotsKindPark: "Valan-javaboahary", shotsKindVoi: "Tahiry iombonana VOI", shotsKindOther: "Ao an-tanàna sy ny manodidina", shotsTagPark: "Valan-javaboaharin'i Ranomafana", shotsTagVillage: "Ranomafana jerena avy eny ambony", shotsTagNamorona: "Renirano Namorona", aboutShotsHeading: "Izay hojerena sy hatao", aboutShotsIntro: "Ireo toerana tsara indrindra ao Ranomafana sy ny manodidina, samy voasoratra eo amin'ny sariny ny anarany. Tsindrio ny iray raha hijery azy amin'ny efijery feno.",
         layersEyebrow: "Zavatra atao", layersHeading: "Avy eny an-tampon'ny hazo ka hatrany amin'ny rano mafana",
         layer1Label: "Tampon'ny ala", layer1Title: "Gidro eny an-tampon'ny hazo", layer1Short: "Gidro",
         layer1Text: "Karazany efatra ambin'ny folo (14), anisan'izany ny gidro volamena mpihinam-bolo, hita teto tamin'ny 1986 ary antony iarovana ity ala ity. Misokatra amin'ny 7 ora maraina ny valan-javaboahary; eo antenatenan'ny maraina, rehefa manomboka misakafo ny gidro, no fotoana tsara indrindra hidirana.",
@@ -7580,12 +7617,12 @@
     function renderShots(list, id) {
       const box = document.getElementById(id);
       if (!box) return;
-      box.innerHTML = list.map((p) => {
+      box.innerHTML = list.map((p, i) => {
         const row = p.do ? bySlug(doData, p.do) : null;
         const place = p.place ? t(p.place) : row ? row.name : p.kind === 'park' ? t('shotsTagPark') : '';
         const alt = p.alt ? t(p.alt) : photoAlt(p.src) || place;
         const href = p.href || (p.kind === 'park' ? '#park' : '#do');
-        const click = p.do ? ` onclick="return openDoBySlug('${p.do}')"` : '';
+        const click = ` onclick="return openPhotoView('${id}', ${i})"`;
         return `
         <a class="home-shot" href="${href}"${click}>
           <img src="${esc(p.src)}" alt="${esc(alt)}" loading="lazy" sizes="(max-width: 520px) 50vw, 25vw">
@@ -7593,6 +7630,76 @@
         </a>`;
       }).join('');
     }
+    /* The full-screen photo: the tile's photo whole, its place, its description and a
+       link on (the listing's pop-up, or the page). Arrows, arrow keys and a swipe step
+       through the same set; Escape or the cross closes it. */
+    const SHOT_SETS = { homeShots: () => HOME_SHOTS, aboutShots: () => ABOUT_SHOTS };
+    let photoView = null;
+    function openPhotoView(id, i) {
+      const list = SHOT_SETS[id]();
+      const n = list.length;
+      i = ((i % n) + n) % n;
+      const p = list[i];
+      const row = p.do ? bySlug(doData, p.do) : null;
+      const place = p.place ? t(p.place) : row ? row.name : p.kind === 'park' ? t('shotsTagPark') : '';
+      const box = document.getElementById('photoView');
+      if (!box.classList.contains('active')) {
+        photoView = { returnFocus: document.activeElement };
+        box.classList.add('active');
+        box.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('no-scroll');
+      }
+      Object.assign(photoView, { id, i });
+      const img = document.getElementById('pvImg');
+      // Hide the last photo until the next one has loaded, so a slow connection never
+      // shows one photo under another's place and description.
+      if (img.getAttribute('src') !== p.src) {
+        img.classList.add('pv-wait');
+        img.onload = img.onerror = () => img.classList.remove('pv-wait');
+        img.src = p.src;
+      }
+      img.alt = p.alt ? t(p.alt) : photoAlt(p.src) || place;
+      const tag = document.getElementById('pvPlace');
+      tag.className = `shot-kind pv-place shot-kind--${p.kind}`;
+      tag.textContent = place;
+      document.getElementById('pvCaption').textContent = img.alt === place ? '' : img.alt;
+      document.getElementById('pvCount').textContent = `${i + 1} / ${n}`;
+      const more = document.getElementById('pvMore');
+      more.href = p.href || (p.kind === 'park' ? '#park' : '#do');
+      more.textContent = t('photoViewMore');
+      more.onclick = () => { closePhotoView(); return p.do ? openDoBySlug(p.do) : true; };
+      document.querySelector('#photoView .pv-close').focus({ preventScroll: true });
+      return false;
+    }
+    function stepPhotoView(step) { if (photoView) openPhotoView(photoView.id, photoView.i + step); }
+    function closePhotoView() {
+      const box = document.getElementById('photoView');
+      if (!box.classList.contains('active')) return;
+      box.classList.remove('active');
+      box.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('no-scroll');
+      const back = photoView && photoView.returnFocus;
+      photoView = null;
+      if (back && document.contains(back)) back.focus({ preventScroll: true });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (!photoView) return;
+      if (e.key === 'Escape') { e.stopImmediatePropagation(); closePhotoView(); }
+      if (e.key === 'ArrowRight') stepPhotoView(1);
+      if (e.key === 'ArrowLeft') stepPhotoView(-1);
+    }, true);
+    (() => {
+      let x0 = null;
+      const stage = document.getElementById('pvStage');
+      if (!stage) return;
+      stage.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+      stage.addEventListener('touchend', (e) => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0;
+        x0 = null;
+        if (Math.abs(dx) > 50) stepPhotoView(dx < 0 ? 1 : -1);
+      });
+    })();
     /* About Ranomafana's photos of the village and the valley (Kyle, 26 Oct 2026). */
     const TOWN_PHOTOS = [
       { src: 'images/ranomafana-village-rainbow.jpg', alt: 'altTownRainbow' },
