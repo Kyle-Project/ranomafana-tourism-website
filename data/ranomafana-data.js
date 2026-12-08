@@ -174,9 +174,6 @@ const stayData = [
       { src: "images/setam-lodge-valley-view.jpg", alt: "Forested hills seen from the terrace at Setam Lodge" },
       { src: "images/setam-lodge-bar.jpg", alt: "The wooden bar at Setam Lodge" },
       { src: "images/setam-lodge-gift-table.jpg", alt: "Woven bags and toy lemurs on a table in the dining room at Setam Lodge" },
-      { src: "images/setam-lodge-aerial-view.jpg", alt: "Aerial view of Setam Lodge" },
-      { src: "images/setam-lodge-entrance-path.jpg", alt: "Entrance path at Setam Lodge" },
-      { src: "images/setam-lodge-dining-hall.jpg", alt: "Dining hall at Setam Lodge" },
       { src: "images/setam-lodge-terrace-view.jpg", alt: "Terrace view at Setam Lodge" }
     ],
     contact: {
@@ -219,10 +216,7 @@ const stayData = [
       { src: "images/foret-australe-reception.jpg", alt: "Terrace tables outside reception at Forêt Australe" },
       { src: "images/foret-australe-dining-room.jpg", alt: "The dining room at Forêt Australe" },
       { src: "images/foret-australe-road-signs.jpg", alt: "The Forêt Australe signs on the road" },
-      { src: "images/foret-astral-exterior.jpg", alt: "Forêt Australe exterior" },
-      { src: "images/foret-astral-room.webp", alt: "Room at Forêt Australe" },
-      { src: "images/foret-astral-landscaping.jpg", alt: "Landscaping at Forêt Australe" },
-      { src: "images/foret-astral-reception.jpg", alt: "Reception at Forêt Australe" }
+      { src: "images/foret-astral-exterior.jpg", alt: "Forêt Australe exterior" }
     ],
     contact: { phone: "+261 34 16 391 74", email: "austhotel@moov.mg", website: "", social: "https://www.facebook.com/p/For%C3%AAt-Australe-61553678471858/", note: "Also austhotel309@gmail.com." }
   },
@@ -233,7 +227,7 @@ const stayData = [
     price: "270,000–350,000 Ar / night",
     toGate: 6,
     rating: "4.0 (Tripadvisor, 157 reviews)",
-    img: "images/hotel-thermal-exterior.jpg",
+    img: "images/hotel-thermal-drive.jpg",
     wifi: true, hotWater: true, restaurant: true, parking: true,
     wifiNote: "In the rooms",
     verified: true,
@@ -248,12 +242,11 @@ const stayData = [
     ratesNote: "High season runs April to November.",
     features: ["Three (3) hot-spring tubs for up to 8 people each, open to non-residents by booking", "Spa with massages, and a gym", "Bar with a wide choice of rhum arrangé", "Nature walk and river access"],
     gallery: [
-      { src: "images/hotel-thermal-exterior.jpg", alt: "Hotel Thermal exterior" },
+      { src: "images/hotel-thermal-drive.jpg", alt: "The drive up to Hotel Thermal's creeper-covered buildings, below forested hills", credit: "RAMAMINIAINA Andriamamonjy, CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Paysage_verte.jpg" },
+      { src: "images/hotel-thermal-room-blocks.jpg", alt: "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges", credit: "Harena61, CC BY-SA 4.0, cropped", creditUrl: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Thermal_de_Ranomafana.jpg" },
       { src: "images/hotel-thermal-aerial.jpg", alt: "Aerial view of Hotel Thermal and the thermal complex" },
       { src: "images/hotel-thermal-room.jpg", alt: "Bedroom at Hotel Thermal" },
-      { src: "images/hotel-thermal-garden.jpg", alt: "Garden at Hotel Thermal" },
-      { src: "images/hotel-thermal-landscaping.jpg", alt: "Landscaping at Hotel Thermal" },
-      { src: "images/hotel-thermal-room-blocks.jpg", alt: "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges", credit: "Harena61, CC BY-SA 4.0, cropped", creditUrl: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Thermal_de_Ranomafana.jpg" }
+      { src: "images/hotel-thermal-garden.jpg", alt: "Garden at Hotel Thermal" }
     ],
     contact: { phone: "+261 34 75 512 26 / +261 32 12 511 26", email: "thermal@lerelais.mg", website: "https://thermal-ranomafana.mg/en/home/", social: "https://www.facebook.com/thermalranomafana/", note: "63 km from Fianarantsoa." }
   },
@@ -1148,7 +1141,7 @@ const eatData = [
     type: "french",
     rating: "3.6 (Tripadvisor, 294 reviews)",
     price: "$$$",
-    img: "images/setam-lodge-dining-hall.jpg",
+    img: "images/setam-lodge-bar.jpg",
     verified: true,
     asOf: "2026-11",
     sourceNote: "The 70,000 Ar set menu from Kyle, 4 Nov 2026 (the same as on the Setam Lodge listing). Breakfast prices from his notes of 11 Oct 2026. The bar and terrace view are from Kyle's photos of 4 Nov 2026.",
@@ -1156,7 +1149,6 @@ const eatData = [
     highlights: ["Set menus", "Canopy views", "70 seats — groups welcome"],
     meals: ["Breakfast: 25,000 Ar continental, 30,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
     gallery: [
-      { src: "images/setam-lodge-dining-hall.jpg", alt: "Dining hall at Setam Lodge" },
       { src: "images/setam-lodge-bar.jpg", alt: "The wooden bar at Setam Lodge" },
       { src: "images/setam-lodge-valley-view.jpg", alt: "Forested hills seen from the terrace at Setam Lodge" }
     ],

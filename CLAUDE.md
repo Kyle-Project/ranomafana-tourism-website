@@ -37,7 +37,17 @@ the basins there and add the photos to the site"). Photos from Google Images are
 someone else's and can't be used; only free-licensed ones were taken, from Wikimedia
 Commons: Station Thermale's two pools (`station-thermale-basins.jpg`, 2023) and Hotel
 Thermal's stone room blocks (`hotel-thermal-room-blocks.jpg`, 2024). These show the
-places themselves, not stand-ins. A gallery entry carries `credit` and `creditUrl`;
+places themselves, not stand-ins. Later the same day (Kyle: "make sure none of the
+photos appear cropped. also ensure that the hotels have good quality pictures") a third,
+Hotel Thermal's drive (`hotel-thermal-drive.jpg`, 2024), became its card photo, and
+photos under ~600 px were taken out of hotel galleries that had better ones (Setam
+Lodge's aerial, entrance path and dining hall; Forêt Australe's old room, landscaping
+and reception; Hotel Thermal's exterior and landscaping; files kept, unused). The
+Setam Lodge Dining Hall card is now its bar photo. **Whole photos:** a "Whole photos"
+rule near the end of the `<style>` block shows every content photo in full
+(`object-fit: contain` on a dark panel), overriding `imgPosition`; only page-title
+backgrounds (`.bg-photo`) and the slideshow's blurred backdrop still fill their space.
+Add a new photo frame's selector to that rule. A gallery entry carries `credit` and `creditUrl`;
 `photoCredit()` prints them under the listing's photos, in the Photo gallery caption
 and in its pop-up (a licence condition). Record each in `images/PHOTO-CREDITS.md`.
 
@@ -482,7 +492,9 @@ Tourism Rationale", 15 Oct 2026) was worked into the site on 16 Oct 2026.
     can't seek in a video; GitHub Pages can.
   - **"Why your visit matters":** "On the fence about visiting?", "Who your visit
     supports" (`who1`–`who8`) and "By the numbers" (visitors before and since the
-    pandemic, the town's 20,000 people). It used to sit on the About page; Kyle asked on
+    pandemic, and the commune's 9,705 people at the 2018 census, which replaced "20,000"
+    across the site on 8 Dec 2026 at Kyle's word; source: PCDT-R's text, also beside the
+    drone film on About Ranomafana, on the home page and on the Contact page). It used to sit on the About page; Kyle asked on
     20 Oct 2026 for it to be on a different page from the team. The same day he asked
     for it to keep some of the MNP story but to focus, in the end, on what ecotourism
     does for the community. So the paragraphs pair how fees fund the park with where

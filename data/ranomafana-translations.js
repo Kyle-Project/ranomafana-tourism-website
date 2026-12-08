@@ -170,9 +170,6 @@ const LISTING_TRANSLATIONS = {
           "Forested hills seen from the terrace at Setam Lodge",
           "The wooden bar at Setam Lodge",
           "Woven bags and toy lemurs on a table in the dining room at Setam Lodge",
-          "Aerial view of Setam Lodge",
-          "Entrance path at Setam Lodge",
-          "Dining hall at Setam Lodge",
           "Terrace view at Setam Lodge"
         ],
         "fr": [
@@ -186,9 +183,6 @@ const LISTING_TRANSLATIONS = {
           "Setam Lodge : les collines boisées vues de la terrasse",
           "Setam Lodge : le bar en bois",
           "Setam Lodge : des sacs tressés et des lémuriens en peluche sur une table de la salle à manger",
-          "Setam Lodge vu du ciel",
-          "Setam Lodge : l’allée d’entrée",
-          "Setam Lodge : la salle à manger",
           "Setam Lodge : la vue depuis la terrasse"
         ],
         "de": [
@@ -202,9 +196,6 @@ const LISTING_TRANSLATIONS = {
           "Setam Lodge: bewaldete Hügel, von der Terrasse aus gesehen",
           "Setam Lodge: die Holzbar",
           "Setam Lodge: geflochtene Taschen und Stofflemuren auf einem Tisch im Speisesaal",
-          "Setam Lodge aus der Luft",
-          "Setam Lodge: der Weg zum Eingang",
-          "Setam Lodge: der Speisesaal",
           "Setam Lodge: Blick von der Terrasse"
         ],
         "mg": [
@@ -218,9 +209,6 @@ const LISTING_TRANSLATIONS = {
           "Setam Lodge: ireo havoana misy ala jerena avy eo amin'ny terasy",
           "Setam Lodge: ny bar hazo",
           "Setam Lodge: kitapo natenona sy varika kilalao eo ambony latabatra ao amin'ny efitrano fisakafoana",
-          "Setam Lodge jerena avy eny ambony",
-          "Setam Lodge: ny lalana fidirana",
-          "Setam Lodge: ny efitrano fisakafoana",
           "Setam Lodge: ny fijery avy eo amin'ny terasy"
         ]
       }
@@ -290,10 +278,7 @@ const LISTING_TRANSLATIONS = {
           "Terrace tables outside reception at Forêt Australe",
           "The dining room at Forêt Australe",
           "The Forêt Australe signs on the road",
-          "Forêt Australe exterior",
-          "Room at Forêt Australe",
-          "Landscaping at Forêt Australe",
-          "Reception at Forêt Australe"
+          "Forêt Australe exterior"
         ],
         "fr": [
           "Forêt Australe : des bungalows au toit de chaume parmi les arbres",
@@ -305,10 +290,7 @@ const LISTING_TRANSLATIONS = {
           "Forêt Australe : les tables de la terrasse devant la réception",
           "Forêt Australe : la salle à manger",
           "Forêt Australe : les panneaux au bord de la route",
-          "Forêt Australe : vue extérieure",
-          "Forêt Australe : une chambre",
-          "Forêt Australe : les jardins",
-          "Forêt Australe : la réception"
+          "Forêt Australe : vue extérieure"
         ],
         "de": [
           "Forêt Australe: strohgedeckte Bungalows zwischen den Bäumen",
@@ -320,10 +302,7 @@ const LISTING_TRANSLATIONS = {
           "Forêt Australe: Tische auf der Terrasse vor der Rezeption",
           "Forêt Australe: der Speisesaal",
           "Forêt Australe: die Schilder an der Straße",
-          "Forêt Australe: Außenansicht",
-          "Forêt Australe: ein Zimmer",
-          "Forêt Australe: die Gartenanlage",
-          "Forêt Australe: die Rezeption"
+          "Forêt Australe: Außenansicht"
         ],
         "mg": [
           "Forêt Australe: bungalow misy tafo bozaka eny anelanelan'ny hazo",
@@ -335,10 +314,7 @@ const LISTING_TRANSLATIONS = {
           "Forêt Australe: latabatra eo amin'ny terasy manoloana ny fandraisana vahiny",
           "Forêt Australe: ny efitrano fisakafoana",
           "Forêt Australe: ireo takelaka eo amoron-dalana",
-          "Forêt Australe: ny ivelany",
-          "Forêt Australe: efitrano iray",
-          "Forêt Australe: ny zaridaina",
-          "Forêt Australe: ny fandraisana vahiny"
+          "Forêt Australe: ny ivelany"
         ]
       }
     },
@@ -430,36 +406,32 @@ const LISTING_TRANSLATIONS = {
       },
       "gallery[].alt": {
         "en": [
-          "Hotel Thermal exterior",
+          "The drive up to Hotel Thermal's creeper-covered buildings, below forested hills",
+          "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges",
           "Aerial view of Hotel Thermal and the thermal complex",
           "Bedroom at Hotel Thermal",
-          "Garden at Hotel Thermal",
-          "Landscaping at Hotel Thermal",
-          "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges"
+          "Garden at Hotel Thermal"
         ],
         "fr": [
-          "Hotel Thermal : vue extérieure",
+          "L’allée qui monte vers les bâtiments de l’Hotel Thermal couverts de lierre, sous les collines boisées",
+          "Deux des bâtiments de chambres en pierre de l’Hotel Thermal, couverts de lierre, au-dessus de haies taillées",
           "L’Hôtel Thermal et le complexe thermal vus du ciel",
           "Hotel Thermal : une chambre",
-          "Hotel Thermal : le jardin",
-          "Hotel Thermal : les jardins",
-          "Deux des bâtiments de chambres en pierre de l’Hotel Thermal, couverts de lierre, au-dessus de haies taillées"
+          "Hotel Thermal : le jardin"
         ],
         "de": [
-          "Hotel Thermal: Außenansicht",
+          "Die Zufahrt zu den efeubewachsenen Gebäuden des Hotel Thermal unter bewaldeten Hügeln",
+          "Zwei der efeubewachsenen Steinhäuser mit den Zimmern des Hotel Thermal, davor geschnittene Hecken",
           "Hotel Thermal und die Thermalanlage aus der Luft",
           "Hotel Thermal: ein Zimmer",
-          "Hotel Thermal: der Garten",
-          "Hotel Thermal: die Gartenanlage",
-          "Zwei der efeubewachsenen Steinhäuser mit den Zimmern des Hotel Thermal, davor geschnittene Hecken"
+          "Hotel Thermal: der Garten"
         ],
         "mg": [
-          "Hotel Thermal: ny ivelany",
+          "Ny lalana miakatra mankany amin'ireo tranon'ny Hotel Thermal rakotry ny zavamaniry mandady, eo ambanin'ny havoana misy ala",
+          "Trano vato roa misy efitrano ao amin'ny Hotel Thermal, rakotra zavamaniry mandady, eo ambonin'ny fefy maitso voakarakara",
           "Ny Hotel Thermal sy ny toeram-pandroana rano mafana jerena avy eny ambony",
           "Hotel Thermal: efitrano iray",
-          "Hotel Thermal: ny zaridaina",
-          "Hotel Thermal: ny zaridaina",
-          "Trano vato roa misy efitrano ao amin'ny Hotel Thermal, rakotra zavamaniry mandady, eo ambonin'ny fefy maitso voakarakara"
+          "Hotel Thermal: ny zaridaina"
         ]
       }
     },
@@ -3315,22 +3287,18 @@ const LISTING_TRANSLATIONS = {
       },
       "gallery[].alt": {
         "en": [
-          "Dining hall at Setam Lodge",
           "The wooden bar at Setam Lodge",
           "Forested hills seen from the terrace at Setam Lodge"
         ],
         "fr": [
-          "Setam Lodge : la salle à manger",
           "Setam Lodge : le bar en bois",
           "Setam Lodge : les collines boisées vues de la terrasse"
         ],
         "de": [
-          "Setam Lodge: der Speisesaal",
           "Setam Lodge: die Holzbar",
           "Setam Lodge: bewaldete Hügel, von der Terrasse aus gesehen"
         ],
         "mg": [
-          "Setam Lodge: ny efitrano fisakafoana",
           "Setam Lodge: ny bar hazo",
           "Setam Lodge: ireo havoana misy ala jerena avy eo amin'ny terasy"
         ]

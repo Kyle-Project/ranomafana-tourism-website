@@ -1343,6 +1343,19 @@
       .brand { min-height: 44px; }
     }
 
+    /* Whole photos (Kyle, 8 Dec 2026: "make sure none of the photos appear
+       cropped"). Every content photo shows in full, centred on a dark panel,
+       instead of being trimmed to fill its frame; this also overrides any
+       imgPosition framing. Only the page-title backgrounds (.bg-photo) and the
+       slideshow's blurred backdrop still fill their space: text sits on them. */
+    .layer-media img, .post-photo img, .welcome-main img, .welcome-inset img,
+    .split-media img, .story-card-media img, .story-hero img, .lcard-media img,
+    .wild-photo img, .park-photo img, .town-photo img, .mini-card-thumb img,
+    .guide-intro img, .hub-card img, .out-photo img, .why-card-media img,
+    .gallery-feature img, .thumb img, .show-thumb img {
+      object-fit: contain !important; object-position: center !important; background: var(--floor);
+    }
+
     @media print {
       :root {
         --floor: var(--print-paper); --canopy: var(--print-paper); --band: var(--print-paper); --under: var(--print-paper); --ph: var(--print-rule-lt);
@@ -1756,6 +1769,8 @@
               <select class="sort-select" id="staySort" onchange="sortStays(this.value)">
                 <option value="rec" data-i18n="sortRec">Recommended</option>
                 <option value="gate" data-i18n="sortGate">Nearest the park</option>
+                <option value="priceLow" data-i18n="sortPriceLow">Price: low to high</option>
+                <option value="priceHigh" data-i18n="sortPriceHigh">Price: high to low</option>
                 <option value="rating" data-i18n="sortRating">Rating</option>
                 <option value="name" data-i18n="sortName">Name A–Z</option>
               </select>
@@ -2614,7 +2629,7 @@
             <span class="eyebrow" data-i18n="ecoEyebrow">Why your visit matters</span>
             <h2 id="eco-h" class="display d-56" data-i18n="ecoHeading" data-i18n-html>On the fence about visiting? <em>This is for you.</em></h2>
             <div class="stack g-16">
-              <p class="lede" data-i18n="ecoText1">The rainforest, the lemurs and the hot springs bring international and Malagasy visitors to Ranomafana, and the people who feel that most are the ones who live here: the town’s 20,000 residents and the villages around the park.</p>
+              <p class="lede" data-i18n="ecoText1">The rainforest, the lemurs and the hot springs bring international and Malagasy visitors to Ranomafana, and the people who feel that most are the ones who live here: the 9,705 people of the commune and the villages around the park.</p>
               <p class="lede" data-i18n="ecoText2">Ecotourism brings money into the valley. Entrance fees, guided tours and other park activities help pay for looking after the park, protecting its wildlife and supporting research, and much of what you spend goes to people who live here: the guides who lead every walk, and the cooks, hosts and craft sellers from Ranomafana and the villages around it.</p>
               <p class="lede" data-i18n="ecoText3">Since 1991, Madagascar National Parks (MNP) has managed Ranomafana National Park, under the supervision of Madagascar’s Ministry of Environment and Sustainable Development. Part of its mission is to involve local communities in conservation, and here they take part as guides, escorts, porters, cooks and labourers. The villages look after the forest themselves, too: local associations called VOIs manage parts of it, and at VOI Mitsinjo, by Ambatolahy, and VOI Ambohimagneva, the fees go straight to the village and the people who live there.</p>
             </div>
@@ -2642,7 +2657,7 @@
           <h2 id="num-h" data-i18n="ecoNumbersHeading">By the numbers</h2>
           <div><strong>~19,000</strong><span data-i18n="num1Text">international visitors a year before the COVID-19 pandemic</span></div>
           <div><strong>~3,500</strong><span data-i18n="num2Text">a year since: fewer than one (1) in five (5) of the visitors it once had</span></div>
-          <div><strong>20,000</strong><span data-i18n="num3Text">people live in Ranomafana, many working in its hotels, restaurants and shops</span></div>
+          <div><strong>9,705</strong><span data-i18n="num3Text">people live in the commune of Ranomafana (2018 census), many working in its hotels, restaurants and shops</span></div>
         </div>
         <div class="split">
           <div class="stack g-16">
@@ -2675,7 +2690,7 @@
           <span class="next-arrow" aria-hidden="true">→</span>
         </a>
       </section>
-      <p class="wrap page-note" data-i18n="whySources">Sources: Madagascar’s size and place from Wikipedia (Madagascar); its 88 million years of isolation, the share of its species found nowhere else, and where lemurs and leaf-tailed geckos come from, from Wikipedia (Wildlife of Madagascar; Lemur; Uroplatus); Madagascar’s income level from the World Bank’s country classification (2025–26); the park’s size, lemur count, dates and distances from Madagascar National Parks and this guide’s own local notes (October 2026); how tourism protects the forest from this guide’s own rationale (October 2026); visitor numbers, Ranomafana’s population, Madagascar National Parks’ role and the work local people do around the park from this guide’s own local notes (October 2026); the guides’ association from its notice at the park office (2026); the community reserves from their listings in this guide. Maps drawn for this guide from Natural Earth (public domain) and OpenStreetMap (© OpenStreetMap contributors, ODbL), October 2026.</p>
+      <p class="wrap page-note" data-i18n="whySources">Sources: Madagascar’s size and place from Wikipedia (Madagascar); its 88 million years of isolation, the share of its species found nowhere else, and where lemurs and leaf-tailed geckos come from, from Wikipedia (Wildlife of Madagascar; Lemur; Uroplatus); Madagascar’s income level from the World Bank’s country classification (2025–26); the park’s size, lemur count, dates and distances from Madagascar National Parks and this guide’s own local notes (October 2026); how tourism protects the forest from this guide’s own rationale (October 2026); Ranomafana’s population from the 2018 census, as given by PCDT-R (December 2026); visitor numbers, Madagascar National Parks’ role and the work local people do around the park from this guide’s own local notes (October 2026); the guides’ association from its notice at the park office (2026); the community reserves from their listings in this guide. Maps drawn for this guide from Natural Earth (public domain) and OpenStreetMap (© OpenStreetMap contributors, ODbL), October 2026.</p>
     </section>
 
     <!-- ========================================================= OVERVIEWS -->
@@ -2736,28 +2751,36 @@
           <div class="stat"><b>43,550</b><span data-i18n="glance1">hectares of montane rainforest</span></div>
           <div class="stat"><b>14</b><span data-i18n="glance2">kinds of lemur</span></div>
           <div class="stat"><b>125</b><span data-i18n="glance3">kinds of bird</span></div>
-          <div class="stat"><b>20,000</b><span data-i18n="glance4">people in the town</span></div>
+          <div class="stat"><b>9,705</b><span data-i18n="glance4">people in the commune (2018 census)</span></div>
         </div>
       </section>
       <!-- Kyle's photos of the village and the country around it (26 Oct 2026).
            Order (Kyle, 26 Oct 2026): At a glance, then these photos, then the text. The tiles come from TOWN_PHOTOS in the script (renderTownPhotos()); they
            also appear in the Photo gallery under "Village & culture". -->
       <section class="wrap stack g-24" style="padding-top: 56px;" aria-labelledby="rano-photos-h">
-        <h2 id="rano-photos-h" class="display d-44" data-i18n="ranoPhotosHeading" data-i18n-html>The village and <em>the valley</em></h2>
+        <h2 id="rano-photos-h" class="display d-44" data-i18n="ranoPhotosHeading" data-i18n-html>The village, the people and <em>the valley</em></h2>
         <p class="lede" data-i18n="ranoPhotosIntro">Life along the RN25, the river and the hills around town. Tap a photo to see it larger.</p>
         <div class="town-photos" id="townPhotos"></div>
         <!-- Drone footage of the village, 30 Aug 2026 (from the Trail Ranomafana footage Kyle
              sent on 16 Nov 2026). Silent: the drone records no sound. preload="none": nothing
              downloads until someone presses play. -->
-        <div class="split film" style="align-items: center;">
-          <video class="film-wide" controls preload="none" playsinline muted width="960" height="540"
-                 data-poster="images/ranomafana-village-aerial.jpg"
-                 aria-label="Film: Ranomafana from the air" data-i18n-aria-label="airFilmLabel">
-            <source src="videos/ranomafana-from-the-air.mp4" type="video/mp4">
-          </video>
-          <div class="stack g-16">
-            <h3 class="display d-44" data-i18n="airFilmHeading" data-i18n-html>Ranomafana <em>from the air.</em></h3>
-            <p class="lede" data-i18n="airFilmText">A drone flight over the village on a cloudy morning at the end of August: the Namorona River on one side, the RN25 and the town’s roofs on the other, and the forested hills above. Forty (40) seconds, no sound.</p>
+        <!-- Beside the film: PCDT-R's text about Ranomafana and the platform (Kyle, 8 Dec
+             2026: "also add it next to the drone shot"). The film's own description sits
+             under it as a caption. -->
+        <div class="split film" style="align-items: start;">
+          <div class="stack g-10">
+            <video class="film-wide" controls preload="none" playsinline muted width="960" height="540"
+                   data-poster="images/ranomafana-village-aerial.jpg"
+                   aria-label="Film: Ranomafana from the air" data-i18n-aria-label="airFilmLabel">
+              <source src="videos/ranomafana-from-the-air.mp4" type="video/mp4">
+            </video>
+            <p class="small-muted" data-i18n="airFilmText">A drone flight over the village on a cloudy morning at the end of August: the Namorona River on one side, the RN25 and the town’s roofs on the other, and the forested hills above. Forty (40) seconds, no sound.</p>
+          </div>
+          <div class="stack g-16 pcdt-about">
+            <h3 class="display d-44" data-i18n="pcdtAboutHeading">Ranomafana and its tourism platform, PCDT-R</h3>
+            <p data-i18n="pcdtCommune">The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245&nbsp;km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.</p>
+            <p data-i18n="pcdtMission">The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.</p>
+            <a class="text-link" href="#contact"><span data-i18n="contactHeading">Contact PCDT-R</span></a>
           </div>
         </div>
       </section>
@@ -2768,7 +2791,7 @@
           <article class="info-card"><h3 data-i18n="ranoNameTitle">The name</h3><p data-i18n="ranoNameText" data-i18n-html><em>Rano mafana</em> means hot water in Malagasy. Thermal springs rise at the bottom of the valley, and the village pool, Station Thermale, is a short walk from most lodges.</p></article>
           <article class="info-card"><h3 data-i18n="ranoParkTitle">The national park</h3><p data-i18n="ranoParkText">43,550 hectares of montane rainforest, a national park since 1991 and a UNESCO World Heritage Site since 2007, run by Madagascar National Parks. The golden bamboo lemur was discovered here in 1986, and it is the reason the forest is protected.</p></article>
           <article class="info-card"><h3 data-i18n="ranoWildTitle">Wildlife</h3><p data-i18n="ranoWildText">Fourteen (14) kinds of lemur and 125 kinds of bird, many found only in Madagascar, with chameleons, leaf-tailed geckos and tree frogs that come out after dark.</p></article>
-          <article class="info-card"><h3 data-i18n="ranoTownTitle">The town</h3><p data-i18n="ranoTownText">About 20,000 people live in Ranomafana and the villages around the park. The village sits by the hot springs; the park entrance, at Ambodiamontana, is about 7 km up the RN25, with the Namorona River beside the road most of the way.</p></article>
+          <article class="info-card"><h3 data-i18n="ranoTownTitle">The town</h3><p data-i18n="ranoTownText">The commune of Ranomafana had 9,705 people at the 2018 census, in the town and the villages around it. The village sits by the hot springs; the park entrance, at Ambodiamontana, is about 7 km up the RN25, with the Namorona River beside the road most of the way.</p></article>
           <article class="info-card"><h3 data-i18n="ranoPeopleTitle">Run by the people who live here</h3><p data-i18n="ranoPeopleText">Local guides lead every walk in the park, through their own association. Villages run two (2) community reserves, VOI Mitsinjo and VOI Ambohimagneva, where the fees go straight to the village. The hotels, restaurants and craft shops are local businesses.</p></article>
         </div>
         <div class="btn-row">
@@ -2776,7 +2799,7 @@
           <a class="btn btn-ghost" href="#getting-here" data-i18n="tabGettingHere">Getting here</a>
         </div>
       </section>
-      <p class="wrap page-note" data-i18n="ranoSources">Sources: the park’s size, species counts and dates from Madagascar National Parks; distances from Madagascar National Parks and this guide’s Getting here page; the town’s population, the guides’ association and the community reserves from this guide’s own local notes (October 2026), as on the Why visit page.</p>
+      <p class="wrap page-note" data-i18n="ranoSources">Sources: the park’s size, species counts and dates from Madagascar National Parks; distances from Madagascar National Parks and this guide’s Getting here page; the guides’ association and the community reserves from this guide’s own local notes (October 2026), as on the Why visit page; the commune’s population from the 2018 census, as given by PCDT-R (December 2026).</p>
     </section>
 
     <section id="page-documents" class="page-view" aria-labelledby="documents-h">
@@ -3575,7 +3598,7 @@
         typeLegend: "Type", chipAll: "All places", chipEco: "Eco lodges", chipHotel: "Hotels", chipGuest: "Guesthouses",
         mustHave: "Must have", amenityWifi: "Wi-Fi", amenityHotWater: "Hot water", amenityRestaurant: "Restaurant", needRestaurant: "Restaurant on site", amenityParking: "Parking",
         stayNote: "Rates were gathered locally for this guide, or come from a published source. Prices change, so confirm when you book.",
-        sortLabel: "Sort", sortRec: "Recommended", sortRating: "Rating", sortName: "Name A–Z",
+        sortLabel: "Sort", sortRec: "Recommended", sortRating: "Rating", sortName: "Name A–Z", sortPriceLow: "Price: low to high", sortPriceHigh: "Price: high to low",
         shownOf: "{shown} of {total} shown",
         noMatch: "No places match those filters.", noMatchDo: "Nothing matches that search.", clearFilters: "Clear filters",
         photoSoon: "Photo coming soon", unconfirmed: "Details unconfirmed", comingSoon: "Coming soon",
@@ -3746,7 +3769,7 @@
         outsideAmbohiText: "A 75-hectare reserve bordering the national park, about 3 km from town on foot, managed by the local community association (the VOI) under Madagascar’s community forest-management law. Trails and a river waterfall are being opened to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio. Visitor access is still being set up, so ask before you go.",
         outsideNightText: "Night walks along the forest edge by the RN25 need no park ticket.",
         guidesSources: "Sources: guide prices by circuit, specialist rates, group sizes, opening hours and how to find a guide from this guide’s own local notes (October 2026), consistent with trip reports (The Travelling Sloth, August 2025; The Blog of Dimi, January 2024); community fee from Madagascar National Parks; community guides from this guide’s own park listings; specialities from The Blog of Dimi; Centre ValBio specialists from Wikipedia; spotters by phone from Wikivoyage. Prices change, so confirm at the park office.",
-        ecoText1: "The rainforest, the lemurs and the hot springs bring international and Malagasy visitors to Ranomafana, and the people who feel that most are the ones who live here: the town’s 20,000 residents and the villages around the park.",
+        ecoText1: "The rainforest, the lemurs and the hot springs bring international and Malagasy visitors to Ranomafana, and the people who feel that most are the ones who live here: the 9,705 people of the commune and the villages around the park.",
         ecoText2: "Ecotourism brings money into the valley. Entrance fees, guided tours and other park activities help pay for looking after the park, protecting its wildlife and supporting research, and much of what you spend goes to people who live here: the guides who lead every walk, and the cooks, hosts and craft sellers from Ranomafana and the villages around it.",
         ecoText3: "Since 1991, Madagascar National Parks (MNP) has managed Ranomafana National Park, under the supervision of Madagascar’s Ministry of Environment and Sustainable Development. Part of its mission is to involve local communities in conservation, and here they take part as guides, escorts, porters, cooks and labourers. The villages look after the forest themselves, too: local associations called VOIs manage parts of it, and at VOI Mitsinjo, by Ambatolahy, and VOI Ambohimagneva, the fees go straight to the village and the people who live there.",
         who1: "Local guides, who lead every walk in the park and agree their fees through their own association.",
@@ -3759,7 +3782,7 @@
         who8: "The 5,000 Ar community fee, paid at its own booth when you enter the park.",
         num1Text: "international visitors a year before the COVID-19 pandemic",
         num2Text: "a year since: fewer than one (1) in five (5) of the visitors it once had",
-        num3Text: "people live in Ranomafana, many working in its hotels, restaurants and shops",
+        num3Text: "people live in the commune of Ranomafana (2018 census), many working in its hotels, restaurants and shops",
         ecoText4: "Without visitors, neither the town nor MNP can work as they should. The pandemic devastated ecotourism across Madagascar: in Ranomafana it took work and income from the guides, hotels, restaurants and shops that depend on visitors, and strained MNP’s conservation work.",
         ecoText5: "Your visit is a small part of helping this community recover what the pandemic took, and you are very welcome here.",
         pcdtHeading: "PCDT-R, Ranomafana’s tourism platform",
@@ -3768,6 +3791,7 @@
         pcdtVicePresident: "Vice-president",
         pcdtEmail: "Email the office:", pcdtEmailBtn: "Email PCDT-R",
         altPcdtLogo: "PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtAboutHeading: "Ranomafana and its tourism platform, PCDT-R",
         pcdtCommune: "The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245 km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.",
         pcdtMission: "The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.",
         altGendBadge: "Gold badge for Madagascar’s 64 years of independence, 1960–2024, with the national flag",
@@ -3822,7 +3846,7 @@
         glance1: "hectares of montane rainforest",
         glance2: "kinds of lemur",
         glance3: "kinds of bird",
-        glance4: "people in the town",
+        glance4: "people in the commune (2018 census)",
         ranoPageHeading: "The valley of <em>hot water</em>",
         ranoWhereTitle: "Where it is",
         ranoWhereText: "In the Vatovavy region of south-east Madagascar, where the highlands drop into rainforest on the RN25: 65 km from Fianarantsoa, the nearest city, 139 km from Mananjary on the Indian Ocean, and 412 km by road from Antananarivo.",
@@ -3833,10 +3857,10 @@
         ranoWildTitle: "Wildlife",
         ranoWildText: "Fourteen (14) kinds of lemur and 125 kinds of bird, many found only in Madagascar, with chameleons, leaf-tailed geckos and tree frogs that come out after dark.",
         ranoTownTitle: "The town",
-        ranoTownText: "About 20,000 people live in Ranomafana and the villages around the park. The village sits by the hot springs; the park entrance, at Ambodiamontana, is about 7 km up the RN25, with the Namorona River beside the road most of the way.",
+        ranoTownText: "The commune of Ranomafana had 9,705 people at the 2018 census, in the town and the villages around it. The village sits by the hot springs; the park entrance, at Ambodiamontana, is about 7 km up the RN25, with the Namorona River beside the road most of the way.",
         ranoPeopleTitle: "Run by the people who live here",
         ranoPeopleText: "Local guides lead every walk in the park, through their own association. Villages run two (2) community reserves, VOI Mitsinjo and VOI Ambohimagneva, where the fees go straight to the village. The hotels, restaurants and craft shops are local businesses.",
-        ranoSources: "Sources: the park’s size, species counts and dates from Madagascar National Parks; distances from Madagascar National Parks and this guide’s Getting here page; the town’s population, the guides’ association and the community reserves from this guide’s own local notes (October 2026), as on the Why visit page.",
+        ranoSources: "Sources: the park’s size, species counts and dates from Madagascar National Parks; distances from Madagascar National Parks and this guide’s Getting here page; the guides’ association and the community reserves from this guide’s own local notes (October 2026), as on the Why visit page; the commune’s population from the 2018 census, as given by PCDT-R (December 2026).",
         tabCommune: "The Commune",
         tabGendarmerie: "Gendarmerie",
         tabHospital: "Hospital",
@@ -3936,7 +3960,7 @@
         galleryLikeShort: "Like",
         galleryLikedOne: "Liked",
         galleryNoLikes: "You haven’t liked any photos yet. Tap ♥ on a photo to add it here.",
-        ranoPhotosHeading: "The village and <em>the valley</em>",
+        ranoPhotosHeading: "The village, the people and <em>the valley</em>",
         ranoPhotosIntro: "Life along the RN25, the river and the hills around town. Tap a photo to see it larger.",
         altTownRainbow: "A rainbow over Ranomafana village and the forested hills around it",
         altTownRoad: "Zebu driven along the main road through Ranomafana village, with forested hills behind",
@@ -4038,7 +4062,7 @@
         whyRano2Text: "Rainforest with fourteen (14) kinds of lemur, hot springs to soak in and Centre ValBio, a working research station, all along one (1) road. Lemurs in the morning, a soak in the afternoon, chameleons after dark.",
         whyRano3Title: "Run by the people who live here",
         whyRano3Text: "Local guides lead every walk in the park, most places to stay are in the village, and community associations look after forest reserves beside the park.",
-        whySources: "Sources: Madagascar’s size and place from Wikipedia (Madagascar); its 88 million years of isolation, the share of its species found nowhere else, and where lemurs and leaf-tailed geckos come from, from Wikipedia (Wildlife of Madagascar; Lemur; Uroplatus); Madagascar’s income level from the World Bank’s country classification (2025–26); the park’s size, lemur count, dates and distances from Madagascar National Parks and this guide’s own local notes (October 2026); how tourism protects the forest from this guide’s own rationale (October 2026); visitor numbers, Ranomafana’s population, Madagascar National Parks’ role and the work local people do around the park from this guide’s own local notes (October 2026); the guides’ association from its notice at the park office (2026); the community reserves from their listings in this guide. Maps drawn for this guide from Natural Earth (public domain) and OpenStreetMap (© OpenStreetMap contributors, ODbL), October 2026.",
+        whySources: "Sources: Madagascar’s size and place from Wikipedia (Madagascar); its 88 million years of isolation, the share of its species found nowhere else, and where lemurs and leaf-tailed geckos come from, from Wikipedia (Wildlife of Madagascar; Lemur; Uroplatus); Madagascar’s income level from the World Bank’s country classification (2025–26); the park’s size, lemur count, dates and distances from Madagascar National Parks and this guide’s own local notes (October 2026); how tourism protects the forest from this guide’s own rationale (October 2026); Ranomafana’s population from the 2018 census, as given by PCDT-R (December 2026); visitor numbers, Madagascar National Parks’ role and the work local people do around the park from this guide’s own local notes (October 2026); the guides’ association from its notice at the park office (2026); the community reserves from their listings in this guide. Maps drawn for this guide from Natural Earth (public domain) and OpenStreetMap (© OpenStreetMap contributors, ODbL), October 2026.",
         bnavWhy: "Why",
         whyMapHeading: "Where in <em>the world</em>",
         whyMapIntro: "Madagascar is the world’s fourth-largest island, off the south-east coast of Africa. Ranomafana is in its south-east, on the road that drops from the highlands to the Indian Ocean.",
@@ -4271,7 +4295,7 @@
         typeLegend: "Type", chipAll: "Toutes", chipEco: "Écolodges", chipHotel: "Hôtels", chipGuest: "Maisons d’hôtes",
         mustHave: "Indispensable", amenityWifi: "Wi-Fi", amenityHotWater: "Eau chaude", amenityRestaurant: "Restaurant", needRestaurant: "Restaurant sur place", amenityParking: "Parking",
         stayNote: "Les tarifs ont été relevés sur place pour ce guide ou proviennent d’une source publiée. Les prix changent : confirmez-les à la réservation.",
-        sortLabel: "Trier", sortRec: "Recommandés", sortRating: "Note", sortName: "Nom (A–Z)",
+        sortLabel: "Trier", sortRec: "Recommandés", sortRating: "Note", sortName: "Nom (A–Z)", sortPriceLow: "Prix croissant", sortPriceHigh: "Prix décroissant",
         shownOf: "{shown} sur {total} affichés",
         noMatch: "Aucune adresse ne correspond à ces filtres.", noMatchDo: "Aucun résultat pour cette recherche.", clearFilters: "Effacer les filtres",
         photoSoon: "Photo à venir", unconfirmed: "Informations à confirmer", comingSoon: "Bientôt",
@@ -4435,7 +4459,7 @@
         outsideAmbohiText: "Une réserve de 75 hectares en bordure du parc national, à environ 3 km du village à pied, gérée par l’association communautaire locale (le VOI) dans le cadre de la loi malgache sur la gestion communautaire des forêts. Des sentiers et une cascade sur la rivière sont en cours d’ouverture aux visiteurs, avec des guides agréés par Madagascar National Parks et des liens de recherche avec le Centre ValBio. L’accueil des visiteurs est encore en cours de mise en place : renseignez-vous avant de partir.",
         outsideNightText: "Les balades nocturnes en lisière de forêt, le long de la RN25, ne nécessitent pas de billet du parc.",
         guidesSources: "Sources : tarifs des guides par circuit, tarifs des spécialistes, taille des groupes, horaires et façon de trouver un guide d’après les notes locales de ce guide (octobre 2026), en accord avec des récits de voyage (The Travelling Sloth, août 2025 ; The Blog of Dimi, janvier 2024) ; taxe communautaire d’après Madagascar National Parks ; guides communautaires d’après les fiches de ce guide ; spécialités d’après The Blog of Dimi ; spécialistes du Centre ValBio d’après Wikipédia ; pisteurs par téléphone d’après Wikivoyage. Les prix changent : vérifiez au bureau du parc.",
-        ecoText1: "La forêt tropicale, les lémuriens et les sources chaudes attirent à Ranomafana des visiteurs étrangers et malgaches, et ce sont les gens d’ici qui le ressentent le plus : les 20 000 habitants de la ville et les villages autour du parc.",
+        ecoText1: "La forêt tropicale, les lémuriens et les sources chaudes attirent à Ranomafana des visiteurs étrangers et malgaches, et ce sont les gens d’ici qui le ressentent le plus : les 9 705 habitants de la commune et les villages autour du parc.",
         ecoText2: "L’écotourisme apporte un revenu essentiel. Les droits d’entrée, les visites guidées et les autres activités du parc contribuent à son entretien, à la protection de sa faune et à la recherche, et une grande partie de ce que vous dépensez revient aux gens d’ici : les guides qui mènent chaque balade, et les cuisiniers, les hôtes et les artisans de Ranomafana et des villages alentour.",
         ecoText3: "Depuis 1991, Madagascar National Parks (MNP) gère le parc national de Ranomafana, sous la tutelle du ministère malgache de l’Environnement et du Développement durable. Sa mission consiste notamment à associer les communautés locales à la conservation ; ici, elles y participent comme guides, accompagnateurs, porteurs, cuisiniers et ouvriers. Les villages veillent aussi eux-mêmes sur la forêt : des associations locales, les VOI, en gèrent une partie, et aux réserves VOI Mitsinjo, près d’Ambatolahy, et VOI Ambohimagneva, les droits vont directement au village et à ses habitants.",
         who1: "Les guides locaux, qui mènent chaque balade dans le parc et fixent leurs tarifs au sein de leur propre association.",
@@ -4448,7 +4472,7 @@
         who8: "La taxe communautaire de 5 000 Ar, payée à son propre guichet à l’entrée du parc.",
         num1Text: "visiteurs étrangers par an avant la pandémie de COVID-19",
         num2Text: "par an depuis : moins d’un cinquième des visiteurs d’autrefois",
-        num3Text: "habitants à Ranomafana, dont beaucoup travaillent dans ses hôtels, restaurants et boutiques",
+        num3Text: "habitants dans la commune de Ranomafana (recensement de 2018), dont beaucoup travaillent dans ses hôtels, restaurants et boutiques",
         ecoText4: "Sans visiteurs, ni la ville ni MNP ne peuvent fonctionner comme il le faudrait. La pandémie a dévasté l’écotourisme dans tout Madagascar : à Ranomafana, elle a privé de travail et de revenus les guides, les hôtels, les restaurants et les boutiques qui vivent des visiteurs, et fragilisé le travail de conservation de MNP.",
         ecoText5: "Votre visite est une contribution modeste mais bien réelle pour aider cette communauté à retrouver ce que la pandémie lui a pris. Votre présence compte, et vous êtes ici le bienvenu.",
         pcdtHeading: "Le PCDT-R, la plateforme touristique de Ranomafana",
@@ -4457,6 +4481,7 @@
         pcdtVicePresident: "Vice-président(e)",
         pcdtEmail: "Écrire au bureau :", pcdtEmailBtn: "Écrire au PCDT-R",
         altPcdtLogo: "Logo du PCDT-R : Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtAboutHeading: "Ranomafana et sa Plateforme de Concertation et de Développement Touristique (PCDT-R)",
         pcdtCommune: "Située dans le district d’Ifanadiana, région Vatovavy, au sud-est de Madagascar, la commune rurale de Ranomafana s’étend sur environ 245 km² et compte 9 705 habitants selon le recensement de 2018. Réputée pour son Parc national, sa biodiversité exceptionnelle, ses richesses culturelles et son patrimoine naturel, Ranomafana possède un fort potentiel touristique.",
         pcdtMission: "Dans cette dynamique, la Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) constitue un espace de dialogue et de collaboration réunissant les acteurs publics, privés et communautaires. Elle œuvre à renforcer les synergies locales, à valoriser les initiatives du territoire et à promouvoir une vision commune : faire de Ranomafana une destination durable, inclusive et reconnue pour sa nature, sa culture et sa richesse scientifique.",
         altGendBadge: "Insigne doré des 64 ans de l’indépendance de Madagascar, 1960–2024, avec le drapeau national",
@@ -4511,7 +4536,7 @@
         glance1: "hectares de forêt tropicale de montagne",
         glance2: "espèces de lémuriens",
         glance3: "espèces d’oiseaux",
-        glance4: "habitants dans la ville",
+        glance4: "habitants dans la commune (recensement de 2018)",
         ranoPageHeading: "La vallée de l’<em>eau chaude</em>",
         ranoWhereTitle: "Où c’est",
         ranoWhereText: "Dans la région Vatovavy, au sud-est de Madagascar, là où les Hautes Terres plongent dans la forêt tropicale sur la RN25 : à 65 km de Fianarantsoa, la ville la plus proche, à 139 km de Mananjary sur l’océan Indien et à 412 km d’Antananarivo par la route.",
@@ -4522,10 +4547,10 @@
         ranoWildTitle: "La faune",
         ranoWildText: "Quatorze (14) espèces de lémuriens et 125 espèces d’oiseaux, dont beaucoup ne vivent qu’à Madagascar, ainsi que des caméléons, des uroplates et des rainettes qui sortent à la nuit tombée.",
         ranoTownTitle: "La ville",
-        ranoTownText: "Environ 20 000 personnes vivent à Ranomafana et dans les villages autour du parc. Le village s’étend près des sources chaudes ; l’entrée du parc, à Ambodiamontana, se trouve à environ 7 km en amont sur la RN25, la rivière Namorona longeant la route presque tout du long.",
+        ranoTownText: "La commune de Ranomafana comptait 9 705 habitants au recensement de 2018, dans la ville et les villages alentour. Le village s’étend près des sources chaudes ; l’entrée du parc, à Ambodiamontana, se trouve à environ 7 km en amont sur la RN25, la rivière Namorona longeant la route presque tout du long.",
         ranoPeopleTitle: "Tenu par les gens qui vivent ici",
         ranoPeopleText: "Des guides locaux mènent chaque balade dans le parc, au sein de leur propre association. Les villages gèrent deux (2) réserves communautaires, VOI Mitsinjo et VOI Ambohimagneva, dont les droits d’entrée vont directement au village. Hôtels, restaurants et boutiques d’artisanat sont des entreprises locales.",
-        ranoSources: "Sources : superficie du parc, nombre d’espèces et dates selon Madagascar National Parks ; distances selon Madagascar National Parks et la page « Venir » de ce guide ; population de la ville, association des guides et réserves communautaires selon les notes locales de ce guide (octobre 2026), comme sur la page « Pourquoi venir ».",
+        ranoSources: "Sources : superficie du parc, nombre d’espèces et dates selon Madagascar National Parks ; distances selon Madagascar National Parks et la page « Venir » de ce guide ; association des guides et réserves communautaires selon les notes locales de ce guide (octobre 2026), comme sur la page « Pourquoi venir » ; population de la commune selon le recensement de 2018, transmise par le PCDT-R (décembre 2026).",
         tabCommune: "La Commune",
         tabGendarmerie: "Gendarmerie",
         tabHospital: "Hôpital",
@@ -4625,7 +4650,7 @@
         galleryLikeShort: "J’aime",
         galleryLikedOne: "Aimée",
         galleryNoLikes: "Vous n’avez encore aimé aucune photo. Touchez ♥ sur une photo pour l’ajouter ici.",
-        ranoPhotosHeading: "Le village et <em>la vallée</em>",
+        ranoPhotosHeading: "Le village, les habitants et <em>la vallée</em>",
         ranoPhotosIntro: "La vie le long de la RN25, la rivière et les collines autour du village. Touchez une photo pour l’agrandir.",
         altTownRainbow: "Un arc-en-ciel au-dessus du village de Ranomafana et des collines boisées qui l’entourent",
         altTownRoad: "Des zébus conduits sur la route principale du village de Ranomafana, au pied de collines boisées",
@@ -4726,7 +4751,7 @@
         whyRano2Text: "Une forêt tropicale aux quatorze (14) espèces de lémuriens, des sources chaudes où se baigner et le Centre ValBio, une station de recherche en activité, le long d’une (1) seule route. Les lémuriens le matin, un bain l’après-midi, les caméléons à la nuit tombée.",
         whyRano3Title: "Tenu par ceux qui vivent ici",
         whyRano3Text: "Des guides locaux mènent chaque balade dans le parc, la plupart des hébergements sont au village, et des associations communautaires gèrent des réserves forestières en bordure du parc.",
-        whySources: "Sources : la taille et la situation de Madagascar d’après Wikipédia (article anglais « Madagascar ») ; ses 88 millions d’années d’isolement, la part de ses espèces introuvables ailleurs et l’origine des lémuriens et des geckos à queue feuillue d’après Wikipédia (articles anglais « Wildlife of Madagascar », « Lemur » et « Uroplatus ») ; le niveau de revenu de Madagascar d’après la classification des pays de la Banque mondiale (2025–26) ; la superficie du parc, le nombre de lémuriens, les dates et les distances d’après Madagascar National Parks et les notes locales de ce guide (octobre 2026) ; la façon dont le tourisme protège la forêt d’après l’argumentaire de ce guide (octobre 2026) ; le nombre de visiteurs, la population de Ranomafana, le rôle de Madagascar National Parks et le travail des habitants autour du parc d’après les notes locales de ce guide (octobre 2026) ; l’association des guides d’après son avis affiché au bureau du parc (2026) ; les réserves communautaires d’après leurs fiches dans ce guide. Cartes dessinées pour ce guide à partir de Natural Earth (domaine public) et d’OpenStreetMap (© les contributeurs d’OpenStreetMap, ODbL), octobre 2026.",
+        whySources: "Sources : la taille et la situation de Madagascar d’après Wikipédia (article anglais « Madagascar ») ; ses 88 millions d’années d’isolement, la part de ses espèces introuvables ailleurs et l’origine des lémuriens et des geckos à queue feuillue d’après Wikipédia (articles anglais « Wildlife of Madagascar », « Lemur » et « Uroplatus ») ; le niveau de revenu de Madagascar d’après la classification des pays de la Banque mondiale (2025–26) ; la superficie du parc, le nombre de lémuriens, les dates et les distances d’après Madagascar National Parks et les notes locales de ce guide (octobre 2026) ; la façon dont le tourisme protège la forêt d’après l’argumentaire de ce guide (octobre 2026) ; la population de Ranomafana selon le recensement de 2018, transmise par le PCDT-R (décembre 2026) ; le nombre de visiteurs, le rôle de Madagascar National Parks et le travail des habitants autour du parc d’après les notes locales de ce guide (octobre 2026) ; l’association des guides d’après son avis affiché au bureau du parc (2026) ; les réserves communautaires d’après leurs fiches dans ce guide. Cartes dessinées pour ce guide à partir de Natural Earth (domaine public) et d’OpenStreetMap (© les contributeurs d’OpenStreetMap, ODbL), octobre 2026.",
         bnavWhy: "Pourquoi",
         whyMapHeading: "Sur la <em>carte du monde</em>",
         whyMapIntro: "Madagascar est la quatrième plus grande île du monde, au large de la côte sud-est de l’Afrique. Ranomafana se trouve dans son sud-est, sur la route qui descend des hautes terres vers l’océan Indien.",
@@ -4959,7 +4984,7 @@
         typeLegend: "Art", chipAll: "Alle", chipEco: "Öko-Lodges", chipHotel: "Hotels", chipGuest: "Gästehäuser",
         mustHave: "Muss haben", amenityWifi: "WLAN", amenityHotWater: "Warmwasser", amenityRestaurant: "Restaurant", needRestaurant: "Restaurant im Haus", amenityParking: "Parkplatz",
         stayNote: "Die Preise wurden für diesen Führer vor Ort erfragt oder stammen aus einer veröffentlichten Quelle. Preise ändern sich, bitte bei der Buchung bestätigen.",
-        sortLabel: "Sortieren", sortRec: "Empfohlen", sortRating: "Bewertung", sortName: "Name A–Z",
+        sortLabel: "Sortieren", sortRec: "Empfohlen", sortRating: "Bewertung", sortName: "Name A–Z", sortPriceLow: "Preis aufsteigend", sortPriceHigh: "Preis absteigend",
         shownOf: "{shown} von {total} angezeigt",
         noMatch: "Keine Unterkunft passt zu diesen Filtern.", noMatchDo: "Keine Treffer für diese Suche.", clearFilters: "Filter zurücksetzen",
         photoSoon: "Foto folgt", unconfirmed: "Angaben unbestätigt", comingSoon: "Demnächst",
@@ -5123,7 +5148,7 @@
         outsideAmbohiText: "Ein 75 Hektar großes Reservat am Rand des Nationalparks, etwa 3 km zu Fuß vom Ort, verwaltet vom örtlichen Gemeindeverein (dem VOI) nach Madagaskars Gesetz über die gemeinschaftliche Waldverwaltung. Wege und ein Wasserfall am Fluss werden für Besucher geöffnet, mit von Madagascar National Parks zertifizierten Guides und Forschungsverbindungen zum Centre ValBio. Der Besucherbetrieb wird noch aufgebaut, also fragen Sie vorher.",
         outsideNightText: "Für Nachtwanderungen am Waldrand entlang der RN25 braucht man kein Parkticket.",
         guidesSources: "Quellen: Guidepreise nach Rundweg, Spezialistenpreise, Gruppengrößen, Öffnungszeiten und wie man einen Guide findet aus den eigenen Notizen dieses Führers vor Ort (Oktober 2026), im Einklang mit Reiseberichten (The Travelling Sloth, August 2025; The Blog of Dimi, Januar 2024); Gemeindeabgabe von Madagascar National Parks; Gemeinde-Guides aus den Parkeinträgen dieses Führers; Fachgebiete von The Blog of Dimi; Spezialisten des Centre ValBio aus Wikipedia; Spotter per Telefon aus Wikivoyage. Preise ändern sich, also im Parkbüro nachfragen.",
-        ecoText1: "Der Regenwald, die Lemuren und die heißen Quellen bringen internationale und madagassische Gäste nach Ranomafana – und das spüren vor allem die Menschen, die hier leben: die 20.000 Einwohner des Ortes und die Dörfer rund um den Park.",
+        ecoText1: "Der Regenwald, die Lemuren und die heißen Quellen bringen internationale und madagassische Gäste nach Ranomafana – und das spüren vor allem die Menschen, die hier leben: die 9.705 Einwohner der Gemeinde und die Dörfer rund um den Park.",
         ecoText2: "Ökotourismus bringt wichtige Einnahmen. Eintritte, Führungen und andere Parkangebote tragen zur Pflege des Parks, zum Schutz seiner Tiere und zur Forschung bei – und ein großer Teil dessen, was Sie ausgeben, geht an Menschen, die hier leben: die Guides, die jede Wanderung führen, und die Köche, Gastgeber und Kunsthandwerker aus Ranomafana und den umliegenden Dörfern.",
         ecoText3: "Seit 1991 verwaltet Madagascar National Parks (MNP) den Nationalpark Ranomafana, unter der Aufsicht des madagassischen Ministeriums für Umwelt und nachhaltige Entwicklung. Zu seinem Auftrag gehört es, die örtlichen Gemeinden in den Naturschutz einzubeziehen; hier arbeiten sie als Guides, Begleiter, Träger, Köche und Arbeiter mit. Auch die Dörfer selbst schützen den Wald: Örtliche Vereine, die VOI, verwalten Teile davon, und in den Reservaten VOI Mitsinjo bei Ambatolahy und VOI Ambohimagneva gehen die Gebühren direkt an das Dorf und seine Bewohner.",
         who1: "Einheimische Guides, die jede Wanderung im Park führen und ihre Preise über ihren eigenen Verband festlegen.",
@@ -5136,7 +5161,7 @@
         who8: "Die Gemeindeabgabe von 5.000 Ar, die beim Eintritt in den Park an einem eigenen Schalter bezahlt wird.",
         num1Text: "internationale Besucher pro Jahr vor der COVID-19-Pandemie",
         num2Text: "pro Jahr seitdem: weniger als ein Fünftel der früheren Besucherzahl",
-        num3Text: "Menschen leben in Ranomafana, viele arbeiten in Hotels, Restaurants und Läden",
+        num3Text: "Menschen leben in der Gemeinde Ranomafana (Volkszählung 2018), viele arbeiten in Hotels, Restaurants und Läden",
         ecoText4: "Ohne Besucher können weder der Ort noch MNP so arbeiten, wie sie sollten. Die Pandemie hat den Ökotourismus in ganz Madagaskar verwüstet: In Ranomafana nahm sie den Guides, Hotels, Restaurants und Läden, die von Besuchern leben, Arbeit und Einkommen und belastete die Naturschutzarbeit von MNP.",
         ecoText5: "Ihr Besuch ist ein kleiner, aber wirklich bedeutsamer Beitrag dazu, dass diese Gemeinschaft zurückgewinnt, was die Pandemie ihr genommen hat. Ihre Anwesenheit wird geschätzt, und Sie sind hier herzlich willkommen.",
         pcdtHeading: "PCDT-R, die Tourismusplattform von Ranomafana",
@@ -5145,6 +5170,7 @@
         pcdtVicePresident: "Vizepräsident(in)",
         pcdtEmail: "E-Mail an das Büro:", pcdtEmailBtn: "E-Mail an PCDT-R",
         altPcdtLogo: "Logo von PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtAboutHeading: "Ranomafana und seine Tourismusplattform PCDT-R",
         pcdtCommune: "Die Landgemeinde Ranomafana liegt im Distrikt Ifanadiana in der Region Vatovavy im Südosten Madagaskars. Sie umfasst rund 245 km² und zählte bei der Volkszählung 2018 9.705 Einwohner. Mit ihrem Nationalpark, ihrer außergewöhnlichen Artenvielfalt, ihrer Kultur und ihrem Naturerbe hat Ranomafana großes touristisches Potenzial.",
         pcdtMission: "Die Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) ist ein Ort des Dialogs und der Zusammenarbeit für öffentliche, private und gemeinschaftliche Akteure. Sie stärkt das Zusammenwirken vor Ort, fördert Initiativen aus der Region und verfolgt ein gemeinsames Ziel: Ranomafana zu einem nachhaltigen, inklusiven Reiseziel zu machen, das für seine Natur, seine Kultur und seine Wissenschaft bekannt ist.",
         altGendBadge: "Goldenes Abzeichen zu 64 Jahren Unabhängigkeit Madagaskars, 1960–2024, mit der Nationalflagge",
@@ -5199,7 +5225,7 @@
         glance1: "Hektar Bergregenwald",
         glance2: "Lemurenarten",
         glance3: "Vogelarten",
-        glance4: "Einwohner im Ort",
+        glance4: "Einwohner der Gemeinde (Volkszählung 2018)",
         ranoPageHeading: "Das Tal des <em>heißen Wassers</em>",
         ranoWhereTitle: "Wo es liegt",
         ranoWhereText: "In der Region Vatovavy im Südosten Madagaskars, wo das Hochland an der RN25 in den Regenwald abfällt: 65 km von Fianarantsoa, der nächsten Stadt, 139 km von Mananjary am Indischen Ozean und 412 km Straße von Antananarivo.",
@@ -5210,10 +5236,10 @@
         ranoWildTitle: "Tierwelt",
         ranoWildText: "Vierzehn (14) Lemurenarten und 125 Vogelarten, viele davon nur auf Madagaskar, dazu Chamäleons, Plattschwanzgeckos und Laubfrösche, die nach Einbruch der Dunkelheit herauskommen.",
         ranoTownTitle: "Der Ort",
-        ranoTownText: "Rund 20.000 Menschen leben in Ranomafana und den Dörfern rund um den Park. Der Ort liegt bei den heißen Quellen; der Parkeingang in Ambodiamontana ist etwa 7 km die RN25 hinauf, der Fluss Namorona fast die ganze Strecke neben der Straße.",
+        ranoTownText: "Die Gemeinde Ranomafana zählte bei der Volkszählung 2018 9.705 Einwohner, im Ort und in den Dörfern ringsum. Der Ort liegt bei den heißen Quellen; der Parkeingang in Ambodiamontana ist etwa 7 km die RN25 hinauf, der Fluss Namorona fast die ganze Strecke neben der Straße.",
         ranoPeopleTitle: "Getragen von den Menschen vor Ort",
         ranoPeopleText: "Einheimische Guides führen jede Wanderung im Park, organisiert in ihrem eigenen Verband. Dörfer betreiben zwei (2) Gemeindereservate, VOI Mitsinjo und VOI Ambohimagneva, deren Eintritt direkt ins Dorf fließt. Hotels, Restaurants und Kunsthandwerksläden sind lokale Betriebe.",
-        ranoSources: "Quellen: Größe des Parks, Artenzahlen und Daten von Madagascar National Parks; Entfernungen von Madagascar National Parks und der Seite „Anreise“ dieses Führers; Einwohnerzahl, Guide-Verband und Gemeindereservate aus den eigenen Notizen dieses Führers (Oktober 2026), wie auf der Seite „Warum hierher“.",
+        ranoSources: "Quellen: Größe des Parks, Artenzahlen und Daten von Madagascar National Parks; Entfernungen von Madagascar National Parks und der Seite „Anreise“ dieses Führers; Guide-Verband und Gemeindereservate aus den eigenen Notizen dieses Führers (Oktober 2026), wie auf der Seite „Warum hierher“; Einwohnerzahl der Gemeinde aus der Volkszählung 2018, nach Angaben von PCDT-R (Dezember 2026).",
         tabCommune: "Die Gemeinde",
         tabGendarmerie: "Gendarmerie (Polizei)",
         tabHospital: "Krankenhaus",
@@ -5313,7 +5339,7 @@
         galleryLikeShort: "Gefällt mir",
         galleryLikedOne: "Gemocht",
         galleryNoLikes: "Sie haben noch kein Foto markiert. Tippen Sie auf ♥, um eines hier hinzuzufügen.",
-        ranoPhotosHeading: "Das Dorf und <em>das Tal</em>",
+        ranoPhotosHeading: "Das Dorf, die Menschen und <em>das Tal</em>",
         ranoPhotosIntro: "Leben an der RN25, der Fluss und die Hügel rund um den Ort. Tippen Sie auf ein Foto, um es zu vergrößern.",
         altTownRainbow: "Ein Regenbogen über dem Dorf Ranomafana und den bewaldeten Hügeln ringsum",
         altTownRoad: "Zebus werden über die Hauptstraße durch das Dorf Ranomafana getrieben, dahinter bewaldete Hügel",
@@ -5414,7 +5440,7 @@
         whyRano2Text: "Regenwald mit vierzehn (14) Lemurenarten, heiße Quellen zum Baden und Centre ValBio, eine aktive Forschungsstation, alles an einer (1) Straße. Morgens Lemuren, nachmittags ein Bad, nach Einbruch der Dunkelheit Chamäleons.",
         whyRano3Title: "Getragen von den Menschen vor Ort",
         whyRano3Text: "Einheimische Guides führen jede Wanderung im Park, die meisten Unterkünfte liegen im Dorf, und Gemeindevereine betreuen Waldreservate am Rand des Parks.",
-        whySources: "Quellen: Größe und Lage Madagaskars nach Wikipedia (englischer Artikel „Madagascar“); seine 88 Millionen Jahre Isolation, der Anteil seiner Arten, die es nirgendwo sonst gibt, und die Herkunft der Lemuren und Plattschwanzgeckos nach Wikipedia (englische Artikel „Wildlife of Madagascar“, „Lemur“ und „Uroplatus“); Madagaskars Einkommensniveau nach der Länderklassifikation der Weltbank (2025–26); Größe des Parks, Zahl der Lemurenarten, Jahreszahlen und Entfernungen von Madagascar National Parks und aus den eigenen Notizen dieses Führers vor Ort (Oktober 2026); wie der Tourismus den Wald schützt, aus der eigenen Begründung dieses Führers (Oktober 2026); Besucherzahlen, Einwohnerzahl von Ranomafana, die Rolle von Madagascar National Parks und die Arbeit der Einheimischen rund um den Park aus den eigenen Notizen dieses Führers vor Ort (Oktober 2026); der Guide-Verband nach seinem Aushang im Parkbüro (2026); die Gemeindereservate nach ihren Einträgen in diesem Führer. Karten für diesen Führer gezeichnet nach Natural Earth (gemeinfrei) und OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL), Oktober 2026.",
+        whySources: "Quellen: Größe und Lage Madagaskars nach Wikipedia (englischer Artikel „Madagascar“); seine 88 Millionen Jahre Isolation, der Anteil seiner Arten, die es nirgendwo sonst gibt, und die Herkunft der Lemuren und Plattschwanzgeckos nach Wikipedia (englische Artikel „Wildlife of Madagascar“, „Lemur“ und „Uroplatus“); Madagaskars Einkommensniveau nach der Länderklassifikation der Weltbank (2025–26); Größe des Parks, Zahl der Lemurenarten, Jahreszahlen und Entfernungen von Madagascar National Parks und aus den eigenen Notizen dieses Führers vor Ort (Oktober 2026); wie der Tourismus den Wald schützt, aus der eigenen Begründung dieses Führers (Oktober 2026); Einwohnerzahl von Ranomafana aus der Volkszählung 2018, nach Angaben von PCDT-R (Dezember 2026); Besucherzahlen, die Rolle von Madagascar National Parks und die Arbeit der Einheimischen rund um den Park aus den eigenen Notizen dieses Führers vor Ort (Oktober 2026); der Guide-Verband nach seinem Aushang im Parkbüro (2026); die Gemeindereservate nach ihren Einträgen in diesem Führer. Karten für diesen Führer gezeichnet nach Natural Earth (gemeinfrei) und OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL), Oktober 2026.",
         bnavWhy: "Warum",
         whyMapHeading: "Wo auf <em>der Welt</em>",
         whyMapIntro: "Madagaskar ist die viertgrößte Insel der Welt und liegt vor der Südostküste Afrikas. Ranomafana liegt im Südosten der Insel, an der Straße, die vom Hochland zum Indischen Ozean hinabführt.",
@@ -5647,7 +5673,7 @@
         typeLegend: "Karazany", chipAll: "Rehetra", chipEco: "Eco-lodge", chipHotel: "Hotely", chipGuest: "Trano fandraisam-bahiny",
         mustHave: "Tsy maintsy misy", amenityWifi: "Wi-Fi", amenityHotWater: "Rano mafana", amenityRestaurant: "Trano fisakafoanana", needRestaurant: "Misy trano fisakafoanana", amenityParking: "Fiantsonan'ny fiara",
         stayNote: "Nangonina teny an-toerana ho an'ity torolàlana ity ny vidiny, na avy amin'ny loharano navoaka. Miova ny vidiny, koa hamafiso rehefa mamandrika.",
-        sortLabel: "Alahatra", sortRec: "Atolotra", sortRating: "Naoty", sortName: "Anarana A–Z",
+        sortLabel: "Alahatra", sortRec: "Atolotra", sortRating: "Naoty", sortName: "Anarana A–Z", sortPriceLow: "Vidiny: ambany ho ambony", sortPriceHigh: "Vidiny: ambony ho ambany",
         shownOf: "{shown} amin'ny {total} no aseho",
         noMatch: "Tsy misy toerana mifanaraka amin'ireo sivana ireo.", noMatchDo: "Tsy misy mifanaraka amin'io fikarohana io.", clearFilters: "Fafao ny sivana",
         photoSoon: "Ho avy ny sary", unconfirmed: "Mbola tsy voamarina", comingSoon: "Ho avy tsy ho ela",
@@ -5812,7 +5838,7 @@
         outsideAmbohiText: "Tahiry 75 hektara mifanila amin'ny valan-javaboahary, 3 km eo ho eo an-tongotra miala ny tanàna, tantanan'ny fikambanan'ny fiaraha-monina eto an-toerana (ny VOI) araka ny lalàna malagasy momba ny fitantanana ny ala ataon'ny fiaraha-monina. Efa sokafana ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano, miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana avy amin'ny Madagascar National Parks ary fifandraisana amin'ny Centre ValBio amin'ny fikarohana. Mbola eo am-panomanana ny fandraisana mpitsidika, ka manontania alohan'ny handehananao.",
         outsideNightText: "Tsy mila tapakilan'ny valan-javaboahary ny fitsangatsanganana amin'ny alina eo amin'ny sisin'ala amoron'ny RN25.",
         guidesSources: "Loharano: saran'ny mpitari-dalana isaky ny lalana, saran'ny manampahaizana manokana, haben'ny vondrona, ora fisokafana ary ny fomba hitadiavana mpitari-dalana avy amin'ny naoty an-toerana nataon'ity torolàlana ity (Oktobra 2026), mifanaraka amin'ny tatitry ny mpandeha (The Travelling Sloth, Aogositra 2025; The Blog of Dimi, Janoary 2024); saran'ny fiaraha-monina avy amin'ny Madagascar National Parks; mpitari-dalana avy amin'ny fiaraha-monina avy amin'ny lisitra ao amin'ity torolàlana ity; sehatra manokana avy amin'ny The Blog of Dimi; manampahaizana ao amin'ny Centre ValBio avy amin'ny Wikipedia; mpitady biby amin'ny telefaona avy amin'ny Wikivoyage. Miova ny vidiny, ka hamarino ao amin'ny biraon'ny valan-javaboahary.",
-        ecoText1: "Ny ala mando, ny gidro ary ny loharano mafana no mahasarika mpitsidika vahiny sy malagasy ho any Ranomafana, ary ny olona monina eto no tena mahatsapa izany: ireo mponina 20 000 ao an-tanàna sy ireo tanàna manodidina ny valan-javaboahary.",
+        ecoText1: "Ny ala mando, ny gidro ary ny loharano mafana no mahasarika mpitsidika vahiny sy malagasy ho any Ranomafana, ary ny olona monina eto no tena mahatsapa izany: ireo mponina 9 705 ao amin'ny kaominina sy ireo tanàna manodidina ny valan-javaboahary.",
         ecoText2: "Mitondra vola miditra tena ilaina ny fizahan-tany maharitra. Ny saram-pidirana, ny fitsangatsanganana miaraka amin'ny mpitari-dalana ary ny asa hafa ao amin'ny valan-javaboahary dia manampy amin'ny fikarakarana ny valan-javaboahary, ny fiarovana ny biby ao aminy ary ny fikarohana, ary ampahany betsaka amin'ny vola laninao no mankany amin'ny olona monina eto: ireo mpitari-dalana mitarika ny fitsangatsanganana rehetra, ary ireo mpahandro, mpampiantrano ary mpanao asa-tanana avy ao Ranomafana sy ireo tanàna manodidina.",
         ecoText3: "Nanomboka tamin'ny 1991, ny Madagascar National Parks (MNP) no mitantana ny valan-javaboahary Ranomafana, eo ambany fanaraha-mason'ny Minisiteran'ny Tontolo Iainana sy ny Fampandrosoana Maharitra. Anisan'ny iraka ananany ny mampandray anjara ny fiaraha-monina eo an-toerana amin'ny fiarovana ny zava-boahary, ary eto dia mandray anjara izy ireo ho mpitari-dalana, mpanaraka, mpitondra entana, mpahandro ary mpiasa. Miaro ny ala ihany koa ireo tanàna: fikambanana eto an-toerana antsoina hoe VOI no mitantana ny ampahany aminy, ary ao amin'ny tahiry VOI Mitsinjo, akaikin'Ambatolahy, sy VOI Ambohimagneva, mankany amin'ny tanàna sy ny mponina ao aminy mivantana ny sarany.",
         who1: "Mpitari-dalana eto an-toerana, izay mitarika ny fitsangatsanganana rehetra ao amin'ny valan-javaboahary ary mamaritra ny saran'izy ireo amin'ny alalan'ny fikambanany manokana.",
@@ -5825,7 +5851,7 @@
         who8: "Ny saran'ny fiaraha-monina 5 000 Ar, aloa amin'ny varavarankely manokana rehefa miditra amin'ny valan-javaboahary.",
         num1Text: "mpitsidika vahiny isan-taona talohan'ny areti-mifindra COVID-19",
         num2Text: "isan-taona hatramin'izay: latsaky ny ampahadimin'ny mpitsidika taloha",
-        num3Text: "olona no mipetraka ao Ranomafana, maro amin'izy ireo no miasa ao amin'ny hotely, trano fisakafoana ary fivarotana",
+        num3Text: "olona no mipetraka ao amin'ny kaominina Ranomafana (fanisam-bahoaka 2018), maro amin'izy ireo no miasa ao amin'ny hotely, trano fisakafoana ary fivarotana",
         ecoText4: "Raha tsy misy mpitsidika dia tsy afaka miasa araka ny tokony ho izy na ny tanàna na ny MNP. Nanimba ny fizahan-tany maharitra manerana an'i Madagasikara ny areti-mifindra: tao Ranomafana dia nahavery asa sy fidiram-bola ireo mpitari-dalana, hotely, trano fisakafoana ary fivarotana miankina amin'ny mpitsidika, ary nanahirana ny asa fiarovana ataon'ny MNP izany.",
         ecoText5: "Anjara kely nefa tena manan-danja amin'ny fanampiana ity fiaraha-monina ity hamerina izay nalain'ny areti-mifindra ny fitsidihanao. Ankasitrahana ny fahatongavanao, ary tena tongasoa ianao eto.",
         pcdtHeading: "PCDT-R, sehatra ara-pizahan-tany ao Ranomafana",
@@ -5834,6 +5860,7 @@
         pcdtVicePresident: "Filoha lefitra",
         pcdtEmail: "Manoratra any amin'ny birao:", pcdtEmailBtn: "Mandefasa mailaka any amin'ny PCDT-R",
         altPcdtLogo: "Sary famantarana ny PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        pcdtAboutHeading: "Ranomafana sy ny sehatra ara-pizahan-taniny, ny PCDT-R",
         pcdtCommune: "Ao amin'ny distrikan'Ifanadiana, faritra Vatovavy, any atsimo atsinanan'i Madagasikara, ny kaominina ambanivohitra Ranomafana. Manodidina ny 245 km² ny velarany ary 9 705 ny mponina tamin'ny fanisam-bahoaka 2018. Noho ny Valan-javaboahary, ny zava-boahary tsy manam-paharoa, ny harena ara-kolontsaina ary ny lova voajanahary ao aminy, manana fahafahana lehibe amin'ny fizahan-tany i Ranomafana.",
         pcdtMission: "Ny Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) dia sehatra fifanakalozan-kevitra sy fiaraha-miasa mampivondrona ny sehatra ofisialy, ny sehatra tsy miankina ary ny vondrom-piarahamonina. Miasa izy hanamafy ny fiaraha-miasa eo an-toerana, hanandratra ny hetsika avy amin'ny faritra, ary hampiroborobo fahitana iraisana: ny hahatonga an'i Ranomafana ho toerana fizahan-tany maharitra, misokatra ho an'ny rehetra, ary fantatra amin'ny zava-boahary, ny kolontsaina ary ny harena ara-tsiansa.",
         altGendBadge: "Mari-pamantarana volamena ho an’ny faha-64 taonan’ny fahaleovantenan’i Madagasikara, 1960–2024, miaraka amin’ny sainam-pirenena",
@@ -5888,7 +5915,7 @@
         glance1: "hektara ala mando an-tendrombohitra",
         glance2: "karazana varika",
         glance3: "karazam-borona",
-        glance4: "mponina ao an-tanàna",
+        glance4: "mponina ao amin'ny kaominina (fanisam-bahoaka 2018)",
         ranoPageHeading: "Lohasahan'ny <em>rano mafana</em>",
         ranoWhereTitle: "Aiza no misy azy",
         ranoWhereText: "Ao amin'ny faritra Vatovavy, atsimo atsinanan'i Madagasikara, eo amin'ny RN25 izay idinan'ny Afovoan-tany mankany amin'ny ala mando: 65 km miala an'i Fianarantsoa, tanàna lehibe akaiky indrindra, 139 km miala an'i Mananjary eo amoron'ny Ranomasimbe Indianina, ary 412 km an-dalana miala an'Antananarivo.",
@@ -5899,10 +5926,10 @@
         ranoWildTitle: "Ny biby",
         ranoWildText: "Karazana varika efatra ambin'ny folo (14) sy karazam-borona 125, maro amin'ireo no tsy hita afa-tsy eto Madagasikara, miampy tana, androngo rambo ravina ary sahona an-kazo mivoaka rehefa maizina.",
         ranoTownTitle: "Ny tanàna",
-        ranoTownText: "Olona eo amin'ny 20 000 eo ho eo no monina ao Ranomafana sy ireo tanàna manodidina ny valan-javaboahary. Eo akaikin'ny rano mafana ny tanàna; ny fidirana amin'ny valan-javaboahary, ao Ambodiamontana, dia eo amin'ny 7 km eo ho eo miakatra amin'ny RN25, ary ny reniranon'i Namorona no manaraka ny lalana saika hatrany.",
+        ranoTownText: "9 705 ny mponina tao amin'ny kaominina Ranomafana tamin'ny fanisam-bahoaka 2018, ao an-tanàna sy ireo tanàna manodidina. Eo akaikin'ny rano mafana ny tanàna; ny fidirana amin'ny valan-javaboahary, ao Ambodiamontana, dia eo amin'ny 7 km eo ho eo miakatra amin'ny RN25, ary ny reniranon'i Namorona no manaraka ny lalana saika hatrany.",
         ranoPeopleTitle: "Tantanin'ireo olona monina eto",
         ranoPeopleText: "Mpitari-dalana eto an-toerana no mitarika ny fitsangatsanganana rehetra ao amin'ny valan-javaboahary, amin'ny alalan'ny fikambanany. Mitantana tahiry roa (2) iombonana ny tanàna, VOI Mitsinjo sy VOI Ambohimagneva, ary mankany amin'ny tanàna mivantana ny saram-pidirana. Orinasa eto an-toerana ny hotely, ny trano fisakafoanana ary ny fivarotana asa tanana.",
-        ranoSources: "Loharano: ny haben'ny valan-javaboahary, ny isan'ny karazana ary ny daty avy amin'ny Madagascar National Parks; ny elanelana avy amin'ny Madagascar National Parks sy ny pejy « Fahatongavana » amin'ity torolàlana ity; ny isan'ny mponina, ny fikambanan'ny mpitari-dalana ary ny tahiry iombonana avy amin'ny naoty eto an-toerana amin'ity torolàlana ity (Oktobra 2026), toy ny ao amin'ny pejy « Nahoana ».",
+        ranoSources: "Loharano: ny haben'ny valan-javaboahary, ny isan'ny karazana ary ny daty avy amin'ny Madagascar National Parks; ny elanelana avy amin'ny Madagascar National Parks sy ny pejy « Fahatongavana » amin'ity torolàlana ity; ny fikambanan'ny mpitari-dalana ary ny tahiry iombonana avy amin'ny naoty eto an-toerana amin'ity torolàlana ity (Oktobra 2026), toy ny ao amin'ny pejy « Nahoana »; ny isan'ny mponin'ny kaominina avy amin'ny fanisam-bahoaka 2018, araka ny nomen'ny PCDT-R (Desambra 2026).",
         tabCommune: "Ny Kaominina",
         tabGendarmerie: "Zandarimariam-pirenena",
         tabHospital: "Hopitaly",
@@ -6002,7 +6029,7 @@
         galleryLikeShort: "Tiako",
         galleryLikedOne: "Tiana",
         galleryNoLikes: "Mbola tsy nisy sary tianao. Tsindrio ny ♥ amin'ny sary iray hampidirana azy eto.",
-        ranoPhotosHeading: "Ny tanàna sy <em>ny lohasaha</em>",
+        ranoPhotosHeading: "Ny tanàna, ny mponina ary <em>ny lohasaha</em>",
         ranoPhotosIntro: "Ny fiainana manaraka ny RN25, ny renirano ary ny havoana manodidina ny tanàna. Tsindrio ny sary iray hahitana azy lehibe kokoa.",
         altTownRainbow: "Avana eny ambonin'ny tanànan'i Ranomafana sy ireo havoana misy ala manodidina azy",
         altTownRoad: "Omby entina mamaky ny lalana lehibe ao an-tanànan'i Ranomafana, eo ambanin'ny havoana misy ala",
@@ -6103,7 +6130,7 @@
         whyRano2Text: "Ala mando misy karazana gidro efatra ambin'ny folo (14), loharano mafana azo milomanosana, ary ny Centre ValBio, foibem-pikarohana miasa tokoa, eo amin'ny lalana iray (1) ihany. Gidro amin'ny maraina, filomanosana amin'ny tolakandro, tana rehefa maizina.",
         whyRano3Title: "Tantanan'ny mponina eto",
         whyRano3Text: "Mpitari-dalana eto an-toerana no mitarika ny dia rehetra ao anaty valan-javaboahary, ao an-tanàna ny ankamaroan'ny toerana hipetrahana, ary fikambanan'ny fiaraha-monina no mitantana tahiry ala eo amoron'ny valan-javaboahary.",
-        whySources: "Loharano: ny haben'i Madagasikara sy ny toerana misy azy avy amin'ny Wikipedia (lahatsoratra anglisy « Madagascar »); ny 88 tapitrisa taona nitokanany, ny anjaran'ireo karazana tsy hita any an-kafa, ary ny niavian'ny gidro sy ny androngo rambo ravina avy amin'ny Wikipedia (lahatsoratra anglisy « Wildlife of Madagascar », « Lemur » ary « Uroplatus »); ny haavon'ny fidiram-bolan'i Madagasikara avy amin'ny fanasokajiana firenena ataon'ny Banky Iraisam-pirenena (2025–26); ny haben'ny valan-javaboahary, ny isan'ny karazana gidro, ny daty ary ny halavirana avy amin'ny Madagascar National Parks sy ny naoty an-toerana nataon'ity torolàlana ity (Oktobra 2026); ny fomba iarovan'ny fizahan-tany ny ala avy amin'ny fanazavana nataon'ity torolàlana ity (Oktobra 2026); isan'ny mpitsidika, isan'ny mponin'i Ranomafana, ny anjara asan'ny Madagascar National Parks ary ny asa ataon'ny mponina manodidina ny valan-javaboahary avy amin'ny naoty an-toerana nataon'ity torolàlana ity (Oktobra 2026); ny fikambanan'ny mpitari-dalana avy amin'ny filazana napetany tao amin'ny biraon'ny valan-javaboahary (2026); ireo tahirin'ny fiaraha-monina avy amin'ny pejiny ao amin'ity torolàlana ity. Sarintany natao ho an'ity torolàlana ity avy amin'ny Natural Earth (an'ny besinimaro) sy OpenStreetMap (© ireo mpandray anjara ao amin'ny OpenStreetMap, ODbL), Oktobra 2026.",
+        whySources: "Loharano: ny haben'i Madagasikara sy ny toerana misy azy avy amin'ny Wikipedia (lahatsoratra anglisy « Madagascar »); ny 88 tapitrisa taona nitokanany, ny anjaran'ireo karazana tsy hita any an-kafa, ary ny niavian'ny gidro sy ny androngo rambo ravina avy amin'ny Wikipedia (lahatsoratra anglisy « Wildlife of Madagascar », « Lemur » ary « Uroplatus »); ny haavon'ny fidiram-bolan'i Madagasikara avy amin'ny fanasokajiana firenena ataon'ny Banky Iraisam-pirenena (2025–26); ny haben'ny valan-javaboahary, ny isan'ny karazana gidro, ny daty ary ny halavirana avy amin'ny Madagascar National Parks sy ny naoty an-toerana nataon'ity torolàlana ity (Oktobra 2026); ny fomba iarovan'ny fizahan-tany ny ala avy amin'ny fanazavana nataon'ity torolàlana ity (Oktobra 2026); isan'ny mponin'i Ranomafana avy amin'ny fanisam-bahoaka 2018, araka ny nomen'ny PCDT-R (Desambra 2026); isan'ny mpitsidika, ny anjara asan'ny Madagascar National Parks ary ny asa ataon'ny mponina manodidina ny valan-javaboahary avy amin'ny naoty an-toerana nataon'ity torolàlana ity (Oktobra 2026); ny fikambanan'ny mpitari-dalana avy amin'ny filazana napetany tao amin'ny biraon'ny valan-javaboahary (2026); ireo tahirin'ny fiaraha-monina avy amin'ny pejiny ao amin'ity torolàlana ity. Sarintany natao ho an'ity torolàlana ity avy amin'ny Natural Earth (an'ny besinimaro) sy OpenStreetMap (© ireo mpandray anjara ao amin'ny OpenStreetMap, ODbL), Oktobra 2026.",
         bnavWhy: "Nahoana",
         whyMapHeading: "Aiza eo amin'ny <em>tontolo</em>",
         whyMapIntro: "Madagasikara no nosy fahefatra lehibe indrindra eran-tany, eo anilan'ny morontsiraka atsimo atsinanan'i Afrika. Any atsimo atsinanan'ny nosy i Ranomafana, eo amin'ny lalana midina avy any amin'ny tany avo mankany amin'ny Ranomasimbe Indianina.",
@@ -6379,6 +6406,15 @@
       if (sort === 'rating') return rows.slice().sort((a, b) => score(b) - score(a));
       if (sort === 'name') return rows.slice().sort((a, b) => a.name.localeCompare(b.name, locale()));
       if (sort === 'gate') return rows.slice().sort((a, b) => (a.toGate ?? 99) - (b.toGate ?? 99));
+      if (sort === 'priceLow' || sort === 'priceHigh') {
+        /* The Ariary amounts in the English price ("75,000–150,000 Ar / night"):
+           cheapest first by the lowest, dearest first by the highest. A stay with
+           no price ("Contact for rates") goes last either way. */
+        const amounts = (row) => (String(english(row, 'price') || '').match(/\d{1,3}(?:,\d{3})+/g) || []).map((n) => Number(n.replace(/,/g, '')));
+        const low = sort === 'priceLow';
+        const key = (row) => { const a = amounts(row); return a.length ? (low ? Math.min(...a) : -Math.max(...a)) : Infinity; };
+        return rows.slice().sort((a, b) => key(a) - key(b));
+      }
       return rows;   // "Recommended" keeps the order of the data file
     }
     const searchValue = (id) => (document.getElementById(id)?.value || '').trim().toLowerCase();
