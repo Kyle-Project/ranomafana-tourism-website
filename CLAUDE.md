@@ -231,6 +231,11 @@ whose tab bar holds the pages under it:
   are tokens, so January 2027's new guide fee reaches it through `specialistFee`. The
   Birdwatching pop-up ("Learn more about birdwatching") and the park's Ornithology
   card link to it; it has a Sources line (`birdSources`).
+- **Guide association photo** (8 Dec 2026, Kyle: "add this photo for the guide
+  association"): `images/guide-association-group.jpg`, members on the road with
+  gloves and full sacks, sits under the Spotters card in the park's guide section
+  (`.guide-assoc`), captioned "Ranomafana’s guide association". Its alt text doesn't
+  call it a clean-up: Kyle didn't say so.
 - **Hiring a guide is part of the National Park page** (Kyle, 24 Oct 2026: "should be
   integrated into the information about the national park"). It was its own page
   (`guides`); its sections (how it works, costs `#guideCosts`, specialists, outside the
@@ -270,14 +275,15 @@ rainbow, zebu on the main road, the RN25 welcome sign, a river over boulders, ze
 riverbank; and later that day the Namorona in mist, a sixth; three drone stills of
 16 Nov 2026; and on 18 Nov 2026 the main street, used as received; the spice stall and
 road roller sent with it were taken off on 8 Dec 2026 at Kyle's request, don't add them
-back — ten in all, plus three of the Commune's), three across (two on phones). They are `TOWN_PHOTOS` in the script (`renderTownPhotos()`; a tap opens
+back — ten in all, plus two of the Commune's; its notice board photo was taken off both pages on 8 Dec 2026 at
+Kyle's request, don't add it back), three across (two on phones). They are `TOWN_PHOTOS` in the script (`renderTownPhotos()`; a tap opens
 them in the pop-up) and also appear in the Photo gallery under "Village & culture",
 linked back to About Ranomafana. Then comes the text: "The valley of hot water" in six
 cards — every fact taken from elsewhere on the site, with a Sources line. Service entries are `municipalData` rows with `section`
 "commune", "gendarmerie" or "hospital". The Commune has one (18 Nov 2026, from Kyle): the
 town hall, Monday–Friday 09:00–11:30 and 14:00–16:30, the mayor Jose Rabemiafara
 (+261 32 91 327 11) and the deputy mayor (+261 34 90 404 60), as `contact.phones`
-(each with a label, one per line); under it, "The town hall", six of Kyle's photos
+(each with a label, one per line); under it, "The town hall", five of Kyle's photos
 (`COMMUNE_PHOTOS`, also in the Photo gallery under Village & culture; originals in
 `photo-originals/2026-11-18 Commune/`). The Gendarmerie has only its 119 emergency number (below). Never fill the Gendarmerie or hospital with unconfirmed numbers.
 **Hospital** (`#hospital`, 2 Dec 2026, Kyle: "add these photos and information about
@@ -338,7 +344,10 @@ Ranomafana. Whether Ranomafana changes money (Takalo) isn't known; the card says
 (Ranomafana Development Plan) and `investors` (Investor information) share a tab bar (the Regional Tourism Plan page was removed 12 Nov 2026 at Kyle's request),
 and a fourth footer column, "Documents", beside Explore, Plan and About (with a link to
 the Commune's public documents too). Each lists the `documentData` rows whose
-`section` names it; until then it says the document is on its way. Write nothing about
+`section` names it; until then it says the document is on its way. The Tourism
+Development Plan 2026–2030 (PDT, English and French, converted from Kyle's Word files
+on 8 Dec 2026) is filed under Public documents (`section: "public"`), as Kyle asked.
+The English is a machine translation: its first page carries an onlinedoctranslator.com banner. Write nothing about
 the plans' contents on the site: the documents themselves are the source.
 **`contact`** (23 Oct 2026, Kyle: "merge the team and the contact tab under contact")
 was the About page (`about`). Since 2 Dec 2026 it holds **PCDT-R only** (Kyle: "focus
@@ -354,7 +363,7 @@ card (copy in `photo-originals/2026-12-01 PCDT-R/`; the logo, cut from it, is al
 `images/logo-pcdt-r.png`, the PCDT-R partner tile). Names keep the card's order,
 surname first. The president's name matches the mayor's (Commune page), but the card
 gives a different number; both stay as their sources give them. An "Email PCDT-R"
-button (`data-team-mail`) sits under the three cards. Drawer
+button (`data-team-mail`) sits under the three cards. Above the cards are two of Kyle's photos (8 Dec 2026, "add this photo to PCDT"): PCDT-R's stand under the Office Régional du Tourisme Vatovavy sign, and members from behind in the platform's printed shirts (`PCDT_PHOTOS`, `renderPcdtPhotos()`, two across; also in the Photo gallery under Village & culture; originals in `photo-originals/2026-12-08 PCDT-R/`). Drawer
 and footer have one "Contact" link to it; `PAGE_ALIAS` (and `ALIAS` in `404.html`)
 sends old `#about` / `…/about` links there. "About page" below means this page. `gallery`
 and `services` were added on 23 Oct 2026 at Kyle's request (a partner's list of five
@@ -866,6 +875,9 @@ Kyle's other photos of 26 October 2026 (WhatsApp copies, used as received):
   frog-species, so it is still 12. Not used: two more of the same boa (one held),
   a katydid, a striped snake and a forest stream view; his video of the boa is not
   on the site (there is no place for video).
+  On 8 Dec 2026 Kyle asked for one more, a group in “Cascade Ambohimagneva”
+  T-shirts at a waterfall (`voi-ambohimagneva-group-waterfall.jpg`, after guide
+  Adrien), so it holds 13.
 - **VOI Ambohimagneva fees** (27 Oct 2026, Kyle: "take from the ambohimagneva
   website"): no website exists that could be found, so the fees come from the reserve's
   fee sign as copied into Kyle's brochure review pack (`VOI_Ambohimagneva_Review_Pack.docx`

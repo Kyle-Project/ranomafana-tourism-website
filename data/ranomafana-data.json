@@ -3144,6 +3144,10 @@
           "alt": "Guide Adrien on the boardwalk trail at VOI Ambohimagneva"
         },
         {
+          "src": "images/voi-ambohimagneva-group-waterfall.jpg",
+          "alt": "A group in “Cascade Ambohimagneva” T-shirts beside a waterfall at VOI Ambohimagneva"
+        },
+        {
           "src": "images/voi-ambohimagneva-mantis.jpg",
           "alt": "A brown mantis on a visitor's hand at VOI Ambohimagneva"
         },
@@ -4667,7 +4671,48 @@
       "sourceNote": "mapPin: Kyle's Google Maps link of 2 Dec 2026. Kyle's photos of 2 Dec 2026: the signs (Ministère de la Santé Publique, Service de District de la Santé Publique Ifanadiana, CSB II Ranomafana \"Ami des jeunes\"), the door notices (patients Mon–Fri 08:00–16:00; young people Wednesdays 14:00–16:00; vaccinations Thursday mornings 08:00–12:00; \"Maimaimpoana ny asa atao ato\", the work done here is free) and the \"Plan de repérage\" site plan. No phone number yet. The polio campaign's handwritten contacts on one board are a campaign's, not the centre's, so they are not used. Originals in photo-originals/2026-12-02 Health centre/."
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "slug": "tourism-development-plan-2026-2030-en",
+      "title": {
+        "en": "Ranomafana Destination Tourism Development Plan 2026–2030 (English)",
+        "fr": "Plan de développement touristique de la destination Ranomafana 2026–2030 (anglais)",
+        "de": "Tourismus-Entwicklungsplan für Ranomafana 2026–2030 (Englisch)",
+        "mg": "Drafitra fampandrosoana ny fizahantany ao Ranomafana 2026–2030 (anglisy)"
+      },
+      "file": "documents/ranomafana-tourism-development-plan-2026-2030-en.pdf",
+      "category": {
+        "en": "Development plan",
+        "fr": "Plan de développement",
+        "de": "Entwicklungsplan",
+        "mg": "Drafitra fampandrosoana"
+      },
+      "date": "2025-09",
+      "language": "en",
+      "section": "public",
+      "sourceNote": "Kyle, 8 Dec 2026: 'PDT Ranomana English.docx', converted to PDF with Word. A machine translation of the French (its first page carries the translator's banner). Dated from the file's own properties (10 Sep 2025)."
+    },
+    {
+      "slug": "plan-developpement-touristique-2026-2030-fr",
+      "title": {
+        "en": "Ranomafana Destination Tourism Development Plan 2026–2030 (French)",
+        "fr": "Plan de développement touristique de la destination Ranomafana 2026–2030",
+        "de": "Tourismus-Entwicklungsplan für Ranomafana 2026–2030 (Französisch)",
+        "mg": "Drafitra fampandrosoana ny fizahantany ao Ranomafana 2026–2030 (frantsay)"
+      },
+      "file": "documents/plan-developpement-touristique-ranomafana-2026-2030-fr.pdf",
+      "category": {
+        "en": "Development plan",
+        "fr": "Plan de développement",
+        "de": "Entwicklungsplan",
+        "mg": "Drafitra fampandrosoana"
+      },
+      "date": "2025-09",
+      "language": "fr",
+      "section": "public",
+      "sourceNote": "Kyle, 8 Dec 2026: 'PDT Ranomafana French.docx', converted to PDF with Word. Dated from the file's own properties (10 Sep 2025)."
+    }
+  ],
   "social": {
     "facebook": "",
     "instagram": "",

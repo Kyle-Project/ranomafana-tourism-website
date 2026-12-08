@@ -1487,6 +1487,7 @@ const doData = [
       { src: "images/voi-ambohimagneva-tree-frogs.jpg", alt: "Several tree frogs resting together on a branch in front of the waterfall at VOI Ambohimagneva" },
       { src: "images/voi-ambohimagneva-longhorn-beetle.jpg", alt: "A red, white-spotted longhorn beetle on a broken stem at VOI Ambohimagneva" },
       { src: "images/voi-ambohimagneva-guide-adrien.jpg", alt: "Guide Adrien on the boardwalk trail at VOI Ambohimagneva" },
+      { src: "images/voi-ambohimagneva-group-waterfall.jpg", alt: "A group in “Cascade Ambohimagneva” T-shirts beside a waterfall at VOI Ambohimagneva" },
       { src: "images/voi-ambohimagneva-mantis.jpg", alt: "A brown mantis on a visitor's hand at VOI Ambohimagneva" },
       { src: "images/voi-ambohimagneva-crab.jpg", alt: "A small freshwater crab on a wet rock at VOI Ambohimagneva" }
     ],
@@ -2496,7 +2497,28 @@ const municipalData = [
                                         // "development-plan" or "investors"
      sourceNote: "Who provided it, and when"
    } */
-const documentData = [];
+const documentData = [
+  {
+    slug: "tourism-development-plan-2026-2030-en",
+    title: { en: "Ranomafana Destination Tourism Development Plan 2026–2030 (English)", fr: "Plan de développement touristique de la destination Ranomafana 2026–2030 (anglais)", de: "Tourismus-Entwicklungsplan für Ranomafana 2026–2030 (Englisch)", mg: "Drafitra fampandrosoana ny fizahantany ao Ranomafana 2026–2030 (anglisy)" },
+    file: "documents/ranomafana-tourism-development-plan-2026-2030-en.pdf",
+    category: { en: "Development plan", fr: "Plan de développement", de: "Entwicklungsplan", mg: "Drafitra fampandrosoana" },
+    date: "2025-09",
+    language: "en",
+    section: "public",
+    sourceNote: "Kyle, 8 Dec 2026: 'PDT Ranomana English.docx', converted to PDF with Word. A machine translation of the French (its first page carries the translator's banner). Dated from the file's own properties (10 Sep 2025)."
+  },
+  {
+    slug: "plan-developpement-touristique-2026-2030-fr",
+    title: { en: "Ranomafana Destination Tourism Development Plan 2026–2030 (French)", fr: "Plan de développement touristique de la destination Ranomafana 2026–2030", de: "Tourismus-Entwicklungsplan für Ranomafana 2026–2030 (Französisch)", mg: "Drafitra fampandrosoana ny fizahantany ao Ranomafana 2026–2030 (frantsay)" },
+    file: "documents/plan-developpement-touristique-ranomafana-2026-2030-fr.pdf",
+    category: { en: "Development plan", fr: "Plan de développement", de: "Entwicklungsplan", mg: "Drafitra fampandrosoana" },
+    date: "2025-09",
+    language: "fr",
+    section: "public",
+    sourceNote: "Kyle, 8 Dec 2026: 'PDT Ranomafana French.docx', converted to PDF with Word. Dated from the file's own properties (10 Sep 2025)."
+  }
+];
 
 /* Expose everything as one object too, for anything that prefers a namespace
    (a future CMS import, a build script, or a second page). */

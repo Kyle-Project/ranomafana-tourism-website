@@ -6069,6 +6069,7 @@ const LISTING_TRANSLATIONS = {
           "Several tree frogs resting together on a branch in front of the waterfall at VOI Ambohimagneva",
           "A red, white-spotted longhorn beetle on a broken stem at VOI Ambohimagneva",
           "Guide Adrien on the boardwalk trail at VOI Ambohimagneva",
+          "A group in “Cascade Ambohimagneva” T-shirts beside a waterfall at VOI Ambohimagneva",
           "A brown mantis on a visitor's hand at VOI Ambohimagneva",
           "A small freshwater crab on a wet rock at VOI Ambohimagneva"
         ],
@@ -6083,6 +6084,7 @@ const LISTING_TRANSLATIONS = {
           "Plusieurs rainettes qui se reposent ensemble sur une branche devant la cascade, à VOI Ambohimagneva",
           "Un longicorne rouge tacheté de blanc sur une tige cassée, VOI Ambohimagneva",
           "Le guide Adrien sur la passerelle du sentier de VOI Ambohimagneva",
+          "Un groupe en t-shirts « Cascade Ambohimagneva » près d’une cascade, VOI Ambohimagneva",
           "Une mante brune sur la main d’un visiteur, VOI Ambohimagneva",
           "Un petit crabe d’eau douce sur un rocher mouillé, VOI Ambohimagneva"
         ],
@@ -6097,6 +6099,7 @@ const LISTING_TRANSLATIONS = {
           "Mehrere Laubfrösche ruhen gemeinsam auf einem Zweig vor dem Wasserfall, VOI Ambohimagneva",
           "Ein roter, weiß gefleckter Bockkäfer auf einem abgebrochenen Stängel, VOI Ambohimagneva",
           "Guide Adrien auf dem Bohlenweg in VOI Ambohimagneva",
+          "Eine Gruppe in „Cascade Ambohimagneva“-T-Shirts an einem Wasserfall, VOI Ambohimagneva",
           "Eine braune Gottesanbeterin auf der Hand eines Besuchers, VOI Ambohimagneva",
           "Eine kleine Süßwasserkrabbe auf einem nassen Felsen, VOI Ambohimagneva"
         ],
@@ -6111,6 +6114,7 @@ const LISTING_TRANSLATIONS = {
           "Sahona maromaro mipetraka miaraka eo amin'ny sampan-kazo eo anoloan'ny riandrano, ao amin'ny VOI Ambohimagneva",
           "Voangory mena misy pentina fotsy sy tsamatsama lava, eo amin'ny tahon-kazo tapaka, VOI Ambohimagneva",
           "Adrien, mpitari-dalana, eo amin'ny tetezana hazo ao VOI Ambohimagneva",
+          "Vondron'olona manao akanjo “Cascade Ambohimagneva” eo akaikin'ny riandrano iray, VOI Ambohimagneva",
           "Bibikely mante volontany eo amin'ny tanan'ny mpitsidika, VOI Ambohimagneva",
           "Foza kely an-dranomamy eo amin'ny vato mando, VOI Ambohimagneva"
         ]

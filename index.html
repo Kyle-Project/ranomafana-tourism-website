@@ -912,6 +912,9 @@
     .guide-intro { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: start; }
     .guide-intro img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; border-radius: 6px; border: 1px solid var(--moss); }
     @media (max-width: 860px) { .guide-intro { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+    .guide-assoc { margin: 0; display: grid; gap: 8px; }
+    .guide-assoc img { width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; border: 1px solid var(--moss); }
+    .guide-assoc figcaption { font-size: 13px; }
     /* Overview pages: one card per page in the section. */
     .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
     .hub-card { display: flex; flex-direction: column; background: var(--under); border: 1px solid var(--moss); border-top: 3px solid var(--leaf-deep); border-radius: 6px; overflow: hidden; color: var(--mist); text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
@@ -1057,6 +1060,7 @@
     .pcdt-card a, .pcdt-mail a { font-weight: 600; color: var(--gold); }
     .pcdt-about p { font-size: 17px; line-height: 1.6; color: var(--fern); max-width: 68ch; }
     .pcdt-about .text-link { align-self: flex-start; }
+    .pcdt-photos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     .pcdt-mail { font-size: 16px; color: var(--fern); overflow-wrap: anywhere; }
     @media (max-width: 760px) { .pcdt-head { grid-template-columns: minmax(0, 1fr); gap: 20px; } .pcdt-logo { max-width: 360px; } }
 
@@ -1351,7 +1355,7 @@
     .layer-media img, .post-photo img, .welcome-main img, .welcome-inset img,
     .split-media img, .story-card-media img, .story-hero img, .lcard-media img,
     .wild-photo img, .park-photo img, .town-photo img, .mini-card-thumb img,
-    .guide-intro img, .hub-card img, .out-photo img, .why-card-media img,
+    .guide-intro img, .guide-assoc img, .hub-card img, .out-photo img, .why-card-media img,
     .gallery-feature img, .thumb img, .show-thumb img {
       object-fit: contain !important; object-position: center !important; background: var(--floor);
     }
@@ -1977,6 +1981,10 @@
             <h3 style="font-weight: 300;" data-i18n="spotterTitle">Spotters in the forest</h3>
             <p data-i18n="spotterText">Animal spotters work the forest and tell your guide by phone where the animals are, so you can walk straight to them. The spotter is included in the guide’s price.</p>
           </article>
+          <figure class="guide-assoc">
+            <img src="images/guide-association-group.jpg" alt="Members of Ranomafana’s guide association on the road by the forest, wearing gloves, with full sacks in front of them" data-i18n-alt="altGuideAssoc" loading="lazy">
+            <figcaption class="small-muted" data-i18n="guideAssocCaption">Ranomafana’s guide association</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -3147,6 +3155,9 @@
           <p data-i18n="pcdtCommune">The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245&nbsp;km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.</p>
           <p data-i18n="pcdtMission">The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.</p>
         </div>
+        <!-- Kyle's two photos of PCDT-R, 8 Dec 2026 (originals in photo-originals/2026-12-08
+             PCDT-R/): PCDT_PHOTOS in the script; they also join the Photo gallery. -->
+        <div class="town-photos pcdt-photos" id="pcdtPhotos"></div>
         <div class="card-row">
           <article class="info-card pcdt-card"><p class="team-role" data-i18n="pcdtPresident">President</p><h3>Rabemiafara José Manarintsoa</h3><a href="tel:+261348126025">+261 34 81 260 25</a></article>
           <article class="info-card pcdt-card"><p class="team-role" data-i18n="pcdtVicePresident">Vice-president</p><h3>Andriambinintsoa Prisca Oliva</h3><a href="tel:+261341183218">+261 34 11 832 18</a></article>
@@ -3791,6 +3802,8 @@
         pcdtVicePresident: "Vice-president",
         pcdtEmail: "Email the office:", pcdtEmailBtn: "Email PCDT-R",
         altPcdtLogo: "PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altPcdtStand: "PCDT-R’s stand under the Office Régional du Tourisme Vatovavy sign: four members smile and point to the leaflets on the table, below the platform’s banner",
+        altPcdtShirts: "PCDT-R members in the street in Ranomafana, seen from behind, in shirts printed with the platform’s logo: a lemur, a waterfall and a child by a hut",
         pcdtAboutHeading: "Ranomafana and its tourism platform, PCDT-R",
         pcdtCommune: "The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245 km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.",
         pcdtMission: "The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.",
@@ -3821,6 +3834,8 @@
         altThermalePool: "The open-air pool at Station Thermale",
         altGrenatDining: "Dining room at Grenat Hotel restaurant",
         altGuideHat: "A guide in a straw hat with a walking stick, looking into the rainforest",
+        altGuideAssoc: "Members of Ranomafana’s guide association on the road by the forest, wearing gloves, with full sacks in front of them",
+        guideAssocCaption: "Ranomafana’s guide association",
         altGuideAdrien: "Guide Adrien on the boardwalk trail at VOI Ambohimagneva",
         altTownFlowers: "Pink flowers in Ranomafana town, with the forested mountains behind",
         altVillage: "Wooden houses with thatched roofs in a village below forested hills",
@@ -3870,7 +3885,6 @@
         altCommuneSign: "The Commune’s sign: “Kaominina Mavitrika Ranomafana”, an active commune, well run, with its people taking part",
         altCommuneDoors: "Door 1, the civil registry, and door 5, the administrative secretary, at the town hall",
         altCommuneMeeting: "The town hall’s meeting room, its wall painted with the crest of the Commune and the logos of its partners",
-        altCommuneBoard: "The Commune’s public notice board under a green roof, with benches in front",
         altCommuneBox: "A locked box at the town hall for complaints and suggestions",
         gendarmerieIntro: "The Gendarmerie nationale is the police force in rural Madagascar, Ranomafana included. Its emergency number is 119; the Ranomafana post’s address and hours will be listed here.",
         gendarmerieEmpty: "The Gendarmerie’s details have not been confirmed yet, so none are shown. In an emergency, your guide or your hotel can help you reach it.",
@@ -4481,6 +4495,8 @@
         pcdtVicePresident: "Vice-président(e)",
         pcdtEmail: "Écrire au bureau :", pcdtEmailBtn: "Écrire au PCDT-R",
         altPcdtLogo: "Logo du PCDT-R : Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altPcdtStand: "Le stand du PCDT-R sous le panneau de l’Office Régional du Tourisme Vatovavy : quatre membres sourient et montrent les dépliants sur la table, sous la bannière de la plateforme",
+        altPcdtShirts: "Des membres du PCDT-R dans une rue de Ranomafana, vus de dos, en polos imprimés du logo de la plateforme : un lémurien, une cascade et un enfant près d’une case",
         pcdtAboutHeading: "Ranomafana et sa Plateforme de Concertation et de Développement Touristique (PCDT-R)",
         pcdtCommune: "Située dans le district d’Ifanadiana, région Vatovavy, au sud-est de Madagascar, la commune rurale de Ranomafana s’étend sur environ 245 km² et compte 9 705 habitants selon le recensement de 2018. Réputée pour son Parc national, sa biodiversité exceptionnelle, ses richesses culturelles et son patrimoine naturel, Ranomafana possède un fort potentiel touristique.",
         pcdtMission: "Dans cette dynamique, la Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) constitue un espace de dialogue et de collaboration réunissant les acteurs publics, privés et communautaires. Elle œuvre à renforcer les synergies locales, à valoriser les initiatives du territoire et à promouvoir une vision commune : faire de Ranomafana une destination durable, inclusive et reconnue pour sa nature, sa culture et sa richesse scientifique.",
@@ -4511,6 +4527,8 @@
         altThermalePool: "La piscine en plein air de la Station Thermale",
         altGrenatDining: "La salle du restaurant du Grenat Hotel",
         altGuideHat: "Un guide au chapeau de paille et au bâton de marche, le regard tourné vers la forêt",
+        altGuideAssoc: "Des membres de l’association des guides de Ranomafana sur la route en bordure de forêt, gantés, devant des sacs pleins",
+        guideAssocCaption: "L’association des guides de Ranomafana",
         altGuideAdrien: "Le guide Adrien sur la passerelle du sentier de VOI Ambohimagneva",
         altTownFlowers: "Des fleurs roses dans le village de Ranomafana, avec les montagnes boisées derrière",
         altVillage: "Des maisons en bois aux toits de chaume dans un village, au pied de collines boisées",
@@ -4560,7 +4578,6 @@
         altCommuneSign: "Le panneau de la Commune : « Kaominina Mavitrika Ranomafana », une commune active, bien gérée, où la population participe",
         altCommuneDoors: "La porte 1, l’état civil, et la porte 5, le secrétaire administratif, à la mairie",
         altCommuneMeeting: "La salle de réunion de la mairie, son mur peint aux armes de la Commune et aux logos de ses partenaires",
-        altCommuneBoard: "Le panneau d’affichage public de la Commune sous un toit vert, avec des bancs devant",
         altCommuneBox: "Une boîte fermée à clé, à la mairie, pour les plaintes et les suggestions",
         gendarmerieIntro: "La Gendarmerie nationale assure la police dans les zones rurales de Madagascar, dont Ranomafana. Son numéro d’urgence est le 119 ; l’adresse et les horaires du poste de Ranomafana seront indiqués ici.",
         gendarmerieEmpty: "Les coordonnées de la Gendarmerie ne sont pas encore confirmées, aucune n’est donc indiquée. En cas d’urgence, votre guide ou votre hôtel peut vous aider à la joindre.",
@@ -5170,6 +5187,8 @@
         pcdtVicePresident: "Vizepräsident(in)",
         pcdtEmail: "E-Mail an das Büro:", pcdtEmailBtn: "E-Mail an PCDT-R",
         altPcdtLogo: "Logo von PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altPcdtStand: "Der Stand von PCDT-R unter dem Schild des Office Régional du Tourisme Vatovavy: Vier Mitglieder lächeln und zeigen auf die Faltblätter auf dem Tisch, unter dem Banner der Plattform",
+        altPcdtShirts: "Mitglieder von PCDT-R auf einer Straße in Ranomafana, von hinten gesehen, in Hemden mit dem Logo der Plattform: ein Lemur, ein Wasserfall und ein Kind vor einer Hütte",
         pcdtAboutHeading: "Ranomafana und seine Tourismusplattform PCDT-R",
         pcdtCommune: "Die Landgemeinde Ranomafana liegt im Distrikt Ifanadiana in der Region Vatovavy im Südosten Madagaskars. Sie umfasst rund 245 km² und zählte bei der Volkszählung 2018 9.705 Einwohner. Mit ihrem Nationalpark, ihrer außergewöhnlichen Artenvielfalt, ihrer Kultur und ihrem Naturerbe hat Ranomafana großes touristisches Potenzial.",
         pcdtMission: "Die Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) ist ein Ort des Dialogs und der Zusammenarbeit für öffentliche, private und gemeinschaftliche Akteure. Sie stärkt das Zusammenwirken vor Ort, fördert Initiativen aus der Region und verfolgt ein gemeinsames Ziel: Ranomafana zu einem nachhaltigen, inklusiven Reiseziel zu machen, das für seine Natur, seine Kultur und seine Wissenschaft bekannt ist.",
@@ -5200,6 +5219,8 @@
         altThermalePool: "Das Freibecken der Station Thermale",
         altGrenatDining: "Speisesaal des Restaurants im Grenat Hotel",
         altGuideHat: "Ein Guide mit Strohhut und Wanderstock blickt in den Regenwald",
+        altGuideAssoc: "Mitglieder des Guide-Verbands von Ranomafana auf der Straße am Waldrand, mit Handschuhen und vollen Säcken vor sich",
+        guideAssocCaption: "Der Guide-Verband von Ranomafana",
         altGuideAdrien: "Guide Adrien auf dem Bohlenweg in VOI Ambohimagneva",
         altTownFlowers: "Rosa Blüten im Ort Ranomafana, dahinter die bewaldeten Berge",
         altVillage: "Holzhäuser mit Strohdächern in einem Dorf unterhalb bewaldeter Hügel",
@@ -5249,7 +5270,6 @@
         altCommuneSign: "Das Schild der Gemeinde: „Kaominina Mavitrika Ranomafana“, eine aktive, gut geführte Gemeinde, in der die Bevölkerung mitwirkt",
         altCommuneDoors: "Tür 1, das Standesamt, und Tür 5, der Verwaltungssekretär, im Rathaus",
         altCommuneMeeting: "Der Sitzungssaal des Rathauses, die Wand bemalt mit dem Wappen der Gemeinde und den Logos ihrer Partner",
-        altCommuneBoard: "Die öffentliche Anschlagtafel der Gemeinde unter einem grünen Dach, davor Bänke",
         altCommuneBox: "Ein abgeschlossener Kasten im Rathaus für Beschwerden und Vorschläge",
         gendarmerieIntro: "Die Gendarmerie nationale ist die Polizei im ländlichen Madagaskar, auch in Ranomafana. Ihr Notruf ist 119; Adresse und Zeiten des Postens in Ranomafana werden hier stehen.",
         gendarmerieEmpty: "Die Angaben zur Gendarmerie sind noch nicht bestätigt und werden deshalb nicht gezeigt. Im Notfall hilft Ihnen Ihr Guide oder Ihr Hotel, sie zu erreichen.",
@@ -5860,6 +5880,8 @@
         pcdtVicePresident: "Filoha lefitra",
         pcdtEmail: "Manoratra any amin'ny birao:", pcdtEmailBtn: "Mandefasa mailaka any amin'ny PCDT-R",
         altPcdtLogo: "Sary famantarana ny PCDT-R: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable",
+        altPcdtStand: "Ny toeram-pampahafantarana ny PCDT-R eo ambanin’ny takelaka Office Régional du Tourisme Vatovavy: mpikambana efatra mitsiky sy manondro ireo taratasy eo ambony latabatra, eo ambanin’ny sora-baventy an’ny sehatra",
+        altPcdtShirts: "Mpikambana ao amin’ny PCDT-R eny an-dalana ao Ranomafana, hita avy any aoriana, manao akanjo misy ny marika famantarana ny sehatra: varika, riandrano ary zaza eo akaikin’ny trano kely",
         pcdtAboutHeading: "Ranomafana sy ny sehatra ara-pizahan-taniny, ny PCDT-R",
         pcdtCommune: "Ao amin'ny distrikan'Ifanadiana, faritra Vatovavy, any atsimo atsinanan'i Madagasikara, ny kaominina ambanivohitra Ranomafana. Manodidina ny 245 km² ny velarany ary 9 705 ny mponina tamin'ny fanisam-bahoaka 2018. Noho ny Valan-javaboahary, ny zava-boahary tsy manam-paharoa, ny harena ara-kolontsaina ary ny lova voajanahary ao aminy, manana fahafahana lehibe amin'ny fizahan-tany i Ranomafana.",
         pcdtMission: "Ny Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) dia sehatra fifanakalozan-kevitra sy fiaraha-miasa mampivondrona ny sehatra ofisialy, ny sehatra tsy miankina ary ny vondrom-piarahamonina. Miasa izy hanamafy ny fiaraha-miasa eo an-toerana, hanandratra ny hetsika avy amin'ny faritra, ary hampiroborobo fahitana iraisana: ny hahatonga an'i Ranomafana ho toerana fizahan-tany maharitra, misokatra ho an'ny rehetra, ary fantatra amin'ny zava-boahary, ny kolontsaina ary ny harena ara-tsiansa.",
@@ -5890,6 +5912,8 @@
         altThermalePool: "Ny dobo any ivelany ao amin'ny Station Thermale",
         altGrenatDining: "Ny efitrano fisakafoana ao amin'ny Grenat Hotel",
         altGuideHat: "Mpitari-dalana misatroka mahasoa sy mitondra tehina, mijery ny ala mando",
+        altGuideAssoc: "Mpikambana ao amin'ny fikambanan'ny mpitari-dalana ao Ranomafana eo amin'ny lalana akaikin'ny ala, manao fonon-tanana, misy gony feno eo anoloany",
+        guideAssocCaption: "Ny fikambanan'ny mpitari-dalana ao Ranomafana",
         altGuideAdrien: "Adrien, mpitari-dalana, eo amin'ny tetezana hazo ao VOI Ambohimagneva",
         altTownFlowers: "Voninkazo mavokely ao an-tanànan'i Ranomafana, miaraka amin'ny tendrombohitra feno ala ao ambadika",
         altVillage: "Trano hazo misy tafo bozaka ao amin'ny tanàna iray eo ambanin'ny havoana misy ala",
@@ -5939,7 +5963,6 @@
         altCommuneSign: "Ny takelaky ny Kaominina: « Kaominina Mavitrika Ranomafana », Kaominina tsara tantana, vahoaka mandray anjara",
         altCommuneDoors: "Varavarana 1, ny sekretera misahana ny sata sivily, sy varavarana 5, ny sekretera mpitantan-draharaha, ao amin’ny Lapan’ny Tanàna",
         altCommuneMeeting: "Ny efitrano fivoriana ao amin’ny Lapan’ny Tanàna, voaloko amin’ny tandindon’ny Kaominina sy ny sarin’ireo mpiara-miasa aminy ny rindrina",
-        altCommuneBoard: "Ny takelaka fanaovana filazana ho an’ny besinimaro an’ny Kaominina, eo ambanin’ny tafo maitso, misy dabilio eo anoloana",
         altCommuneBox: "Boaty mihidy ao amin’ny Lapan’ny Tanàna hametrahana fitarainana sy soso-kevitra",
         gendarmerieIntro: "Ny Zandarimariam-pirenena no polisy any ambanivohitr'i Madagasikara, anisan'izany i Ranomafana. 119 ny laharana maika; ho voatanisa eto ny adiresy sy ny oran’ny toby ao Ranomafana.",
         gendarmerieEmpty: "Mbola tsy voamarina ny momba ny Zandarimariam-pirenena, ka tsy misy aseho. Raha misy maika, afaka manampy anao hifandray aminy ny mpitari-dalanao na ny hotelinao.",
@@ -6355,6 +6378,7 @@
       renderTrailPhotos();
       renderCircuitPhotos();
       renderCommunePhotos();
+      renderPcdtPhotos();
       renderPostPhotos();
       renderHealthPhotos();
       renderPostNearby();
@@ -7487,7 +7511,6 @@
       // suggestion box. They stay on The Commune page too.
       { src: 'images/commune-town-hall.jpg', alt: 'altCommuneHall', pos: 'center 30%' },  // a tall photo: keep the roof and sign in the tile
       { src: 'images/commune-ranomafana-sign.jpg', alt: 'altCommuneSign' },
-      { src: 'images/commune-notice-board.jpg', alt: 'altCommuneBoard' },
     ];
     /* Trail Ranomafana, 30 Aug 2026, on the Events page (renderTrailPhotos()); they also
        appear in the Photo gallery under "Village & culture". */
@@ -7552,7 +7575,6 @@
       { src: 'images/commune-ranomafana-sign.jpg', alt: 'altCommuneSign' },
       { src: 'images/commune-office-doors.jpg', alt: 'altCommuneDoors' },
       { src: 'images/commune-meeting-hall.jpg', alt: 'altCommuneMeeting' },
-      { src: 'images/commune-notice-board.jpg', alt: 'altCommuneBoard' },
       { src: 'images/commune-suggestion-box.jpg', alt: 'altCommuneBox' },
     ];
     const communePhotoList = () => COMMUNE_PHOTOS.map((p) => ({ src: p.src, alt: t(p.alt) }));
@@ -7568,6 +7590,28 @@
       showModal(`
         <div class="m-head">
           <span class="m-kicker">${esc(t('tabCommune'))}</span>
+          <h2 class="m-title" id="modalTitle">${esc(name)}</h2>
+        </div>
+        ${galleryHTML(name, [...list.slice(i), ...list.slice(0, i)], true)}`);
+    }
+    /* PCDT-R (Kyle's photos, 8 Dec 2026), on the Contact page. */
+    const PCDT_PHOTOS = [
+      { src: 'images/pcdt-r-stand.jpg', alt: 'altPcdtStand' },
+      { src: 'images/pcdt-r-team-shirts.jpg', alt: 'altPcdtShirts' },
+    ];
+    const pcdtPhotoList = () => PCDT_PHOTOS.map((p) => ({ src: p.src, alt: t(p.alt) }));
+    function renderPcdtPhotos() {
+      document.getElementById('pcdtPhotos').innerHTML = pcdtPhotoList().map((p, i) => `
+        <button type="button" class="town-photo" onclick="openPcdtPhotos(${i})" aria-label="${esc(p.alt)}">
+          <img src="${esc(p.src)}" alt="" loading="lazy">
+        </button>`).join('');
+    }
+    function openPcdtPhotos(i) {
+      const list = pcdtPhotoList();
+      const name = 'PCDT-R';
+      showModal(`
+        <div class="m-head">
+          <span class="m-kicker">${esc(t('contactHeading'))}</span>
           <h2 class="m-title" id="modalTitle">${esc(name)}</h2>
         </div>
         ${galleryHTML(name, [...list.slice(i), ...list.slice(0, i)], true)}`);
@@ -7674,6 +7718,7 @@
     }
     const PAGE_PHOTO_ALT = {
       'images/guide-forest-straw-hat.jpg': 'altGuideHat',
+      'images/guide-association-group.jpg': 'altGuideAssoc',
       'images/ranomafana-village.jpg': 'altVillage',
       'images/ranomafana-town-flowers.jpg': 'altTownFlowers',
       'images/voi-ambohimagneva-guide-adrien.jpg': 'altGuideAdrien'
@@ -7864,6 +7909,12 @@
         if (seen.has(p.src) || !photoReady(p.src)) continue;
         seen.add(p.src);
         out.push({ src: p.src, alt: p.alt, name: t('tabHospital'), page: 'hospital', group: 'village' });
+      }
+      // PCDT-R's photos too, linked to the Contact page.
+      for (const p of pcdtPhotoList()) {
+        if (seen.has(p.src) || !photoReady(p.src)) continue;
+        seen.add(p.src);
+        out.push({ src: p.src, alt: p.alt, name: 'PCDT-R', page: 'contact', group: 'village' });
       }
       // Liked photos first, the most recently liked at the very top.
       const rank = (p) => (isLiked(p.src) ? likedPhotos.indexOf(p.src) : likedPhotos.length);
