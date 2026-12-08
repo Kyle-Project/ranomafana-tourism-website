@@ -120,7 +120,7 @@ const stayData = [
     wifi: true, hotWater: true, restaurant: true, parking: true,
     verified: true,
     sourceNote: "Property-supplied description; Centre ValBio / Stony Brook University.",
-    desc: "Modern research-station lodging beside Ranomafana National Park: 48 dorm beds (quad and six-bed rooms) plus 3 en-suite private rooms, Starlink Wi-Fi, and three-course meals. All visits arranged at least one day in advance.",
+    desc: "Modern research-station lodging beside Ranomafana National Park: 48 dorm beds (quad and six (6)-bed rooms) plus 3 en-suite private rooms, Starlink Wi-Fi, and three (3)-course meals. All visits arranged at least one (1) day in advance.",
     gallery: [
       { src: "images/cvb-aerial-view.jpg", fallback: "images/main-view-cvb.jpg", alt: "Aerial view of Centre ValBio" },
       /* Kyle's photos of 13 Oct 2026; originals in photo-originals/2026-10-13 Centre ValBio/ */
@@ -139,7 +139,7 @@ const stayData = [
       email: "ask@valb.io",
       website: "https://www.stonybrook.edu/commcms/centre-valbio/",
       social: "https://www.facebook.com/CentreValBio",
-      note: "US office +1 (631) 632-3273. Arrange all tours and stays one day ahead."
+      note: "US office +1 (631) 632-3273. Arrange all tours and stays one (1) day ahead."
     }
   },
   {
@@ -155,7 +155,7 @@ const stayData = [
     verified: true,
     asOf: "2026-11",
     sourceNote: "Contacts corrected from setam-madagascar.com and FHORM. The previously listed setam-lodge.com and setamlodge@yahoo.fr are not the property's own details. Room rates and the 70,000 Ar set menu from Kyle, 4 Nov 2026 (they replace the 160,000–200,000 Ar rooms and 50,000 Ar menu in his notes of 11 Oct 2026). Breakfast prices, amenities and the 800 m distance from Kyle's notes ('Website information.docx', received 11 Oct 2026), which confirm the phone and email. 'The closest place to stay' was dropped on 23 Oct 2026: Centre ValBio, beside the gate, is closer (OpenStreetMap). Photos: Kyle's ten of 4 Nov 2026 lead the gallery, ahead of the four older web photos.",
-    desc: "Twenty bungalows on a ridge an 800 m walk from the park entrance, each looking out over the rainforest canopy, with private hot-water bathrooms and a 70-seat bar and restaurant. The largest and most established lodge in Ranomafana.",
+    desc: "Twenty (20) bungalows on a ridge an 800 m walk from the park entrance, each looking out over the rainforest canopy, with private hot-water bathrooms and a 70-seat bar and restaurant. The largest and most established lodge in Ranomafana.",
     rooms: [
       { type: "Single, double or twin", price: "200,000 Ar" },
       { type: "Family, for 3 people", price: "225,000 Ar" },
@@ -239,14 +239,14 @@ const stayData = [
     verified: true,
     asOf: "2026-10",
     sourceNote: "+261 34 75 512 26 corroborated by FHORM and Madagascar-Tourisme. Kyle's notes (received 11 Oct 2026) give +261 32 12 511 26, so both are listed. His notes spell the email 'thermal@leralais.mg' — taken as a typo for the FHORM-listed thermal@lerelais.mg. Seasonal rates, the three hot-spring tubs, bar, spa, gym, nature walk and river access from his notes.",
-    desc: "Three-star hotel beside the thermal springs, run by Association Le Relais Madagascar. Twenty-one air-conditioned rooms (2 single, 7 twin, 12 double) with hot water, satellite TV, Wi-Fi and safes, a 60-seat restaurant terrace, and three private hot-spring tubs of its own, plus a spa, gym and bar.",
+    desc: "Three (3)-star hotel beside the thermal springs, run by Association Le Relais Madagascar. Twenty-one (21) air-conditioned rooms (2 single, 7 twin, 12 double) with hot water, satellite TV, Wi-Fi and safes, a 60-seat restaurant terrace, and three (3) private hot-spring tubs of its own, plus a spa, gym and bar.",
     rooms: [
       { type: "Single", price: "270,000 Ar low season · 300,000 Ar high season" },
       { type: "Double or twin", price: "300,000 Ar low season · 350,000 Ar high season" },
       { type: "Extra bed", price: "50,000 Ar" }
     ],
     ratesNote: "High season runs April to November.",
-    features: ["Three hot-spring tubs for up to 8 people each, open to non-residents by booking", "Spa with massages, and a gym", "Bar with a wide choice of rhum arrangé", "Nature walk and river access"],
+    features: ["Three (3) hot-spring tubs for up to 8 people each, open to non-residents by booking", "Spa with massages, and a gym", "Bar with a wide choice of rhum arrangé", "Nature walk and river access"],
     gallery: [
       { src: "images/hotel-thermal-exterior.jpg", alt: "Hotel Thermal exterior" },
       { src: "images/hotel-thermal-aerial.jpg", alt: "Aerial view of Hotel Thermal and the thermal complex" },
@@ -376,8 +376,8 @@ const stayData = [
     sourceNote: "Rates, meals, features, hotelchezgaspard@gmail.com and +261 32 01 115 15 from Kyle's notes (received 11 Oct 2026), which confirm the 034 and 033 numbers. Previously listed: +261 38 02 115 02 (kept as a fourth number) and bungalow@hotelchezgaspard.com (replaced by his email). Photos: Kyle, 18 Nov 2026, 11 of 20, used as received; they replace the four older web photos (files kept, unused). Left out: a dark, blurred shower, bed and bead-curtain photo, a second view down the staircase, a second photo of the pond gazebo, a second double room, a branded barrel, a close-up of the dining-room wall, and the bungalow plan sign (18 numbered bungalows). The logo on that wall confirms +261 34 02 115 15. Rooms, rates and features from the hotel's 2026 rate sheet ('Tarif 2026'), and meal prices from its menus (undated), photographed by Kyle on 18 Nov 2026 (copies in photo-originals/2026-11-18 Chez Gaspard/); they replace the rates and meal prices in his notes of 11 Oct 2026 (70,000–140,000 Ar rooms, 12,000–15,000 Ar breakfast, 45,000 Ar set menu). The sheet lists 6 double, 7 twin and 3 family bungalows plus 2 guide's rooms, and says the hotel belongs to the Roman Catholic Church. A flags photo joined the gallery the same day.",
     desc: "Budget-friendly guest house and restaurant behind the Catholic church, run by the Priests of the Sacred Heart of Jesus — a long-standing favourite with backpackers and guided tour groups, with a garden gazebo and water feature and a bar showing sport.",
     rooms: [
-      { type: "Double bungalow (one double bed)", price: "75,000 Ar" },
-      { type: "Twin bungalow (two single beds)", price: "75,000 Ar" },
+      { type: "Double bungalow (one (1) double bed)", price: "75,000 Ar" },
+      { type: "Twin bungalow (two (2) single beds)", price: "75,000 Ar" },
       { type: "Family bungalow for 4 (1 double + 2 single beds)", price: "130,000 Ar" },
       { type: "Family bungalow for 5 (1 double + 3 single beds)", price: "150,000 Ar" },
       { type: "Guide's room (single bed)", price: "35,000 Ar" },
@@ -427,7 +427,7 @@ const stayData = [
       { src: "images/karibotel-grounds.jpg", alt: "Stone steps and timber railings climbing the garden slope at Karibotel, with tree ferns and a traveller's palm" },
       { src: "images/karibotel-sign.jpg", alt: "The Karibotel sign beside the road, with stone steps climbing through the garden to the bungalows" }
     ],
-    desc: "Hotel and restaurant at Tsararano, just before the village, on the hillside above the river, with a swimming pool. Standard rooms for two 196,000 Ar and family rooms for four 220,000 Ar, breakfast included.",
+    desc: "Hotel and restaurant at Tsararano, just before the village, on the hillside above the river, with a swimming pool. Standard rooms for two (2) 196,000 Ar and family rooms for four (4) 220,000 Ar, breakfast included.",
     rooms: [
       { type: "Standard, for 2 people", price: "196,000 Ar" },
       { type: "Family, for 4 people", price: "220,000 Ar" }
@@ -456,7 +456,7 @@ const stayData = [
       { src: "images/kambana-residence-restaurant.jpg", fallback: "images/placeholder-kambana-residence.jpg", alt: "Restaurant or common area at Kambana Résidence" },
       { src: "images/kambana-residence-view.jpg", fallback: "images/placeholder-kambana-residence.jpg", alt: "View from Kambana Résidence" }
     ],
-    desc: "Self-catering apartments at Tsararano, 2 km from the village, overlooking the rocky Namorona gorge. Three units (Laguna, Tequila, Vinho) or the whole apartment for up to 15. Solar electricity, hot water, 24-hour reception; meals with two hours' notice.",
+    desc: "Self-catering apartments at Tsararano, 2 km from the village, overlooking the rocky Namorona gorge. Three (3) units (Laguna, Tequila, Vinho) or the whole apartment for up to 15. Solar electricity, hot water, 24-hour reception; meals with two (2) hours' notice.",
     contact: { phone: "+261 34 95 932 86", whatsapp: "+261 34 36 588 09", email: "navalona40@gmail.com", website: "https://www.kambanaresidence.com/", social: "https://www.facebook.com/profile.php?id=100064152995497", note: "WhatsApp +261 34 36 588 09. Staff arrange transport and park entry reservations." }
   },
   {
@@ -485,7 +485,7 @@ const stayData = [
       { src: "images/soa-lodge-terrace.jpg", alt: "The valley seen between carved wooden figures on the covered terrace at Soa Lodge" },
       { src: "images/soa-lodge-washroom.jpg", alt: "A tiled washroom at Soa Lodge with three basins and a shower" }
     ],
-    desc: "A small family-run lodge with three hand-painted bungalows on a hillside, panoramic views, a restaurant and bar, laundry, and packed lunches for park days. Expect a lot of steps.",
+    desc: "A small family-run lodge with three (3) hand-painted bungalows on a hillside, panoramic views, a restaurant and bar, laundry, and packed lunches for park days. Expect a lot of steps.",
     rooms: [
       { type: "Double", price: "100,000 Ar" },
       { type: "Triple", price: "130,000 Ar" },
@@ -519,8 +519,8 @@ const stayData = [
       { src: "images/la-palmeraie-washroom.jpg", alt: "The outdoor washroom block, a shower with a bucket and a toilet behind white wooden doors, La Palmeraie" }
     ],
     meals: ["Malagasy dishes on request, from 7,000 Ar"],
-    features: ["Two rooms with their own shower and toilet; the others use the outdoor washroom block", "Laundry service (ask for the price)", "MVola (mobile money) accepted at reception"],
-    desc: "Budget rooms in the middle of the village, behind the market. Two have their own shower and toilet; the rest share an outdoor washroom block with hot showers. Mosquito nets, Wi-Fi and a night watchman. Malagasy dishes are cooked on request, and a restaurant sits across the street.",
+    features: ["Two (2) rooms with their own shower and toilet; the others use the outdoor washroom block", "Laundry service (ask for the price)", "MVola (mobile money) accepted at reception"],
+    desc: "Budget rooms in the middle of the village, behind the market. Two (2) have their own shower and toilet; the rest share an outdoor washroom block with hot showers. Mosquito nets, Wi-Fi and a night watchman. Malagasy dishes are cooked on request, and a restaurant sits across the street.",
     contact: { phone: "+261 34 45 940 88 / +261 35 26 693 45 / +261 34 52 251 84", email: "", website: "", social: "", note: "Au centre du village, derrière le marché." }
   },
   {
@@ -604,7 +604,7 @@ const stayData = [
       { src: "images/ihary-hotel-bar.jpg", alt: "The bar at Ihary Hotel, with six brightly painted stools and carved wooden panels above the counter" },
       { src: "images/ihary-hotel-sign.jpg", alt: "The Ihary Hotel sign beside the road: bungalows, restaurant and bar, Wi-Fi and billiards" }
     ],
-    desc: "Twenty-two rooms on the bank of the Namorona, a few kilometres from the park entrance, with river access and a riverside restaurant. Basic and ageing, with mosquito nets in the bungalows, but the river-facing rooms have the best view in the village.",
+    desc: "Twenty-two (22) rooms on the bank of the Namorona, a few kilometres from the park entrance, with river access and a riverside restaurant. Basic and ageing, with mosquito nets in the bungalows, but the river-facing rooms have the best view in the village.",
     rooms: [
       { type: "Bungalow, single", price: "75,000 Ar" },
       { type: "Bungalow, double or twin", price: "85,000 Ar" },
@@ -644,7 +644,7 @@ const stayData = [
       { src: "images/ny-tanana-hotel-lounge.jpg", alt: "A lounge of wicker armchairs, with a box of books, Ny Tanàna Hotel" },
       { src: "images/ny-tanana-hotel-view.jpg", fallback: "images/placeholder-ny-tanana-hotel.jpg", alt: "View from Ny Tanàna Hotel" }
     ],
-    desc: "A hotel and restaurant at Ankevoevo, set around a gravel courtyard: rooms in a two-storey main building with balconies and in single-storey wings along the garden, a swimming pool on a stone terrace, a dining room hung with paintings of Madagascar, a bar with its own infused rum, and a lounge of wicker armchairs. The menu runs from Malagasy dishes such as romazava and tilapia to house specials, pizzas and sandwiches.",
+    desc: "A hotel and restaurant at Ankevoevo, set around a gravel courtyard: rooms in a two (2)-storey main building with balconies and in single-storey wings along the garden, a swimming pool on a stone terrace, a dining room hung with paintings of Madagascar, a bar with its own infused rum, and a lounge of wicker armchairs. The menu runs from Malagasy dishes such as romazava and tilapia to house specials, pizzas and sandwiches.",
     rooms: [
       { type: "Standard double", price: "135,000 Ar" },
       { type: "Superior double", price: "160,000 Ar" },
@@ -677,7 +677,7 @@ const stayData = [
     wifiNote: "Free",
     verified: true,
     asOf: "2026-11",
-    sourceNote: "Own website and Facebook page confirmed. The +261 34 94 302 10 phone and lemurcoffeehotel@gmail.com address in Kyle's folder are unconfirmed and have been left out. Room rates, room types, free Wi-Fi, drink prices and extras from the hotel's two laminated, undated sheets, 'Tarifs des Chambres' and 'Tarifs des Services & Extras', photographed by Kyle (received 4 Nov 2026). The sheets don't say whether breakfast is included. Kyle asked on 4 Nov 2026 for the room types and the overall range only, with no room-by-room prices. Photos Kyle's (4 Nov 2026); room 25 is the family room, from the sheet and the door number in the photo.",
+    sourceNote: "Facebook page confirmed. Its website, lemurcoffeehotel.com, no longer exists (the domain did not resolve on 8 Dec 2026), so the link was taken off. The +261 34 94 302 10 phone and lemurcoffeehotel@gmail.com address in Kyle's folder are unconfirmed and have been left out. Room rates, room types, free Wi-Fi, drink prices and extras from the hotel's two laminated, undated sheets, 'Tarifs des Chambres' and 'Tarifs des Services & Extras', photographed by Kyle (received 4 Nov 2026). The sheets don't say whether breakfast is included. Kyle asked on 4 Nov 2026 for the room types and the overall range only, with no room-by-room prices. Photos Kyle's (4 Nov 2026); room 25 is the family room, from the sheet and the door number in the photo.",
     gallery: [
       { src: "images/lemur-coffee-hotel-room.jpg", alt: "A double bed under a mosquito net, and someone sitting in one of two armchairs at a window looking out on greenery, Lemur Coffee Hotel" },
       { src: "images/lemur-coffee-hotel-family-room-bed.jpg", alt: "The double bed in the family room, room 25, with terracotta walls, Lemur Coffee Hotel" },
@@ -688,7 +688,7 @@ const stayData = [
       { src: "images/lemur-coffee-hotel-exterior.jpg", fallback: "images/placeholder-lemur-coffee-hotel.jpg", alt: "Lemur Coffee Hotel exterior" },
       { src: "images/lemur-coffee-hotel-view.jpg", fallback: "images/placeholder-lemur-coffee-hotel.jpg", alt: "View from Lemur Coffee Hotel" }
     ],
-    desc: "Rooms, a specialty coffee house and a meeting space under one roof: the newest opening in Ranomafana, for travellers who want a proper coffee and somewhere to sit and work.",
+    desc: "Rooms, a specialty coffee house and a meeting space under one (1) roof: the newest opening in Ranomafana, for travellers who want a proper coffee and somewhere to sit and work.",
     rooms: [
       { type: "Price range", price: "75,000–145,000 Ar" },
       { type: "Standard double (2 people; TV, balcony)", price: "" },
@@ -704,7 +704,7 @@ const stayData = [
       "Drinks: Gold Blanche or large THB 8,000 Ar, large Coca-Cola 7,000 Ar, Le Fruit (1 L) 10,000 Ar",
       "Bottled water: Eau Vive (1.5 L) 7,000 Ar, Cristalline (2 L) 8,000 Ar"
     ],
-    contact: { phone: "", email: "", website: "http://lemurcoffeehotel.com/", social: "https://www.facebook.com/p/Lemur-Coffee-Hotel-61584568870374/" }
+    contact: { phone: "", email: "", website: "", social: "https://www.facebook.com/p/Lemur-Coffee-Hotel-61584568870374/" }
   },
   {
     slug: "chez-jose",
@@ -736,7 +736,7 @@ const stayData = [
     ],
     features: [
       "Run by the Catholic Church (ECAR)",
-      "Private bathroom with hot water in the ten main rooms",
+      "Private bathroom with hot water in the ten (10) main rooms",
       "TV room",
       "Meeting hall: 120,000 Ar a day; over 50 people 170,000 Ar; 100 people 200,000 Ar (no video projector)",
       "Small meeting room for 18, 70,000 Ar a day",
@@ -797,7 +797,7 @@ const stayData = [
       { type: "Dormitory bed — middle-school students", price: "4,000 Ar per person" },
       { type: "Dormitory bed — lycée students", price: "5,000 Ar per person" },
       { type: "Dormitory bed — university students", price: "6,000 Ar per person" },
-      { type: "Two rooms and a kitchen (no gas)", price: "30,000 Ar" }
+      { type: "Two (2) rooms and a kitchen (no gas)", price: "30,000 Ar" }
     ],
     ratesNote: "The dormitory prices are student rates; ask about others when you book.",
     features: ["Shared bathrooms in the dormitory", "The rooms have their own bathroom"],
@@ -814,7 +814,7 @@ const stayData = [
       { src: "images/akamasoa-guest-house-bathroom.jpg", alt: "A washroom with a basin, toilet and shower, Akamasoa" },
       { src: "images/akamasoa-guest-house-restaurant.jpg", alt: "Long wooden tables and chairs in the dining hall, Akamasoa" }
     ],
-    desc: "Simple lodging in gardens below forested hills: a dormitory with student rates, and two rooms with their own kitchen. The rooms are basic and clean.",
+    desc: "Simple lodging in gardens below forested hills: a dormitory with student rates, and two (2) rooms with their own kitchen. The rooms are basic and clean.",
     contact: { phone: "+261 34 76 414 21", email: "", website: "", social: "", note: "For reservations." }
   },
   {
@@ -837,7 +837,7 @@ const stayData = [
       { src: "images/chez-liantsoa-restaurant.jpg", fallback: "images/placeholder-chez-liantsoa.jpg", alt: "Restaurant or common area at Chez Liantsoa" },
       { src: "images/chez-liantsoa-view.jpg", fallback: "images/placeholder-chez-liantsoa.jpg", alt: "View from Chez Liantsoa" }
     ],
-    desc: "A budget inn with clean rooms, close to the village centre and to guides and transport. The bathrooms are shared and there is no hot water. Its sign calls it an annexe of Hotel In-Kavana: the two are linked but separate places to stay.",
+    desc: "A budget inn with clean rooms, close to the village centre and to guides and transport. The bathrooms are shared and there is no hot water. Its sign calls it an annexe of Hotel In-Kavana: the two (2) are linked but separate places to stay.",
     contact: { phone: "+261 34 89 594 20", email: "", website: "", social: "" }
   },
   {
@@ -990,7 +990,7 @@ const eatData = [
       { src: "images/chez-gaspard-frontage.jpg", alt: "The front of Chez Gaspard: a white building painted with a giraffe weevil, beside the covered stone gateway, with forested hills behind" }
     ],
     desc: "The dining room at Chez Gaspard, behind the Catholic church and run by the Priests of the Sacred Heart — the village's best-known sit-down meal and a standard stop for guided groups, with a bar showing sport.",
-    highlights: ["Set three-course dinners", "Zebu dishes", "Vegetarian dishes on the menu"],
+    highlights: ["Set three (3)-course dinners", "Zebu dishes", "Vegetarian dishes on the menu"],
     meals: ["Breakfast: 15,000–25,000 Ar (simple, Malagasy, continental or American)", "Starters: 20,000–25,000 Ar", "Soups: 20,000–35,000 Ar", "Main courses: 35,000 Ar (grills, Malagasy dishes, pasta and house specialities); vegetarian dishes 25,000–35,000 Ar", "Desserts: 15,000–25,000 Ar", "Set menu: 65,000 Ar (three courses, four menus to choose from)", "Picnic for the park: sandwich 15,000 Ar, or a meal with water and fruit 45,000 Ar"],
     contact: { phone: "+261 34 02 115 15", email: "hotelchezgaspard@gmail.com", website: "https://hotelchezgaspard.com/", social: "https://www.facebook.com/chezgaspardhotel/?locale=fr_FR" }
   },
@@ -1088,7 +1088,7 @@ const eatData = [
       { src: "images/rianala-gite-restaurant-dining.jpg", fallback: "images/placeholder-rianala-gite-restaurant.jpg", alt: "Dining room at Rianala Gite Restaurant" },
       { src: "images/rianala-gite-restaurant-dish.jpg", fallback: "images/placeholder-rianala-gite-restaurant.jpg", alt: "A dish at Rianala Gite Restaurant" }
     ],
-    desc: "Home cooking at the small gîte by the park entrance. Only one review exists, but it called dinner here the best meal of a Madagascar trip. Worth booking ahead if you are staying elsewhere.",
+    desc: "Home cooking at the small gîte by the park entrance. Only one (1) review exists, but it called dinner here the best meal of a Madagascar trip. Worth booking ahead if you are staying elsewhere.",
     highlights: ["Home-cooked Malagasy dishes", "Right at the park entrance", "Call ahead"],
     contact: { phone: "", email: "", website: "", social: "", note: "By the entrance of Ranomafana National Park, Ambatolahy." }
   },
@@ -1211,8 +1211,8 @@ const eatData = [
     price: "$$",
     img: "images/cvb-front-entrance-shot.jpg",
     verified: true,
-    desc: "Three-course meals at the research station. Not a walk-in restaurant — meals must be arranged with the campus at least a day in advance.",
-    highlights: ["Three-course set meals", "Arrange one day ahead", "Researcher and visitor dining"],
+    desc: "Three (3)-course meals at the research station. Not a walk-in restaurant — meals must be arranged with the campus at least a day in advance.",
+    highlights: ["Three (3)-course set meals", "Arrange one (1) day ahead", "Researcher and visitor dining"],
     contact: { phone: "+261 34 13 581 71", email: "ask@valb.io", website: "https://www.stonybrook.edu/commcms/centre-valbio/", social: "https://www.facebook.com/CentreValBio" }
   },
   {
@@ -1234,7 +1234,7 @@ const eatData = [
       { src: "images/hotely-zafimahery-dish.jpg", alt: "A plate of rice and a bowl of chicken in broth at Hotely Zafimahery" },
       { src: "images/hotely-zafimahery-menu-board.jpg", alt: "The chalkboard at Hotely Zafimahery, headed “Misy sakafo” (food available), listing the day's dishes" }
     ],
-    desc: "Malagasy restaurant in a two-storey green-and-white building, with tables on the covered terrace and in the dining room. A chalkboard out front lists the day's dishes: when photographed, chicken or beef in sauce and pork several ways, including trotters and ears.",
+    desc: "Malagasy restaurant in a two (2)-storey green-and-white building, with tables on the covered terrace and in the dining room. A chalkboard out front lists the day's dishes: when photographed, chicken or beef in sauce and pork several ways, including trotters and ears.",
     highlights: ["Malagasy food", "Day's dishes on a chalkboard", "Covered terrace"],
     meals: ["Meals: 6,000–10,000 Ar"],
     contact: { phone: "", email: "", website: "", social: "", note: "Beside the RN25, just east of the village." }
@@ -1303,7 +1303,7 @@ const doData = [
     hours: "07:00–17:00",
     feesAsOf: "2026-10",
     sourceNote: "Malagasy citizens' entry (adult 2,000 Ar, child 500 Ar) shown on the park page from 27 Oct 2026, at Kyle's request: MNP's own fee board for the 'Parcs Phares', Ranomafana among them (adult foreigner 55,000 / child foreigner 25,000 / adult Malagasy 2,000 / child Malagasy 500 Ar, per day), the 'Fees and charges' document linked from the official park page (parcs-madagascar.com/en/parc/ranomafana-2/, a photo dated 6 Sep 2024), checked 27 Oct 2026; it agrees with Kyle's notes. The same page says the 5,000 Ar communal tax is paid by foreign visitors. Entry (adult 55,000 Ar; ages 5–12 25,000 Ar; under 5 free; Malagasy citizens 2,000 / 500 Ar), guide fees by circuit, the 220,000 Ar specialist rate, group sizes, opening hours, circuit notes, the lemur list and how to get to the gate all come from Kyle's notes ('Website information.docx', received 11 Oct 2026). They agree with gate reports from August 2025 (The Travelling Sloth: 55,000 Ar entry, guide ~90,000 / 120,000 / 150,000 Ar) and January 2024 (The Blog of Dimi). The 5,000 Ar community fee is not in his notes but is stated on the official MNP park page (checked 11 Oct 2026) and in both gate reports, so it stays. The 45,000 Ar entry figure used here in early 2026 came from two fee-guide websites, one citing the other — do not reuse it. Area (43,550 ha), species counts (14 lemurs, 125 birds) and the community fee from the official MNP park page, parcs-madagascar.com/en/parc/ranomafana-2/, checked 11 Oct 2026; Kyle's notes give 43,650 ha, 13 lemurs and 118 birds. Circuit levels for Sahamalaotra, Vatoharanana and Valohoaka are judged from their lengths, not taken from a source. Confirmed by the notice board at the park office, photographed by Kyle (received 19 Oct 2026; copy in photo-originals/2026-10-19 Park office/): entry per day 55,000 Ar foreign adults, 25,000 Ar foreign children, 2,000 / 500 Ar Malagasy; day-and-night tickets 105,000 / 75,000 Ar (Malagasy 7,000 / 5,500 Ar); camping 5,000 Ar per pitch per night; circuit map 5,000 Ar; guide fees per group of 1–4 Aureus 90,000, Vatoharanana 120,000, Valohoaka 150,000, Sahamalaotra 90,000 Ar, trekking, ornithology and herpetology 220,000 Ar, botany 200,000 Ar. The same board posts the guides' association's new guide fees from January 2027 (agreed 9 June 2026): Aureus 120,000 Ar (2 hours), Vatoharanana 150,000 Ar (3–4 hours), Valohoaka 180,000 Ar (5–7 hours), Sahamalaotra 120,000 Ar (2 hours), specialist herpetology, ornithology, botany or trek 250,000 Ar. Switch guideFees and specialistFee to these in January 2027. Also pinned there: a Ministry of Tourism letter dated 3 Oct 2026 and MNP 'Parc Phare' / 'Annexes nouveaux tarifs' sheets that seem to set new entry fees for flagship parks, Ranomafana possibly among them; they are too small in the photo to read reliably, so nothing on the site is taken from them.",
-    desc: "UNESCO World Heritage montane rainforest holding fourteen lemur species, including the critically endangered golden bamboo lemur. A certified guide is mandatory for international visitors — arrange one through your hotel, or choose from the guides working that day when you arrive.",
+    desc: "UNESCO World Heritage montane rainforest holding fourteen (14) lemur species, including the critically endangered golden bamboo lemur. A certified guide is mandatory for international visitors — arrange one through your hotel, or choose from the guides working that day when you arrive.",
     /* Longer introduction for the National Park page (the card uses desc). */
     intro: [
       "Ranomafana became Madagascar’s fourth national park in 1991 and a UNESCO World Heritage Site in 2007. It protects 43,550 hectares of mountainous rainforest and is one of the island’s most important conservation sites, full of plants and animals found nowhere else. It is the fourth most visited national park in Madagascar by international tourists.",
@@ -1326,7 +1326,7 @@ const doData = [
     wildlife: [
       {
         group: "Lemurs",
-        note: "Fourteen species live here, among them:",
+        note: "Fourteen (14) species live here, among them:",
         photo: { src: "images/ranomafana-national-park-ruffed-lemur.jpg", alt: "A black-and-white ruffed lemur looking down from a branch, Ranomafana National Park" },
         species: ["Golden bamboo lemur", "Greater bamboo lemur", "Ranomafana grey bamboo lemur", "Milne-Edwards’ sifaka", "Southern black-and-white ruffed lemur", "Red-bellied lemur", "Red-fronted brown lemur", "Aye-aye", "Brown mouse lemur", "Crossley’s dwarf lemur", "Small-toothed sportive lemur", "Sibree’s dwarf lemur", "Peyrieras’ woolly lemur"]
       },
@@ -1378,13 +1378,13 @@ const doData = [
         name: "Valohoaka",
         duration: "5–7 hours",
         level: "Demanding",
-        desc: "The longest trek on the guide price list. Plan on most of a day: carry lunch and two litres of water, and wear serious footwear."
+        desc: "The longest trek on the guide price list. Plan on most of a day: carry lunch and two (2) litres of water, and wear serious footwear."
       },
       {
         name: "Vohiparara",
         duration: "Full day, or 2 days to the sacred lake",
         level: "Moderate",
-        desc: "Higher-altitude forest at the park\u2019s western edge \u2014 the birders\u2019 circuit, and the route towards the sacred lake on the two-day version. Cooler and wetter than Talatakely; ask specifically for a birding guide."
+        desc: "Higher-altitude forest at the park\u2019s western edge \u2014 the birders\u2019 circuit, and the route towards the sacred lake on the two (2)-day version. Cooler and wetter than Talatakely; ask specifically for a birding guide."
       }
     ],
     /* Photos from Kyle, 11 Oct 2026 (originals in photo-originals/), and more
@@ -1515,7 +1515,7 @@ const doData = [
     photoNeeded: false,
     sourceNote: "Local knowledge, from Kyle on the ground in Ranomafana. NOT the same as Association Mitsinjo at Andasibe, ~600 km north \u2014 do not \u2018correct\u2019 this entry away on that basis, as an earlier pass wrongly did. Entry rates and hours still to be confirmed with the association. Photos of the waterfall, its viewing shelter and the path from Kyle, received 20 Oct 2026; the wildlife slot is still waiting for a photo. Waterfall access (a 30-minute walk from Ambatolahy village, or a four-hour hike through the forest) from Kyle, 20 Oct 2026. Size (around 150 hectares of forest) from Kyle, 23 Oct 2026. The map is pinned to Ambatolahy village (OpenStreetMap) because a Google search for the name lands on Parc Mitsinjo at Andasibe.",
     mapPin: "-21.2501,47.4300",   // Ambatolahy village; searching the name finds Andasibe
-    desc: "Community-managed forest reserve of around 150 hectares at Ambatolahy, run by VOI Ambatolahy \u2014 the local community association that holds the forest management transfer. Guided day and night walks with community guides, with fees going directly to the village rather than to the national park. The reserve's twin waterfall is a 30-minute walk from Ambatolahy village, or a four-hour hike through the forest.",
+    desc: "Community-managed forest reserve of around 150 hectares at Ambatolahy, run by VOI Ambatolahy \u2014 the local community association that holds the forest management transfer. Guided day and night walks with community guides, with fees going directly to the village rather than to the national park. The reserve's twin waterfall is a 30-minute walk from Ambatolahy village, or a four (4)-hour hike through the forest.",
     tips: [
       "Arrange through VOI Ambatolahy \u2014 ask at Ambatolahy village or through your hotel",
       "No national park ticket needed; this is a separate community reserve",
@@ -1548,7 +1548,7 @@ const doData = [
     mapPin: "-21.2794454,47.530062",   // Google Maps' listing for the reserve; a name search finds other parks
     sourceNote: "Added 26 Oct 2026 at Kyle's request, with his six photos of the same day (used as received). Name from the stone at its gate (\u201cLa Nature est l\u00e0 ! Mahakajy Reserve \u00b7 Bienvenue \u00b7 Welcome\u201d); first misread as 'Mahakaty' from the stylised J, corrected by Kyle on 1 Nov 2026 (the slug and photo file names keep the old spelling, as the listing's link was already online)). Opening hours read from the partly faded sign beside the reception door (\u201cHeure d'ouverture 8h \u00e0 15h 30mn 7j/7\u201d): confirm. Who runs it, entry and guide fees and contact details are not yet known: ask Kyle. Centrest Hôtel's own description (1 Nov 2026) lists 'Mahakajy Private Park' among its facilities, so it may be Centrest's. Three more photos from Kyle on 1 Nov 2026 (used as received): the roadside sign, which lists 'Parc Naturel, Piscine et Snack, Aire de Jeux Enfants, Aire de Pik Nik' (the source of the pool, snack bar, play area and picnic area in the description; the start of the last two lines is hidden by the hedge), the paved drive in, and the 'Entrée Parc' gateway. Map pin from Google Maps' own listing for the reserve (a park, plus code PGCJ+62F, near Kelilalina on the RN25; its photo shows the same rocky river, and it opens at 8 am like the sign), checked 27 Oct 2026: a Google search for the name plus 'Ranomafana Madagascar' found nothing and fell back on other parks, Andasibe's among them.",
     desc: "A forest reserve with a painted welcome stone at its gate: “La Nature est là !” (nature is here). A log-cabin reception and a gravel courtyard lead through a wooden gateway into the trees, where a trail of stone steps climbs to a view over a river running through rocky rapids. A sign by the road also lists a pool and snack bar, a children's play area and a picnic area. Open every day from 08:00 to 15:30.",
-    tips: ["Open 08:00–15:30, seven days a week (the sign at the reception)", "Ask at the reception for entry and guide rates", "Wear shoes with grip: the trail has stone steps under fallen leaves"],
+    tips: ["Open 08:00–15:30, seven (7) days a week (the sign at the reception)", "Ask at the reception for entry and guide rates", "Wear shoes with grip: the trail has stone steps under fallen leaves"],
     gallery: [
       { src: "images/mahakaty-reserve-river-view.jpg", alt: "A river running through rocky rapids below forested hills, seen from the trail, Mahakajy Reserve" },
       { src: "images/mahakaty-reserve-roadside-sign.jpg", alt: "The hand-painted sign by the road: “Mahakajy · Parc Naturel · Piscine et Snack”, with a play area and picnic area, Mahakajy Reserve" },
@@ -1590,7 +1590,7 @@ const doData = [
     name: "Birdwatching",
     category: "Wildlife",
     price: "Park entry (55,000 Ar) plus a specialist bird guide, 220,000 Ar per group",
-    duration: "Half a day to two days",
+    duration: "Half a day to two (2) days",
     status: "open",
     img: "images/ranomafana-national-park-paradise-flycatcher.jpg",
     verified: true,
@@ -1621,7 +1621,7 @@ const doData = [
     asOf: "2026-10",
     sourceNote: "Founding (2003, Dr Patricia Wright), staffing, talks, trainings and tours from Kyle's notes (received 11 Oct 2026).",
     desc: "Guided tour of the research station near the park entrance, founded in 2003 by primatologist Dr Patricia Wright and run today by Malagasy and American researchers and staff — labs, ongoing lemur and reforestation projects, and the story of how the park came to be protected. The centre also hosts regular talks on its research.",
-    tips: ["All visits must be arranged one day in advance", "Ask about the research talks", "More on visiting at the Centre ValBio website"],
+    tips: ["All visits must be arranged one (1) day in advance", "Ask about the research talks", "More on visiting at the Centre ValBio website"],
     contact: { phone: "+261 34 13 581 71", email: "ask@valb.io", website: "https://www.stonybrook.edu/commcms/centre-valbio/", social: "https://www.facebook.com/CentreValBio" }
   },
   {
@@ -1656,7 +1656,7 @@ const doData = [
       { src: "images/ranomafana-arboretum-entrance.jpg", alt: "The painted Arboretum sign by the road, with a tree, a chameleon and phone numbers, Ranomafana Arboretum" }
     ],
     desc: "The arboretum, 2 km east of the town centre on the RN25, was founded by Dan Turk: its first 36 native tree species were planted in June 1994, and it was laid out as an arboretum in 2005. It now holds more than 250 species of native tree, more than 65 native palms and more than 200 selected varieties of fruit tree, each with an information plaque, and a nursery that raises palms. A guide speaking English, French and Malagasy leads a loop of the grounds, with views over the valley, unusual fruits to try, and lowland streaked tenrecs, chameleons, butterflies and frogs along the way. A chalet and wide lawns make it a good place for a picnic.",
-    tips: ["2 km east of the town centre: a two-minute drive or an easy 20-minute walk", "Expect the guided loop to take an hour or more", "Be ready to feed a giant Parson's chameleon an insect snack", "Night visits too (30,000 Ar per person)", "Bring a picnic: there is a chalet and plenty of lawn", "Gentle walking — suits varied mobility", "Good option in heavy rain or on a rest day"],
+    tips: ["2 km east of the town centre: a two (2)-minute drive or an easy 20-minute walk", "Expect the guided loop to take an hour or more", "Be ready to feed a giant Parson's chameleon an insect snack", "Night visits too (30,000 Ar per person)", "Bring a picnic: there is a chalet and plenty of lawn", "Gentle walking — suits varied mobility", "Good option in heavy rain or on a rest day"],
     contact: { phone: "+261 34 99 164 66 / +261 34 90 404 60 / +261 38 11 411 36", email: "arboretum.rmfna@gmail.com", website: "", social: "" }
   },
   {
@@ -1734,7 +1734,7 @@ const doData = [
       { src: "images/hotel-thermal-garden.jpg", alt: "Garden at Hotel Thermal" },
       { src: "images/hotel-thermal-exterior.jpg", alt: "Hotel Thermal exterior" }
     ],
-    desc: "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three small thermal pools, each seating up to eight, that anyone can book — at any time, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
+    desc: "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three (3) small thermal pools, each seating up to eight (8), that anyone can book — at any time, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
     tips: ["Book in advance at the Hotel Thermal front desk", "Good for a group, or an evening soak after the public pool has closed", "Towels provided — unlike the public pool"],
     contact: { phone: "+261 34 75 512 26 / +261 32 12 511 26", email: "thermal@lerelais.mg", website: "https://thermal-ranomafana.mg/en/home/", social: "https://www.facebook.com/thermalranomafana/" }
   },
@@ -1952,11 +1952,11 @@ const itineraryData = [
   {
     slug: "two-day-classic",
     badge: "2-day classic",
-    title: "Ranomafana in Two Days",
+    title: "Ranomafana in Two (2) Days",
     days: 2,
     level: "Moderate",
     bestFor: "Most visitors — the recommended minimum stay",
-    desc: "One short circuit and one deeper into primary forest, with the thermal springs, a night walk, and the arboretum in between.",
+    desc: "One (1) short circuit and one (1) deeper into primary forest, with the thermal springs, a night walk, and the arboretum in between.",
     parkTicket: "Yes, both days",
     costs: ["park", "park", "guide:Talatakely", "guide:Vatoharanana", "do:ranomafana-arboretum", "do:night-walk", "do:hotel-thermal-pools"],
     stops: [
@@ -1976,10 +1976,10 @@ const itineraryData = [
     bestFor: "Photographers, naturalists, slow travellers",
     parkTicket: "Yes, days 1–2",
     costs: ["park", "park", "guide:Talatakely", "guide:Valohoaka", "do:centre-valbio-tour", "?do:namorona-kayaking"],
-    desc: "Three days lets you reach the quieter forest, meet the people doing the conservation work, and still have a rest afternoon.",
+    desc: "Three (3) days lets you reach the quieter forest, meet the people doing the conservation work, and still have a rest afternoon.",
     stops: [
       "Day 1 — Talatakely circuit, then Centre ValBio campus tour (arrange a day ahead)",
-      "Day 2 — The Valohoaka trek (5–7 hrs), or the two-day Vohiparara route to the sacred lake",
+      "Day 2 — The Valohoaka trek (5–7 hrs), or the two (2)-day Vohiparara route to the sacred lake",
       "Day 3 am — Cascade Andriamamovoka or Namorona kayaking",
       "Day 3 pm — Studio oloNala and the village artisan market"
     ]
@@ -1987,13 +1987,13 @@ const itineraryData = [
   {
     slug: "birders-two-day",
     badge: "Birding",
-    title: "Birders' Two Days",
+    title: "Birders' Two (2) Days",
     days: 2,
     level: "Moderate",
     bestFor: "Serious birders — ask for a birding specialist guide (220,000 Ar)",
     parkTicket: "Yes, both days",
     costs: ["park", "park", "specialist", "specialist"],
-    desc: "Ranomafana holds most of the eastern rainforest endemics. Two days on the higher circuits gives you a realistic shot at the ground-rollers and asities.",
+    desc: "Ranomafana holds most of the eastern rainforest endemics. Two (2) days on the higher circuits gives you a realistic shot at the ground-rollers and asities.",
     stops: [
       "Day 1 — Vohiparara circuit from opening time (07:00), higher-altitude forest",
       "Day 1 pm — Marsh and forest-edge birding near the park boundary",
@@ -2024,12 +2024,12 @@ const itineraryData = [
     title: "A Day With Children",
     days: 1,
     level: "Easy",
-    bestFor: "Families with children who won't manage a six-hour circuit",
+    bestFor: "Families with children who won't manage a six (6)-hour circuit",
     parkTicket: "Yes",
     costs: ["park", "guide:Talatakely", "do:ranomafana-arboretum", "do:station-thermale", "do:night-walk"],
     desc: "Short walks, warm water, and animals you can actually count on seeing, sequenced so nobody is hiking through the hottest part of the day.",
     stops: [
-      "08:00 — Short Talatakely loop (ask the guide for the two-hour version)",
+      "08:00 — Short Talatakely loop (ask the guide for the two (2)-hour version)",
       "11:00 — Ranomafana Arboretum (feed a chameleon)",
       "13:00 — Thermal pool",
       "18:30 — Night walk — the chameleons are the winner with kids"
@@ -2198,11 +2198,11 @@ const blogData = [
     category: "Practical",
     status: "draft",
     img: "images/ranomafana-national-park-trail.jpg",
-    excerpt: "Entry, the community tax and the guide fee are three separate payments, and each goes somewhere different.",
+    excerpt: "Entry, the community tax and the guide fee are three (3) separate payments, and each goes somewhere different.",
     sample: true,
     body: [
-      "A day in Ranomafana National Park involves three separate payments, all in Ariary cash: the entry ticket, a community fee, and your guide.",
-      "## The three payments",
+      "A day in Ranomafana National Park involves three (3) separate payments, all in Ariary cash: the entry ticket, a community fee, and your guide.",
+      "## The three (3) payments",
       "Entry is 55,000 Ar per adult per day, 25,000 Ar for children aged 5 to 12, and free under 5. Malagasy citizens pay 2,000 Ar (adults) and 500 Ar (children). The 5,000 Ar community fee is paid at its own booth. The guide fee is paid once per group and depends on the circuit: 90,000 Ar for Talatakely or Sahamalaotra, 120,000 Ar for Vatoharanana, 150,000 Ar for the Valohoaka trek, and 220,000 Ar for a specialist guide on any circuit.",
       "## Where the money goes",
       "Madagascar National Parks has managed the park since 1991. Income from entrance fees, guided tours and other park activities is often reinvested in maintaining the park, protecting its wildlife and supporting biodiversity research. MNP sends rangers on patrol, builds and maintains boundary markers, firebreaks and watchtowers, and employs local people as guides, escorts, porters, cooks and labourers.",
@@ -2294,7 +2294,7 @@ const blogData = [
     body: [
       "Ranomafana’s trails are steep, often wet, and a long way from a shop. Bring these:",
       "## For the forest",
-      "A rain shell, in every season. Sturdy shoes, because the trails are steep and slippery when wet. Water, and on the long Valohoaka trek, lunch and two litres.",
+      "A rain shell, in every season. Sturdy shoes, because the trails are steep and slippery when wet. Water, and on the long Valohoaka trek, lunch and two (2) litres.",
       "## For after dark",
       "A head torch with a red filter, and long sleeves, for the night walk.",
       "## For the hot springs",
@@ -2326,7 +2326,7 @@ const blogData = [
     category: "Culture",
     status: "draft",
     img: "images/station-thermale-pool.jpg",
-    excerpt: "Ranomafana means 'hot water'. Why the springs don't smell of sulphur, and three ways to get in.",
+    excerpt: "Ranomafana means 'hot water'. Why the springs don't smell of sulphur, and three (3) ways to get in.",
     sample: true,
     body: [
       "Ranomafana means “hot water” in Malagasy, and the village is named for its springs.",
@@ -2345,7 +2345,7 @@ const blogData = [
     excerpt: "Madagascar's GELOSE framework hands forest management to local associations. What that looks like on the ground near Ranomafana.",
     sample: true,
     body: [
-      "A VOI is a local community association that has taken over the management of its forest from the state, under Madagascar’s community forest-management law, GELOSE. Around Ranomafana, two VOIs welcome visitors.",
+      "A VOI is a local community association that has taken over the management of its forest from the state, under Madagascar’s community forest-management law, GELOSE. Around Ranomafana, two (2) VOIs welcome visitors.",
       "## VOI Mitsinjo, Ambatolahy",
       "Run by VOI Ambatolahy, this community-managed forest reserve offers day and night walks with community guides, and the fees go straight to the village rather than to the national park. No park ticket is needed.",
       "## VOI Ambohimagneva",
@@ -2464,7 +2464,7 @@ const municipalData = [
       mg: "CSB II Ranomafana (toeram-pitsaboana)"
     },
     desc: {
-      en: "Ranomafana’s public health centre, a Centre de Santé de Base Niveau II of the Ministry of Public Health (Ifanadiana district). Its site plan shows two consulting rooms, a pharmacy, a delivery room and maternity ward, a children’s room, a vaccination room and a ward with beds. A notice on the door says the care given here is free (“Maimaimpoana ny asa atao ato”).",
+      en: "Ranomafana’s public health centre, a Centre de Santé de Base Niveau II of the Ministry of Public Health (Ifanadiana district). Its site plan shows two (2) consulting rooms, a pharmacy, a delivery room and maternity ward, a children’s room, a vaccination room and a ward with beds. A notice on the door says the care given here is free (“Maimaimpoana ny asa atao ato”).",
       fr: "Le centre de santé public de Ranomafana, un Centre de Santé de Base Niveau II du ministère de la Santé publique (district d’Ifanadiana). Son plan montre deux salles de consultation, une pharmacie, une salle d’accouchement et une maternité, une salle de pédiatrie, une salle de vaccination et une salle d’hospitalisation. Un avis sur la porte indique que les soins y sont gratuits (« Maimaimpoana ny asa atao ato »).",
       de: "Das öffentliche Gesundheitszentrum von Ranomafana, ein Centre de Santé de Base Niveau II des Gesundheitsministeriums (Distrikt Ifanadiana). Sein Lageplan zeigt zwei Sprechzimmer, eine Apotheke, einen Kreißsaal mit Wöchnerinnenstation, einen Kinderraum, einen Impfraum und eine Station mit Betten. Ein Aushang an der Tür sagt, dass die Behandlung hier kostenlos ist („Maimaimpoana ny asa atao ato“).",
       mg: "Ny toeram-pitsaboana ho an’ny daholobe ao Ranomafana, Centre de Santé de Base Niveau II an’ny Ministeran’ny Fahasalamam-bahoaka (distrikan’i Ifanadiana). Ny drafitry ny toerana dia mampiseho efitra fizahana roa, fivarotam-panafody, efitra fiterahana sy fitsaboana reny, efitra ho an’ny ankizy, efitra fanaovam-baksiny ary efitra fandriana ho an’ny marary. Voalaza amin’ny taratasy eo am-baravarana fa « Maimaimpoana ny asa atao ato »."

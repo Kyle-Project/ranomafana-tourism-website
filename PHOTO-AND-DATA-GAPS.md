@@ -1028,6 +1028,49 @@ and toilet; no hot water on tap, but staff heat water on request; Malagasy dishe
 say so ("shared bathrooms" and "hot water" from your notes of 11 Oct are gone). The second
 canopy-room view and the staircase are still left out as look-alikes.
 
+### Web search for the missing photos and details (8 Dec 2026)
+
+Kyle asked for every missing photo and detail to be found online and added. What was
+searched: Wikimedia Commons (search and its Ranomafana, hotel and restaurant
+categories), OpenStreetMap's entries for the village, and general web searches for
+each listing with an empty slot or no contacts. Openverse (Flickr's free-licensed
+photos) refused automated searches that day, so Flickr was not covered.
+
+**Photos: none found that can be used.** The 37 empty slots are almost all hotels and
+restaurants (Mirary Hotel, Chez Rose, Hotel In-Kavana, Rianala Gite Restaurant,
+Kambana, Lemur Coffee, Ny Tanàna, Chez Liantsoa, Varibolo, Manja, Karibotel, Ihary,
+Coin d'or and Elie Snack's restaurant shots). Commons holds no photo of any of them.
+The photos that do exist online (the hotels' own sites, Facebook pages, Booking,
+Tripadvisor, Google) belong to their owners or the guests who took them, so they
+can't be copied onto the site. The quickest way to fill a slot is to ask the owner by
+WhatsApp for two or three photos and their OK to use them, or to take them yourself.
+Commons does hold three more Station Thermale photos (2009 and 2013), but all show
+the big pool full of swimmers, which the listing already has twice; none shows the
+private baths (`station-thermale-baths.jpg`) or the massage room. Elie Snack's frontage
+and coffee-and-tart photos are not on this computer: `photo-originals/2026-12-08 Elie
+Snack/` holds only a menu page. Please send them again.
+
+**Details found, for you to check** (none put on the site, because each comes from a
+source anyone can edit, and the site already has the owner's own figure):
+- **Rianala Gite Restaurant:** +261 34 43 221 79, on the Israeli travel site Lametayel
+  (lametayel.co.il/pois/k5147), which says visitors supplied it. A review there says
+  the gîte has three dormitories of eight beds and a decent restaurant.
+- **Tianala:** OpenStreetMap gives 034 15 044 04; the site has your 038 74 035 39.
+  Is the first an old number, or a second line?
+- **Chez Gaspard:** OpenStreetMap gives +261 32 87 115 15 and
+  chezgaspard.ranomafana@gmail.com; the site keeps the four numbers and the email from
+  the hotel's own 2026 rate sheet.
+- **Setam Lodge:** OpenStreetMap gives setamlodge@setam-madagascar.com; the site keeps
+  setamlodgeresa@gmail.com from Setam's own notes.
+- Chez Rose, Hotel In-Kavana and Hotely Zafimahery: nothing published anywhere.
+  OpenStreetMap has Chez Rose and "Hotel Kavana" in the village (already the map pins),
+  with no contacts.
+
+**Fixed:** Lemur Coffee Hotel's website, lemurcoffeehotel.com, no longer exists (the
+domain doesn't resolve), so the link is off the listing, as was done for varibolo.com
+and karibotel.com. Its Facebook link stays. Every other website link on the site
+answered.
+
 ### Photos you can get without a camera
 
 Some slots are of public wildlife and landscape, not businesses — the lemurs, the

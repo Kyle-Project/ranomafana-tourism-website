@@ -22,10 +22,10 @@ const LISTING_TRANSLATIONS = {
   "stays": {
     "centre-valbio": {
       "desc": {
-        "en": "Modern research-station lodging beside Ranomafana National Park: 48 dorm beds (quad and six-bed rooms) plus 3 en-suite private rooms, Starlink Wi-Fi, and three-course meals. All visits arranged at least one day in advance.",
-        "fr": "Hébergement moderne de station de recherche, à côté du parc national de Ranomafana : 48 lits en dortoir (chambres de quatre et de six) et 3 chambres privées avec salle de bain, Wi-Fi Starlink et repas de trois plats. Toutes les visites se réservent au moins un jour à l’avance.",
-        "de": "Moderne Unterkunft einer Forschungsstation direkt am Nationalpark Ranomafana: 48 Schlafsaalbetten (Vier- und Sechsbettzimmer) und 3 Privatzimmer mit eigenem Bad, Starlink-WLAN und Drei-Gänge-Menüs. Alle Besuche mindestens einen Tag im Voraus vereinbaren.",
-        "mg": "Toeram-pandraisana vahiny maoderina ao amin'ny foibem-pikarohana, eo akaikin'ny valan-javaboahary Ranomafana: fandriana 48 ao amin'ny efitrano iombonana (efitrano efatra sy enina olona) ary efitrano manokana 3 misy efitra fandroana, Wi-Fi Starlink, ary sakafo misy lovia telo. Tsy maintsy alahatra iray andro mialoha farafahakeliny ny fitsidihana rehetra."
+        "en": "Modern research-station lodging beside Ranomafana National Park: 48 dorm beds (quad and six (6)-bed rooms) plus 3 en-suite private rooms, Starlink Wi-Fi, and three (3)-course meals. All visits arranged at least one (1) day in advance.",
+        "fr": "Hébergement moderne de station de recherche, à côté du parc national de Ranomafana : 48 lits en dortoir (chambres de quatre (4) et de six (6)) et 3 chambres privées avec salle de bain, Wi-Fi Starlink et repas de trois (3) plats. Toutes les visites se réservent au moins un (1) jour à l’avance.",
+        "de": "Moderne Unterkunft einer Forschungsstation direkt am Nationalpark Ranomafana: 48 Schlafsaalbetten (Vier- und Sechsbettzimmer) und 3 Privatzimmer mit eigenem Bad, Starlink-WLAN und Drei (3)-Gänge-Menüs. Alle Besuche mindestens einen (1) Tag im Voraus vereinbaren.",
+        "mg": "Toeram-pandraisana vahiny maoderina ao amin'ny foibem-pikarohana, eo akaikin'ny valan-javaboahary Ranomafana: fandriana 48 ao amin'ny efitrano iombonana (efitrano efatra (4) sy enina (6) olona) ary efitrano manokana 3 misy efitra fandroana, Wi-Fi Starlink, ary sakafo misy lovia telo (3). Tsy maintsy alahatra iray (1) andro mialoha farafahakeliny ny fitsidihana rehetra."
       },
       "price": {
         "en": "Contact for research / guest rates",
@@ -34,10 +34,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Mifandraisa aminay ho an'ny saran'ny mpikaroka / vahiny"
       },
       "contact.note": {
-        "en": "US office +1 (631) 632-3273. Arrange all tours and stays one day ahead.",
-        "fr": "Bureau aux États-Unis : +1 (631) 632-3273. Réservez visites et séjours un jour à l’avance.",
-        "de": "Büro in den USA: +1 (631) 632-3273. Touren und Aufenthalte einen Tag im Voraus vereinbaren.",
-        "mg": "Birao any Etazonia: +1 (631) 632-3273. Alaharo iray andro mialoha ny fitsangatsanganana sy ny fijanonana rehetra."
+        "en": "US office +1 (631) 632-3273. Arrange all tours and stays one (1) day ahead.",
+        "fr": "Bureau aux États-Unis : +1 (631) 632-3273. Réservez visites et séjours un (1) jour à l’avance.",
+        "de": "Büro in den USA: +1 (631) 632-3273. Touren und Aufenthalte einen (1) Tag im Voraus vereinbaren.",
+        "mg": "Birao any Etazonia: +1 (631) 632-3273. Alaharo iray (1) andro mialoha ny fitsangatsanganana sy ny fijanonana rehetra."
       },
       "gallery[].alt": {
         "en": [
@@ -92,10 +92,10 @@ const LISTING_TRANSLATIONS = {
     },
     "setam-lodge": {
       "desc": {
-        "en": "Twenty bungalows on a ridge an 800 m walk from the park entrance, each looking out over the rainforest canopy, with private hot-water bathrooms and a 70-seat bar and restaurant. The largest and most established lodge in Ranomafana.",
-        "fr": "Vingt bungalows sur une crête, à 800 m à pied de l’entrée du parc, chacun avec vue sur la canopée, salle de bain privée avec eau chaude, et un bar-restaurant de 70 couverts. Le lodge le plus grand et le plus ancien de Ranomafana.",
-        "de": "Zwanzig Bungalows auf einem Bergrücken, 800 m zu Fuß vom Parkeingang, jeder mit Blick über das Blätterdach des Regenwalds, eigenem Bad mit Warmwasser und einem Bar-Restaurant mit 70 Plätzen. Die größte und etablierteste Lodge in Ranomafana.",
-        "mg": "Bungalow roapolo eo ambony havoana, 800 m an-tongotra avy amin'ny fidirana amin'ny valan-javaboahary, samy manana fijery ny tampon'ny ala mando, efitra fandroana manokana misy rano mafana, ary bar sy trano fisakafoana misy toerana 70. Ny lodge lehibe indrindra sady efa ela indrindra eto Ranomafana."
+        "en": "Twenty (20) bungalows on a ridge an 800 m walk from the park entrance, each looking out over the rainforest canopy, with private hot-water bathrooms and a 70-seat bar and restaurant. The largest and most established lodge in Ranomafana.",
+        "fr": "Vingt (20) bungalows sur une crête, à 800 m à pied de l’entrée du parc, chacun avec vue sur la canopée, salle de bain privée avec eau chaude, et un bar-restaurant de 70 couverts. Le lodge le plus grand et le plus ancien de Ranomafana.",
+        "de": "Zwanzig (20) Bungalows auf einem Bergrücken, 800 m zu Fuß vom Parkeingang, jeder mit Blick über das Blätterdach des Regenwalds, eigenem Bad mit Warmwasser und einem Bar-Restaurant mit 70 Plätzen. Die größte und etablierteste Lodge in Ranomafana.",
+        "mg": "Bungalow roapolo (20) eo ambony havoana, 800 m an-tongotra avy amin'ny fidirana amin'ny valan-javaboahary, samy manana fijery ny tampon'ny ala mando, efitra fandroana manokana misy rano mafana, ary bar sy trano fisakafoana misy toerana 70. Ny lodge lehibe indrindra sady efa ela indrindra eto Ranomafana."
       },
       "price": {
         "en": "200,000–250,000 Ar / night",
@@ -344,10 +344,10 @@ const LISTING_TRANSLATIONS = {
     },
     "hotel-thermal": {
       "desc": {
-        "en": "Three-star hotel beside the thermal springs, run by Association Le Relais Madagascar. Twenty-one air-conditioned rooms (2 single, 7 twin, 12 double) with hot water, satellite TV, Wi-Fi and safes, a 60-seat restaurant terrace, and three private hot-spring tubs of its own, plus a spa, gym and bar.",
-        "fr": "Hôtel trois étoiles à côté des sources thermales, géré par l’Association Le Relais Madagascar. Vingt et une chambres climatisées (2 simples, 7 à lits jumeaux, 12 doubles) avec eau chaude, télévision par satellite, Wi-Fi et coffre-fort, une terrasse-restaurant de 60 couverts et trois bassins privés d’eau thermale, ainsi qu’un spa, une salle de sport et un bar.",
-        "de": "Drei-Sterne-Hotel neben den Thermalquellen, betrieben von der Association Le Relais Madagascar. Einundzwanzig klimatisierte Zimmer (2 Einzel-, 7 Zweibett-, 12 Doppelzimmer) mit Warmwasser, Satelliten-TV, WLAN und Safe, eine Restaurantterrasse mit 60 Plätzen und drei eigene Thermalbecken, dazu Spa, Fitnessraum und Bar.",
-        "mg": "Hotely kintana telo eo akaikin'ny loharano mafana, tantanan'ny Association Le Relais Madagascar. Efitrano 21 misy mpanamory rivotra (2 ho an'olona iray, 7 misy fandriana kely roa, 12 misy fandriana roa olona) misy rano mafana, fahitalavitra zanabolana, Wi-Fi ary kitapom-bola fiarovana, terasy fisakafoana misy toerana 60, ary dobo rano mafana manokana telo, miampy spa, efitrano fanatanjahantena ary bar."
+        "en": "Three (3)-star hotel beside the thermal springs, run by Association Le Relais Madagascar. Twenty-one (21) air-conditioned rooms (2 single, 7 twin, 12 double) with hot water, satellite TV, Wi-Fi and safes, a 60-seat restaurant terrace, and three (3) private hot-spring tubs of its own, plus a spa, gym and bar.",
+        "fr": "Hôtel trois (3) étoiles à côté des sources thermales, géré par l’Association Le Relais Madagascar. Vingt et une (21) chambres climatisées (2 simples, 7 à lits jumeaux, 12 doubles) avec eau chaude, télévision par satellite, Wi-Fi et coffre-fort, une terrasse-restaurant de 60 couverts et trois (3) bassins privés d’eau thermale, ainsi qu’un spa, une salle de sport et un bar.",
+        "de": "Drei (3)-Sterne-Hotel neben den Thermalquellen, betrieben von der Association Le Relais Madagascar. Einundzwanzig (21) klimatisierte Zimmer (2 Einzel-, 7 Zweibett-, 12 Doppelzimmer) mit Warmwasser, Satelliten-TV, WLAN und Safe, eine Restaurantterrasse mit 60 Plätzen und drei (3) eigene Thermalbecken, dazu Spa, Fitnessraum und Bar.",
+        "mg": "Hotely kintana telo (3) eo akaikin'ny loharano mafana, tantanan'ny Association Le Relais Madagascar. Efitrano 21 misy mpanamory rivotra (2 ho an'olona iray, 7 misy fandriana kely roa (2), 12 misy fandriana roa olona) misy rano mafana, fahitalavitra zanabolana, Wi-Fi ary kitapom-bola fiarovana, terasy fisakafoana misy toerana 60, ary dobo rano mafana manokana telo (3), miampy spa, efitrano fanatanjahantena ary bar."
       },
       "price": {
         "en": "270,000–350,000 Ar / night",
@@ -392,7 +392,7 @@ const LISTING_TRANSLATIONS = {
       },
       "features": {
         "en": [
-          "Three hot-spring tubs for up to 8 people each, open to non-residents by booking",
+          "Three (3) hot-spring tubs for up to 8 people each, open to non-residents by booking",
           "Spa with massages, and a gym",
           "Bar with a wide choice of rhum arrangé",
           "Nature walk and river access"
@@ -826,8 +826,8 @@ const LISTING_TRANSLATIONS = {
       },
       "rooms": {
         "en": [
-          {"type": "Double bungalow (one double bed)", "price": "75,000 Ar"},
-          {"type": "Twin bungalow (two single beds)", "price": "75,000 Ar"},
+          {"type": "Double bungalow (one (1) double bed)", "price": "75,000 Ar"},
+          {"type": "Twin bungalow (two (2) single beds)", "price": "75,000 Ar"},
           {"type": "Family bungalow for 4 (1 double + 2 single beds)", "price": "130,000 Ar"},
           {"type": "Family bungalow for 5 (1 double + 3 single beds)", "price": "150,000 Ar"},
           {"type": "Guide's room (single bed)", "price": "35,000 Ar"},
@@ -979,10 +979,10 @@ const LISTING_TRANSLATIONS = {
     },
     "karibotel": {
       "desc": {
-        "en": "Hotel and restaurant at Tsararano, just before the village, on the hillside above the river, with a swimming pool. Standard rooms for two 196,000 Ar and family rooms for four 220,000 Ar, breakfast included.",
-        "fr": "Hôtel-restaurant à Tsararano, juste avant le village, à flanc de colline au-dessus de la rivière, avec piscine. Chambres standard pour deux à 196 000 Ar et familiales pour quatre à 220 000 Ar, petit-déjeuner inclus.",
-        "de": "Hotel mit Restaurant in Tsararano, kurz vor dem Ort, am Hang über dem Fluss, mit Schwimmbad. Standardzimmer für zwei 196.000 Ar und Familienzimmer für vier 220.000 Ar, Frühstück inklusive.",
-        "mg": "Hotely sy trano fisakafoana ao Tsararano, alohan'ny tanàna, eo amin'ny tehezan-tendrombohitra ambonin'ny renirano, misy dobo filomanosana. Efitrano mahazatra ho an'olona roa 196 000 Ar ary efitrano fianakaviana ho an'olona efatra 220 000 Ar, tafiditra ny sakafo maraina."
+        "en": "Hotel and restaurant at Tsararano, just before the village, on the hillside above the river, with a swimming pool. Standard rooms for two (2) 196,000 Ar and family rooms for four (4) 220,000 Ar, breakfast included.",
+        "fr": "Hôtel-restaurant à Tsararano, juste avant le village, à flanc de colline au-dessus de la rivière, avec piscine. Chambres standard pour deux (2) à 196 000 Ar et familiales pour quatre (4) à 220 000 Ar, petit-déjeuner inclus.",
+        "de": "Hotel mit Restaurant in Tsararano, kurz vor dem Ort, am Hang über dem Fluss, mit Schwimmbad. Standardzimmer für zwei (2) 196.000 Ar und Familienzimmer für vier (4) 220.000 Ar, Frühstück inklusive.",
+        "mg": "Hotely sy trano fisakafoana ao Tsararano, alohan'ny tanàna, eo amin'ny tehezan-tendrombohitra ambonin'ny renirano, misy dobo filomanosana. Efitrano mahazatra ho an'olona roa (2) 196 000 Ar ary efitrano fianakaviana ho an'olona efatra (4) 220 000 Ar, tafiditra ny sakafo maraina."
       },
       "price": {
         "en": "196,000–220,000 Ar / night",
@@ -1013,7 +1013,7 @@ const LISTING_TRANSLATIONS = {
         "en": ["Half board: 50,000 Ar", "Full board: 100,000 Ar"],
         "fr": ["Demi-pension : 50 000 Ar", "Pension complète : 100 000 Ar"],
         "de": ["Halbpension: 50.000 Ar", "Vollpension: 100.000 Ar"],
-        "mg": ["Sakafo roa isan'andro: 50 000 Ar", "Sakafo telo isan'andro: 100 000 Ar"]
+        "mg": ["Sakafo roa (2) isan'andro: 50 000 Ar", "Sakafo telo (3) isan'andro: 100 000 Ar"]
       },
       "features": {
         "en": ["Swimming pool and pool area", "Bar lounge", "Lodging for drivers"],
@@ -1086,10 +1086,10 @@ const LISTING_TRANSLATIONS = {
     },
     "kambana-residence": {
       "desc": {
-        "en": "Self-catering apartments at Tsararano, 2 km from the village, overlooking the rocky Namorona gorge. Three units (Laguna, Tequila, Vinho) or the whole apartment for up to 15. Solar electricity, hot water, 24-hour reception; meals with two hours' notice.",
-        "fr": "Appartements avec cuisine à Tsararano, à 2 km du village, surplombant les gorges rocheuses de la Namorona. Trois logements (Laguna, Tequila, Vinho) ou l’appartement entier jusqu’à 15 personnes. Électricité solaire, eau chaude, réception 24 h/24 ; repas sur demande deux heures à l’avance.",
-        "de": "Ferienwohnungen mit Küche in Tsararano, 2 km vom Ort, mit Blick auf die felsige Schlucht der Namorona. Drei Einheiten (Laguna, Tequila, Vinho) oder die ganze Wohnung für bis zu 15 Personen. Solarstrom, Warmwasser, Rezeption rund um die Uhr; Mahlzeiten mit zwei Stunden Vorlauf.",
-        "mg": "Trano fonenana misy lakozia ao Tsararano, 2 km miala ny tanàna, manatrika ny hantsana vatoin'ny Namorona. Trano telo (Laguna, Tequila, Vinho) na ny trano manontolo ho an'olona 15 hatramin'ny farany. Herinaratra avy amin'ny masoandro, rano mafana, fandraisana vahiny 24 ora; sakafo raha angatahina adiny roa mialoha."
+        "en": "Self-catering apartments at Tsararano, 2 km from the village, overlooking the rocky Namorona gorge. Three (3) units (Laguna, Tequila, Vinho) or the whole apartment for up to 15. Solar electricity, hot water, 24-hour reception; meals with two (2) hours' notice.",
+        "fr": "Appartements avec cuisine à Tsararano, à 2 km du village, surplombant les gorges rocheuses de la Namorona. Trois (3) logements (Laguna, Tequila, Vinho) ou l’appartement entier jusqu’à 15 personnes. Électricité solaire, eau chaude, réception 24 h/24 ; repas sur demande deux (2) heures à l’avance.",
+        "de": "Ferienwohnungen mit Küche in Tsararano, 2 km vom Ort, mit Blick auf die felsige Schlucht der Namorona. Drei (3) Einheiten (Laguna, Tequila, Vinho) oder die ganze Wohnung für bis zu 15 Personen. Solarstrom, Warmwasser, Rezeption rund um die Uhr; Mahlzeiten mit zwei (2) Stunden Vorlauf.",
+        "mg": "Trano fonenana misy lakozia ao Tsararano, 2 km miala ny tanàna, manatrika ny hantsana vatoin'ny Namorona. Trano telo (3) (Laguna, Tequila, Vinho) na ny trano manontolo ho an'olona 15 hatramin'ny farany. Herinaratra avy amin'ny masoandro, rano mafana, fandraisana vahiny 24 ora; sakafo raha angatahina adiny roa (2) mialoha."
       },
       "price": {
         "en": "From about 105,000 Ar (€21) / night",
@@ -1136,10 +1136,10 @@ const LISTING_TRANSLATIONS = {
     },
     "soa-lodge": {
       "desc": {
-        "en": "A small family-run lodge with three hand-painted bungalows on a hillside, panoramic views, a restaurant and bar, laundry, and packed lunches for park days. Expect a lot of steps.",
-        "fr": "Un petit lodge familial avec trois bungalows peints à la main sur une colline, une vue panoramique, un restaurant et un bar, une blanchisserie et des paniers-repas pour les journées au parc. Prévoyez beaucoup de marches.",
-        "de": "Eine kleine, familiengeführte Lodge mit drei handbemalten Bungalows am Hang, Panoramablick, Restaurant und Bar, Wäscheservice und Lunchpaketen für Parktage. Rechnen Sie mit vielen Stufen.",
-        "mg": "Lodge kely tantanan'ny fianakaviana iray, misy bungalow telo voaloko tanana eo amin'ny havoana, fijery manodidina, trano fisakafoana sy bar, fanasana lamba, ary sakafo entina ho an'ny andro any amin'ny valan-javaboahary. Tohatra maro no hiakarana."
+        "en": "A small family-run lodge with three (3) hand-painted bungalows on a hillside, panoramic views, a restaurant and bar, laundry, and packed lunches for park days. Expect a lot of steps.",
+        "fr": "Un petit lodge familial avec trois (3) bungalows peints à la main sur une colline, une vue panoramique, un restaurant et un bar, une blanchisserie et des paniers-repas pour les journées au parc. Prévoyez beaucoup de marches.",
+        "de": "Eine kleine, familiengeführte Lodge mit drei (3) handbemalten Bungalows am Hang, Panoramablick, Restaurant und Bar, Wäscheservice und Lunchpaketen für Parktage. Rechnen Sie mit vielen Stufen.",
+        "mg": "Lodge kely tantanan'ny fianakaviana iray, misy bungalow telo (3) voaloko tanana eo amin'ny havoana, fijery manodidina, trano fisakafoana sy bar, fanasana lamba, ary sakafo entina ho an'ny andro any amin'ny valan-javaboahary. Tohatra maro no hiakarana."
       },
       "price": {
         "en": "100,000–180,000 Ar / night",
@@ -1281,10 +1281,10 @@ const LISTING_TRANSLATIONS = {
     },
     "la-palmeraie": {
       "desc": {
-        "en": "Budget rooms in the middle of the village, behind the market. Two have their own shower and toilet; the rest share an outdoor washroom block with hot showers. Mosquito nets, Wi-Fi and a night watchman. Malagasy dishes are cooked on request, and a restaurant sits across the street.",
-        "fr": "Chambres à petit prix au cœur du village, derrière le marché. Deux ont leur propre douche et toilettes ; les autres partagent un bloc sanitaire extérieur avec douches chaudes. Moustiquaires, Wi-Fi et gardien de nuit. Plats malgaches préparés sur demande, et un restaurant se trouve en face.",
-        "de": "Günstige Zimmer mitten im Ort, hinter dem Markt. Zwei haben eigene Dusche und Toilette; die übrigen teilen sich einen Waschraum im Freien mit warmen Duschen. Moskitonetze, WLAN und ein Nachtwächter. Madagassische Gerichte werden auf Wunsch gekocht, und gegenüber liegt ein Restaurant.",
-        "mg": "Efitrano mora vidy eo afovoan'ny tanàna, ao ambadiky ny tsena. Efitrano roa no manana fandroana sy kabone ao anatiny; ny hafa mampiasa ny fandroana sy kabone iombonana any ivelany, misy rano mafana. Lay, Wi-Fi ary mpiambina alina. Mahandro sakafo malagasy raha angatahina, ary misy trano fisakafoana eo ampitan'ny lalana."
+        "en": "Budget rooms in the middle of the village, behind the market. Two (2) have their own shower and toilet; the rest share an outdoor washroom block with hot showers. Mosquito nets, Wi-Fi and a night watchman. Malagasy dishes are cooked on request, and a restaurant sits across the street.",
+        "fr": "Chambres à petit prix au cœur du village, derrière le marché. Deux (2) ont leur propre douche et toilettes ; les autres partagent un bloc sanitaire extérieur avec douches chaudes. Moustiquaires, Wi-Fi et gardien de nuit. Plats malgaches préparés sur demande, et un restaurant se trouve en face.",
+        "de": "Günstige Zimmer mitten im Ort, hinter dem Markt. Zwei (2) haben eigene Dusche und Toilette; die übrigen teilen sich einen Waschraum im Freien mit warmen Duschen. Moskitonetze, WLAN und ein Nachtwächter. Madagassische Gerichte werden auf Wunsch gekocht, und gegenüber liegt ein Restaurant.",
+        "mg": "Efitrano mora vidy eo afovoan'ny tanàna, ao ambadiky ny tsena. Efitrano roa (2) no manana fandroana sy kabone ao anatiny; ny hafa mampiasa ny fandroana sy kabone iombonana any ivelany, misy rano mafana. Lay, Wi-Fi ary mpiambina alina. Mahandro sakafo malagasy raha angatahina, ary misy trano fisakafoana eo ampitan'ny lalana."
       },
       "price": {
         "en": "35,000–85,000 Ar / night",
@@ -1305,10 +1305,10 @@ const LISTING_TRANSLATIONS = {
         "mg": ["Sakafo malagasy raha angatahina, manomboka amin'ny 7 000 Ar"]
       },
       "features": {
-        "en": ["Two rooms with their own shower and toilet; the others use the outdoor washroom block", "Laundry service (ask for the price)", "MVola (mobile money) accepted at reception"],
-        "fr": ["Deux chambres avec douche et toilettes privées ; les autres utilisent le bloc sanitaire extérieur", "Service de blanchisserie (prix sur demande)", "MVola (paiement mobile) accepté à la réception"],
-        "de": ["Zwei Zimmer mit eigener Dusche und Toilette; die übrigen nutzen den Waschraum im Freien", "Wäscheservice (Preis auf Anfrage)", "MVola (mobiles Bezahlen) an der Rezeption"],
-        "mg": ["Efitrano roa misy fandroana sy kabone manokana; ny hafa mampiasa ny fandroana iombonana any ivelany", "Manasa lamba (anontanio ny vidiny)", "Azo andoavana amin'ny MVola eo amin'ny fandraisana"]
+        "en": ["Two (2) rooms with their own shower and toilet; the others use the outdoor washroom block", "Laundry service (ask for the price)", "MVola (mobile money) accepted at reception"],
+        "fr": ["Deux (2) chambres avec douche et toilettes privées ; les autres utilisent le bloc sanitaire extérieur", "Service de blanchisserie (prix sur demande)", "MVola (paiement mobile) accepté à la réception"],
+        "de": ["Zwei (2) Zimmer mit eigener Dusche und Toilette; die übrigen nutzen den Waschraum im Freien", "Wäscheservice (Preis auf Anfrage)", "MVola (mobiles Bezahlen) an der Rezeption"],
+        "mg": ["Efitrano roa (2) misy fandroana sy kabone manokana; ny hafa mampiasa ny fandroana iombonana any ivelany", "Manasa lamba (anontanio ny vidiny)", "Azo andoavana amin'ny MVola eo amin'ny fandraisana"]
       },
       "gallery[].alt": {
         "en": [
@@ -1539,10 +1539,10 @@ const LISTING_TRANSLATIONS = {
     },
     "ihary-hotel": {
       "desc": {
-        "en": "Twenty-two rooms on the bank of the Namorona, a few kilometres from the park entrance, with river access and a riverside restaurant. Basic and ageing, with mosquito nets in the bungalows, but the river-facing rooms have the best view in the village.",
-        "fr": "Vingt-deux chambres au bord de la Namorona, à quelques kilomètres de l’entrée du parc, avec accès à la rivière et restaurant au bord de l’eau. Simple et vieillissant, avec des moustiquaires dans les bungalows, mais les chambres côté rivière ont la plus belle vue du village.",
-        "de": "Zweiundzwanzig Zimmer am Ufer der Namorona, wenige Kilometer vom Parkeingang, mit Zugang zum Fluss und Restaurant am Wasser. Einfach und in die Jahre gekommen, mit Moskitonetzen in den Bungalows, aber die Zimmer zum Fluss haben die schönste Aussicht im Ort.",
-        "mg": "Efitrano roa amby roapolo eo amoron'ny Namorona, kilaometatra vitsivitsy miala ny fidirana amin'ny valan-javaboahary, misy fidinana amin'ny renirano ary trano fisakafoana amoron-drano. Tsotra sady efa antitra, misy lay ao amin'ny bungalow, saingy ireo efitrano manatrika ny renirano no manana fijery tsara indrindra ao an-tanàna."
+        "en": "Twenty-two (22) rooms on the bank of the Namorona, a few kilometres from the park entrance, with river access and a riverside restaurant. Basic and ageing, with mosquito nets in the bungalows, but the river-facing rooms have the best view in the village.",
+        "fr": "Vingt-deux (22) chambres au bord de la Namorona, à quelques kilomètres de l’entrée du parc, avec accès à la rivière et restaurant au bord de l’eau. Simple et vieillissant, avec des moustiquaires dans les bungalows, mais les chambres côté rivière ont la plus belle vue du village.",
+        "de": "Zweiundzwanzig (22) Zimmer am Ufer der Namorona, wenige Kilometer vom Parkeingang, mit Zugang zum Fluss und Restaurant am Wasser. Einfach und in die Jahre gekommen, mit Moskitonetzen in den Bungalows, aber die Zimmer zum Fluss haben die schönste Aussicht im Ort.",
+        "mg": "Efitrano roa amby roapolo (22) eo amoron'ny Namorona, kilaometatra vitsivitsy miala ny fidirana amin'ny valan-javaboahary, misy fidinana amin'ny renirano ary trano fisakafoana amoron-drano. Tsotra sady efa antitra, misy lay ao amin'ny bungalow, saingy ireo efitrano manatrika ny renirano no manana fijery tsara indrindra ao an-tanàna."
       },
       "price": {
         "en": "75,000–180,000 Ar / night",
@@ -1699,7 +1699,7 @@ const LISTING_TRANSLATIONS = {
     },
     "ny-tanana-hotel": {
       "desc": {
-        "en": "A hotel and restaurant at Ankevoevo, set around a gravel courtyard: rooms in a two-storey main building with balconies and in single-storey wings along the garden, a swimming pool on a stone terrace, a dining room hung with paintings of Madagascar, a bar with its own infused rum, and a lounge of wicker armchairs. The menu runs from Malagasy dishes such as romazava and tilapia to house specials, pizzas and sandwiches.",
+        "en": "A hotel and restaurant at Ankevoevo, set around a gravel courtyard: rooms in a two (2)-storey main building with balconies and in single-storey wings along the garden, a swimming pool on a stone terrace, a dining room hung with paintings of Madagascar, a bar with its own infused rum, and a lounge of wicker armchairs. The menu runs from Malagasy dishes such as romazava and tilapia to house specials, pizzas and sandwiches.",
         "fr": "Un hôtel-restaurant à Ankevoevo, disposé autour d’une cour de gravier : des chambres dans un bâtiment principal à étage avec balcons et dans des ailes de plain-pied le long du jardin, une piscine sur une terrasse de pierre, une salle à manger ornée de peintures de Madagascar, un bar qui fait son propre rhum arrangé, et un salon de fauteuils en osier. La carte va des plats malgaches comme le romazava et le tilapia aux spécialités de la maison, pizzas et sandwichs.",
         "de": "Ein Hotel mit Restaurant in Ankevoevo rund um einen Kieshof: Zimmer in einem zweistöckigen Haupthaus mit Balkonen und in ebenerdigen Flügeln am Garten, ein Pool auf einer Steinterrasse, ein Speisesaal mit Gemälden von Madagaskar, eine Bar mit eigenem aromatisiertem Rum und eine Lounge mit Korbsesseln. Die Karte reicht von madagassischen Gerichten wie Romazava und Tilapia bis zu Spezialitäten des Hauses, Pizzen und Sandwiches.",
         "mg": "Hotely sy trano fisakafoana ao Ankevoevo, manodidina tokotany feno vatokely: efitrano ao amin'ny trano lehibe misy rihana sy lavarangana, ary ao amin'ireo trano tsy misy rihana manaraka ny zaridaina, dobo filomanosana eo amin'ny lampivato, efitra fisakafoanana voaravaka sary hosodoko momba an'i Madagasikara, bar manana toaka voatsabo vitany, ary efitra fialan-tsasatra misy seza harefo. Ny sakafo dia manomboka amin'ny sakafo malagasy toy ny romazava sy ny tilapia ka hatramin'ny sakafo manokan'ny trano, pizza ary sandwich."
@@ -1941,7 +1941,7 @@ const LISTING_TRANSLATIONS = {
     },
     "lemur-coffee-hotel": {
       "desc": {
-        "en": "Rooms, a specialty coffee house and a meeting space under one roof: the newest opening in Ranomafana, for travellers who want a proper coffee and somewhere to sit and work.",
+        "en": "Rooms, a specialty coffee house and a meeting space under one (1) roof: the newest opening in Ranomafana, for travellers who want a proper coffee and somewhere to sit and work.",
         "fr": "Une adresse hybride qui réunit hébergement, café de spécialité et espace de réunion — la plus récente ouverture de Ranomafana, pensée pour les voyageurs qui veulent un vrai café et un endroit où s’asseoir pour travailler.",
         "de": "Eine Mischung aus Unterkunft, Spezialitätenkaffee und Treffpunkt – die neueste Eröffnung in Ranomafana, gedacht für Reisende, die einen guten Kaffee und einen Platz zum Arbeiten suchen.",
         "mg": "Toerana mitambatra misy fandriana, trano fisotroana kafe manokana ary efitrano fivoriana — ny vao nisokatra farany teto Ranomafana, natao ho an'ny mpizahatany mila kafe tsara sy toerana hipetrahana hiasa."
@@ -2195,7 +2195,7 @@ const LISTING_TRANSLATIONS = {
       "features": {
         "en": [
           "Run by the Catholic Church (ECAR)",
-          "Private bathroom with hot water in the ten main rooms",
+          "Private bathroom with hot water in the ten (10) main rooms",
           "TV room",
           "Meeting hall: 120,000 Ar a day; over 50 people 170,000 Ar; 100 people 200,000 Ar (no video projector)",
           "Small meeting room for 18, 70,000 Ar a day",
@@ -2335,10 +2335,10 @@ const LISTING_TRANSLATIONS = {
     },
     "akamasoa-guest-house": {
       "desc": {
-        "en": "Simple lodging in gardens below forested hills: a dormitory with student rates, and two rooms with their own kitchen. The rooms are basic and clean.",
-        "fr": "Hébergement simple, tourné vers la communauté, dans des jardins au pied de collines boisées : un dortoir à tarifs étudiants, et deux chambres avec leur propre cuisine. Chambres simples et propres, accueil local.",
-        "de": "Einfache, gemeinschaftlich geführte Unterkunft in Gärten unterhalb bewaldeter Hügel: ein Schlafsaal mit Studententarifen und zwei Zimmer mit eigener Küche. Schlichte, saubere Zimmer und herzliche Gastfreundschaft.",
-        "mg": "Toerana hatoriana tsotra, mifantoka amin'ny fiaraha-monina, anaty zaridaina eo ambanin'ny havoana misy ala: efitrano fatoriana iombonana misy vidiny ho an'ny mpianatra, ary efitrano roa misy lakozia manokana. Efitrano tsotra sady madio, fandraisana mafana avy amin'ny mponina."
+        "en": "Simple lodging in gardens below forested hills: a dormitory with student rates, and two (2) rooms with their own kitchen. The rooms are basic and clean.",
+        "fr": "Hébergement simple, tourné vers la communauté, dans des jardins au pied de collines boisées : un dortoir à tarifs étudiants, et deux (2) chambres avec leur propre cuisine. Chambres simples et propres, accueil local.",
+        "de": "Einfache, gemeinschaftlich geführte Unterkunft in Gärten unterhalb bewaldeter Hügel: ein Schlafsaal mit Studententarifen und zwei (2) Zimmer mit eigener Küche. Schlichte, saubere Zimmer und herzliche Gastfreundschaft.",
+        "mg": "Toerana hatoriana tsotra, mifantoka amin'ny fiaraha-monina, anaty zaridaina eo ambanin'ny havoana misy ala: efitrano fatoriana iombonana misy vidiny ho an'ny mpianatra, ary efitrano roa (2) misy lakozia manokana. Efitrano tsotra sady madio, fandraisana mafana avy amin'ny mponina."
       },
       "price": {
         "en": "Dormitory 4,000–6,000 Ar per person (students) · rooms 30,000 Ar / night",
@@ -2351,7 +2351,7 @@ const LISTING_TRANSLATIONS = {
           { "type": "Dormitory bed — middle-school students", "price": "4,000 Ar per person" },
           { "type": "Dormitory bed — lycée students", "price": "5,000 Ar per person" },
           { "type": "Dormitory bed — university students", "price": "6,000 Ar per person" },
-          { "type": "Two rooms and a kitchen (no gas)", "price": "30,000 Ar" }
+          { "type": "Two (2) rooms and a kitchen (no gas)", "price": "30,000 Ar" }
         ],
         "fr": [
           { "type": "Lit en dortoir — collégiens", "price": "4 000 Ar par personne" },
@@ -2447,10 +2447,10 @@ const LISTING_TRANSLATIONS = {
     },
     "chez-liantsoa": {
       "desc": {
-        "en": "A budget inn with clean rooms, close to the village centre and to guides and transport. The bathrooms are shared and there is no hot water. Its sign calls it an annexe of Hotel In-Kavana: the two are linked but separate places to stay.",
-        "fr": "Auberge chaleureuse et bon marché, aux chambres propres et à l’accueil local attentionné, près du centre du village, des guides et des transports. Les salles de bain sont communes et il n’y a pas d’eau chaude. Son enseigne la présente comme une annexe de l’Hôtel In-Kavana : les deux sont liés, mais ce sont deux établissements distincts.",
+        "en": "A budget inn with clean rooms, close to the village centre and to guides and transport. The bathrooms are shared and there is no hot water. Its sign calls it an annexe of Hotel In-Kavana: the two (2) are linked but separate places to stay.",
+        "fr": "Auberge chaleureuse et bon marché, aux chambres propres et à l’accueil local attentionné, près du centre du village, des guides et des transports. Les salles de bain sont communes et il n’y a pas d’eau chaude. Son enseigne la présente comme une annexe de l’Hôtel In-Kavana : les deux (2) sont liés, mais ce sont deux (2) établissements distincts.",
         "de": "Gemütliche, günstige Herberge mit sauberen Zimmern und herzlicher Gastfreundschaft, nahe dem Ortszentrum, den Guides und den Verkehrsmitteln. Die Bäder werden geteilt, warmes Wasser gibt es nicht. Ihr Schild nennt sie eine Dependance des Hotel In-Kavana: Beide gehören zusammen, sind aber getrennte Unterkünfte.",
-        "mg": "Trano fandraisana vahiny mafana sady mora vidy, misy efitrano madio sy fandraisana tsara avy amin'ny mponina, akaikin'ny afovoan-tanàna, ny mpitari-dalana ary ny fitaterana. Iombonana ny efitra fandroana ary tsy misy rano mafana. Ny takelany dia milaza azy ho sampan'ny Hotel In-Kavana: mifandray izy roa nefa toerana fandraisana vahiny samy hafa."
+        "mg": "Trano fandraisana vahiny mafana sady mora vidy, misy efitrano madio sy fandraisana tsara avy amin'ny mponina, akaikin'ny afovoan-tanàna, ny mpitari-dalana ary ny fitaterana. Iombonana ny efitra fandroana ary tsy misy rano mafana. Ny takelany dia milaza azy ho sampan'ny Hotel In-Kavana: mifandray izy roa (2) nefa toerana fandraisana vahiny samy hafa."
       },
       "price": {
         "en": "From 30,000 Ar / night",
@@ -2494,7 +2494,7 @@ const LISTING_TRANSLATIONS = {
         "en": "Simple chambres d'hôtes (guest rooms): twin and double rooms, bungalows and family rooms with bunk beds, with mosquito nets over the beds and simple washrooms with a basin and shower.",
         "fr": "Chambres d’hôtes simples : chambres twin et doubles, bungalows et chambres familiales avec lits superposés, moustiquaires au-dessus des lits et salles d’eau simples avec lavabo et douche.",
         "de": "Einfache Chambres d’hôtes (Gästezimmer): Zweibett- und Doppelzimmer, Bungalows und Familienzimmer mit Etagenbetten, Moskitonetze über den Betten und schlichte Waschräume mit Waschbecken und Dusche.",
-        "mg": "Efitrano fandraisana vahiny tsotra (chambres d'hôtes): efitrano misy fandriana roa na fandriana roa olona, bungalow ary efitrano ho an'ny fianakaviana misy fandriana mifanongoa, misy lay eo ambonin'ny fandriana ary efitra fisasana tsotra misy lavabo sy fandroana."
+        "mg": "Efitrano fandraisana vahiny tsotra (chambres d'hôtes): efitrano misy fandriana roa (2) na fandriana roa olona, bungalow ary efitrano ho an'ny fianakaviana misy fandriana mifanongoa, misy lay eo ambonin'ny fandriana ary efitra fisasana tsotra misy lavabo sy fandroana."
       },
       "price": {
         "en": "30,000–60,000 Ar / night",
@@ -2809,7 +2809,7 @@ const LISTING_TRANSLATIONS = {
       },
       "highlights": {
         "en": [
-          "Set three-course dinners",
+          "Set three (3)-course dinners",
           "Zebu dishes",
           "Vegetarian dishes on the menu"
         ],
@@ -3116,10 +3116,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Trano fisakafoan'ny Gîte Rianala"
       },
       "desc": {
-        "en": "Home cooking at the small gîte by the park entrance. Only one review exists, but it called dinner here the best meal of a Madagascar trip. Worth booking ahead if you are staying elsewhere.",
-        "fr": "Cuisine maison au petit gîte près de l’entrée du parc. Il n’existe qu’un seul avis, mais il qualifie le dîner pris ici de meilleur repas de tout un voyage à Madagascar. Mieux vaut réserver si vous logez ailleurs.",
-        "de": "Hausmannskost im kleinen Gîte am Parkeingang. Es gibt nur eine Bewertung, doch sie nennt das Abendessen hier das beste Essen einer ganzen Madagaskarreise. Wer anderswo wohnt, sollte vorher reservieren.",
-        "mg": "Sakafo masaka an-trano ao amin'ilay gîte kely akaikin'ny fidirana amin'ny valan-javaboahary. Fanehoan-kevitra iray monja no misy, saingy nilaza izy fa ny sakafo hariva teto no sakafo tsara indrindra nandritra ny diany rehetra teto Madagasikara. Tsara ny mamandrika mialoha raha any an-toeran-kafa ianao no matory."
+        "en": "Home cooking at the small gîte by the park entrance. Only one (1) review exists, but it called dinner here the best meal of a Madagascar trip. Worth booking ahead if you are staying elsewhere.",
+        "fr": "Cuisine maison au petit gîte près de l’entrée du parc. Il n’existe qu’un (1) seul avis, mais il qualifie le dîner pris ici de meilleur repas de tout un voyage à Madagascar. Mieux vaut réserver si vous logez ailleurs.",
+        "de": "Hausmannskost im kleinen Gîte am Parkeingang. Es gibt nur eine (1) Bewertung, doch sie nennt das Abendessen hier das beste Essen einer ganzen Madagaskarreise. Wer anderswo wohnt, sollte vorher reservieren.",
+        "mg": "Sakafo masaka an-trano ao amin'ilay gîte kely akaikin'ny fidirana amin'ny valan-javaboahary. Fanehoan-kevitra iray (1) monja no misy, saingy nilaza izy fa ny sakafo hariva teto no sakafo tsara indrindra nandritra ny diany rehetra teto Madagasikara. Tsara ny mamandrika mialoha raha any an-toeran-kafa ianao no matory."
       },
       "highlights": {
         "en": ["Home-cooked Malagasy dishes", "Right at the park entrance", "Call ahead"],
@@ -3173,13 +3173,13 @@ const LISTING_TRANSLATIONS = {
         "en": ["Terrace above the river", "Half board 50,000 Ar"],
         "fr": ["Terrasse au-dessus de la rivière", "Demi-pension 50 000 Ar"],
         "de": ["Terrasse über dem Fluss", "Halbpension 50.000 Ar"],
-        "mg": ["Terasy ambonin'ny renirano", "Sakafo roa isan'andro 50 000 Ar"]
+        "mg": ["Terasy ambonin'ny renirano", "Sakafo roa (2) isan'andro 50 000 Ar"]
       },
       "meals": {
         "en": ["Half board: 50,000 Ar", "Full board: 100,000 Ar"],
         "fr": ["Demi-pension : 50 000 Ar", "Pension complète : 100 000 Ar"],
         "de": ["Halbpension: 50.000 Ar", "Vollpension: 100.000 Ar"],
-        "mg": ["Sakafo roa isan'andro: 50 000 Ar", "Sakafo telo isan'andro: 100 000 Ar"]
+        "mg": ["Sakafo roa (2) isan'andro: 50 000 Ar", "Sakafo telo (3) isan'andro: 100 000 Ar"]
       },
       "gallery[].alt": {
         "en": [
@@ -3458,15 +3458,15 @@ const LISTING_TRANSLATIONS = {
         "mg": "Sakafo ao amin'ny Centre ValBio"
       },
       "desc": {
-        "en": "Three-course meals at the research station. Not a walk-in restaurant — meals must be arranged with the campus at least a day in advance.",
-        "fr": "Repas de trois plats à la station de recherche. Ce n’est pas un restaurant ouvert à tous — les repas se réservent auprès du campus au moins un jour à l’avance.",
-        "de": "Drei-Gänge-Menüs in der Forschungsstation. Kein Restaurant zum Hineinspazieren – Mahlzeiten müssen mindestens einen Tag vorher mit dem Campus vereinbart werden.",
-        "mg": "Sakafo misy lovia telo ao amin'ny foibem-pikarohana. Tsy trano fisakafoana misokatra ho an'ny rehetra — tsy maintsy alahatra amin'ny campus iray andro mialoha farafahakeliny ny sakafo."
+        "en": "Three (3)-course meals at the research station. Not a walk-in restaurant — meals must be arranged with the campus at least a day in advance.",
+        "fr": "Repas de trois (3) plats à la station de recherche. Ce n’est pas un restaurant ouvert à tous — les repas se réservent auprès du campus au moins un (1) jour à l’avance.",
+        "de": "Drei (3)-Gänge-Menüs in der Forschungsstation. Kein Restaurant zum Hineinspazieren – Mahlzeiten müssen mindestens einen Tag vorher mit dem Campus vereinbart werden.",
+        "mg": "Sakafo misy lovia telo (3) ao amin'ny foibem-pikarohana. Tsy trano fisakafoana misokatra ho an'ny rehetra — tsy maintsy alahatra amin'ny campus iray (1) andro mialoha farafahakeliny ny sakafo."
       },
       "highlights": {
-        "en": ["Three-course set meals", "Arrange one day ahead", "Researcher and visitor dining"],
-        "fr": ["Menus de trois plats", "Réserver la veille", "Repas des chercheurs et des visiteurs"],
-        "de": ["Drei-Gänge-Menüs", "Einen Tag vorher vereinbaren", "Essen für Forschende und Besucher"],
+        "en": ["Three (3)-course set meals", "Arrange one (1) day ahead", "Researcher and visitor dining"],
+        "fr": ["Menus de trois (3) plats", "Réserver la veille", "Repas des chercheurs et des visiteurs"],
+        "de": ["Drei (3)-Gänge-Menüs", "Einen (1) Tag vorher vereinbaren", "Essen für Forschende und Besucher"],
         "mg": [
           "Sakafo voalamina misy lovia telo",
           "Alaharo iray andro mialoha",
@@ -3476,7 +3476,7 @@ const LISTING_TRANSLATIONS = {
     },
     "hotely-zafimahery": {
       "desc": {
-        "en": "Malagasy restaurant in a two-storey green-and-white building, with tables on the covered terrace and in the dining room. A chalkboard out front lists the day's dishes: when photographed, chicken or beef in sauce and pork several ways, including trotters and ears.",
+        "en": "Malagasy restaurant in a two (2)-storey green-and-white building, with tables on the covered terrace and in the dining room. A chalkboard out front lists the day's dishes: when photographed, chicken or beef in sauce and pork several ways, including trotters and ears.",
         "fr": "Restaurant malgache dans un bâtiment à étage vert et blanc, avec des tables sur la terrasse couverte et dans la salle. Une ardoise devant la porte annonce les plats du jour : le jour de la photo, du poulet ou du bœuf en sauce et du porc préparé de plusieurs façons, dont les pieds et les oreilles.",
         "de": "Madagassisches Restaurant in einem zweistöckigen grün-weißen Haus, mit Tischen auf der überdachten Terrasse und im Gastraum. Eine Kreidetafel vor dem Haus nennt die Gerichte des Tages: am Tag des Fotos Huhn oder Rind in Soße und Schweinefleisch in mehreren Varianten, auch Füße und Ohren.",
         "mg": "Trano fisakafoanana malagasy ao amin'ny trano misy rihana maitso sy fotsy, misy latabatra eo amin'ny lavarangana misy tafo sy ao amin'ny efitrano fisakafoana. Misy solaitrabe eo anoloana mitanisa ny laokan'ny andro: tamin'ny andro nakana ny sary dia akoho na omby misy saosy, ary kisoa nomanina amin'ny fomba maro, anisan'izany ny tongony sy ny sofiny."
@@ -3610,10 +3610,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Valan-javaboahary Ranomafana"
       },
       "desc": {
-        "en": "UNESCO World Heritage montane rainforest holding fourteen lemur species, including the critically endangered golden bamboo lemur. A certified guide is mandatory for international visitors — arrange one through your hotel, or choose from the guides working that day when you arrive.",
-        "fr": "Forêt tropicale de montagne inscrite au patrimoine mondial de l’UNESCO, abritant quatorze espèces de lémuriens, dont l’hapalémur doré, en danger critique d’extinction. Un guide agréé est obligatoire pour les visiteurs étrangers — réservez-le par votre hôtel, ou choisissez parmi les guides présents ce jour-là à votre arrivée.",
-        "de": "Bergregenwald und UNESCO-Welterbe mit vierzehn Lemurenarten, darunter der vom Aussterben bedrohte Goldene Bambuslemur. Für internationale Besucher ist ein zertifizierter Guide Pflicht – über das Hotel vermitteln lassen oder bei Ankunft unter den Guides wählen, die an dem Tag arbeiten.",
-        "mg": "Ala mando an-tendrombohitra voasoratra ho lova iraisan'izao tontolo izao ao amin'ny UNESCO, onenan'ny karazana gidro efatra ambin'ny folo, anisan'izany ny gidro volamena mpihinam-bolo, izay atahorana ho lany tamingana tanteraka. Tsy maintsy miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana ny mpitsidika vahiny — alaharo amin'ny alalan'ny hotelinao, na misafidiana amin'ireo mpitari-dalana miasa amin'io andro io rehefa tonga ianao."
+        "en": "UNESCO World Heritage montane rainforest holding fourteen (14) lemur species, including the critically endangered golden bamboo lemur. A certified guide is mandatory for international visitors — arrange one through your hotel, or choose from the guides working that day when you arrive.",
+        "fr": "Forêt tropicale de montagne inscrite au patrimoine mondial de l’UNESCO, abritant quatorze (14) espèces de lémuriens, dont l’hapalémur doré, en danger critique d’extinction. Un guide agréé est obligatoire pour les visiteurs étrangers — réservez-le par votre hôtel, ou choisissez parmi les guides présents ce jour-là à votre arrivée.",
+        "de": "Bergregenwald und UNESCO-Welterbe mit vierzehn (14) Lemurenarten, darunter der vom Aussterben bedrohte Goldene Bambuslemur. Für internationale Besucher ist ein zertifizierter Guide Pflicht – über das Hotel vermitteln lassen oder bei Ankunft unter den Guides wählen, die an dem Tag arbeiten.",
+        "mg": "Ala mando an-tendrombohitra voasoratra ho lova iraisan'izao tontolo izao ao amin'ny UNESCO, onenan'ny karazana gidro efatra ambin'ny folo (14), anisan'izany ny gidro volamena mpihinam-bolo, izay atahorana ho lany tamingana tanteraka. Tsy maintsy miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana ny mpitsidika vahiny — alaharo amin'ny alalan'ny hotelinao, na misafidiana amin'ireo mpitari-dalana miasa amin'io andro io rehefa tonga ianao."
       },
       "price": {
         "en": "55,000 Ar adult/day · 25,000 Ar ages 5–12 · under 5 free · Malagasy citizens 2,000 Ar (children 500 Ar) · 5,000 Ar community fee · guide 90,000–150,000 Ar per group, by circuit",
@@ -3707,7 +3707,7 @@ const LISTING_TRANSLATIONS = {
         "en": [
           {
             "group": "Lemurs",
-            "note": "Fourteen species live here, among them:",
+            "note": "Fourteen (14) species live here, among them:",
             "photo": {
               "src": "images/ranomafana-national-park-ruffed-lemur.jpg",
               "alt": "A black-and-white ruffed lemur looking down from a branch, Ranomafana National Park"
@@ -3998,13 +3998,13 @@ const LISTING_TRANSLATIONS = {
             "name": "Valohoaka",
             "duration": "5–7 hours",
             "level": "Demanding",
-            "desc": "The longest trek on the guide price list. Plan on most of a day: carry lunch and two litres of water, and wear serious footwear."
+            "desc": "The longest trek on the guide price list. Plan on most of a day: carry lunch and two (2) litres of water, and wear serious footwear."
           },
           {
             "name": "Vohiparara",
             "duration": "Full day, or 2 days to the sacred lake",
             "level": "Moderate",
-            "desc": "Higher-altitude forest at the park’s western edge — the birders’ circuit, and the route towards the sacred lake on the two-day version. Cooler and wetter than Talatakely; ask specifically for a birding guide."
+            "desc": "Higher-altitude forest at the park’s western edge — the birders’ circuit, and the route towards the sacred lake on the two (2)-day version. Cooler and wetter than Talatakely; ask specifically for a birding guide."
           }
         ],
         "fr": [
@@ -4377,10 +4377,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Tahiry VOI Mitsinjo"
       },
       "desc": {
-        "en": "Community-managed forest reserve of around 150 hectares at Ambatolahy, run by VOI Ambatolahy — the local community association that holds the forest management transfer. Guided day and night walks with community guides, with fees going directly to the village rather than to the national park. The reserve's twin waterfall is a 30-minute walk from Ambatolahy village, or a four-hour hike through the forest.",
-        "fr": "Réserve forestière d’environ 150 hectares gérée par la communauté à Ambatolahy, administrée par le VOI Ambatolahy — l’association communautaire locale titulaire du transfert de gestion de la forêt. Balades de jour et de nuit avec des guides communautaires ; les droits vont directement au village et non au parc national. Sa double cascade est à 30 minutes à pied du village d’Ambatolahy, ou à quatre heures de randonnée à travers la forêt.",
-        "de": "Von der Gemeinde verwaltetes Waldreservat von rund 150 Hektar in Ambatolahy, geführt von VOI Ambatolahy – dem örtlichen Gemeindeverein, dem die Verwaltung des Waldes übertragen wurde. Geführte Tag- und Nachtwanderungen mit Gemeinde-Guides; die Gebühren gehen direkt an das Dorf statt an den Nationalpark. Der doppelte Wasserfall des Reservats liegt 30 Gehminuten vom Dorf Ambatolahy entfernt, oder vier Stunden Wanderung durch den Wald.",
-        "mg": "Ala tahiry manodidina ny 150 hektara tantanan'ny fiaraha-monina ao Ambatolahy, tantanan'ny VOI Ambatolahy — ny fikambanan'ny fiaraha-monina eo an-toerana nomena ny fitantanana ny ala. Fitsangatsanganana atoandro sy alina miaraka amin'ny mpitari-dalana avy amin'ny fiaraha-monina; mankany amin'ny tanàna mivantana ny sarany fa tsy any amin'ny valan-javaboahary. Azo tratrarina amin'ny dia an-tongotra 30 minitra avy ao an-tanànan'Ambatolahy ny riandrano kambana ao amin'ny tahiry, na amin'ny dia an-tongotra adiny efatra mamakivaky ny ala."
+        "en": "Community-managed forest reserve of around 150 hectares at Ambatolahy, run by VOI Ambatolahy — the local community association that holds the forest management transfer. Guided day and night walks with community guides, with fees going directly to the village rather than to the national park. The reserve's twin waterfall is a 30-minute walk from Ambatolahy village, or a four (4)-hour hike through the forest.",
+        "fr": "Réserve forestière d’environ 150 hectares gérée par la communauté à Ambatolahy, administrée par le VOI Ambatolahy — l’association communautaire locale titulaire du transfert de gestion de la forêt. Balades de jour et de nuit avec des guides communautaires ; les droits vont directement au village et non au parc national. Sa double cascade est à 30 minutes à pied du village d’Ambatolahy, ou à quatre (4) heures de randonnée à travers la forêt.",
+        "de": "Von der Gemeinde verwaltetes Waldreservat von rund 150 Hektar in Ambatolahy, geführt von VOI Ambatolahy – dem örtlichen Gemeindeverein, dem die Verwaltung des Waldes übertragen wurde. Geführte Tag- und Nachtwanderungen mit Gemeinde-Guides; die Gebühren gehen direkt an das Dorf statt an den Nationalpark. Der doppelte Wasserfall des Reservats liegt 30 Gehminuten vom Dorf Ambatolahy entfernt, oder vier (4) Stunden Wanderung durch den Wald.",
+        "mg": "Ala tahiry manodidina ny 150 hektara tantanan'ny fiaraha-monina ao Ambatolahy, tantanan'ny VOI Ambatolahy — ny fikambanan'ny fiaraha-monina eo an-toerana nomena ny fitantanana ny ala. Fitsangatsanganana atoandro sy alina miaraka amin'ny mpitari-dalana avy amin'ny fiaraha-monina; mankany amin'ny tanàna mivantana ny sarany fa tsy any amin'ny valan-javaboahary. Azo tratrarina amin'ny dia an-tongotra 30 minitra avy ao an-tanànan'Ambatolahy ny riandrano kambana ao amin'ny tahiry, na amin'ny dia an-tongotra adiny efatra (4) mamakivaky ny ala."
       },
       "price": {
         "en": "Contact VOI Ambatolahy for entry and guide rates",
@@ -4480,10 +4480,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Fidirana amin'ny valan-javaboahary (55 000 Ar) miampy mpitari-dalana manam-pahaizana momba ny vorona, 220 000 Ar isaky ny vondrona"
       },
       "duration": {
-        "en": "Half a day to two days",
-        "fr": "D’une demi-journée à deux jours",
-        "de": "Einen halben bis zwei Tage",
-        "mg": "Antsasak'andro ka hatramin'ny roa andro"
+        "en": "Half a day to two (2) days",
+        "fr": "D’une demi-journée à deux (2) jours",
+        "de": "Einen halben bis zwei (2) Tage",
+        "mg": "Antsasak'andro ka hatramin'ny roa (2) andro"
       },
       "tips": {
         "en": [
@@ -4697,7 +4697,7 @@ const LISTING_TRANSLATIONS = {
       },
       "tips": {
         "en": [
-          "Open 08:00–15:30, seven days a week (the sign at the reception)",
+          "Open 08:00–15:30, seven (7) days a week (the sign at the reception)",
           "Ask at the reception for entry and guide rates",
           "Wear shoes with grip: the trail has stone steps under fallen leaves"
         ],
@@ -5022,10 +5022,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Dobo rano mafana ao amin'ny Hotel Thermal"
       },
       "desc": {
-        "en": "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three small thermal pools, each seating up to eight, that anyone can book — at any time, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
-        "fr": "Ce qui ressemble le plus, à Ranomafana, à un jacuzzi classique, avec boissons au bord du bassin. L’Hôtel Thermal possède trois petits bassins d’eau thermale de huit places chacun, que tout le monde peut réserver — à toute heure, y compris tard le soir. Vestiaires, toilettes, douches froides et serviettes sont fournis, et vous pouvez commander des boissons, avec ou sans alcool, à déguster dans le bassin.",
-        "de": "Das, was in Ranomafana einem vertrauten Whirlpool am nächsten kommt, mit Getränken am Beckenrand. Das Hotel Thermal hat drei kleine Thermalbecken für je bis zu acht Personen, die jeder buchen kann – zu jeder Zeit, auch spätabends. Umkleiden, Toiletten, kalte Duschen und Handtücher sind vorhanden, und Sie können Getränke mit oder ohne Alkohol bestellen und im Becken genießen.",
-        "mg": "Ny akaiky indrindra eto Ranomafana amin'ny dobo rano mafana mahazatra, misy zava-pisotro eo amoron'ny dobo. Manana dobo rano mafana kely telo ny Hotel Thermal, samy ho an'olona valo hatramin'ny farany, azon'ny rehetra amandrihana — na amin'ny ora inona na inona, eny fa na dia alina be aza. Misy efitrano fanovana akanjo, kabone, fandroana rano mangatsiaka ary lamba famaohana, ary afaka manafatra zava-pisotro misy toaka na tsy misy ianao hosotroina ao anaty dobo."
+        "en": "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three (3) small thermal pools, each seating up to eight (8), that anyone can book — at any time, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
+        "fr": "Ce qui ressemble le plus, à Ranomafana, à un jacuzzi classique, avec boissons au bord du bassin. L’Hôtel Thermal possède trois (3) petits bassins d’eau thermale de huit (8) places chacun, que tout le monde peut réserver — à toute heure, y compris tard le soir. Vestiaires, toilettes, douches froides et serviettes sont fournis, et vous pouvez commander des boissons, avec ou sans alcool, à déguster dans le bassin.",
+        "de": "Das, was in Ranomafana einem vertrauten Whirlpool am nächsten kommt, mit Getränken am Beckenrand. Das Hotel Thermal hat drei (3) kleine Thermalbecken für je bis zu acht (8) Personen, die jeder buchen kann – zu jeder Zeit, auch spätabends. Umkleiden, Toiletten, kalte Duschen und Handtücher sind vorhanden, und Sie können Getränke mit oder ohne Alkohol bestellen und im Becken genießen.",
+        "mg": "Ny akaiky indrindra eto Ranomafana amin'ny dobo rano mafana mahazatra, misy zava-pisotro eo amoron'ny dobo. Manana dobo rano mafana kely telo (3) ny Hotel Thermal, samy ho an'olona valo (8) hatramin'ny farany, azon'ny rehetra amandrihana — na amin'ny ora inona na inona, eny fa na dia alina be aza. Misy efitrano fanovana akanjo, kabone, fandroana rano mangatsiaka ary lamba famaohana, ary afaka manafatra zava-pisotro misy toaka na tsy misy ianao hosotroina ao anaty dobo."
       },
       "price": {
         "en": "20,000 Ar per person for several hours",
@@ -5305,7 +5305,7 @@ const LISTING_TRANSLATIONS = {
       },
       "tips": {
         "en": [
-          "2 km east of the town centre: a two-minute drive or an easy 20-minute walk",
+          "2 km east of the town centre: a two (2)-minute drive or an easy 20-minute walk",
           "Expect the guided loop to take an hour or more",
           "Be ready to feed a giant Parson's chameleon an insect snack",
           "Night visits too (30,000 Ar per person)",
@@ -5536,7 +5536,7 @@ const LISTING_TRANSLATIONS = {
       "duration": { "en": "1–2 hours", "fr": "1 à 2 heures", "de": "1–2 Stunden", "mg": "Adiny 1–2" },
       "tips": {
         "en": [
-          "All visits must be arranged one day in advance",
+          "All visits must be arranged one (1) day in advance",
           "Ask about the research talks",
           "More on visiting at the Centre ValBio website"
         ],
@@ -6212,10 +6212,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Ny mahazatra ao anatin'ny andro 2"
       },
       "title": {
-        "en": "Ranomafana in Two Days",
-        "fr": "Ranomafana en deux jours",
-        "de": "Ranomafana in zwei Tagen",
-        "mg": "Ranomafana ao anatin'ny andro roa"
+        "en": "Ranomafana in Two (2) Days",
+        "fr": "Ranomafana en deux (2) jours",
+        "de": "Ranomafana in zwei (2) Tagen",
+        "mg": "Ranomafana ao anatin'ny andro roa (2)"
       },
       "level": { "en": "Moderate", "fr": "Modéré", "de": "Mittel", "mg": "Antonony" },
       "bestFor": {
@@ -6226,15 +6226,15 @@ const LISTING_TRANSLATIONS = {
       },
       "parkTicket": {
         "en": "Yes, both days",
-        "fr": "Oui, les deux jours",
+        "fr": "Oui, les deux (2) jours",
         "de": "Ja, an beiden Tagen",
-        "mg": "Eny, andro roa"
+        "mg": "Eny, andro roa (2)"
       },
       "desc": {
-        "en": "One short circuit and one deeper into primary forest, with the thermal springs, a night walk, and the arboretum in between.",
-        "fr": "Un circuit court et un autre plus loin dans la forêt primaire, avec entre les deux les sources thermales, une balade nocturne et l’arboretum.",
-        "de": "Ein kurzer Rundweg und einer tiefer in den Primärwald, dazwischen die Thermalquellen, eine Nachtwanderung und das Arboretum.",
-        "mg": "Lalana fohy iray sy lalana iray miditra lalina kokoa ao amin'ny ala voalohany, miaraka amin'ny loharano mafana, fitsangatsanganana amin'ny alina ary ny arboretum eo anelanelany."
+        "en": "One (1) short circuit and one (1) deeper into primary forest, with the thermal springs, a night walk, and the arboretum in between.",
+        "fr": "Un (1) circuit court et un (1) autre plus loin dans la forêt primaire, avec entre les deux (2) les sources thermales, une balade nocturne et l’arboretum.",
+        "de": "Ein (1) kurzer Rundweg und einer (1) tiefer in den Primärwald, dazwischen die Thermalquellen, eine Nachtwanderung und das Arboretum.",
+        "mg": "Lalana fohy iray (1) sy lalana iray (1) miditra lalina kokoa ao amin'ny ala voalohany, miaraka amin'ny loharano mafana, fitsangatsanganana amin'ny alina ary ny arboretum eo anelanelany."
       },
       "stops": {
         "en": [
@@ -6289,15 +6289,15 @@ const LISTING_TRANSLATIONS = {
       },
       "parkTicket": { "en": "Yes, days 1–2", "fr": "Oui, jours 1 et 2", "de": "Ja, Tag 1–2", "mg": "Eny, andro 1–2" },
       "desc": {
-        "en": "Three days lets you reach the quieter forest, meet the people doing the conservation work, and still have a rest afternoon.",
-        "fr": "Trois jours permettent d’atteindre la forêt la plus calme, de rencontrer ceux qui font le travail de conservation et de garder un après-midi de repos.",
-        "de": "In drei Tagen erreichen Sie den ruhigeren Wald, lernen die Menschen hinter der Naturschutzarbeit kennen und haben trotzdem einen freien Nachmittag.",
-        "mg": "Ny andro telo dia ahafahanao mahatratra ny ala mangina kokoa, mihaona amin'ireo olona manao ny asa fiarovana, ary mbola manana tolakandro fialan-tsasatra."
+        "en": "Three (3) days lets you reach the quieter forest, meet the people doing the conservation work, and still have a rest afternoon.",
+        "fr": "Trois (3) jours permettent d’atteindre la forêt la plus calme, de rencontrer ceux qui font le travail de conservation et de garder un après-midi de repos.",
+        "de": "In drei (3) Tagen erreichen Sie den ruhigeren Wald, lernen die Menschen hinter der Naturschutzarbeit kennen und haben trotzdem einen freien Nachmittag.",
+        "mg": "Ny andro telo (3) dia ahafahanao mahatratra ny ala mangina kokoa, mihaona amin'ireo olona manao ny asa fiarovana, ary mbola manana tolakandro fialan-tsasatra."
       },
       "stops": {
         "en": [
           "Day 1 — Talatakely circuit, then Centre ValBio campus tour (arrange a day ahead)",
-          "Day 2 — The Valohoaka trek (5–7 hrs), or the two-day Vohiparara route to the sacred lake",
+          "Day 2 — The Valohoaka trek (5–7 hrs), or the two (2)-day Vohiparara route to the sacred lake",
           "Day 3 am — Cascade Andriamamovoka or Namorona kayaking",
           "Day 3 pm — Studio oloNala and the village artisan market"
         ],
@@ -6324,10 +6324,10 @@ const LISTING_TRANSLATIONS = {
     "birders-two-day": {
       "badge": { "en": "Birding", "fr": "Ornithologie", "de": "Vogelbeobachtung", "mg": "Fijerena vorona" },
       "title": {
-        "en": "Birders' Two Days",
-        "fr": "Deux jours pour les ornithologues",
-        "de": "Zwei Tage für Vogelbeobachter",
-        "mg": "Andro roa ho an'ny mpijery vorona"
+        "en": "Birders' Two (2) Days",
+        "fr": "Deux (2) jours pour les ornithologues",
+        "de": "Zwei (2) Tage für Vogelbeobachter",
+        "mg": "Andro roa (2) ho an'ny mpijery vorona"
       },
       "level": { "en": "Moderate", "fr": "Modéré", "de": "Mittel", "mg": "Antonony" },
       "bestFor": {
@@ -6338,15 +6338,15 @@ const LISTING_TRANSLATIONS = {
       },
       "parkTicket": {
         "en": "Yes, both days",
-        "fr": "Oui, les deux jours",
+        "fr": "Oui, les deux (2) jours",
         "de": "Ja, an beiden Tagen",
-        "mg": "Eny, andro roa"
+        "mg": "Eny, andro roa (2)"
       },
       "desc": {
-        "en": "Ranomafana holds most of the eastern rainforest endemics. Two days on the higher circuits gives you a realistic shot at the ground-rollers and asities.",
-        "fr": "Ranomafana abrite la plupart des espèces endémiques de la forêt humide de l’Est. Deux jours sur les circuits d’altitude vous donnent de vraies chances de voir les brachyptérolles et les philépittes.",
-        "de": "In Ranomafana leben die meisten Endemiten des östlichen Regenwalds. Zwei Tage auf den höher gelegenen Rundwegen geben Ihnen eine realistische Chance auf Erdracken und Lappenpittas.",
-        "mg": "Ao Ranomafana no misy ny ankamaroan'ny vorona tsy hita afa-tsy ao amin'ny ala mando atsinanana. Ny andro roa amin'ireo lalana avo dia manome vintana tena izy hahitana ireo vorona mandeha an-tany sy ny asity."
+        "en": "Ranomafana holds most of the eastern rainforest endemics. Two (2) days on the higher circuits gives you a realistic shot at the ground-rollers and asities.",
+        "fr": "Ranomafana abrite la plupart des espèces endémiques de la forêt humide de l’Est. Deux (2) jours sur les circuits d’altitude vous donnent de vraies chances de voir les brachyptérolles et les philépittes.",
+        "de": "In Ranomafana leben die meisten Endemiten des östlichen Regenwalds. Zwei (2) Tage auf den höher gelegenen Rundwegen geben Ihnen eine realistische Chance auf Erdracken und Lappenpittas.",
+        "mg": "Ao Ranomafana no misy ny ankamaroan'ny vorona tsy hita afa-tsy ao amin'ny ala mando atsinanana. Ny andro roa (2) amin'ireo lalana avo dia manome vintana tena izy hahitana ireo vorona mandeha an-tany sy ny asity."
       },
       "stops": {
         "en": [
@@ -6463,7 +6463,7 @@ const LISTING_TRANSLATIONS = {
       "level": { "en": "Easy", "fr": "Facile", "de": "Leicht", "mg": "Mora" },
       "bestFor": {
         "en": "Travellers passing through, or a rest day between circuits",
-        "fr": "Voyageurs de passage, ou jour de repos entre deux circuits",
+        "fr": "Voyageurs de passage, ou jour de repos entre deux (2) circuits",
         "de": "Durchreisende oder ein Ruhetag zwischen Rundwegen",
         "mg": "Mpandeha mandalo fotsiny, na andro fialan-tsasatra eo anelanelan'ny lalana"
       },
@@ -6516,10 +6516,10 @@ const LISTING_TRANSLATIONS = {
       },
       "level": { "en": "Easy", "fr": "Facile", "de": "Leicht", "mg": "Mora" },
       "bestFor": {
-        "en": "Families with children who won't manage a six-hour circuit",
-        "fr": "Familles avec des enfants qui ne tiendront pas un circuit de six heures",
+        "en": "Families with children who won't manage a six (6)-hour circuit",
+        "fr": "Familles avec des enfants qui ne tiendront pas un circuit de six (6) heures",
         "de": "Familien mit Kindern, die keinen sechsstündigen Rundweg schaffen",
-        "mg": "Fianakaviana misy ankizy tsy hahavita lalana adiny enina"
+        "mg": "Fianakaviana misy ankizy tsy hahavita lalana adiny enina (6)"
       },
       "parkTicket": { "en": "Yes", "fr": "Oui", "de": "Ja", "mg": "Eny" },
       "desc": {
@@ -6530,7 +6530,7 @@ const LISTING_TRANSLATIONS = {
       },
       "stops": {
         "en": [
-          "08:00 — Short Talatakely loop (ask the guide for the two-hour version)",
+          "08:00 — Short Talatakely loop (ask the guide for the two (2)-hour version)",
           "11:00 — Ranomafana Arboretum (feed a chameleon)",
           "13:00 — Thermal pool",
           "18:30 — Night walk — the chameleons are the winner with kids"
@@ -6821,15 +6821,15 @@ const LISTING_TRANSLATIONS = {
         "mg": "Inona marina no aloan'ny saram-pidiranao?"
       },
       "excerpt": {
-        "en": "Entry, the community tax and the guide fee are three separate payments, and each goes somewhere different.",
-        "fr": "Entrée, taxe communautaire, guide — trois paiements distincts, trois destinations différentes. Où va l’argent, simplement expliqué.",
-        "de": "Eintritt, Gemeindeabgabe, Guidegebühr – drei getrennte Zahlungen, drei verschiedene Empfänger. Einfach erklärt, wohin das Geld geht.",
-        "mg": "Fidirana, saran'ny fiaraha-monina, saran'ny mpitari-dalana — fandoavana telo samihafa, toerana telo samihafa no alehany. Fanazavana tsotra momba izay alehan'ny vola."
+        "en": "Entry, the community tax and the guide fee are three (3) separate payments, and each goes somewhere different.",
+        "fr": "Entrée, taxe communautaire, guide — trois (3) paiements distincts, trois (3) destinations différentes. Où va l’argent, simplement expliqué.",
+        "de": "Eintritt, Gemeindeabgabe, Guidegebühr – drei (3) getrennte Zahlungen, drei (3) verschiedene Empfänger. Einfach erklärt, wohin das Geld geht.",
+        "mg": "Fidirana, saran'ny fiaraha-monina, saran'ny mpitari-dalana — fandoavana telo (3) samihafa, toerana telo (3) samihafa no alehany. Fanazavana tsotra momba izay alehan'ny vola."
       },
       "body": {
         "en": [
-          "A day in Ranomafana National Park involves three separate payments, all in Ariary cash: the entry ticket, a community fee, and your guide.",
-          "## The three payments",
+          "A day in Ranomafana National Park involves three (3) separate payments, all in Ariary cash: the entry ticket, a community fee, and your guide.",
+          "## The three (3) payments",
           "Entry is 55,000 Ar per adult per day, 25,000 Ar for children aged 5 to 12, and free under 5. Malagasy citizens pay 2,000 Ar (adults) and 500 Ar (children). The 5,000 Ar community fee is paid at its own booth. The guide fee is paid once per group and depends on the circuit: 90,000 Ar for Talatakely or Sahamalaotra, 120,000 Ar for Vatoharanana, 150,000 Ar for the Valohoaka trek, and 220,000 Ar for a specialist guide on any circuit.",
           "## Where the money goes",
           "Madagascar National Parks has managed the park since 1991. Income from entrance fees, guided tours and other park activities is often reinvested in maintaining the park, protecting its wildlife and supporting biodiversity research. MNP sends rangers on patrol, builds and maintains boundary markers, firebreaks and watchtowers, and employs local people as guides, escorts, porters, cooks and labourers.",
@@ -6926,7 +6926,7 @@ const LISTING_TRANSLATIONS = {
       },
       "excerpt": {
         "en": "Open all year, but not the same all year: warm, wet months, cooler and drier ones, and the sweet spots in between.",
-        "fr": "Ouvert toute l’année, mais jamais tout à fait pareil : des mois chauds et humides, d’autres plus frais et plus secs, et les meilleures périodes entre les deux.",
+        "fr": "Ouvert toute l’année, mais jamais tout à fait pareil : des mois chauds et humides, d’autres plus frais et plus secs, et les meilleures périodes entre les deux (2).",
         "de": "Das ganze Jahr geöffnet, aber nie ganz gleich: warme, nasse Monate, kühlere und trockenere, und die besten Wochen dazwischen.",
         "mg": "Misokatra mandavan-taona, nefa tsy mitovy foana: volana mafana sy be orana, volana mangatsiatsiaka sy maina kokoa, ary ireo fotoana tsara indrindra eo anelanelany."
       },
@@ -7094,7 +7094,7 @@ const LISTING_TRANSLATIONS = {
         "en": [
           "Ranomafana’s trails are steep, often wet, and a long way from a shop. Bring these:",
           "## For the forest",
-          "A rain shell, in every season. Sturdy shoes, because the trails are steep and slippery when wet. Water, and on the long Valohoaka trek, lunch and two litres.",
+          "A rain shell, in every season. Sturdy shoes, because the trails are steep and slippery when wet. Water, and on the long Valohoaka trek, lunch and two (2) litres.",
           "## For after dark",
           "A head torch with a red filter, and long sleeves, for the night walk.",
           "## For the hot springs",
@@ -7193,10 +7193,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Ny loharano mafana, hazavaina"
       },
       "excerpt": {
-        "en": "Ranomafana means 'hot water'. Why the springs don't smell of sulphur, and three ways to get in.",
-        "fr": "Ranomafana signifie « eau chaude ». Pourquoi les sources ne sentent pas le soufre, et trois façons d’en profiter.",
-        "de": "Ranomafana bedeutet „heißes Wasser“. Warum die Quellen nicht nach Schwefel riechen, und drei Wege ins warme Wasser.",
-        "mg": "\"Rano mafana\" no dikan'i Ranomafana. Nahoana ny loharano no tsy maimbo solifara, ary fomba telo hidirana ao."
+        "en": "Ranomafana means 'hot water'. Why the springs don't smell of sulphur, and three (3) ways to get in.",
+        "fr": "Ranomafana signifie « eau chaude ». Pourquoi les sources ne sentent pas le soufre, et trois (3) façons d’en profiter.",
+        "de": "Ranomafana bedeutet „heißes Wasser“. Warum die Quellen nicht nach Schwefel riechen, und drei (3) Wege ins warme Wasser.",
+        "mg": "\"Rano mafana\" no dikan'i Ranomafana. Nahoana ny loharano no tsy maimbo solifara, ary fomba telo (3) hidirana ao."
       },
       "body": {
         "en": [
@@ -7244,7 +7244,7 @@ const LISTING_TRANSLATIONS = {
       },
       "body": {
         "en": [
-          "A VOI is a local community association that has taken over the management of its forest from the state, under Madagascar’s community forest-management law, GELOSE. Around Ranomafana, two VOIs welcome visitors.",
+          "A VOI is a local community association that has taken over the management of its forest from the state, under Madagascar’s community forest-management law, GELOSE. Around Ranomafana, two (2) VOIs welcome visitors.",
           "## VOI Mitsinjo, Ambatolahy",
           "Run by VOI Ambatolahy, this community-managed forest reserve offers day and night walks with community guides, and the fees go straight to the village rather than to the national park. No park ticket is needed.",
           "## VOI Ambohimagneva",
