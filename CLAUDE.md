@@ -258,8 +258,9 @@ Ranomafana") opens with "At a glance" figures (Kyle, 26 Oct 2026: "put at a glan
 first, then the images, then the text"), then "The village and the valley", five of Kyle's photos (26 Oct 2026: the village under a
 rainbow, zebu on the main road, the RN25 welcome sign, a river over boulders, zebu on a
 riverbank; and later that day the Namorona in mist, a sixth; three drone stills of
-16 Nov 2026; and on 18 Nov 2026 the main street, a spice stall on it and a road roller
-parked beside it, used as received — twelve in all), three across (two on phones). They are `TOWN_PHOTOS` in the script (`renderTownPhotos()`; a tap opens
+16 Nov 2026; and on 18 Nov 2026 the main street, used as received; the spice stall and
+road roller sent with it were taken off on 8 Dec 2026 at Kyle's request, don't add them
+back — ten in all, plus three of the Commune's), three across (two on phones). They are `TOWN_PHOTOS` in the script (`renderTownPhotos()`; a tap opens
 them in the pop-up) and also appear in the Photo gallery under "Village & culture",
 linked back to About Ranomafana. Then comes the text: "The valley of hot water" in six
 cards — every fact taken from elsewhere on the site, with a Sources line. Service entries are `municipalData` rows with `section`
@@ -1208,7 +1209,7 @@ and a forest accent added: `--leaf` / `--leaf-deep` for card tops and hovers, ti
 action — gold still does that.
 
 Still waiting on Kyle for the 23 Oct additions: the official Facebook, Instagram and
-LinkedIn addresses; logo files for the Commune, Vatovavy Region, Ministry of Tourism,
+LinkedIn addresses; logo files for the Vatovavy Region (the Commune's crest arrived 8 Dec 2026: `images/logo-commune-ranomafana.png`, 160 px; original in `photo-originals/2026-12-08 Commune logo/`), Ministry of Tourism,
 Regional Tourism Office and each PCDT-R member (and their exact names); the
 Commune's services and any public documents to post.
 
