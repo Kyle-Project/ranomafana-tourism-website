@@ -1067,6 +1067,13 @@
     .pcdt-photos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     .pcdt-mail { font-size: 16px; color: var(--fern); overflow-wrap: anywhere; }
     @media (max-width: 760px) { .pcdt-head { grid-template-columns: minmax(0, 1fr); gap: 20px; } .pcdt-logo { max-width: 360px; } }
+    /* Centred PCDT-R blocks (Kyle, 9 Dec 2026: "center this text and center the listing for
+       PCDT on the home page"): the home page's logo sits above its text, all centred. */
+    .pcdt-center { text-align: center; align-items: center; margin-inline: auto; }
+    .pcdt-center p { margin-inline: auto; }
+    .pcdt-center .text-link { align-self: center; }
+    .pcdt-head.pcdt-center { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 28px; max-width: 68ch; }
+    .pcdt-head.pcdt-center .pcdt-logo { max-width: 300px; }
 
     /* ----------------------------------------------------- why visit: maps and photo cards */
     .map-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
@@ -1756,7 +1763,7 @@
       <!-- PCDT-R, the tourism platform (Kyle, 8 Dec 2026: "add it to the home page and the
            contact page"). Same text as the Contact page, same keys. -->
       <section class="wrap pad-b" aria-labelledby="hp-pcdt-h">
-        <div class="pcdt-head">
+        <div class="pcdt-head pcdt-center">
           <img class="pcdt-logo" src="images/logo-pcdt-r-large.webp" alt="PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable" width="720" height="649" loading="lazy" data-i18n-alt="altPcdtLogo">
           <div class="stack g-16 pcdt-about">
             <h2 id="hp-pcdt-h" class="display d-56" data-i18n="pcdtHeading">PCDT-R, Ranomafana’s tourism platform</h2>
@@ -3215,7 +3222,7 @@
         </div>
         <!-- PCDT-R's own text about Ranomafana and the platform (Kyle, 8 Dec 2026, sent in
              French; also on the home page). Its 9,705 people is the Commune's 2018 census. -->
-        <div class="stack g-16 pcdt-about">
+        <div class="stack g-16 pcdt-about pcdt-center">
           <p data-i18n="pcdtCommune">The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245&nbsp;km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.</p>
           <p data-i18n="pcdtMission">The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.</p>
         </div>
