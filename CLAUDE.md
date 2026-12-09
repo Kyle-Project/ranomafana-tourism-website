@@ -358,7 +358,8 @@ page was removed** the same day: `#public-documents` links land on `development-
 (`PAGE_ALIAS`, and `ALIAS` in `404.html`), and `npm run check` accepts only
 `development-plan` or `investors` as a document's `section`.
 The English is a machine translation: its first page carries an onlinedoctranslator.com banner. Write nothing about
-the plans' contents on the site: the documents themselves are the source.
+the plans' contents on the site unless Kyle asks (the documents themselves are the source);
+the one exception so far is Axis 5's tree planting on Why visit (9 Dec 2026).
 **`contact`** (23 Oct 2026, Kyle: "merge the team and the contact tab under contact")
 was the About page (`about`). Since 2 Dec 2026 it holds **PCDT-R only** (Kyle: "focus
 only on the PCDT, they are the responsible"): the title is "Contact PCDT-R", the intro
@@ -370,9 +371,9 @@ in Ranomafana"): its logo, a line on the platform, the president (Rabemiafara Jo
 Manarintsoa) and two vice-presidents (Andriambinintsoa Prisca Oliva, Rakotomalala Dieu
 Donal) with their phones, and pcdt.ranomafana312@gmail.com, all from the office's own
 card (copy in `photo-originals/2026-12-01 PCDT-R/`; the logo, cut from it, is also
-`images/logo-pcdt-r.png`, used on About Ranomafana and Contact; the footer's PCDT-R
-partner tile is the round logo Kyle sent on 8 Dec 2026,
-`images/logo-pcdt-r-round.webp`). Names keep the card's order,
+the round logo Kyle sent on 8 Dec 2026, replacing the old banner logo everywhere:
+`images/logo-pcdt-r-large.webp` on About Ranomafana and Contact, and
+`images/logo-pcdt-r-round.webp`, with a see-through ground, in the footer's partner tile). Names keep the card's order,
 surname first. The president's name matches the mayor's (Commune page), but the card
 gives a different number; both stay as their sources give them. An "Email PCDT-R"
 button (`data-team-mail`) sits under the three cards. Above the cards are two of Kyle's photos (8 Dec 2026, "add this photo to PCDT"): PCDT-R's stand under the Office Régional du Tourisme Vatovavy sign, and members from behind in the platform's printed shirts (`PCDT_PHOTOS`, `renderPcdtPhotos()`, two across; also in the Photo gallery under Village & culture; originals in `photo-originals/2026-12-08 PCDT-R/`). Drawer
@@ -530,6 +531,14 @@ Tourism Rationale", 15 Oct 2026) was worked into the site on 16 Oct 2026.
     subtitled: it needs a transcript from a Malagasy speaker. `setFilmSubtitles()`
     turns on the page language's track (none for Malagasy). `python -m http.server`
     can't seek in a video; GitHub Pages can.
+    Between the circle and the film is **"Every hotel plants trees"** (`.replant`,
+    `replantHeading`/`replantText1`/`replantText2`; Kyle, 9 Dec 2026): led by PCDT-R,
+    every hotel will keep its own tree nursery, every stay, hotel and site will take
+    part in conservation and reforestation, and visitors can plant a tree, part of
+    Axis 5 (environmental and social sustainability) of the Tourism Development Plan
+    2026–2030 (its Fiche 18, a participatory reforestation campaign). Future tense on
+    purpose: it is a plan. Links go to the plan and to Contact PCDT-R; credited in
+    `whySources`.
   - **"Why your visit matters":** "On the fence about visiting?", "Who your visit
     supports" (`who1`–`who8`) and "By the numbers" (visitors before and since the
     pandemic, and the commune's 9,705 people at the 2018 census, which replaced "20,000"
