@@ -453,6 +453,22 @@ entry. Getting here, When to visit and Hiring a guide are editorial pages: their
 paragraphs are plain English markup with a **Sources** line at the foot of each page.
 Keep that line in step with any fact you change there.
 
+**Getting here is three steps** (9 Dec 2026, Kyle: "make it more sequential and less
+daunting… link to soatrans and cottissee but don't put it in the text"): 1 Antananarivo
+to Fianarantsoa (five options: national taxi-brousse from the Fisandratana station at
+Amoronakona, Cotisse, Soatrans, car and driver, charter plane), 2 Fianarantsoa to
+Ranomafana, 3 village to the park gate. Company names are links (cotisse-transport.com,
+soatransplus.mg, dadamanga.mg, mta.mg for Madagascar Trans Air); never write a web address
+into the text. Each option has a photo (`WAY_PHOTOS`, `renderWayPhotos()`): four Commons
+photos with credits printed under the card (in `images/PHOTO-CREDITS.md`). Cotisse's
+(`transport-cotisse.jpg`, Premium minibuses outside its Antananarivo station) is a photo
+Kyle sent on 9 Dec 2026; who took it isn't recorded. Soatrans's slot waits for
+`images/transport-soatrans.jpg` (Kyle sent its own promo photo, a minibus among rice
+terraces, in chat only). Soatrans Plus's own site and that photo give +261 32 23 909 00 and
+Orange Money payment; on Kyle's word (9 Dec 2026) the card uses them, replacing his notes'
++261 32 11 905 00 and pay-in-person. The fare to Fianarantsoa is the site's "dès 55 000 Ar"
+(was 45,000 Ar in Kyle's notes; changed on his word, 9 Dec 2026).
+
 `data/ranomafana-data.json` is a **generated mirror** for CMS import. Never edit it
 by hand; run `npm run check:write`.
 

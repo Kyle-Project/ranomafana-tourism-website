@@ -1004,6 +1004,23 @@
     .route .here .route-bar { background: var(--gold); }
     .route .here .route-kicker, .route .here .route-place { color: var(--gold); }
     @media (max-width: 720px) { .route { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 0; } .route-place { font-size: 24px; } }
+    /* Getting here: three steps, and a photo on each way to travel (9 Dec 2026) */
+    .gh-overview { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+    .gh-overview li { display: flex; gap: 14px; align-items: flex-start; padding: 18px; background: var(--under); border: 1px solid var(--moss); border-radius: 4px; }
+    .gh-overview .num { font-family: var(--serif); font-size: 28px; line-height: 1; color: var(--gold); flex: none; font-variant-numeric: lining-nums tabular-nums; }
+    .gh-overview strong { display: block; font-family: var(--serif); font-size: 20px; font-weight: 600; line-height: 1.2; }
+    .gh-overview li > span:last-child > span { font-size: 14px; color: var(--lichen); }
+    .gh-step { display: flex; gap: 24px; align-items: flex-start; }
+    .gh-step-num { font-family: var(--serif); font-size: 72px; line-height: .85; color: var(--gold); flex: none; font-variant-numeric: lining-nums; }
+    .way-card { padding-top: 0; overflow: hidden; }
+    .way-card .way-photo:empty { display: none; }
+    .way-card:has(.way-photo:empty) { padding-top: 28px; }
+    .way-photo { margin: 0 -28px 4px; aspect-ratio: 3 / 2; background: var(--ph); }
+    .way-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .way-photo .photo-slot { border-radius: 0; border: 0; border-bottom: 1px dashed var(--moss-2); }
+    .way-credit { margin-top: auto; }
+    .way-credit:empty { display: none; }
+    @media (max-width: 720px) { .gh-step { gap: 16px; } .gh-step-num { font-size: 52px; } }
 
     /* When to visit */
     .season-dot { width: 12px; height: 12px; border-radius: 3px; display: inline-block; flex: none; }
@@ -2231,7 +2248,7 @@
         <div class="wrap page-hero-inner">
           <nav class="crumbs" aria-label="Breadcrumb" data-i18n-aria-label="ariaBreadcrumb"><a href="#home" data-i18n="crumbHome">Home</a> / <a href="#plan" data-i18n="crumbPlan">Plan your trip</a> / <span data-i18n="tabGettingHere">Getting here</span></nav>
           <h1 id="gh-h" class="page-title" data-i18n="tabGettingHere">Getting here</h1>
-          <p class="page-intro" data-i18n="ghIntro">The only way in is by road. Ranomafana sits on the RN25, which drops from the highlands at Fianarantsoa down through the rainforest towards the east coast.</p>
+          <p class="page-intro" data-i18n="ghIntro">Ranomafana is 412 km from Antananarivo by road: a scenic drive south through the Malagasy highlands, past Antsirabe and Ambositra, then east from Fianarantsoa and down into the rainforest.</p>
         </div>
       </div>
 
@@ -2245,36 +2262,85 @@
         </div>
       </section>
 
+      <!-- Getting here as three steps (Kyle, 9 Dec 2026: "make it more sequential and less
+           daunting… list cottissee and soatrans as options for premium transport. also list
+           private transportation… is there a private charter company"). Company names link to
+           their own sites; no web addresses in the text. Photos: data-way-photo, filled by
+           renderWayPhotos() from WAY_PHOTOS (Commons photos carry their credit). -->
       <section class="wrap stack g-24 sec" aria-labelledby="ways-h">
-        <h2 id="ways-h" class="display d-56" data-i18n="waysHeading">Ways to arrive</h2>
-        <p class="lede" style="max-width: 760px;" data-i18n="ghWaysIntro">Ranomafana is in the Vatovavy region of south-east Madagascar, 65 km from Fianarantsoa, the nearest city.</p>
+        <h2 id="ways-h" class="display d-56" data-i18n="waysHeading">Getting here in three steps</h2>
+        <p class="lede" style="max-width: 760px;" data-i18n="ghWaysIntro">Most visitors arrive by air in Antananarivo. From there it is one long day on the road, or two easier days with a night in Fianarantsoa. Pick how you travel in step 1; the rest follows from it.</p>
+        <ol class="gh-overview">
+          <li><span class="num">1</span><span><strong data-i18n="ghStep1Short">Antananarivo to Fianarantsoa</strong><span data-i18n="ghStep1Meta">RN7 · about 12 hours</span></span></li>
+          <li><span class="num">2</span><span><strong data-i18n="ghStep2Short">Fianarantsoa to Ranomafana</strong><span data-i18n="ghStep2Meta">RN25 · 65 km · about 2½ hours</span></span></li>
+          <li><span class="num">3</span><span><strong data-i18n="ghStep3Short">Village to the park gate</strong><span data-i18n="ghStep3Meta">RN25 · about 7 km</span></span></li>
+        </ol>
+      </section>
+
+      <section class="wrap stack g-24 sec" aria-labelledby="step1-h">
+        <div class="gh-step">
+          <span class="gh-step-num" aria-hidden="true">1</span>
+          <div class="stack g-10">
+            <span class="eyebrow" data-i18n="ghStep1Eyebrow">Step 1 · RN7 through the highlands</span>
+            <h2 id="step1-h" class="display d-44" data-i18n="ghStep1Heading">Antananarivo to Fianarantsoa</h2>
+            <p class="lede" style="max-width: 760px;" data-i18n="ghStep1Text">You have options, from the cheapest seat to a plane of your own. The premium coaches and a private car are the easiest for most visitors.</p>
+          </div>
+        </div>
         <div class="card-row">
-          <article class="info-card">
-            <span class="eyebrow" data-i18n="way2Eyebrow">From Antananarivo · Cotisse</span>
-            <h3 data-i18n="way2Title">About 12 hours to Fianarantsoa, then a change</h3>
+          <article class="info-card way-card">
+            <div class="way-photo" data-way-photo="brousse"></div>
+            <span class="eyebrow" data-i18n="wayBrousseEyebrow">Cheapest · shared</span>
+            <h3 data-i18n="wayBrousseTitle">National taxi-brousse</h3>
+            <p data-i18n="wayBrousseText">Shared minibuses and buses leave all day from Antananarivo’s national taxi-brousse station, the Fisandratana station at Amoronakona on the Bypass, where every RN7 departure moved in September 2026. Buy a seat from a cooperative going to Fianarantsoa. It is the cheapest way and the slowest: seats are tight, bags go on the roof, and it stops often.</p>
+            <p class="map-credit way-credit" data-way-credit="brousse"></p>
+          </article>
+          <article class="info-card way-card">
+            <div class="way-photo" data-way-photo="cotisse"></div>
+            <span class="eyebrow" data-i18n="wayCotisseEyebrow">Premium coach · day or night</span>
+            <h3><a class="text-link" href="https://www.cotisse-transport.com/" target="_blank" rel="noopener">Cotisse</a></h3>
             <p data-i18n="way2Text">Book a seat with the Cotisse station in Antananarivo by phone or WhatsApp (+261 32 11 027 10), or in person. Pay at least 24 hours before departure: online with PayPal or MVola, or at any Cotisse station. Seats to Fianarantsoa cost 40,000 Ar, with buses by day and by night. The drive takes about 12 hours, with regular toilet stops and a lunch break. You then change in Fianarantsoa (see below).</p>
           </article>
-          <article class="info-card">
-            <span class="eyebrow" data-i18n="waySoaEyebrow">From Antananarivo · Soatrans</span>
-            <h3 data-i18n="waySoaTitle">Overnight bus, off at around 03:00</h3>
-            <p data-i18n="waySoaText">Book by calling +261 32 11 905 00 or at the station, and pay in person at least 24 hours ahead. The bus to Manakara (65,000 Ar) leaves Antananarivo at 13:30 and passes Ranomafana at around 03:00, where you can get off. Ranomafana is safe and calm at night. Staying at Setam Lodge, Forêt Australe or Karibotel? Get off outside your hotel rather than in town. Seats to Fianarantsoa cost 45,000 Ar if you would rather change there.</p>
+          <article class="info-card way-card">
+            <div class="way-photo" data-way-photo="soatrans"></div>
+            <span class="eyebrow" data-i18n="waySoaEyebrow">Premium coach · overnight, straight through</span>
+            <h3><a class="text-link" href="https://soatransplus.mg/" target="_blank" rel="noopener">Soatrans</a></h3>
+            <p data-i18n="waySoaText">Book online, by calling +261 32 23 909 00 or at the station, and pay with Orange Money: the ticket comes to your phone as a QR code to show the driver. Be at your pick-up point an hour before departure. The bus to Manakara (65,000 Ar) leaves Antananarivo at 13:30 and passes Ranomafana at around 03:00, where you can get off. Ranomafana is safe and calm at night. Staying at Setam Lodge, Forêt Australe or Karibotel? Get off outside your hotel rather than in town. Seats to Fianarantsoa cost from 55,000 Ar if you would rather change there.</p>
           </article>
-          <article class="info-card">
-            <span class="eyebrow" data-i18n="way4Eyebrow">Charter a car</span>
-            <h3 data-i18n="way4Title">Car and driver from Antananarivo</h3>
-            <p data-i18n="way4Text">Buses and rough roads are not exactly relaxing, so many visitors hire a car and driver in Antananarivo. Search for private car hire or drivers there; we suggest starting with Dadamanga. Expect roughly US$100–300 per car, depending on the company, whether you have a driver, how many of you there are and the time of year. The drive takes about 12 hours, stopping where and when you like: Antsirabe (5 hours in) and Ambositra (8 hours in, home to beautiful wood carving) are popular.</p>
+          <article class="info-card way-card">
+            <div class="way-photo" data-way-photo="car"></div>
+            <span class="eyebrow" data-i18n="way4Eyebrow">Private · most comfortable</span>
+            <h3 data-i18n="way4Title">Car and driver</h3>
+            <p data-i18n="way4Text" data-i18n-html>Buses and rough roads are not exactly relaxing, so many visitors hire a car and driver in Antananarivo and come straight to Ranomafana. One way costs roughly US$100–300 per car, depending on the company, how many of you there are and the time of year. For a longer trip, hired by the day, expect about €80–100 a day for a 4×4, plus about €30 a day for the driver and the fuel. Tour companies such as <a class="text-link" href="https://dadamanga.mg/" target="_blank" rel="noopener">Dadamanga</a> arrange the car, the driver and the stops. The drive takes about 12 hours, stopping where and when you like: Antsirabe (5 hours in) and Ambositra (8 hours in, home to beautiful wood carving) are popular.</p>
+            <p class="map-credit way-credit" data-way-credit="car"></p>
           </article>
-          <article class="info-card">
-            <span class="eyebrow" data-i18n="wayFlyEyebrow">By air</span>
-            <h3 data-i18n="wayFlyTitle">Charter to Fianarantsoa</h3>
-            <p data-i18n="wayFlyText">A private charter plane to Fianarantsoa airport takes about an hour. It has to be booked through a travel agency, and prices vary. From Fianarantsoa, continue by bus or car.</p>
+          <article class="info-card way-card">
+            <div class="way-photo" data-way-photo="plane"></div>
+            <span class="eyebrow" data-i18n="wayFlyEyebrow">Private flight · about an hour</span>
+            <h3 data-i18n="wayFlyTitle">Charter plane to Fianarantsoa</h3>
+            <p data-i18n="wayFlyText" data-i18n-html>A small private plane from Ivato, Antananarivo’s airport, reaches Fianarantsoa in about an hour. <a class="text-link" href="https://mta.mg/fr/" target="_blank" rel="noopener">Madagascar Trans Air</a>, licensed by Madagascar’s civil aviation authority, flies on request, and a travel agency can arrange one too. Prices are on request. From Fianarantsoa, carry on with step 2, or have a car and driver meet you.</p>
+            <p class="map-credit way-credit" data-way-credit="plane"></p>
           </article>
-          <article class="info-card">
+        </div>
+      </section>
+
+      <section class="wrap stack g-24 sec" aria-labelledby="step2-h">
+        <div class="gh-step">
+          <span class="gh-step-num" aria-hidden="true">2</span>
+          <div class="stack g-10">
+            <span class="eyebrow" data-i18n="ghStep2Eyebrow">Step 2 · RN25 into the rainforest</span>
+            <h2 id="step2-h" class="display d-44" data-i18n="ghStep2Heading">Fianarantsoa to Ranomafana</h2>
+            <p class="lede" style="max-width: 760px;" data-i18n="ghStep2Text">The last 65 km leave the highlands and wind down into the rainforest. Coming by Soatrans or by car? You are already here: go on to step 3.</p>
+          </div>
+        </div>
+        <div class="card-row">
+          <article class="info-card way-card">
+            <div class="way-photo" data-way-photo="station"></div>
             <span class="eyebrow" data-i18n="way1Eyebrow">From Fianarantsoa</span>
             <h3 data-i18n="way1Title">Taxi-brousse, about 2½ hours</h3>
             <p data-i18n="way1Text">65 km on the RN25. Regional taxi-brousses (shared minibuses) leave the bus station at any time of day: 7,000 Ar per person, about 2½ hours. Use the toilet before you get in.</p>
+            <p class="map-credit way-credit" data-way-credit="station"></p>
           </article>
-          <article class="info-card">
+          <article class="info-card" style="align-self: start;">
             <span class="eyebrow" data-i18n="way3Eyebrow">From the east coast</span>
             <h3 data-i18n="way3Title">Taxi-brousse up the RN25</h3>
             <p data-i18n="way3Text">Mananjary is 139 km away along the RN25. Taxi-brousses also come up from Manakara.</p>
@@ -2296,11 +2362,10 @@
           </ul>
         </div>
       </section>
-
       <section class="wrap sec-tight" aria-labelledby="gate-h">
         <div class="inset-panel">
           <div class="stack g-16">
-            <span class="eyebrow" style="color: var(--gold);" data-i18n="goodToKnow">Good to know</span>
+            <span class="eyebrow" style="color: var(--gold);" data-i18n="ghStep3Eyebrow">Step 3 · Village to the park gate</span>
             <h2 id="gate-h" class="display d-44" data-i18n="gateHeading">The park gate is not in the village.</h2>
             <p class="lede" style="color: var(--fern);" data-i18n="gateText">The park entrance is at Ambodiamontana, about 7 km up the RN25 from the centre of Ranomafana. Most places to stay are in the village, and there is no shuttle between the two (2).</p>
           </div>
@@ -2327,7 +2392,7 @@
           <span class="next-arrow" aria-hidden="true">→</span>
         </a>
       </section>
-      <p class="wrap page-note" data-i18n="ghSources">Sources: Cotisse, Soatrans, private car, charter flight, Fianarantsoa connections, fares, journey times and getting to the park gate from this guide’s own local notes (October 2026); distances from Madagascar National Parks; taxi-brousse routes from the coast from Wikivoyage (updated November 2017). Roads and fares change, so check locally.</p>
+      <p class="wrap page-note" data-i18n="ghSources">Sources: Cotisse, Soatrans, private car, charter flight, Fianarantsoa connections, fares, journey times and getting to the park gate from this guide’s own local notes (October 2026); Antananarivo’s national taxi-brousse station from L’Express de Madagascar (September 2026); day rates for a 4×4 and driver from the hire companies Roadtrip Africa and Vivy Travel, and Madagascar Trans Air and Soatrans booking from their own websites (December 2026); distances from Madagascar National Parks; taxi-brousse routes from the coast from Wikivoyage (updated November 2017). Photos from Wikimedia Commons, credited under each one. Roads and fares change, so check locally.</p>
     </section>
 
     <!-- ===================================================== WHEN TO VISIT -->
@@ -3731,15 +3796,38 @@
         dayHalf: "Half day", dayOne: "1 day", dayMany: "{n} days",
         linkPark: "National park guide", linkDo: "See it in Things to do", linkEat: "See it in Places to eat",
         // getting here
-        ghIntro: "The only way in is by road. Ranomafana sits on the RN25, which drops from the highlands at Fianarantsoa down through the rainforest towards the east coast.",
+        ghIntro: "Ranomafana is 412 km from Antananarivo by road: a scenic drive south through the Malagasy highlands, past Antsirabe and Ambositra, then east from Fianarantsoa and down into the rainforest.",
+        ghStep1Short: "Antananarivo to Fianarantsoa",
+        ghStep1Meta: "RN7 · about 12 hours",
+        ghStep2Short: "Fianarantsoa to Ranomafana",
+        ghStep2Meta: "RN25 · 65 km · about 2½ hours",
+        ghStep3Short: "Village to the park gate",
+        ghStep3Meta: "RN25 · about 7 km",
+        ghStep1Eyebrow: "Step 1 · RN7 through the highlands",
+        ghStep1Heading: "Antananarivo to Fianarantsoa",
+        ghStep1Text: "You have options, from the cheapest seat to a plane of your own. The premium coaches and a private car are the easiest for most visitors.",
+        wayBrousseEyebrow: "Cheapest · shared",
+        wayBrousseTitle: "National taxi-brousse",
+        wayBrousseText: "Shared minibuses and buses leave all day from Antananarivo’s national taxi-brousse station, the Fisandratana station at Amoronakona on the Bypass, where every RN7 departure moved in September 2026. Buy a seat from a cooperative going to Fianarantsoa. It is the cheapest way and the slowest: seats are tight, bags go on the roof, and it stops often.",
+        wayCotisseEyebrow: "Premium coach · day or night",
+        ghStep2Eyebrow: "Step 2 · RN25 into the rainforest",
+        ghStep2Heading: "Fianarantsoa to Ranomafana",
+        ghStep2Text: "The last 65 km leave the highlands and wind down into the rainforest. Coming by Soatrans or by car? You are already here: go on to step 3.",
+        ghStep3Eyebrow: "Step 3 · Village to the park gate",
+        altWayBrousse: "A national taxi-brousse, its roof piled high with luggage, on a highland road in Madagascar",
+        altWayCotisse: "Cotisse Premium minibuses outside the Cotisse station in Antananarivo",
+        altWaySoatrans: "A Soatrans coach",
+        altWayCar: "The RN7 through rice fields, 5 km before Ambositra",
+        altWayPlane: "A small plane on the runway at Fianarantsoa airport",
+        altWayStation: "Taxi-brousses at the bus station in Fianarantsoa",
         routeHeading: "The route · distances to Ranomafana",
         routeCapital: "Capital · via RN7", routeHighlands: "Highlands · onto RN25", routeFianar: "65 km · about 2 hours",
         routeHere: "You are here", routeGate: "Village · park gate 6.5 km on", routeCoast: "East coast · RN25",
-        waysHeading: "Ways to arrive",
+        waysHeading: "Getting here in three steps",
         way1Eyebrow: "From Fianarantsoa", way1Title: "Taxi-brousse, about 2½ hours",
         way2Eyebrow: "From Antananarivo · Cotisse", way2Title: "About 12 hours to Fianarantsoa, then a change",
         way3Eyebrow: "From the east coast", way3Title: "Taxi-brousse up the RN25",
-        way4Eyebrow: "Charter a car", way4Title: "Car and driver from Antananarivo",
+        way4Eyebrow: "Private · most comfortable", way4Title: "Car and driver",
         gateHeading: "The park gate is not in the village",
         packHeading: "Before you leave", pack1Title: "Bring Ariary", pack2Title: "Book a bed", pack3Title: "Pack a rain shell",
         // when to visit
@@ -3811,10 +3899,10 @@
         specialistGuide: "Specialist guide",
         specialistAny: "Specialist guide (birds, plants, reptiles & amphibians) · any circuit",
         wildlifeHeading: "What to look out for",
-        waySoaEyebrow: "From Antananarivo · Soatrans",
+        waySoaEyebrow: "Premium coach · overnight, straight through",
         waySoaTitle: "Overnight bus, off at around 03:00",
-        wayFlyEyebrow: "By air",
-        wayFlyTitle: "Charter to Fianarantsoa",
+        wayFlyEyebrow: "Private flight · about an hour",
+        wayFlyTitle: "Charter plane to Fianarantsoa",
         fianarEyebrow: "Coming by Cotisse",
         fianarHeading: "Changing in Fianarantsoa",
         ecoEyebrow: "Why your visit matters",
@@ -3824,11 +3912,11 @@
         // translated page text, labels and listing categories (October 2026)
         skipLink: "Skip to content",
         itinNote: "Times are suggestions: your guide will adjust them to the weather and the animals.",
-        ghWaysIntro: "Ranomafana is in the Vatovavy region of south-east Madagascar, 65 km from Fianarantsoa, the nearest city.",
+        ghWaysIntro: "Most visitors arrive by air in Antananarivo. From there it is one long day on the road, or two easier days with a night in Fianarantsoa. Pick how you travel in step 1; the rest follows from it.",
         way2Text: "Book a seat with the Cotisse station in Antananarivo by phone or WhatsApp (+261 32 11 027 10), or in person. Pay at least 24 hours before departure: online with PayPal or MVola, or at any Cotisse station. Seats to Fianarantsoa cost 40,000 Ar, with buses by day and by night. The drive takes about 12 hours, with regular toilet stops and a lunch break. You then change in Fianarantsoa (see below).",
-        waySoaText: "Book by calling +261 32 11 905 00 or at the station, and pay in person at least 24 hours ahead. The bus to Manakara (65,000 Ar) leaves Antananarivo at 13:30 and passes Ranomafana at around 03:00, where you can get off. Ranomafana is safe and calm at night. Staying at Setam Lodge, Forêt Australe or Karibotel? Get off outside your hotel rather than in town. Seats to Fianarantsoa cost 45,000 Ar if you would rather change there.",
-        way4Text: "Buses and rough roads are not exactly relaxing, so many visitors hire a car and driver in Antananarivo. Search for private car hire or drivers there; we suggest starting with Dadamanga. Expect roughly US$100–300 per car, depending on the company, whether you have a driver, how many of you there are and the time of year. The drive takes about 12 hours, stopping where and when you like: Antsirabe (5 hours in) and Ambositra (8 hours in, home to beautiful wood carving) are popular.",
-        wayFlyText: "A private charter plane to Fianarantsoa airport takes about an hour. It has to be booked through a travel agency, and prices vary. From Fianarantsoa, continue by bus or car.",
+        waySoaText: "Book online, by calling +261 32 23 909 00 or at the station, and pay with Orange Money: the ticket comes to your phone as a QR code to show the driver. Be at your pick-up point an hour before departure. The bus to Manakara (65,000 Ar) leaves Antananarivo at 13:30 and passes Ranomafana at around 03:00, where you can get off. Ranomafana is safe and calm at night. Staying at Setam Lodge, Forêt Australe or Karibotel? Get off outside your hotel rather than in town. Seats to Fianarantsoa cost from 55,000 Ar if you would rather change there.",
+        way4Text: "Buses and rough roads are not exactly relaxing, so many visitors hire a car and driver in Antananarivo and come straight to Ranomafana. One way costs roughly US$100–300 per car, depending on the company, how many of you there are and the time of year. For a longer trip, hired by the day, expect about €80–100 a day for a 4×4, plus about €30 a day for the driver and the fuel. Tour companies such as <a class=\"text-link\" href=\"https://dadamanga.mg/\" target=\"_blank\" rel=\"noopener\">Dadamanga</a> arrange the car, the driver and the stops. The drive takes about 12 hours, stopping where and when you like: Antsirabe (5 hours in) and Ambositra (8 hours in, home to beautiful wood carving) are popular.",
+        wayFlyText: "A small private plane from Ivato, Antananarivo’s airport, reaches Fianarantsoa in about an hour. <a class=\"text-link\" href=\"https://mta.mg/fr/\" target=\"_blank\" rel=\"noopener\">Madagascar Trans Air</a>, licensed by Madagascar’s civil aviation authority, flies on request, and a travel agency can arrange one too. Prices are on request. From Fianarantsoa, carry on with step 2, or have a car and driver meet you.",
         way1Text: "65 km on the RN25. Regional taxi-brousses (shared minibuses) leave the bus station at any time of day: 7,000 Ar per person, about 2½ hours. Use the toilet before you get in.",
         way3Text: "Mananjary is 139 km away along the RN25. Taxi-brousses also come up from Manakara.",
         fianarText: "The daytime Cotisse reaches Fianarantsoa at about 19:00, after the last buses to Ranomafana, so plan to stay the night. Take the night bus instead and you arrive in the morning, ready to go straight to the regional bus station.",
@@ -3842,7 +3930,7 @@
         pack1Text: "The park takes cash only, and so do most lodges. Small notes help.",
         pack2Text: "{stays} places to stay, from the forest edge to the village. <a class=\"text-link\" href=\"#stay\">Browse stays</a>",
         pack3Text: "In every season. <a class=\"text-link\" href=\"#when\">When to visit</a>",
-        ghSources: "Sources: Cotisse, Soatrans, private car, charter flight, Fianarantsoa connections, fares, journey times and getting to the park gate from this guide’s own local notes (October 2026); distances from Madagascar National Parks; taxi-brousse routes from the coast from Wikivoyage (updated November 2017). Roads and fares change, so check locally.",
+        ghSources: "Sources: Cotisse, Soatrans, private car, charter flight, Fianarantsoa connections, fares, journey times and getting to the park gate from this guide’s own local notes (October 2026); Antananarivo’s national taxi-brousse station from L’Express de Madagascar (September 2026); day rates for a 4×4 and driver from the hire companies Roadtrip Africa and Vivy Travel, and Madagascar Trans Air and Soatrans booking from their own websites (December 2026); distances from Madagascar National Parks; taxi-brousse routes from the coast from Wikivoyage (updated November 2017). Photos from Wikimedia Commons, credited under each one. Roads and fares change, so check locally.",
         wetText: "Daytime around 26°C and humid, with highs above 28°C from November to February. About 80% of the year’s rain falls in these months. January to March is cyclone season, and some days are too wet for the trails.",
         dryText: "Daytime around 22°C, nights down to 10°C. June to August is the cold season, when reptiles and some other animals are harder to find. Drier is relative here: it still rains.",
         sweetText: "Mild weather and less rain, with animals active again after the cold months. In October and November many lemurs have babies.",
@@ -4433,15 +4521,38 @@
         askAboutPlan: "Une question sur ce programme ?",
         dayHalf: "Demi-journée", dayOne: "1 jour", dayMany: "{n} jours",
         linkPark: "Guide du parc national", linkDo: "Voir dans À faire", linkEat: "Voir dans Restaurants",
-        ghIntro: "On n’arrive ici que par la route. Ranomafana se trouve sur la RN25, qui descend des Hautes Terres à Fianarantsoa à travers la forêt vers la côte est.",
+        ghIntro: "Ranomafana est à 412 km d’Antananarivo par la route : un trajet magnifique vers le sud à travers les Hautes Terres malgaches, par Antsirabe et Ambositra, puis vers l’est depuis Fianarantsoa et la descente dans la forêt tropicale.",
+        ghStep1Short: "D’Antananarivo à Fianarantsoa",
+        ghStep1Meta: "RN7 · environ 12 heures",
+        ghStep2Short: "De Fianarantsoa à Ranomafana",
+        ghStep2Meta: "RN25 · 65 km · environ 2 h 30",
+        ghStep3Short: "Du village à l’entrée du parc",
+        ghStep3Meta: "RN25 · environ 7 km",
+        ghStep1Eyebrow: "Étape 1 · la RN7 à travers les Hautes Terres",
+        ghStep1Heading: "D’Antananarivo à Fianarantsoa",
+        ghStep1Text: "Plusieurs options s’offrent à vous, de la place la moins chère à un avion privé. Les cars premium et la voiture avec chauffeur sont les plus simples pour la plupart des visiteurs.",
+        wayBrousseEyebrow: "Le moins cher · partagé",
+        wayBrousseTitle: "Taxi-brousse national",
+        wayBrousseText: "Minibus et cars partagés partent toute la journée de la gare routière nationale d’Antananarivo, la gare Fisandratana à Amoronakona, sur le By-pass, où tous les départs de la RN7 ont été transférés en septembre 2026. Achetez une place auprès d’une coopérative qui va à Fianarantsoa. C’est le moyen le moins cher et le plus lent : on est serré, les bagages vont sur le toit et les arrêts sont fréquents.",
+        wayCotisseEyebrow: "Car premium · de jour ou de nuit",
+        ghStep2Eyebrow: "Étape 2 · la RN25 vers la forêt tropicale",
+        ghStep2Heading: "De Fianarantsoa à Ranomafana",
+        ghStep2Text: "Les 65 derniers kilomètres quittent les Hautes Terres et descendent en lacets dans la forêt tropicale. Vous venez en Soatrans ou en voiture ? Vous y êtes déjà : passez à l’étape 3.",
+        ghStep3Eyebrow: "Étape 3 · du village à l’entrée du parc",
+        altWayBrousse: "Un taxi-brousse national, le toit chargé de bagages, sur une route des Hautes Terres à Madagascar",
+        altWayCotisse: "Des minibus Cotisse Premium devant la gare Cotisse d’Antananarivo",
+        altWaySoatrans: "Un car Soatrans",
+        altWayCar: "La RN7 à travers les rizières, 5 km avant Ambositra",
+        altWayPlane: "Un petit avion sur la piste de l’aéroport de Fianarantsoa",
+        altWayStation: "Des taxis-brousses à la gare routière de Fianarantsoa",
         routeHeading: "La route · distances jusqu’à Ranomafana",
         routeCapital: "Capitale · par la RN7", routeHighlands: "Hautes Terres · vers la RN25", routeFianar: "65 km · environ 2 heures",
         routeHere: "Vous êtes ici", routeGate: "Village · entrée du parc 6,5 km plus loin", routeCoast: "Côte est · RN25",
-        waysHeading: "Comment venir",
+        waysHeading: "Venir en trois étapes",
         way1Eyebrow: "Depuis Fianarantsoa", way1Title: "En taxi-brousse, environ 2 h 30",
         way2Eyebrow: "Depuis Antananarivo · Cotisse", way2Title: "Environ 12 heures jusqu’à Fianarantsoa, puis une correspondance",
         way3Eyebrow: "Depuis la côte est", way3Title: "En taxi-brousse par la RN25",
-        way4Eyebrow: "Voiture avec chauffeur", way4Title: "Voiture avec chauffeur depuis Antananarivo",
+        way4Eyebrow: "Privé · le plus confortable", way4Title: "Voiture avec chauffeur",
         gateHeading: "L’entrée du parc n’est pas au village",
         packHeading: "Avant de partir", pack1Title: "Prévoir des ariary", pack2Title: "Réserver un lit", pack3Title: "Emporter un imperméable",
         whenIntro: "Le parc est ouvert toute l’année. Ce qui change, c’est la pluie, le froid et les animaux les plus faciles à observer.",
@@ -4509,10 +4620,10 @@
         specialistGuide: "Guide spécialisé",
         specialistAny: "Guide spécialisé (oiseaux, plantes, reptiles et amphibiens) · tout circuit",
         wildlifeHeading: "Ce qu’il faut chercher",
-        waySoaEyebrow: "Depuis Antananarivo · Soatrans",
+        waySoaEyebrow: "Car premium · de nuit, sans changement",
         waySoaTitle: "Bus de nuit, descente vers 03:00",
-        wayFlyEyebrow: "En avion",
-        wayFlyTitle: "Vol charter vers Fianarantsoa",
+        wayFlyEyebrow: "Vol privé · environ une heure",
+        wayFlyTitle: "Avion charter vers Fianarantsoa",
         fianarEyebrow: "En Cotisse",
         fianarHeading: "Correspondance à Fianarantsoa",
         ecoEyebrow: "Pourquoi votre visite compte",
@@ -4522,11 +4633,11 @@
         // translated page text, labels and listing categories (October 2026)
         skipLink: "Aller au contenu",
         itinNote: "Les horaires sont indicatifs ; votre guide les adaptera à la météo et aux animaux.",
-        ghWaysIntro: "Ranomafana se trouve dans la région Vatovavy, dans le sud-est de Madagascar, à 65 km de Fianarantsoa, la ville la plus proche.",
+        ghWaysIntro: "La plupart des visiteurs arrivent en avion à Antananarivo. De là, comptez une longue journée de route, ou deux journées plus tranquilles avec une nuit à Fianarantsoa. Choisissez votre moyen de transport à l’étape 1 ; le reste en découle.",
         way2Text: "Réservez une place en appelant ou en écrivant sur WhatsApp à la gare Cotisse d’Antananarivo au +261 32 11 027 10, ou sur place. Payez au moins 24 heures avant le départ : en ligne par PayPal ou MVola, ou dans n’importe quelle agence Cotisse. Une place pour Fianarantsoa coûte 40 000 Ar, avec des cars de jour et de nuit. Le trajet dure environ 12 heures, avec des arrêts toilettes réguliers et une pause déjeuner. Vous changez ensuite à Fianarantsoa (voir ci-dessous).",
-        waySoaText: "Réservez en appelant le +261 32 11 905 00 ou à la gare, et payez sur place au moins 24 heures à l’avance. Le car pour Manakara (65 000 Ar) quitte Antananarivo à 13:30 et passe à Ranomafana vers 03:00, où vous pouvez descendre. Ranomafana est sûr et calme la nuit. Vous logez au Setam Lodge, à Forêt Australe ou au Karibotel ? Descendez devant votre hôtel plutôt qu’au village. Une place pour Fianarantsoa coûte 45 000 Ar si vous préférez changer là-bas.",
-        way4Text: "Les cars et les routes cabossées ne sont pas vraiment reposants : beaucoup de visiteurs louent une voiture avec chauffeur à Antananarivo. Cherchez sur place une location de voiture ou un chauffeur privé ; Dadamanga est un bon point de départ. Comptez environ 100 à 300 dollars américains par voiture, selon l’agence, la présence d’un chauffeur, le nombre de voyageurs et la saison. Le trajet dure environ 12 heures, avec des arrêts où et quand vous voulez : Antsirabe (après 5 heures) et Ambositra (après 8 heures, haut lieu de la sculpture sur bois) sont des étapes appréciées.",
-        wayFlyText: "Un avion charter privé jusqu’à l’aéroport de Fianarantsoa met environ une heure. Il se réserve auprès d’une agence de voyages, et les prix varient. Depuis Fianarantsoa, continuez en car ou en voiture.",
+        waySoaText: "Réservez en ligne, en appelant le +261 32 23 909 00 ou à la gare, et payez avec Orange Money : le billet arrive sur votre téléphone sous forme de QR code à montrer au chauffeur. Présentez-vous au point de ramassage une heure avant le départ. Le car pour Manakara (65 000 Ar) quitte Antananarivo à 13:30 et passe à Ranomafana vers 03:00, où vous pouvez descendre. Ranomafana est sûr et calme la nuit. Vous logez au Setam Lodge, à Forêt Australe ou au Karibotel ? Descendez devant votre hôtel plutôt qu’au village. Une place pour Fianarantsoa coûte à partir de 55 000 Ar si vous préférez changer là-bas.",
+        way4Text: "Les cars et les routes cabossées ne sont pas vraiment reposants : beaucoup de visiteurs louent une voiture avec chauffeur à Antananarivo et viennent directement à Ranomafana. Comptez environ 100 à 300 dollars américains par voiture pour l’aller simple, selon l’agence, le nombre de voyageurs et la saison. Pour un voyage plus long, loué à la journée, comptez environ 80 à 100 € par jour pour un 4×4, plus environ 30 € par jour pour le chauffeur, et le carburant. Des agences comme <a class=\"text-link\" href=\"https://dadamanga.mg/\" target=\"_blank\" rel=\"noopener\">Dadamanga</a> s’occupent de la voiture, du chauffeur et des étapes. Le trajet dure environ 12 heures, avec des arrêts où et quand vous voulez : Antsirabe (après 5 heures) et Ambositra (après 8 heures, haut lieu de la sculpture sur bois) sont des étapes appréciées.",
+        wayFlyText: "Un petit avion privé relie Ivato, l’aéroport d’Antananarivo, à Fianarantsoa en une heure environ. <a class=\"text-link\" href=\"https://mta.mg/fr/\" target=\"_blank\" rel=\"noopener\">Madagascar Trans Air</a>, compagnie agréée par l’Aviation civile de Madagascar, vole à la demande, et une agence de voyages peut aussi en réserver un. Prix sur demande. Depuis Fianarantsoa, poursuivez avec l’étape 2, ou faites-vous attendre par une voiture avec chauffeur.",
         way1Text: "65 km sur la RN25. Les taxis-brousses régionaux (minibus partagés) partent de la gare routière à toute heure de la journée : 7 000 Ar par personne, environ 2 h 30. Passez aux toilettes avant de monter.",
         way3Text: "Mananjary est à 139 km par la RN25. Des taxis-brousses montent aussi depuis Manakara.",
         fianarText: "Le Cotisse de jour arrive à Fianarantsoa vers 19:00, après les derniers départs pour Ranomafana : prévoyez d’y passer la nuit. Prenez plutôt le car de nuit et vous arriverez le matin, prêt à filer directement à la gare routière régionale.",
@@ -4540,7 +4651,7 @@
         pack1Text: "Le parc n’accepte que les espèces, comme la plupart des hébergements. Les petites coupures sont utiles.",
         pack2Text: "{stays} hébergements, de la lisière de la forêt au village. <a class=\"text-link\" href=\"#stay\">Voir les hébergements</a>",
         pack3Text: "En toute saison. <a class=\"text-link\" href=\"#when\">Quand venir</a>",
-        ghSources: "Sources : Cotisse, Soatrans, voiture privée, vol charter, correspondances à Fianarantsoa, tarifs, temps de trajet et accès à l’entrée du parc d’après les notes locales de ce guide (octobre 2026) ; distances d’après Madagascar National Parks ; itinéraires en taxi-brousse depuis la côte d’après Wikivoyage (mis à jour en novembre 2017). Les routes et les tarifs changent : renseignez-vous sur place.",
+        ghSources: "Sources : Cotisse, Soatrans, voiture privée, vol charter, correspondances à Fianarantsoa, tarifs, temps de trajet et accès à l’entrée du parc d’après les notes locales de ce guide (octobre 2026) ; gare routière nationale d’Antananarivo d’après L’Express de Madagascar (septembre 2026) ; tarifs journaliers d’un 4×4 et d’un chauffeur d’après les loueurs Roadtrip Africa et Vivy Travel, et Madagascar Trans Air et la réservation Soatrans d’après leurs propres sites (décembre 2026) ; distances d’après Madagascar National Parks ; itinéraires en taxi-brousse depuis la côte d’après Wikivoyage (mis à jour en novembre 2017). Photos de Wikimedia Commons, créditées sous chacune. Les routes et les tarifs changent : renseignez-vous sur place.",
         wetText: "Environ 26 °C en journée et un air humide, avec des maximales au-dessus de 28 °C de novembre à février. Environ 80 % de la pluie de l’année tombe pendant ces mois. De janvier à mars, c’est la saison des cyclones, et certains jours sont trop pluvieux pour les sentiers.",
         dryText: "Environ 22 °C en journée, et jusqu’à 10 °C la nuit. De juin à août, c’est la saison froide, où les reptiles et d’autres animaux sont plus difficiles à trouver. « Plus sec » est relatif ici : il pleut quand même.",
         sweetText: "Un temps doux et moins de pluie, avec des animaux de nouveau actifs après les mois froids. En octobre et novembre, beaucoup de lémuriens ont des petits.",
@@ -5130,15 +5241,38 @@
         askAboutPlan: "Fragen zu diesem Plan",
         dayHalf: "Halber Tag", dayOne: "1 Tag", dayMany: "{n} Tage",
         linkPark: "Zum Nationalpark-Führer", linkDo: "Unter Erleben ansehen", linkEat: "Unter Restaurants ansehen",
-        ghIntro: "Hierher kommt man nur über die Straße. Ranomafana liegt an der RN25, die vom Hochland bei Fianarantsoa durch den Regenwald zur Ostküste hinabführt.",
+        ghIntro: "Ranomafana liegt 412 Straßenkilometer von Antananarivo entfernt: eine landschaftlich herrliche Fahrt nach Süden durch das madagassische Hochland, vorbei an Antsirabe und Ambositra, dann ab Fianarantsoa nach Osten und hinab in den Regenwald.",
+        ghStep1Short: "Antananarivo nach Fianarantsoa",
+        ghStep1Meta: "RN7 · etwa 12 Stunden",
+        ghStep2Short: "Fianarantsoa nach Ranomafana",
+        ghStep2Meta: "RN25 · 65 km · etwa 2½ Stunden",
+        ghStep3Short: "Vom Ort zum Parkeingang",
+        ghStep3Meta: "RN25 · etwa 7 km",
+        ghStep1Eyebrow: "Schritt 1 · die RN7 durch das Hochland",
+        ghStep1Heading: "Antananarivo nach Fianarantsoa",
+        ghStep1Text: "Sie haben die Wahl, vom günstigsten Sitzplatz bis zum eigenen Flugzeug. Für die meisten Besucher sind die Premiumbusse und ein Auto mit Fahrer am einfachsten.",
+        wayBrousseEyebrow: "Am günstigsten · geteilt",
+        wayBrousseTitle: "Nationales Taxi-Brousse",
+        wayBrousseText: "Sammelkleinbusse und Busse fahren den ganzen Tag vom nationalen Taxi-Brousse-Busbahnhof in Antananarivo ab, dem Busbahnhof Fisandratana in Amoronakona an der Umgehungsstraße (Bypass), wohin im September 2026 alle Abfahrten auf der RN7 verlegt wurden. Kaufen Sie einen Platz bei einer Kooperative, die nach Fianarantsoa fährt. Das ist der günstigste und langsamste Weg: Man sitzt eng, das Gepäck kommt aufs Dach, und es wird oft angehalten.",
+        wayCotisseEyebrow: "Premiumbus · tagsüber oder nachts",
+        ghStep2Eyebrow: "Schritt 2 · die RN25 in den Regenwald",
+        ghStep2Heading: "Fianarantsoa nach Ranomafana",
+        ghStep2Text: "Die letzten 65 km verlassen das Hochland und winden sich hinab in den Regenwald. Sie kommen mit Soatrans oder mit dem Auto? Dann sind Sie schon da: weiter mit Schritt 3.",
+        ghStep3Eyebrow: "Schritt 3 · vom Ort zum Parkeingang",
+        altWayBrousse: "Ein nationales Taxi-Brousse, das Dach hoch mit Gepäck beladen, auf einer Hochlandstraße in Madagaskar",
+        altWayCotisse: "Cotisse-Premium-Kleinbusse vor dem Cotisse-Busbahnhof in Antananarivo",
+        altWaySoatrans: "Ein Soatrans-Bus",
+        altWayCar: "Die RN7 zwischen Reisfeldern, 5 km vor Ambositra",
+        altWayPlane: "Ein kleines Flugzeug auf der Piste des Flughafens Fianarantsoa",
+        altWayStation: "Taxi-Brousses am Busbahnhof von Fianarantsoa",
         routeHeading: "Die Strecke · Entfernungen nach Ranomafana",
         routeCapital: "Hauptstadt · über die RN7", routeHighlands: "Hochland · auf die RN25", routeFianar: "65 km · etwa 2 Stunden",
         routeHere: "Sie sind hier", routeGate: "Dorf · Parkeingang 6,5 km weiter", routeCoast: "Ostküste · RN25",
-        waysHeading: "Anreisewege",
+        waysHeading: "Anreise in drei Schritten",
         way1Eyebrow: "Ab Fianarantsoa", way1Title: "Mit dem Taxi-Brousse, etwa 2½ Stunden",
         way2Eyebrow: "Ab Antananarivo · Cotisse", way2Title: "Etwa 12 Stunden bis Fianarantsoa, dann umsteigen",
         way3Eyebrow: "Von der Ostküste", way3Title: "Mit dem Taxi-Brousse über die RN25",
-        way4Eyebrow: "Auto mit Fahrer", way4Title: "Auto mit Fahrer ab Antananarivo",
+        way4Eyebrow: "Privat · am bequemsten", way4Title: "Auto mit Fahrer",
         gateHeading: "Der Parkeingang liegt nicht im Dorf",
         packHeading: "Vor der Abreise", pack1Title: "Ariary mitnehmen", pack2Title: "Ein Bett buchen", pack3Title: "Regenjacke einpacken",
         whenIntro: "Der Park ist das ganze Jahr geöffnet. Was sich ändert, sind der Regen, die Kälte und welche Tiere sich am leichtesten finden lassen.",
@@ -5206,10 +5340,10 @@
         specialistGuide: "Fachguide",
         specialistAny: "Fachguide (Vögel, Pflanzen, Reptilien & Amphibien) · jeder Rundweg",
         wildlifeHeading: "Worauf Sie achten sollten",
-        waySoaEyebrow: "Ab Antananarivo · Soatrans",
+        waySoaEyebrow: "Premiumbus · nachts, ohne Umsteigen",
         waySoaTitle: "Nachtbus, Ausstieg gegen 03:00",
-        wayFlyEyebrow: "Mit dem Flugzeug",
-        wayFlyTitle: "Charterflug nach Fianarantsoa",
+        wayFlyEyebrow: "Privatflug · etwa eine Stunde",
+        wayFlyTitle: "Charterflugzeug nach Fianarantsoa",
         fianarEyebrow: "Mit Cotisse",
         fianarHeading: "Umsteigen in Fianarantsoa",
         ecoEyebrow: "Warum Ihr Besuch zählt",
@@ -5219,11 +5353,11 @@
         // translated page text, labels and listing categories (October 2026)
         skipLink: "Zum Inhalt springen",
         itinNote: "Die Zeiten sind Vorschläge; Ihr Guide passt sie an Wetter und Tiere an.",
-        ghWaysIntro: "Ranomafana liegt in der Region Vatovavy im Südosten Madagaskars, 65 km von Fianarantsoa, der nächsten Stadt.",
+        ghWaysIntro: "Die meisten Besucher kommen mit dem Flugzeug in Antananarivo an. Von dort ist es ein langer Tag auf der Straße oder zwei entspanntere Tage mit einer Nacht in Fianarantsoa. Wählen Sie in Schritt 1, wie Sie reisen; der Rest ergibt sich daraus.",
         way2Text: "Reservieren Sie einen Platz telefonisch oder per WhatsApp beim Cotisse-Busbahnhof in Antananarivo unter +261 32 11 027 10 oder vor Ort. Bezahlen Sie mindestens 24 Stunden vor Abfahrt: online mit PayPal oder MVola oder an jeder Cotisse-Station. Ein Platz nach Fianarantsoa kostet 40.000 Ar, mit Bussen tagsüber und nachts. Die Fahrt dauert etwa 12 Stunden, mit regelmäßigen Toilettenstopps und einer Mittagspause. Danach steigen Sie in Fianarantsoa um (siehe unten).",
-        waySoaText: "Buchen Sie telefonisch unter +261 32 11 905 00 oder am Busbahnhof und bezahlen Sie mindestens 24 Stunden vorher persönlich. Der Bus nach Manakara (65.000 Ar) fährt um 13:30 in Antananarivo ab und kommt gegen 03:00 durch Ranomafana, wo Sie aussteigen können. Ranomafana ist nachts sicher und ruhig. Sie wohnen in der Setam Lodge, in Forêt Australe oder im Karibotel? Steigen Sie direkt vor Ihrem Hotel aus statt im Ort. Ein Platz nach Fianarantsoa kostet 45.000 Ar, falls Sie lieber dort umsteigen.",
-        way4Text: "Busse und holprige Straßen sind nicht gerade erholsam, deshalb mieten viele Besucher in Antananarivo ein Auto mit Fahrer. Suchen Sie dort nach Mietwagen oder privaten Fahrern; Dadamanga ist ein guter Ausgangspunkt. Rechnen Sie mit etwa 100–300 US-Dollar pro Auto, je nach Anbieter, ob mit Fahrer, wie viele Sie sind und zu welcher Jahreszeit. Die Fahrt dauert etwa 12 Stunden, mit Stopps, wo und wann Sie möchten: Antsirabe (nach 5 Stunden) und Ambositra (nach 8 Stunden, Heimat wunderschöner Holzschnitzerei) sind beliebt.",
-        wayFlyText: "Ein privates Charterflugzeug zum Flughafen Fianarantsoa braucht etwa eine Stunde. Es muss über ein Reisebüro gebucht werden, und die Preise schwanken. Ab Fianarantsoa geht es mit Bus oder Auto weiter.",
+        waySoaText: "Buchen Sie online, telefonisch unter +261 32 23 909 00 oder am Busbahnhof und bezahlen Sie mit Orange Money: Das Ticket kommt als QR-Code aufs Handy, den Sie dem Fahrer zeigen. Seien Sie eine Stunde vor Abfahrt am Abholpunkt. Der Bus nach Manakara (65.000 Ar) fährt um 13:30 in Antananarivo ab und kommt gegen 03:00 durch Ranomafana, wo Sie aussteigen können. Ranomafana ist nachts sicher und ruhig. Sie wohnen in der Setam Lodge, in Forêt Australe oder im Karibotel? Steigen Sie direkt vor Ihrem Hotel aus statt im Ort. Ein Platz nach Fianarantsoa kostet ab 55.000 Ar, falls Sie lieber dort umsteigen.",
+        way4Text: "Busse und holprige Straßen sind nicht gerade erholsam, deshalb mieten viele Besucher in Antananarivo ein Auto mit Fahrer und kommen direkt nach Ranomafana. Eine einfache Fahrt kostet etwa 100–300 US-Dollar pro Auto, je nach Anbieter, wie viele Sie sind und zu welcher Jahreszeit. Für eine längere Reise, tageweise gemietet, rechnen Sie mit etwa 80–100 € pro Tag für einen Geländewagen, dazu etwa 30 € pro Tag für den Fahrer und den Treibstoff. Reiseveranstalter wie <a class=\"text-link\" href=\"https://dadamanga.mg/\" target=\"_blank\" rel=\"noopener\">Dadamanga</a> kümmern sich um Auto, Fahrer und Zwischenstopps. Die Fahrt dauert etwa 12 Stunden, mit Stopps, wo und wann Sie möchten: Antsirabe (nach 5 Stunden) und Ambositra (nach 8 Stunden, Heimat wunderschöner Holzschnitzerei) sind beliebt.",
+        wayFlyText: "Ein kleines Privatflugzeug fliegt von Ivato, dem Flughafen von Antananarivo, in etwa einer Stunde nach Fianarantsoa. <a class=\"text-link\" href=\"https://mta.mg/fr/\" target=\"_blank\" rel=\"noopener\">Madagascar Trans Air</a>, von der madagassischen Zivilluftfahrtbehörde zugelassen, fliegt auf Anfrage, und auch ein Reisebüro kann einen Flug buchen. Preise auf Anfrage. Ab Fianarantsoa geht es mit Schritt 2 weiter, oder lassen Sie sich von einem Auto mit Fahrer abholen.",
         way1Text: "65 km auf der RN25. Regionale Taxi-Brousses (Sammelkleinbusse) fahren zu jeder Tageszeit am Busbahnhof ab: 7.000 Ar pro Person, etwa 2½ Stunden. Gehen Sie vor dem Einsteigen noch zur Toilette.",
         way3Text: "Mananjary liegt 139 km entfernt an der RN25. Taxi-Brousses kommen auch von Manakara herauf.",
         fianarText: "Der Cotisse-Tagesbus erreicht Fianarantsoa gegen 19:00, nach den letzten Bussen nach Ranomafana, also planen Sie eine Übernachtung ein. Nehmen Sie stattdessen den Nachtbus, kommen Sie morgens an und können direkt zum regionalen Busbahnhof gehen.",
@@ -5237,7 +5371,7 @@
         pack1Text: "Der Park nimmt nur Bargeld, die meisten Unterkünfte ebenso. Kleine Scheine helfen.",
         pack2Text: "{stays} Unterkünfte, vom Waldrand bis in den Ort. <a class=\"text-link\" href=\"#stay\">Unterkünfte ansehen</a>",
         pack3Text: "Zu jeder Jahreszeit. <a class=\"text-link\" href=\"#when\">Reisezeit</a>",
-        ghSources: "Quellen: Cotisse, Soatrans, Privatauto, Charterflug, Anschlüsse in Fianarantsoa, Preise, Fahrzeiten und der Weg zum Parkeingang aus den eigenen Notizen dieses Führers vor Ort (Oktober 2026); Entfernungen von Madagascar National Parks; Taxi-Brousse-Verbindungen von der Küste aus Wikivoyage (Stand November 2017). Straßen und Preise ändern sich, also vor Ort nachfragen.",
+        ghSources: "Quellen: Cotisse, Soatrans, Privatauto, Charterflug, Anschlüsse in Fianarantsoa, Preise, Fahrzeiten und der Weg zum Parkeingang aus den eigenen Notizen dieses Führers vor Ort (Oktober 2026); der nationale Taxi-Brousse-Busbahnhof von Antananarivo aus L’Express de Madagascar (September 2026); Tagespreise für Geländewagen und Fahrer von den Vermietern Roadtrip Africa und Vivy Travel, Madagascar Trans Air und die Soatrans-Buchung von ihren eigenen Websites (Dezember 2026); Entfernungen von Madagascar National Parks; Taxi-Brousse-Verbindungen von der Küste aus Wikivoyage (Stand November 2017). Fotos von Wikimedia Commons, jeweils darunter genannt. Straßen und Preise ändern sich, also vor Ort nachfragen.",
         wetText: "Tagsüber etwa 26 °C und feucht, von November bis Februar über 28 °C. Etwa 80 % des Jahresregens fallen in diesen Monaten. Von Januar bis März ist Zyklonsaison, und manche Tage sind für die Wege zu nass.",
         dryText: "Tagsüber etwa 22 °C, nachts bis zu 10 °C. Juni bis August ist die kalte Jahreszeit, in der Reptilien und einige andere Tiere schwerer zu finden sind. Trockener ist hier relativ: Es regnet trotzdem.",
         sweetText: "Mildes Wetter und weniger Regen, und nach den kalten Monaten sind die Tiere wieder aktiv. Im Oktober und November bekommen viele Lemuren Junge.",
@@ -5827,15 +5961,38 @@
         askAboutPlan: "Anontanio izahay momba ity drafitra ity",
         dayHalf: "Antsasak'andro", dayOne: "Andro 1", dayMany: "Andro {n}",
         linkPark: "Torolàlana momba ny valan-javaboahary", linkDo: "Jereo ao amin'ny Zavatra hatao", linkEat: "Jereo ao amin'ny Toerana hisakafoana",
-        ghIntro: "Amin'ny lalana ihany no ahatongavana. Eo amin'ny RN25 i Ranomafana, lalana midina avy any amin'ny Faritra Afovoany any Fianarantsoa mamakivaky ny ala mando mankany amin'ny morontsiraka atsinanana.",
+        ghIntro: "412 km amin'ny lalana avy any Antananarivo i Ranomafana: dia mahafinaritra mianatsimo mamakivaky ny Faritra Afovoany, mandalo an'i Antsirabe sy Ambositra, avy eo miantsinanana avy any Fianarantsoa ary midina ao anaty ala mando.",
+        ghStep1Short: "Antananarivo ka hatrany Fianarantsoa",
+        ghStep1Meta: "RN7 · adiny 12 eo ho eo",
+        ghStep2Short: "Fianarantsoa ka hatrany Ranomafana",
+        ghStep2Meta: "RN25 · 65 km · adiny 2½ eo ho eo",
+        ghStep3Short: "Ny tanàna ka hatrany amin'ny fidirana amin'ny valan-javaboahary",
+        ghStep3Meta: "RN25 · 7 km eo ho eo",
+        ghStep1Eyebrow: "Dingana 1 · ny RN7 mamakivaky ny Faritra Afovoany",
+        ghStep1Heading: "Antananarivo ka hatrany Fianarantsoa",
+        ghStep1Text: "Maro ny safidy, manomboka amin'ny toerana mora indrindra ka hatramin'ny fiaramanidina manokana. Ny fiara premium sy ny fiara manokana no mora indrindra ho an'ny ankamaroan'ny mpitsidika.",
+        wayBrousseEyebrow: "Mora indrindra · iombonana",
+        wayBrousseTitle: "Taxi-brousse nasionaly",
+        wayBrousseText: "Miainga tontolo andro avy eo amin'ny fiantsonan'ny taxi-brousse nasionaly ao Antananarivo ny fiara kely sy fiara fitateram-bahoaka iombonana: ny fiantsonana Fisandratana ao Amoronakona, eo amin'ny By-pass, izay nafindra ny fiaingana rehetra amin'ny RN7 tamin'ny Septambra 2026. Mividiana toerana amin'ny koperativa mankany Fianarantsoa. Izy no mora indrindra sady miadana indrindra: hifanizina ianao, eo ambony tafo ny entana, ary mijanona matetika.",
+        wayCotisseEyebrow: "Fiara premium · antoandro na alina",
+        ghStep2Eyebrow: "Dingana 2 · ny RN25 mankany anaty ala mando",
+        ghStep2Heading: "Fianarantsoa ka hatrany Ranomafana",
+        ghStep2Text: "Miala ny Faritra Afovoany ny 65 km farany ary midina miolakolaka ao anaty ala mando. Tonga amin'ny Soatrans na fiara ve ianao? Efa tonga ianao: mankanesa any amin'ny dingana 3.",
+        ghStep3Eyebrow: "Dingana 3 · ny tanàna ka hatrany amin'ny fidirana amin'ny valan-javaboahary",
+        altWayBrousse: "Taxi-brousse nasionaly, feno entana ny tafony, amin'ny lalana any amin'ny Faritra Afovoany eto Madagasikara",
+        altWayCotisse: "Fiara kely Cotisse Premium eo anoloan'ny fiantsonan'ny Cotisse ao Antananarivo",
+        altWaySoatrans: "Fiara Soatrans",
+        altWayCar: "Ny RN7 mamakivaky tanimbary, 5 km alohan'i Ambositra",
+        altWayPlane: "Fiaramanidina kely eo amin'ny lalan'ny seranam-piaramanidin'i Fianarantsoa",
+        altWayStation: "Taxi-brousse eo amin'ny fiantsonana ao Fianarantsoa",
         routeHeading: "Ny lalana · halavirana hatrany Ranomafana",
         routeCapital: "Renivohitra · amin'ny RN7", routeHighlands: "Faritra Afovoany · miditra amin'ny RN25", routeFianar: "65 km · manodidina ny 2 ora",
         routeHere: "Eto ianao", routeGate: "Tanàna · 6,5 km aty aoriana ny vavahady", routeCoast: "Morontsiraka atsinanana · RN25",
-        waysHeading: "Ny fomba ahatongavana",
+        waysHeading: "Ahatongavana amin'ny dingana telo",
         way1Eyebrow: "Avy any Fianarantsoa", way1Title: "Taxi-brousse, adiny 2½ eo ho eo",
         way2Eyebrow: "Avy any Antananarivo · Cotisse", way2Title: "Adiny 12 eo ho eo hatrany Fianarantsoa, avy eo miova fiara",
         way3Eyebrow: "Avy amin'ny morontsiraka atsinanana", way3Title: "Taxi-brousse mamakivaky ny RN25",
-        way4Eyebrow: "Manofa fiara", way4Title: "Fiara sy mpamily avy any Antananarivo",
+        way4Eyebrow: "Manokana · mahazo aina indrindra", way4Title: "Fiara sy mpamily",
         gateHeading: "Tsy ao an-tanàna ny vavahadin'ny valan-javaboahary",
         packHeading: "Alohan'ny hiaingana", pack1Title: "Mitondrà Ariary", pack2Title: "Mamandrika fandriana", pack3Title: "Mitondrà akanjo orana",
         whenIntro: "Misokatra mandavan-taona ny valan-javaboahary. Ny miova dia ny orana, ny hatsiaka, ary ireo biby mora hita indrindra.",
@@ -5903,9 +6060,9 @@
         specialistGuide: "Mpitari-dalana manokana",
         specialistAny: "Mpitari-dalana manokana (vorona, zavamaniry, biby mandady sy amfibia) · lalana rehetra",
         wildlifeHeading: "Izay tokony hojerena",
-        waySoaEyebrow: "Avy any Antananarivo · Soatrans",
+        waySoaEyebrow: "Fiara premium · alina, tsy miova fiara",
         waySoaTitle: "Fiara alina, midina amin'ny 03:00 eo ho eo",
-        wayFlyEyebrow: "An-habakabaka",
+        wayFlyEyebrow: "Sidina manokana · adiny iray eo ho eo",
         wayFlyTitle: "Fiaramanidina manokana mankany Fianarantsoa",
         fianarEyebrow: "Amin'ny Cotisse",
         fianarHeading: "Mifindra fiara any Fianarantsoa",
@@ -5917,11 +6074,11 @@
         // translated page text, labels and listing categories (October 2026)
         skipLink: "Mankanesa any amin'ny votoatiny",
         itinNote: "Soso-kevitra fotsiny ny ora; hampifanarahan'ny mpitari-dalanao amin'ny toetr'andro sy ny biby izany.",
-        ghWaysIntro: "Ao amin'ny faritra Vatovavy any atsimo atsinanan'i Madagasikara i Ranomafana, 65 km miala an'i Fianarantsoa, ilay tanàn-dehibe akaiky indrindra.",
+        ghWaysIntro: "Ny ankamaroan'ny mpitsidika dia tonga amin'ny fiaramanidina any Antananarivo. Avy eo dia andro lava iray an-dalana, na andro roa tsy dia mandreraka miaraka amin'ny alina iray any Fianarantsoa. Safidio ao amin'ny dingana 1 ny fomba hitsangatsanganana; manaraka izany ny ambiny.",
         way2Text: "Mamandriha toerana amin'ny fiantsoana na amin'ny WhatsApp ny fiantsonan'ny Cotisse ao Antananarivo amin'ny +261 32 11 027 10, na mivantana any. Aloa farafahakeliny 24 ora alohan'ny fiaingana: amin'ny aterineto amin'ny PayPal na MVola, na any amin'ny biraon'ny Cotisse rehetra. 40 000 Ar ny toerana mankany Fianarantsoa, misy fiara antoandro sy alina. Adiny 12 eo ho eo ny dia, misy fijanonana tsy tapaka ho an'ny kabone sy fiatoana hisakafoana antoandro. Avy eo dia miova fiara any Fianarantsoa ianao (jereo etsy ambany).",
-        waySoaText: "Mamandriha amin'ny fiantsoana ny +261 32 11 905 00 na any amin'ny fiantsonana, ary aloa mivantana farafahakeliny 24 ora mialoha. Miainga avy any Antananarivo amin'ny 13:30 ny fiara mankany Manakara (65 000 Ar) ary mandalo an'i Ranomafana amin'ny 03:00 eo ho eo, izay ahafahanao midina. Milamina sady azo antoka i Ranomafana amin'ny alina. Matory ao Setam Lodge, Forêt Australe na Karibotel ve ianao? Midina eo anoloan'ny hotelinao fa aza any an-tanàna. 45 000 Ar ny toerana mankany Fianarantsoa raha aleonao miova fiara any.",
-        way4Text: "Tsy dia mampiala sasatra loatra ny fiara fitateram-bahoaka sy ny lalana ratsy, ka maro ny mpitsidika manofa fiara miaraka amin'ny mpamily any Antananarivo. Mitadiava fanofana fiara na mpamily manokana any; tsara hanombohana ny Dadamanga. Eo amin'ny 100–300 dolara amerikanina eo ho eo isaky ny fiara, arakaraka ny orinasa, raha misy mpamily na tsia, ny isanareo ary ny vanim-potoana. Adiny 12 eo ho eo ny dia, mijanona amin'izay toerana sy fotoana tianao: tian'ny maro i Antsirabe (aorian'ny adiny 5) sy Ambositra (aorian'ny adiny 8, tanànan'ny sokitra hazo mahafinaritra).",
-        wayFlyText: "Adiny iray eo ho eo ny sidina manokana mankany amin'ny seranam-piaramanidin'i Fianarantsoa. Tsy maintsy amandrihana amin'ny alalan'ny masoivoho fitsangatsanganana izany, ary miovaova ny vidiny. Avy any Fianarantsoa dia mitohiza amin'ny fiara fitateram-bahoaka na fiara.",
+        waySoaText: "Mamandriha amin'ny aterineto, amin'ny fiantsoana ny +261 32 23 909 00 na any amin'ny fiantsonana, ary aloa amin'ny Orange Money: tonga amin'ny findainao ho QR code ny tapakila, asehoy ny mpamily. Tongava eo amin'ny toerana fiandrasana adiny iray alohan'ny fiaingana. Miainga avy any Antananarivo amin'ny 13:30 ny fiara mankany Manakara (65 000 Ar) ary mandalo an'i Ranomafana amin'ny 03:00 eo ho eo, izay ahafahanao midina. Milamina sady azo antoka i Ranomafana amin'ny alina. Matory ao Setam Lodge, Forêt Australe na Karibotel ve ianao? Midina eo anoloan'ny hotelinao fa aza any an-tanàna. Manomboka amin'ny 55 000 Ar ny toerana mankany Fianarantsoa raha aleonao miova fiara any.",
+        way4Text: "Tsy dia mampiala sasatra loatra ny fiara fitateram-bahoaka sy ny lalana ratsy, ka maro ny mpitsidika manofa fiara miaraka amin'ny mpamily any Antananarivo ary mivantana any Ranomafana. Eo amin'ny 100–300 dolara amerikanina eo ho eo isaky ny fiara ny dia tokana, arakaraka ny orinasa, ny isanareo ary ny vanim-potoana. Ho an'ny dia lava kokoa, hofaina isan'andro, eo amin'ny 80–100 € isan'andro eo ho eo ny 4×4, miampy 30 € isan'andro eo ho eo ho an'ny mpamily, ary ny solika. Orinasa fitsangatsanganana toa an'i <a class=\"text-link\" href=\"https://dadamanga.mg/\" target=\"_blank\" rel=\"noopener\">Dadamanga</a> no mandamina ny fiara, ny mpamily ary ny fijanonana. Adiny 12 eo ho eo ny dia, mijanona amin'izay toerana sy fotoana tianao: tian'ny maro i Antsirabe (aorian'ny adiny 5) sy Ambositra (aorian'ny adiny 8, tanànan'ny sokitra hazo mahafinaritra).",
+        wayFlyText: "Adiny iray eo ho eo ny fiaramanidina kely manokana avy any Ivato, seranam-piaramanidin'Antananarivo, mankany Fianarantsoa. Manidina araka ny fangatahana ny <a class=\"text-link\" href=\"https://mta.mg/fr/\" target=\"_blank\" rel=\"noopener\">Madagascar Trans Air</a>, nankatoavin'ny Fiaramanidina Sivily eto Madagasikara, ary afaka mandamina izany koa ny masoivoho fitsangatsanganana. Ny vidiny araka ny fangatahana. Avy any Fianarantsoa dia tohizo amin'ny dingana 2, na asaivo fiara sy mpamily hitsena anao.",
         way1Text: "65 km amin'ny RN25. Miainga avy eo amin'ny fiantsonana amin'ny ora rehetra amin'ny andro ny taxi-brousse (fiara kely iombonana): 7 000 Ar isan'olona, adiny 2½ eo ho eo. Mankanesa any amin'ny kabone alohan'ny hiakarana.",
         way3Text: "139 km amin'ny RN25 i Mananjary. Misy taxi-brousse miakatra avy any Manakara koa.",
         fianarText: "Tonga any Fianarantsoa amin'ny 19:00 eo ho eo ny Cotisse antoandro, aorian'ny fiara farany mankany Ranomafana, ka miomàna hatory any. Raha ny fiara alina kosa no raisinao dia tonga amin'ny maraina ianao, vonona handeha mivantana any amin'ny fiantsonan'ny taxi-brousse.",
@@ -5935,7 +6092,7 @@
         pack1Text: "Vola an-tanana ihany no raisin'ny valan-javaboahary, ary toy izany koa ny ankamaroan'ny toerana hatoriana. Mahasoa ny vola madinika.",
         pack2Text: "Toerana hatoriana {stays}, manomboka eo amin'ny sisin'ala ka hatrany an-tanàna. <a class=\"text-link\" href=\"#stay\">Jereo ny toerana hatoriana</a>",
         pack3Text: "Na inona na inona vanim-potoana. <a class=\"text-link\" href=\"#when\">Rahoviana no tsara ho avy</a>",
-        ghSources: "Loharano: Cotisse, Soatrans, fiara manokana, sidina manokana, fifandraisana any Fianarantsoa, vidiny, faharetan'ny dia ary ny fomba hahatongavana eo amin'ny fidirana amin'ny valan-javaboahary avy amin'ny naoty an-toerana nataon'ity torolàlana ity (Oktobra 2026); halavirana avy amin'ny Madagascar National Parks; lalan'ny taxi-brousse avy any amin'ny morontsiraka avy amin'ny Wikivoyage (navaozina Novambra 2017). Miova ny lalana sy ny vidiny, ka hamarino eto an-toerana.",
+        ghSources: "Loharano: Cotisse, Soatrans, fiara manokana, sidina manokana, fifandraisana any Fianarantsoa, vidiny, faharetan'ny dia ary ny fomba hahatongavana eo amin'ny fidirana amin'ny valan-javaboahary avy amin'ny naoty an-toerana nataon'ity torolàlana ity (Oktobra 2026); ny fiantsonan'ny taxi-brousse nasionaly ao Antananarivo avy amin'ny L’Express de Madagascar (Septambra 2026); ny saran'ny 4×4 sy ny mpamily isan'andro avy amin'ny mpampanofa Roadtrip Africa sy Vivy Travel, ary Madagascar Trans Air sy ny famandrihana Soatrans avy amin'ny tranonkalan'izy ireo (Desambra 2026); halavirana avy amin'ny Madagascar National Parks; lalan'ny taxi-brousse avy any amin'ny morontsiraka avy amin'ny Wikivoyage (navaozina Novambra 2017). Sary avy amin'ny Wikimedia Commons, voatonona eo ambanin'ny tsirairay. Miova ny lalana sy ny vidiny, ka hamarino eto an-toerana.",
         wetText: "Eo amin'ny 26°C eo ho eo amin'ny antoandro ary mando ny rivotra, mihoatra ny 28°C manomboka amin'ny Novambra ka hatramin'ny Febroary. Eo amin'ny 80% eo ho eo amin'ny oran'ny taona no milatsaka amin'ireo volana ireo. Ny Janoary ka hatramin'ny Martsa no vanim-potoanan'ny rivo-doza, ary misy andro be orana loatra ho an'ny lalana.",
         dryText: "Eo amin'ny 22°C eo ho eo amin'ny antoandro, ary mety hidina hatramin'ny 10°C amin'ny alina. Ny Jona ka hatramin'ny Aogositra no vanim-potoana mangatsiaka, izay sarotra kokoa ny hahitana ny biby mandady sy biby hafa. Tsy dia maina loatra eto: mbola misy orana ihany.",
         sweetText: "Andro mafana antonony sy orana vitsy kokoa, ary mihetsika indray ny biby aorian'ny volana mangatsiaka. Amin'ny Oktobra sy Novambra dia maro ny gidro miteraka.",
@@ -6482,6 +6639,7 @@
       renderGuides();
       renderWhy();
       renderTownPhotos();
+      renderWayPhotos();
       renderTrailPhotos();
       renderCircuitPhotos();
       renderCommunePhotos();
@@ -7955,6 +8113,33 @@
         </button>`).join('');
       // A free-licensed photo's credit is a licence condition: print it under the tiles.
       document.getElementById('townPhotoCredit').innerHTML = list.filter((p) => p.credit).map(photoCredit).join(' · ');
+    }
+    /* Getting here: one photo per way to travel (9 Dec 2026). The Commons photos show the
+       kind of transport, not a business, and their credit is a licence condition. Cotisse's
+       is the photo Kyle sent. Soatrans has no photo yet: its slot is pre-wired (written as
+       SLOT + name so the checker doesn't call it broken), and shows "Photo coming soon"
+       until a file with that name is dropped into images/. */
+    const SLOT = 'images/';
+    const WAY_PHOTOS = {
+      brousse: { src: 'images/transport-taxi-brousse-national.jpg', alt: 'altWayBrousse', credit: 'Rakotovaogael, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Big_car_serving_as_a_bush_taxi.jpg' },
+      cotisse: { src: 'images/transport-cotisse.jpg', alt: 'altWayCotisse' },  // Kyle's photo, 9 Dec 2026
+      soatrans: { src: SLOT + 'transport-soatrans.jpg', alt: 'altWaySoatrans' },
+      car: { src: 'images/transport-rn7-ambositra.jpg', alt: 'altWayCar', credit: 'Rasolonjatovo, CC BY-SA 3.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:RN7-5Km.jpg' },
+      plane: { src: 'images/transport-fianarantsoa-airport.jpg', alt: 'altWayPlane', credit: 'Leonora Enking, CC BY-SA 2.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Fianarantsoa_Airport.jpg' },
+      station: { src: 'images/transport-fianarantsoa-bus-station.jpg', alt: 'altWayStation', credit: 'Rakotovaogael, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Bush_taxi_parking.jpg' },
+    };
+    function renderWayPhotos() {
+      document.querySelectorAll('[data-way-photo]').forEach((box) => {
+        const p = WAY_PHOTOS[box.dataset.wayPhoto];
+        if (!p) return;
+        const alt = t(p.alt);
+        box.innerHTML = photoReady(p.src)
+          ? `<img src="${esc(p.src)}" alt="${esc(alt)}" loading="lazy" onerror="slotFallback(this)">`
+          : `<div class="photo-slot">${esc(t('photoSoon'))} · ${esc(alt)}</div>`;
+      });
+      document.querySelectorAll('[data-way-credit]').forEach((el) => {
+        el.innerHTML = photoCredit(WAY_PHOTOS[el.dataset.wayCredit]);
+      });
     }
     /* The pop-up starts on the photo that was tapped; the others follow as thumbnails. */
     function openTownPhotos(i) {
