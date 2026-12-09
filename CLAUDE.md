@@ -43,11 +43,13 @@ Hotel Thermal's drive (`hotel-thermal-drive.jpg`, 2024), became its card photo, 
 photos under ~600 px were taken out of hotel galleries that had better ones (Setam
 Lodge's aerial, entrance path and dining hall; Forêt Australe's old room, landscaping
 and reception; Hotel Thermal's exterior and landscaping; files kept, unused). The
-Setam Lodge Dining Hall card is now its bar photo. **Whole photos:** a "Whole photos"
-rule near the end of the `<style>` block shows every content photo in full
-(`object-fit: contain` on a dark panel), overriding `imgPosition`; only page-title
-backgrounds (`.bg-photo`) and the slideshow's blurred backdrop still fill their space.
-Add a new photo frame's selector to that rule. A gallery entry carries `credit` and `creditUrl`;
+Setam Lodge Dining Hall card is now its bar photo. **Thumbnails fill their frames**
+(9 Dec 2026, Kyle: "the opening thumbnail for all items should fill the thumbnail so
+fit to frame"): the 8 Dec "Whole photos" rule (`object-fit: contain` everywhere) is
+gone; every card and tile photo is `object-fit: cover`, framed by `imgPosition`. The
+whole photo shows once opened: the slideshow (`.show-open`), the pop-up
+(`.lightbox-img`) and the full-screen view (`.pv-stage`) stay `contain`. Give a new
+thumbnail frame `object-fit: cover`. A gallery entry carries `credit` and `creditUrl`;
 `photoCredit()` prints them under the listing's photos, in the Photo gallery caption
 and in its pop-up (a licence condition). Record each in `images/PHOTO-CREDITS.md`.
 

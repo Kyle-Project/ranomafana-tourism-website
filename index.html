@@ -1390,18 +1390,12 @@
     @media print { .photo-view { display: none !important; } }
     @media (max-width: 520px) { .home-shots { columns: 2; column-gap: 8px; } .home-shot { margin-bottom: 8px; } .home-shot .shot-kind { font-size: 12px; padding: 4px 8px; left: 6px; bottom: 6px; } }
 
-    /* Whole photos (Kyle, 8 Dec 2026: "make sure none of the photos appear
-       cropped"). Every content photo shows in full, centred on a dark panel,
-       instead of being trimmed to fill its frame; this also overrides any
-       imgPosition framing. Only the page-title backgrounds (.bg-photo) and the
-       slideshow's blurred backdrop still fill their space: text sits on them. */
-    .layer-media img, .post-photo img, .welcome-main img, .welcome-inset img,
-    .split-media img, .story-card-media img, .story-hero img, .lcard-media img,
-    .wild-photo img, .park-photo img, .town-photo img, .mini-card-thumb img,
-    .guide-intro img, .guide-assoc img, .hub-card img, .out-photo img, .why-card-media img,
-    .gallery-feature img, .thumb img, .show-thumb img {
-      object-fit: contain !important; object-position: center !important; background: var(--floor);
-    }
+    /* Thumbnails fill their frames (Kyle, 9 Dec 2026: "the opening thumbnail for
+       all items should fill the thumbnail so fit to frame"). Every card and tile
+       photo uses object-fit: cover from its own rule, framed by imgPosition. The
+       whole photo shows once it is opened: the slideshow (.show-open), the pop-up
+       (.lightbox-img) and the full-screen view (.pv-stage) keep object-fit: contain. */
+    .guide-assoc img { object-fit: cover; }
 
     @media print {
       :root {
