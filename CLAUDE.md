@@ -538,7 +538,8 @@ Tourism Rationale", 15 Oct 2026) was worked into the site on 16 Oct 2026.
     Axis 5 (environmental and social sustainability) of the Tourism Development Plan
     2026–2030 (its Fiche 18, a participatory reforestation campaign). Future tense on
     purpose: it is a plan. Links go to the plan and to Contact PCDT-R; credited in
-    `whySources`.
+    `whySources`. PCDT-R's logo sits to its right (`.replant-row`, below the text on
+    phones), linked to Contact (Kyle, 9 Dec 2026).
   - **"Why your visit matters":** "On the fence about visiting?", "Who your visit
     supports" (`who1`–`who8`) and "By the numbers" (visitors before and since the
     pandemic, and the commune's 9,705 people at the 2018 census, which replaced "20,000"

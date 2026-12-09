@@ -1121,7 +1121,10 @@
     .sw-road { height: 4px; background: var(--fern); }
     .map-credit { font-size: 12px; line-height: 1.5; color: var(--muted); }
     .film { margin-top: 16px; }
-    .replant { max-width: 760px; }
+    .replant-row { display: grid; grid-template-columns: minmax(0, 760px) 240px; gap: 48px; align-items: center; justify-content: space-between; }
+    .replant-logo { display: block; }
+    .replant-logo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+    @media (max-width: 860px) { .replant-row { grid-template-columns: minmax(0, 1fr); gap: 24px; } .replant-logo { max-width: 200px; } }
     .film video { display: block; width: 100%; height: auto; aspect-ratio: 640 / 338; border-radius: 4px; background: var(--black); }
     .film video.film-wide { aspect-ratio: 16 / 9; }
     .map-credit a { color: var(--lichen); }
@@ -2661,10 +2664,13 @@
         <!-- Hotel tree nurseries and visitor tree planting (Kyle, 9 Dec 2026): led by PCDT-R;
              visitor planting is part of Axis 5 of the Tourism Development Plan 2026-2030
              (Fiche 18, "campagne de reforestation participative"). -->
+        <div class="replant-row">
         <div class="stack g-16 replant">
           <h3 class="display d-44" data-i18n="replantHeading">Every hotel will plant trees</h3>
           <p class="lede" data-i18n="replantText1">Led by PCDT-R, every hotel in Ranomafana will keep its own tree nursery and plant trees to protect the forest, and every place you stay or visit will take part in conservation and reforestation. The nights you spend here will help put trees back.</p>
           <p class="lede" data-i18n="replantText2" data-i18n-html>You can plant a tree too. Tree planting with visitors is part of Axis 5, environmental and social sustainability, of the <a class="text-link" href="#development-plan">Tourism Development Plan 2026–2030</a>. To join in, <a class="text-link" href="#contact">contact PCDT-R</a>.</p>
+        </div>
+        <a class="replant-logo" href="#contact"><img src="images/logo-pcdt-r-large.webp" alt="PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable" width="720" height="649" loading="lazy" data-i18n-alt="altPcdtLogo"></a>
         </div>
         <!-- Film against forest fires, from the Ministry of the Environment and Sustainable
              Development and partners (FOLUR Madagascar…), sent by Kyle on 16 Nov 2026. In
