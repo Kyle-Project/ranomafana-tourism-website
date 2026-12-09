@@ -408,6 +408,8 @@ const LISTING_TRANSLATIONS = {
         "en": [
           "The drive up to Hotel Thermal's creeper-covered buildings, below forested hills",
           "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges",
+          "A small blue thermal basin in Hotel Thermal's garden, with a stone shower wall and forested hills behind",
+          "A blue thermal basin beside a wooden sign reading \"Bassin Letchi\", at Hotel Thermal",
           "Aerial view of Hotel Thermal and the thermal complex",
           "Bedroom at Hotel Thermal",
           "Garden at Hotel Thermal"
@@ -415,6 +417,8 @@ const LISTING_TRANSLATIONS = {
         "fr": [
           "L’allée qui monte vers les bâtiments de l’Hotel Thermal couverts de lierre, sous les collines boisées",
           "Deux des bâtiments de chambres en pierre de l’Hotel Thermal, couverts de lierre, au-dessus de haies taillées",
+          "Un petit bassin thermal bleu dans le jardin de l’Hotel Thermal, avec un mur de douche en pierre et des collines boisées derrière",
+          "Un bassin thermal bleu à côté d’un panneau en bois « Bassin Letchi », à l’Hotel Thermal",
           "L’Hôtel Thermal et le complexe thermal vus du ciel",
           "Hotel Thermal : une chambre",
           "Hotel Thermal : le jardin"
@@ -422,6 +426,8 @@ const LISTING_TRANSLATIONS = {
         "de": [
           "Die Zufahrt zu den efeubewachsenen Gebäuden des Hotel Thermal unter bewaldeten Hügeln",
           "Zwei der efeubewachsenen Steinhäuser mit den Zimmern des Hotel Thermal, davor geschnittene Hecken",
+          "Ein kleines blaues Thermalbecken im Garten des Hotel Thermal, mit einer steinernen Duschwand und bewaldeten Hügeln dahinter",
+          "Ein blaues Thermalbecken neben einem Holzschild mit der Aufschrift „Bassin Letchi“, im Hotel Thermal",
           "Hotel Thermal und die Thermalanlage aus der Luft",
           "Hotel Thermal: ein Zimmer",
           "Hotel Thermal: der Garten"
@@ -429,6 +435,8 @@ const LISTING_TRANSLATIONS = {
         "mg": [
           "Ny lalana miakatra mankany amin'ireo tranon'ny Hotel Thermal rakotry ny zavamaniry mandady, eo ambanin'ny havoana misy ala",
           "Trano vato roa misy efitrano ao amin'ny Hotel Thermal, rakotra zavamaniry mandady, eo ambonin'ny fefy maitso voakarakara",
+          "Dobo rano mafana kely manga ao amin'ny zaridainan'ny Hotel Thermal, misy rindrina fandroana vato sy havoana misy ala ao aoriana",
+          "Dobo rano mafana manga eo akaikin'ny takelaka hazo misy soratra hoe \"Bassin Letchi\", ao amin'ny Hotel Thermal",
           "Ny Hotel Thermal sy ny toeram-pandroana rano mafana jerena avy eny ambony",
           "Hotel Thermal: efitrano iray",
           "Hotel Thermal: ny zaridaina"
@@ -4935,10 +4943,10 @@ const LISTING_TRANSLATIONS = {
     "thermal-massage": {
       "name": { "en": "Thermal Massage", "fr": "Massage thermal", "de": "Massage im Thermalbad", "mg": "Fanorana" },
       "desc": {
-        "en": "Massage in a room set aside within the Station Thermale's private baths. Book it at the same ticket counter as the pool and baths.",
-        "fr": "Massage dans une salle aménagée au sein des bains privés de la Station Thermale — la récompense classique après un long circuit. Réservation au même guichet que la piscine et les bains.",
-        "de": "Massage in einem eigenen Raum bei den Badekabinen der Station Thermale – die übliche Belohnung nach einem langen Rundweg. Buchung am selben Schalter wie Becken und Badekabinen.",
-        "mg": "Fanorana ao amin'ny efitrano natokana ao amin'ny fandroana manokana ao amin'ny Station Thermale — valisoa mahazatra aorian'ny lalana lava. Mamandriha eo amin'ny varavarankely iray amin'ny dobo sy ny fandroana."
+        "en": "A massage table in a small tiled room within the Station Thermale's private baths, in gardens of traveller's palms and paved paths. Book it at the same ticket counter as the pool and baths. Signs on the grounds also point the way to a vaporium (steam room).",
+        "fr": "Une table de massage dans une petite salle carrelée, au sein des bains privés de la Station Thermale, dans des jardins de ravinala et d’allées pavées. Réservation au même guichet que la piscine et les bains. Sur le site, des panneaux indiquent aussi un vaporium (bain de vapeur).",
+        "de": "Eine Massageliege in einem kleinen gefliesten Raum bei den Badekabinen der Station Thermale, in Gärten mit Bäumen der Reisenden und gepflasterten Wegen. Buchung am selben Schalter wie Becken und Badekabinen. Schilder auf dem Gelände weisen außerdem den Weg zu einem Vaporium (Dampfbad).",
+        "mg": "Latabatra fanorana ao amin'ny efitrano kely misy taila ao amin'ny fandroana manokana ao amin'ny Station Thermale, ao anaty zaridaina misy ravinala sy lalana voarakitra vato. Mamandriha eo amin'ny varavarankely iray amin'ny dobo sy ny fandroana. Misy takelaka ao amin'ny toerana koa manondro ny lalana mankany amin'ny vaporium (fandroana etona)."
       },
       "price": {
         "en": "Relaxing massage 40,000 Ar (residents 20,000 Ar)",
@@ -4976,10 +4984,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Mamandriha eo amin'ny varavarankelin'ny Station Thermale. Tsy anisan'ny Hotel Thermal."
       },
       "gallery[].alt": {
-        "en": ["The massage room at Station Thermale"],
-        "fr": ["La salle de massage de la Station Thermale"],
-        "de": ["Der Massageraum der Station Thermale"],
-        "mg": ["Ny efitrano fanorana ao amin'ny Station Thermale"]
+        "en": ["The massage room at Station Thermale: a massage table in a small tiled room", "A traveller's palm over the gardens at Station Thermale, with a roofed shelter on the right", "A paved path between trees and hedges at Station Thermale", "Gardens, a small white hut and a blue-doored block at Station Thermale, with the forested hills behind", "Two roofed enclosures at Station Thermale, marked Vehivavy (women) and Lehilahy (men)", "A hand-painted sign on a tree pointing the way to the vaporium"],
+        "fr": ["La salle de massage de la Station Thermale : une table de massage dans une petite salle carrelée", "Un ravinala au-dessus des jardins de la Station Thermale, avec un abri couvert à droite", "Une allée pavée entre arbres et haies à la Station Thermale", "Jardins, petite cabane blanche et bâtiment aux portes bleues à la Station Thermale, avec les collines boisées derrière", "Deux enclos couverts à la Station Thermale, marqués Vehivavy (femmes) et Lehilahy (hommes)", "Un panneau peint à la main sur un arbre indiquant le vaporium"],
+        "de": ["Der Massageraum der Station Thermale: eine Massageliege in einem kleinen gefliesten Raum", "Ein Baum der Reisenden über den Gärten der Station Thermale, rechts ein überdachter Unterstand", "Ein gepflasterter Weg zwischen Bäumen und Hecken in der Station Thermale", "Gärten, eine kleine weiße Hütte und ein Bau mit blauen Türen in der Station Thermale, dahinter die bewaldeten Hügel", "Zwei überdachte Einfassungen in der Station Thermale, beschriftet mit Vehivavy (Frauen) und Lehilahy (Männer)", "Ein handgemaltes Schild an einem Baum weist den Weg zum Vaporium"],
+        "mg": ["Ny efitrano fanorana ao amin'ny Station Thermale: latabatra fanorana ao amin'ny efitrano kely misy taila", "Ravinala eo ambonin'ny zaridainan'ny Station Thermale, misy fialofana misy tafo eo ankavanana", "Lalana voarakitra vato eo anelanelan'ny hazo sy fefy maitso ao amin'ny Station Thermale", "Zaridaina, trano kely fotsy ary trano misy varavarana manga ao amin'ny Station Thermale, miaraka amin'ireo havoana misy ala ao aoriana", "Fefy roa misy tafo ao amin'ny Station Thermale, misy soratra hoe Vehivavy sy Lehilahy", "Takelaka nolokoina tanana amin'ny hazo manondro ny lalana mankany amin'ny vaporium"]
       }
     },
     "hotel-thermal-pools": {
@@ -4990,10 +4998,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Dobo rano mafana ao amin'ny Hotel Thermal"
       },
       "desc": {
-        "en": "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three (3) small thermal pools, each seating up to eight (8), that anyone can book — at any time, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
-        "fr": "Ce qui ressemble le plus, à Ranomafana, à un jacuzzi classique, avec boissons au bord du bassin. L’Hôtel Thermal possède trois (3) petits bassins d’eau thermale de huit (8) places chacun, que tout le monde peut réserver — à toute heure, y compris tard le soir. Vestiaires, toilettes, douches froides et serviettes sont fournis, et vous pouvez commander des boissons, avec ou sans alcool, à déguster dans le bassin.",
-        "de": "Das, was in Ranomafana einem vertrauten Whirlpool am nächsten kommt, mit Getränken am Beckenrand. Das Hotel Thermal hat drei (3) kleine Thermalbecken für je bis zu acht (8) Personen, die jeder buchen kann – zu jeder Zeit, auch spätabends. Umkleiden, Toiletten, kalte Duschen und Handtücher sind vorhanden, und Sie können Getränke mit oder ohne Alkohol bestellen und im Becken genießen.",
-        "mg": "Ny akaiky indrindra eto Ranomafana amin'ny dobo rano mafana mahazatra, misy zava-pisotro eo amoron'ny dobo. Manana dobo rano mafana kely telo (3) ny Hotel Thermal, samy ho an'olona valo (8) hatramin'ny farany, azon'ny rehetra amandrihana — na amin'ny ora inona na inona, eny fa na dia alina be aza. Misy efitrano fanovana akanjo, kabone, fandroana rano mangatsiaka ary lamba famaohana, ary afaka manafatra zava-pisotro misy toaka na tsy misy ianao hosotroina ao anaty dobo."
+        "en": "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three (3) small thermal pools, each seating up to eight (8), that you book at the hotel's reception at least 24 hours ahead. They are open to people not staying at the hotel, when a pool is free, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
+        "fr": "Ce qui ressemble le plus, à Ranomafana, à un jacuzzi classique, avec boissons au bord du bassin. L’Hôtel Thermal possède trois (3) petits bassins d’eau thermale de huit (8) places chacun, à réserver à la réception de l’hôtel au moins 24 heures à l’avance. Ils sont ouverts aux personnes qui ne logent pas à l’hôtel, selon les disponibilités, y compris tard le soir. Vestiaires, toilettes, douches froides et serviettes sont fournis, et vous pouvez commander des boissons, avec ou sans alcool, à déguster dans le bassin.",
+        "de": "Das, was in Ranomafana einem vertrauten Whirlpool am nächsten kommt, mit Getränken am Beckenrand. Das Hotel Thermal hat drei (3) kleine Thermalbecken für je bis zu acht (8) Personen, die man mindestens 24 Stunden vorher an der Rezeption des Hotels bucht. Sie stehen auch Gästen offen, die nicht im Hotel wohnen, sofern ein Becken frei ist, auch spätabends. Umkleiden, Toiletten, kalte Duschen und Handtücher sind vorhanden, und Sie können Getränke mit oder ohne Alkohol bestellen und im Becken genießen.",
+        "mg": "Ny akaiky indrindra eto Ranomafana amin'ny dobo rano mafana mahazatra, misy zava-pisotro eo amoron'ny dobo. Manana dobo rano mafana kely telo (3) ny Hotel Thermal, samy ho an'olona valo (8) hatramin'ny farany, amandrihana eo amin'ny fandraisana vahiny ao amin'ny hotely, 24 ora mialoha farafahakeliny. Misokatra ho an'ireo tsy mipetraka ao amin'ny hotely izy ireo, raha misy dobo malalaka, eny fa na dia alina be aza. Misy efitrano fanovana akanjo, kabone, fandroana rano mangatsiaka ary lamba famaohana, ary afaka manafatra zava-pisotro misy toaka na tsy misy ianao hosotroina ao anaty dobo."
       },
       "price": {
         "en": "20,000 Ar per person for several hours",
@@ -5009,43 +5017,59 @@ const LISTING_TRANSLATIONS = {
       },
       "tips": {
         "en": [
-          "Book in advance at the Hotel Thermal front desk",
+          "Book at Hotel Thermal's reception at least 24 hours ahead",
           "Good for a group, or an evening soak after the public pool has closed",
           "Towels provided — unlike the public pool"
         ],
         "fr": [
-          "Réservez à l’avance à la réception de l’Hôtel Thermal",
+          "Réservez à la réception de l’Hôtel Thermal au moins 24 heures à l’avance",
           "Idéal en groupe, ou pour un bain du soir après la fermeture de la piscine publique",
           "Serviettes fournies — contrairement à la piscine publique"
         ],
         "de": [
-          "Vorab an der Rezeption des Hotel Thermal buchen",
+          "Mindestens 24 Stunden vorher an der Rezeption des Hotel Thermal buchen",
           "Gut für Gruppen oder für ein Abendbad, wenn das öffentliche Bad schon geschlossen hat",
           "Handtücher inklusive – anders als im öffentlichen Bad"
         ],
         "mg": [
-          "Mamandriha mialoha eo amin'ny fandraisana vahiny ao amin'ny Hotel Thermal",
+          "Mamandriha eo amin'ny fandraisana vahiny ao amin'ny Hotel Thermal, 24 ora mialoha farafahakeliny",
           "Tsara ho an'ny vondrona, na fandroana hariva rehefa mihidy ny dobo ho an'ny besinimaro",
           "Omena lamba famaohana — tsy toy ny ao amin'ny dobo ho an'ny besinimaro"
         ]
       },
       "gallery[].alt": {
         "en": [
+          "A small blue thermal basin in Hotel Thermal's garden, with a stone shower wall and forested hills behind",
+          "A blue thermal basin beside a wooden sign reading \"Bassin Letchi\", at Hotel Thermal",
+          "A blue thermal basin at dusk at Hotel Thermal, with a lamp and a thatched shelter behind",
+          "A blue thermal basin before a stone wall and a brick bungalow, at Hotel Thermal",
           "Aerial view of Hotel Thermal and the thermal complex",
           "Garden at Hotel Thermal",
           "Hotel Thermal exterior"
         ],
         "fr": [
+          "Un petit bassin thermal bleu dans le jardin de l’Hotel Thermal, avec un mur de douche en pierre et des collines boisées derrière",
+          "Un bassin thermal bleu à côté d’un panneau en bois « Bassin Letchi », à l’Hotel Thermal",
+          "Un bassin thermal bleu au crépuscule à l’Hotel Thermal, avec une lampe et un abri en chaume derrière",
+          "Un bassin thermal bleu devant un mur de pierre et un bungalow en brique, à l’Hotel Thermal",
           "L’Hôtel Thermal et le complexe thermal vus du ciel",
           "Hotel Thermal : le jardin",
           "Hotel Thermal : vue extérieure"
         ],
         "de": [
+          "Ein kleines blaues Thermalbecken im Garten des Hotel Thermal, mit einer steinernen Duschwand und bewaldeten Hügeln dahinter",
+          "Ein blaues Thermalbecken neben einem Holzschild mit der Aufschrift „Bassin Letchi“, im Hotel Thermal",
+          "Ein blaues Thermalbecken in der Abenddämmerung im Hotel Thermal, dahinter eine Lampe und ein strohgedeckter Unterstand",
+          "Ein blaues Thermalbecken vor einer Steinmauer und einem Backstein-Bungalow, im Hotel Thermal",
           "Hotel Thermal und die Thermalanlage aus der Luft",
           "Hotel Thermal: der Garten",
           "Hotel Thermal: Außenansicht"
         ],
         "mg": [
+          "Dobo rano mafana kely manga ao amin'ny zaridainan'ny Hotel Thermal, misy rindrina fandroana vato sy havoana misy ala ao aoriana",
+          "Dobo rano mafana manga eo akaikin'ny takelaka hazo misy soratra hoe \"Bassin Letchi\", ao amin'ny Hotel Thermal",
+          "Dobo rano mafana manga amin'ny takariva ao amin'ny Hotel Thermal, misy jiro sy fialofana misy tafo bozaka ao aoriana",
+          "Dobo rano mafana manga eo anoloan'ny rindrina vato sy bungalow biriky, ao amin'ny Hotel Thermal",
           "Ny Hotel Thermal sy ny toeram-pandroana rano mafana jerena avy eny ambony",
           "Hotel Thermal: ny zaridaina",
           "Hotel Thermal: ny ivelany"

@@ -244,6 +244,8 @@ const stayData = [
     gallery: [
       { src: "images/hotel-thermal-drive.jpg", alt: "The drive up to Hotel Thermal's creeper-covered buildings, below forested hills", credit: "RAMAMINIAINA Andriamamonjy, CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Paysage_verte.jpg" },
       { src: "images/hotel-thermal-room-blocks.jpg", alt: "Two of Hotel Thermal's stone room blocks, covered in creeper, above clipped hedges", credit: "Harena61, CC BY-SA 4.0, cropped", creditUrl: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Thermal_de_Ranomafana.jpg" },
+      { src: "images/hotel-thermal-basin-garden.jpg", alt: "A small blue thermal basin in Hotel Thermal's garden, with a stone shower wall and forested hills behind" },
+      { src: "images/hotel-thermal-basin-letchi.jpg", alt: "A blue thermal basin beside a wooden sign reading \"Bassin Letchi\", at Hotel Thermal" },
       { src: "images/hotel-thermal-aerial.jpg", alt: "Aerial view of Hotel Thermal and the thermal complex" },
       { src: "images/hotel-thermal-room.jpg", alt: "Bedroom at Hotel Thermal" },
       { src: "images/hotel-thermal-garden.jpg", alt: "Garden at Hotel Thermal" }
@@ -1698,15 +1700,21 @@ const doData = [
     rating: "—",
     duration: "45–60 minutes",
     status: "open",
-    img: "images/placeholder-thermal-massage.jpg",
+    img: "images/thermal-massage-room.jpg",
+    imgPosition: "center 65%",
     verified: true,
     asOf: "2026-10",
-    photoNeeded: true,
-    sourceNote: "Kyle's notes (received 11 Oct 2026) confirm a massage room in the private baths, booked at the ticket counter. Price (relaxing massage 40,000 Ar foreigners / 20,000 Ar residents) and 'the centre does not supply massage oil' ('Tsy miantoka menaka hanorana ny centre') from the price and opening-hours board at the Station Thermale ticket booth, photographed by Kyle (received 11 Oct 2026). Contact details removed 11 Oct 2026: they were Hotel Thermal's, a different place. Photo removed 2026-09-12: was incorrectly using a Hotel Thermal photo — Station Thermale (the public bathhouse) and Hotel Thermal (the accommodation) are two different places.",
+    photoNeeded: false,
+    sourceNote: "Kyle's notes (received 11 Oct 2026) confirm a massage room in the private baths, booked at the ticket counter. Price (relaxing massage 40,000 Ar foreigners / 20,000 Ar residents) and 'the centre does not supply massage oil' ('Tsy miantoka menaka hanorana ny centre') from the price and opening-hours board at the Station Thermale ticket booth, photographed by Kyle (received 11 Oct 2026). Photos: Kyle's six of the massage room and Station Thermale's grounds, received 9 Dec 2026 (used as received); the vaporium is named only from the signs. Contact details removed 11 Oct 2026: they were Hotel Thermal's, a different place. Photo removed 2026-09-12: was incorrectly using a Hotel Thermal photo — Station Thermale (the public bathhouse) and Hotel Thermal (the accommodation) are two different places.",
     gallery: [
-      { src: "images/thermal-massage-room.jpg", fallback: "images/placeholder-thermal-massage.jpg", alt: "The massage room at Station Thermale" }
+      { src: "images/thermal-massage-room.jpg", fallback: "images/placeholder-thermal-massage.jpg", alt: "The massage room at Station Thermale: a massage table in a small tiled room" },
+      { src: "images/thermal-massage-gardens.jpg", alt: "A traveller's palm over the gardens at Station Thermale, with a roofed shelter on the right" },
+      { src: "images/thermal-massage-path.jpg", alt: "A paved path between trees and hedges at Station Thermale" },
+      { src: "images/thermal-massage-grounds.jpg", alt: "Gardens, a small white hut and a blue-doored block at Station Thermale, with the forested hills behind" },
+      { src: "images/thermal-massage-bath-shelters.jpg", alt: "Two roofed enclosures at Station Thermale, marked Vehivavy (women) and Lehilahy (men)" },
+      { src: "images/thermal-massage-vaporium-sign.jpg", alt: "A hand-painted sign on a tree pointing the way to the vaporium" }
     ],
-    desc: "Massage in a room set aside within the Station Thermale's private baths. Book it at the same ticket counter as the pool and baths.",
+    desc: "A massage table in a small tiled room within the Station Thermale's private baths, in gardens of traveller's palms and paved paths. Book it at the same ticket counter as the pool and baths. Signs on the grounds also point the way to a vaporium (steam room).",
     tips: ["Book at the Station Thermale ticket counter", "Bring your own massage oil — the centre does not supply it", "Hotel Thermal's spa, a separate business, also offers massages"],
     contact: { phone: "", email: "", website: "", social: "", note: "Book at the Station Thermale ticket booth. Not part of Hotel Thermal." }
   },
@@ -1718,17 +1726,21 @@ const doData = [
     rating: "—",
     duration: "Several hours, day or evening",
     status: "open",
-    img: "images/hotel-thermal-aerial.jpg",
+    img: "images/hotel-thermal-basin-garden.jpg",
     verified: true,
     asOf: "2026-10",
-    sourceNote: "All details from Kyle's notes (received 11 Oct 2026). These are Hotel Thermal's own pools, not the public Station Thermale, so Hotel Thermal's photos are correct here.",
+    sourceNote: "All details from Kyle's notes (received 11 Oct 2026). These are Hotel Thermal's own pools, not the public Station Thermale, so Hotel Thermal's photos are correct here. Price (20,000 Ar per person), booking at the hotel's reception 24 hours ahead, and that people not staying at the hotel may use them when one is free: Kyle, 9 Dec 2026. The four basin photos are Kyle's own (he took them; sent 9 Dec 2026 as Hotel Thermal's thermal baths; used resized; the sign in one names its basin \"Bassin Letchi\").",
     gallery: [
+      { src: "images/hotel-thermal-basin-garden.jpg", alt: "A small blue thermal basin in Hotel Thermal's garden, with a stone shower wall and forested hills behind" },
+      { src: "images/hotel-thermal-basin-letchi.jpg", alt: "A blue thermal basin beside a wooden sign reading \"Bassin Letchi\", at Hotel Thermal" },
+      { src: "images/hotel-thermal-basin-evening.jpg", alt: "A blue thermal basin at dusk at Hotel Thermal, with a lamp and a thatched shelter behind" },
+      { src: "images/hotel-thermal-basin-stone-wall.jpg", alt: "A blue thermal basin before a stone wall and a brick bungalow, at Hotel Thermal" },
       { src: "images/hotel-thermal-aerial.jpg", alt: "Aerial view of Hotel Thermal and the thermal complex" },
       { src: "images/hotel-thermal-garden.jpg", alt: "Garden at Hotel Thermal" },
       { src: "images/hotel-thermal-exterior.jpg", alt: "Hotel Thermal exterior" }
     ],
-    desc: "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three (3) small thermal pools, each seating up to eight (8), that anyone can book — at any time, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
-    tips: ["Book in advance at the Hotel Thermal front desk", "Good for a group, or an evening soak after the public pool has closed", "Towels provided — unlike the public pool"],
+    desc: "The closest thing in Ranomafana to a familiar hot tub, with poolside drinks. Hotel Thermal has three (3) small thermal pools, each seating up to eight (8), that you book at the hotel's reception at least 24 hours ahead. They are open to people not staying at the hotel, when a pool is free, late evening included. Changing rooms, toilets, cold showers and towels are provided, and you can order drinks, with or without alcohol, to have in the pool.",
+    tips: ["Book at Hotel Thermal's reception at least 24 hours ahead", "Good for a group, or an evening soak after the public pool has closed", "Towels provided — unlike the public pool"],
     contact: { phone: "+261 34 75 512 26 / +261 32 12 511 26", email: "thermal@lerelais.mg", website: "https://thermal-ranomafana.mg/en/home/", social: "https://www.facebook.com/thermalranomafana/" }
   },
   {

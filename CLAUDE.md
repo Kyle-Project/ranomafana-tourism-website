@@ -634,10 +634,14 @@ page hero) is a leaf-tailed gecko on a branch, and `ranomafana-primary.jpg`
 (`PLACEHOLDER_STAY`) is a waterfall pool. They are for genuinely scenic contexts, not
 as a stand-in for a business. Describe them by what they show in `alt` text.
 
-The home-page hero is `ranomafana-national-park-namorona.jpg`, the Namorona River
-through the park's rainforest (Kyle's choice, 12 Oct 2026, replacing the gecko: a
-forest shot says where you are). A wide, misty shot over the canopy would suit it
-even better if one is ever taken; a landscape-format photo fits the hero best.
+The home-page hero is `home-hero-collage.jpg` (9 Dec 2026, Kyle: "crop out the text
+below and add it to the home screen instead of the river shot"): five slanted photos
+(a woman, a forest stream, a bamboo lemur, the thermal pool, the village from the
+air), cut from the top of a poster image Kyle sent; the original, with its French
+text, is in `photo-originals/2026-12-09 Home hero collage/`. The woman's portrait is
+not one of the site's own photos and its source isn't recorded: ask Kyle. It replaced
+`ranomafana-national-park-namorona.jpg`, the Namorona River (12 Oct 2026), which is
+still the hero of two other pages.
 
 In a listing's pop-up gallery, placeholder cards appear only while the listing has no
 real photo (Kyle, 26 Oct 2026): once one real photo is in, `galleryHTML()` leaves out
@@ -1186,6 +1190,8 @@ and small grocery open at all hours; and +261 34 73 858 38 (now first) and
 rakotomalalajosue@gmail.com (replacing satsecretaire1@gmail.com); the old +261 34 31 318 09 was
 removed at Kyle's request. Open questions (La Palmeraie's old number) are in section 7 of
 `PHOTO-AND-DATA-GAPS.md`.
+
+Kyle's four photos of **Hotel Thermal's thermal basins**, 9 Dec 2026 (his own; resized from WebP): all four lead the Hot-Spring Pools listing (`hotel-thermal-pools`), the sunny garden basin as its card photo, and two (garden, "Bassin Letchi") follow the stone room blocks in the hotel's gallery. Kyle the same day: 20,000 Ar per person, booked at the hotel's reception at least 24 hours ahead, open to people not staying at the hotel when a pool is free. Not to be confused with the public Station Thermale.
 
 Kyle's photos of **Elie Snack**, 8 Dec 2026: its two-page menu settled the name (the
 listing was "Ellie’s Snack"; the slug `ellies-snack` and slot files keep that spelling,
