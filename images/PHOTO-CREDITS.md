@@ -10,5 +10,8 @@ the gallery entry in `data/ranomafana-data.js`).
 | `station-thermale-basins.jpg` | Station Thermale's big and small pools, 28 Sep 2023 | Torbenbrinker | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:RanomafanaThermalbad.jpg> |
 | `hotel-thermal-room-blocks.jpg` | Hotel Thermal's stone room blocks, 20 Jul 2024 (sky cropped) | Harena61 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Thermal_de_Ranomafana.jpg> |
 | `hotel-thermal-drive.jpg` | The drive up to Hotel Thermal, 12 Jul 2024 | RAMAMINIAINA Andriamamonjy | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Paysage_verte.jpg> |
+| `tanala-family.jpg` | A Tanala family, 19 Aug 2011 (place not recorded) | Grnhp | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Famille_Tanala.JPG> |
 
 The first two were resized to 1600 / 1200 px for the site and added 8 Dec 2026; the third, resized to 1600 px, the same day as Hotel Thermal's card photo, replacing a 547 px web photo.
+
+`tanala-family.jpg` was resized to 1080 px and added 8 Dec 2026 to About Ranomafana's photos (`TOWN_PHOTOS`), where its credit is printed under the tiles.

@@ -104,7 +104,7 @@ const PARTNER_LOGOS = [
   { name: "Vatovavy Region", file: "images/logo-region-vatovavy.png", url: "", light: true },
   { name: "Ministry of Tourism", file: "images/logo-ministry-of-tourism.png", url: "", light: true },
   { name: "Regional Tourism Office", file: "images/logo-regional-tourism-office.png", url: "", light: true },
-  { name: "PCDT-R", file: "images/logo-pcdt-r.png", url: "", light: true }
+  { name: "PCDT-R", file: "images/logo-pcdt-r-round.webp", url: "", light: true }
 ];
 
 /* ---------------------------------------------------------------- 1. STAYS */

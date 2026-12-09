@@ -275,7 +275,12 @@ rainbow, zebu on the main road, the RN25 welcome sign, a river over boulders, ze
 riverbank; and later that day the Namorona in mist, a sixth; three drone stills of
 16 Nov 2026; and on 18 Nov 2026 the main street, used as received; the spice stall and
 road roller sent with it were taken off on 8 Dec 2026 at Kyle's request, don't add them
-back — ten in all, plus two of the Commune's; its notice board photo was taken off both pages on 8 Dec 2026 at
+back. Later on 8 Dec 2026 Kyle had the second and third tiles changed to the Station Thermale
+pool and the guide association group, the river over boulders swapped for the Trail Ranomafana start line,
+two of the drone stills (street by the river, RN25 above the
+rapids) taken off, and a Tanala family added (`tanala-family.jpg`, Wikimedia Commons, Grnhp,
+CC BY-SA 3.0; its credit prints under the tiles via `townPhotoCredit`; where it was taken isn't
+known) — eleven in all, plus two of the Commune's; its notice board photo was taken off both pages on 8 Dec 2026 at
 Kyle's request, don't add it back), three across (two on phones). They are `TOWN_PHOTOS` in the script (`renderTownPhotos()`; a tap opens
 them in the pop-up) and also appear in the Photo gallery under "Village & culture",
 linked back to About Ranomafana. Then comes the text: "The valley of hot water" in six
@@ -365,7 +370,9 @@ in Ranomafana"): its logo, a line on the platform, the president (Rabemiafara Jo
 Manarintsoa) and two vice-presidents (Andriambinintsoa Prisca Oliva, Rakotomalala Dieu
 Donal) with their phones, and pcdt.ranomafana312@gmail.com, all from the office's own
 card (copy in `photo-originals/2026-12-01 PCDT-R/`; the logo, cut from it, is also
-`images/logo-pcdt-r.png`, the PCDT-R partner tile). Names keep the card's order,
+`images/logo-pcdt-r.png`, used on About Ranomafana and Contact; the footer's PCDT-R
+partner tile is the round logo Kyle sent on 8 Dec 2026,
+`images/logo-pcdt-r-round.webp`). Names keep the card's order,
 surname first. The president's name matches the mayor's (Commune page), but the card
 gives a different number; both stay as their sources give them. An "Email PCDT-R"
 button (`data-team-mail`) sits under the three cards. Above the cards are two of Kyle's photos (8 Dec 2026, "add this photo to PCDT"): PCDT-R's stand under the Office Régional du Tourisme Vatovavy sign, and members from behind in the platform's printed shirts (`PCDT_PHOTOS`, `renderPcdtPhotos()`, two across; also in the Photo gallery under Village & culture; originals in `photo-originals/2026-12-08 PCDT-R/`). Drawer
@@ -1076,13 +1083,14 @@ PCDT-R on Sunday 30 Aug 2026; facts only from its banners):
 Kyle's **Sahamalaotra circuit** photos, 16 Nov 2026 ("integrate these photos and
 information into the birdwatching circuit"): the Birdwatching page has a new section,
 "The Sahamalaotra circuit", between "Why birders come here" and "How to go birding",
-with nine photos (`CIRCUIT_PHOTOS`, `renderCircuitPhotos()`; they join the Photo
+with eight photos (`CIRCUIT_PHOTOS`, `renderCircuitPhotos()`; they join the Photo
 gallery under Forest & wildlife, linked to `#birdwatching`) and the birds, lemurs and
 plants painted on the two signs at its car park, by their scientific names as on the signs.
 Step 3 is now "Walk Sahamalaotra or Vohiparara" (short and long), and the park listing's
 Sahamalaotra circuit text mentions the car park, toilets, signs and stone steps. Left out:
-a car-park photo and a repeat of the bird on its nest. Questions for Kyle (the visitor
-in the tree photo, where the road is, Sahamalaotra and Vohiparara) are in section 7 of
+a car-park photo and a repeat of the bird on its nest. The visitor hugging a tree was
+taken off on 8 Dec 2026 at Kyle's request (file in `photo-originals/2026-12-08 Removed
+from site/`); don't add it back. Questions for Kyle (where the road is, Sahamalaotra and Vohiparara) are in section 7 of
 `PHOTO-AND-DATA-GAPS.md`.
 
 Kyle's six photos of **Famiova: Traditional Weavers**, 18 Nov 2026 (`do`, slug
