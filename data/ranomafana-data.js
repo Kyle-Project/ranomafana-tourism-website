@@ -2039,25 +2039,6 @@ const itineraryData = [
       "13:00 — Thermal pool",
       "18:30 — Night walk — the chameleons are the winner with kids"
     ]
-  },
-  {
-    slug: "rainy-day",
-    badge: "Rainy day · no park ticket",
-    title: "When It Rains",
-    days: 1,
-    level: "Easy",
-    bestFor: "Wet-season days when the trails are too wet to walk",
-    parkTicket: "Not needed",
-    costs: ["do:centre-valbio-tour", "do:station-thermale", "?do:thermal-massage", "do:hotel-thermal-pools"],
-    desc: "Some wet-season days are too wet for the trails. Spend the morning at the park entrance, indoors with the researchers and artists, then take a taxi-brousse down to the village for the hot springs, warm in any weather.",
-    stops: [
-      "Morning — Centre ValBio research campus tour (arrange it a day ahead)",
-      "Late morning — Studio oloNala and the craft shop by the park entrance",
-      "Midday — Lunch at Varibolo Resto, by the park entrance, then a taxi-brousse down to the village",
-      "Afternoon — Station Thermale pool, warm in any weather (closed on Tuesdays)",
-      "Late afternoon — Optional massage, booked at the Station Thermale ticket counter",
-      "Evening — Hotel Thermal’s private hot-spring pools (book ahead)"
-    ]
   }
 ];
 

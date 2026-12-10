@@ -128,7 +128,9 @@ slogan full stops ("Where to stay", not "Sleep at the forest's edge."; Kyle's ow
 lines, such as "Welcome to Ranomafana!" and the hero, kept). The home layers lost
 their "01 ·" numbers and timeline rail, the "In 1986…" band's figures are reading
 size, the hero's "Descend" button and the side "Trip planner" tab are gone (the
-hero's "Plan your visit" button now shows on every screen), and the footer line is
+hero's "Plan your visit" button now shows on every screen, and since 10 Dec 2026
+opens Activities, `#do`, not Itineraries; Kyle: "have the plan your trip go directly to
+activities"), and the footer line is
 roman. Don't bring back light display serifs, big rounded cards, numbered section
 labels or slogan headings. A one-page experiment in another style is in `redesign/`
 (never published; not part of the site).
@@ -282,7 +284,7 @@ pool and the guide association group, the river over boulders swapped for the Tr
 two of the drone stills (street by the river, RN25 above the
 rapids) taken off, and a Tanala family added (`tanala-family.jpg`, Wikimedia Commons, Grnhp,
 CC BY-SA 3.0; its credit prints under the tiles via `townPhotoCredit`; where it was taken isn't
-known) — eleven in all, plus two of the Commune's; its notice board photo was taken off both pages on 8 Dec 2026 at
+known) — eleven in all, plus two of the Commune's, and on 10 Dec 2026 a Famiova weaver at her loom (`famiova-weaver-at-loom.jpg`) to fill the last row of three; its notice board photo was taken off both pages on 8 Dec 2026 at
 Kyle's request, don't add it back), three across (two on phones). They are `TOWN_PHOTOS` in the script (`renderTownPhotos()`; a tap opens
 them in the pop-up) and also appear in the Photo gallery under "Village & culture",
 linked back to About Ranomafana. Then comes the text: "The valley of hot water" in six
@@ -845,7 +847,7 @@ listings — was written without a native speaker and should be checked by one.
 
 ## Current state
 
-24 stays · 15 restaurants · 18 things to do · 7 itineraries · 9 events · 10 blog
+24 stays · 15 restaurants · 18 things to do · 6 itineraries · 9 events · 10 blog
 seeds. **Birdwatching** (`do`, slug `birdwatching`, 23 Oct 2026) is built only from
 facts on the park listing (125 species, Vohiparara, the specialist guide fee): when
 the park's guide fees change in January 2027, change its `price` too. All 24 stays are verified, against published sources or on Kyle's
@@ -1285,8 +1287,9 @@ recommendations"):
   request, 16 Nov 2026; don't add it back.)
 - **Plan costs:** each itinerary's `costs` list adds up per adult (alone, 2 or 4
   sharing a guide) from the fees in the data. "Contact for rates" items show as
-  "price on request". A seventh plan, **When It Rains** (`rainy-day`), uses only
-  existing listings; When to visit links to it in wet months.
+  "price on request". There are six plans (Kyle, 10 Dec 2026: "have it only 6 options"): the seventh,
+  When It Rains (`rainy-day`), and When to visit's wet-month link to it were removed.
+  Don't add a seventh back.
 - **"Details as of October 2026"** (`asOf`) on the 22 listings whose details come
   from Kyle's notes of 11 Oct 2026 or the Station Thermale price board.
 - **Home:** the "Before you go" strip now sits right under the welcome (C6).
