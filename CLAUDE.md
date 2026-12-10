@@ -455,8 +455,8 @@ Keep that line in step with any fact you change there.
 
 **Getting here is three steps** (9 Dec 2026, Kyle: "make it more sequential and less
 daunting… link to soatrans and cottissee but don't put it in the text"): 1 Antananarivo
-to Fianarantsoa (five options: national taxi-brousse from the Fisandratana station at
-Amoronakona, Cotisse, Soatrans, car and driver, charter plane), 2 Fianarantsoa to
+to Fianarantsoa (options: national taxi-brousse from the Fisandratana station at
+Amoronakona, Cotisse, Soatrans, "Private transportation" (car and driver), charter plane), 2 Fianarantsoa to
 Ranomafana, 3 village to the park gate. Company names are links (cotisse-transport.com,
 soatransplus.mg, dadamanga.mg, mta.mg for Madagascar Trans Air); never write a web address
 into the text. Each option has a photo (`WAY_PHOTOS`, `renderWayPhotos()`): four Commons
