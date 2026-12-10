@@ -462,9 +462,10 @@ soatransplus.mg, dadamanga.mg, mta.mg for Madagascar Trans Air); never write a w
 into the text. Each option has a photo (`WAY_PHOTOS`, `renderWayPhotos()`): four Commons
 photos with credits printed under the card (in `images/PHOTO-CREDITS.md`). Cotisse's
 (`transport-cotisse.jpg`, Premium minibuses outside its Antananarivo station) is a photo
-Kyle sent on 9 Dec 2026; who took it isn't recorded. Soatrans's slot waits for
-`images/transport-soatrans.jpg` (Kyle sent its own promo photo, a minibus among rice
-terraces, in chat only). Soatrans Plus's own site and that photo give +261 32 23 909 00 and
+Kyle sent on 9 Dec 2026; who took it isn't recorded. Soatrans's (`transport-soatrans.jpg`, a
+minibus among rice terraces) is the company's own promo photo, also from Kyle. Step 1 is
+ordered regular public transport (taxi-brousse), then premium public transport: Cotisse and
+Soatrans share one wide card (`.way-card-wide`, two photos side by side), at Kyle's request. Soatrans Plus's own site and that photo give +261 32 23 909 00 and
 Orange Money payment; on Kyle's word (9 Dec 2026) the card uses them, replacing his notes'
 +261 32 11 905 00 and pay-in-person. The fare to Fianarantsoa is the site's "dès 55 000 Ar"
 (was 45,000 Ar in Kyle's notes; changed on his word, 9 Dec 2026).
