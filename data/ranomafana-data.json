@@ -1837,24 +1837,31 @@
       "slug": "mirary-hotel",
       "name": "Mirary Hotel",
       "type": "hotel",
-      "price": "50,000–80,000 Ar / night",
+      "price": "From 50,000 Ar / night",
       "toGate": 6,
       "rating": "—",
-      "img": "images/placeholder-mirary-hotel.jpg",
+      "img": "images/mirary-hotel-bungalows.jpg",
       "wifi": true,
       "hotWater": true,
       "restaurant": true,
       "parking": true,
       "wifiNote": "In the rooms",
       "verified": true,
-      "asOf": "2026-10",
-      "photoNeeded": true,
-      "sourceNote": "Facebook page confirmed to exist. Rates, Wi-Fi, river access, the hotely-style restaurant and +261 34 38 530 71 from Kyle's notes (received 11 Oct 2026), so it is now marked verified on his authority. The older +261 34 19 554 02 and miraryhotel@gmail.com from his folder remain unconfirmed and are left out.",
+      "asOf": "2026-12",
+      "sourceNote": "Facebook page confirmed to exist. Rates, Wi-Fi, river access, the hotely-style restaurant and +261 34 38 530 71 from Kyle's notes (received 11 Oct 2026), so it is now marked verified on his authority. The older +261 34 19 554 02 and miraryhotel@gmail.com from his folder were then left out as unconfirmed. On 10 Dec 2026 Kyle sent the hotel's banner, two photos and its two-page menu (copies in photo-originals/2026-12-10 Mirary Hotel/): the banner and the menu both give miraryhotel@gmail.com and +261 34 58 297 03, and the banner adds +261 38 53 554 87 and +261 34 09 491 33, so those are now on the listing; +261 34 19 554 02 is still left out. Kyle said the same day that rooms start at 50,000 Ar a night. Meal and drink prices are from the undated menu ('MIRARY Hotel & Restaurant'); a few small figures were hard to read in the photo, so the menu is summarised as ranges. The exterior photo is cut from the left of the banner, without its text.",
       "gallery": [
+        {
+          "src": "images/mirary-hotel-bungalows.jpg",
+          "alt": "Two pink bungalows above a garden and a cobbled path, Mirary Hotel"
+        },
         {
           "src": "images/mirary-hotel-exterior.jpg",
           "fallback": "images/placeholder-mirary-hotel.jpg",
-          "alt": "Mirary Hotel exterior"
+          "alt": "The two-storey main building with its balcony and outside stair, among palms, Mirary Hotel"
+        },
+        {
+          "src": "images/mirary-hotel-veranda.jpg",
+          "alt": "A covered veranda along the rooms, looking out over greenery, Mirary Hotel"
         },
         {
           "src": "images/mirary-hotel-room.jpg",
@@ -1884,16 +1891,21 @@
         }
       ],
       "meals": [
-        "Hotely-style restaurant: simple Malagasy plates"
+        "Breakfast: rice with eggs, kitoza, sausage, chicken or meatballs 2,500 Ar; tea 500 Ar, coffee 1,000 Ar, hot chocolate 1,500 Ar, bread with butter or jam 3,000 Ar, crêpe 1,000 Ar",
+        "Lunch: Malagasy plates (beef, pork, chops, fish, local chicken, duck with green pepper) 7,000–9,000 Ar, with greens and achard",
+        "Plates with chips or sautéed vegetables 10,000–13,000 Ar; min-sao (fried noodles) 4,000–10,000 Ar; soups 1,000–9,000 Ar",
+        "Salads 3,000–8,000 Ar; snacks such as nems, samosas and zebu skewers; fruit salad 2,000 Ar, homemade yoghurt 1,000 Ar",
+        "Drinks: fresh juice, soft drinks, bottled water, THB beer 4,000–5,000 Ar, rhum arrangé"
       ],
       "features": [
         "River access"
       ],
       "contact": {
-        "phone": "+261 34 38 530 71",
-        "email": "",
+        "phone": "+261 34 58 297 03 / +261 38 53 554 87 / +261 34 09 491 33 / +261 34 38 530 71",
+        "email": "miraryhotel@gmail.com",
         "website": "",
-        "social": "https://www.facebook.com/MiraryHotel/"
+        "social": "https://www.facebook.com/MiraryHotel/",
+        "note": "If one number doesn't answer, try the others."
       }
     },
     {
@@ -3030,7 +3042,7 @@
     },
     {
       "slug": "voi-ambohimagneva",
-      "name": "VOI Ambohimagneva Community Reserve",
+      "name": "Ambohimagneva Community Reserve",
       "category": "Community conservation",
       "price": "Entry 35,000 Ar per person (Malagasy visitors 2,000 Ar), plus a guide from 35,000 Ar per group of 1–4",
       "rating": "—",
@@ -3039,7 +3051,7 @@
       "img": "images/voi-ambohimagneva-waterfall-ambony.jpg",
       "verified": false,
       "photoNeeded": false,
-      "sourceNote": "Project in development, not yet a published visitor attraction. Replaces the earlier 'Reserve Ambohimaneva' entry. Photos added 2026-09-12 from a site visit, and four more waterfall photos on 2026-10-11 (Kyle confirmed they were taken here). Two tree-frog photos and a waterfall from Kyle on 2026-10-20; the frogs are not named. That visitor fees go directly to the village and its people is from Kyle, 20 Oct 2026. Spelling corrected to 'Ambohimagneva' 2026-09-12 per Kyle. Map pin from 'Ambohimaneva Reserve' on Google Maps (checked 23 Oct 2026): a park listing with its own photo and phone number, where the forest starts on the north edge of town, so probably the way in; 'roughly 3 km from town' may describe the walk to the circuits. A Google search for the listing's name pinned the national park offices. The phone (034 31 153 32) is that Google listing's; Kyle confirmed it is correct on 23 Oct 2026. Kyle also settled the size that day as 75 hectares; the VOI Ambohimagneva review pack in his source folder says 120. Entry and guide fees from the reserve's own fee sign, as copied into Kyle's brochure review pack (VOI_Ambohimagneva_Review_Pack.docx, source folder), added 27 Oct 2026; no website for the reserve was found. Kyle confirmed the same day that these fees are current. Two cells on the sign are blank (night entry for researchers, filming at night). Five wildlife photos from Kyle on 2026-11-01 (a boa, a moth, a longhorn beetle, a mantis, a freshwater crab); none is named to species, as the photos don't make them certain.",
+      "sourceNote": "Project in development, not yet a published visitor attraction. Replaces the earlier 'Reserve Ambohimaneva' entry. Photos added 2026-09-12 from a site visit, and four more waterfall photos on 2026-10-11 (Kyle confirmed they were taken here). Two tree-frog photos and a waterfall from Kyle on 2026-10-20; the frogs are not named. That visitor fees go directly to the village and its people is from Kyle, 20 Oct 2026. Spelling corrected to 'Ambohimagneva' 2026-09-12 per Kyle. Renamed from 'VOI Ambohimagneva Community Reserve' to 'Ambohimagneva Community Reserve' on 10 Dec 2026 per Kyle, who gave the VOI's name as VOI An-tsaha Magneva Miray. Map pin from 'Ambohimaneva Reserve' on Google Maps (checked 23 Oct 2026): a park listing with its own photo and phone number, where the forest starts on the north edge of town, so probably the way in; 'roughly 3 km from town' may describe the walk to the circuits. A Google search for the listing's name pinned the national park offices. The phone (034 31 153 32) is that Google listing's; Kyle confirmed it is correct on 23 Oct 2026. Kyle also settled the size that day as 75 hectares; the VOI Ambohimagneva review pack in his source folder says 120. Entry and guide fees from the reserve's own fee sign, as copied into Kyle's brochure review pack (VOI_Ambohimagneva_Review_Pack.docx, source folder), added 27 Oct 2026; no website for the reserve was found. Kyle confirmed the same day that these fees are current. Two cells on the sign are blank (night entry for researchers, filming at night). Five wildlife photos from Kyle on 2026-11-01 (a boa, a moth, a longhorn beetle, a mantis, a freshwater crab); none is named to species, as the photos don't make them certain.",
       "mapPin": "-21.2563,47.4570",
       "entryFees": [
         {
@@ -3113,58 +3125,58 @@
       "gallery": [
         {
           "src": "images/voi-ambohimagneva-waterfall-ambony.jpg",
-          "alt": "Tall waterfall inside the reserve at VOI Ambohimagneva"
+          "alt": "Tall waterfall inside Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-boa.jpg",
-          "alt": "A large boa crossing a muddy path at VOI Ambohimagneva"
+          "alt": "A large boa crossing a muddy path at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-waterfall-visitor.jpg",
-          "alt": "A visitor with arms outstretched in front of a waterfall at VOI Ambohimagneva"
+          "alt": "A visitor with arms outstretched in front of a waterfall at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-leaf-tailed-gecko.jpg",
-          "alt": "Mossy leaf-tailed gecko camouflaged on a branch at VOI Ambohimagneva"
+          "alt": "Mossy leaf-tailed gecko camouflaged on a branch at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-cascade-pool.jpg",
-          "alt": "A mossy cascade spilling into a forest pool at VOI Ambohimagneva"
+          "alt": "A mossy cascade spilling into a forest pool at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-moth.jpg",
-          "alt": "A large pink-and-orange moth with eyespots, resting on moss at VOI Ambohimagneva"
+          "alt": "A large pink-and-orange moth with eyespots, resting on moss at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-valley-view.jpg",
-          "alt": "View over the valley near VOI Ambohimagneva"
+          "alt": "View over the valley near Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-tree-frogs.jpg",
-          "alt": "Several tree frogs resting together on a branch in front of the waterfall at VOI Ambohimagneva"
+          "alt": "Several tree frogs resting together on a branch in front of the waterfall at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-longhorn-beetle.jpg",
-          "alt": "A red, white-spotted longhorn beetle on a broken stem at VOI Ambohimagneva"
+          "alt": "A red, white-spotted longhorn beetle on a broken stem at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-guide-adrien.jpg",
-          "alt": "Guide Adrien on the boardwalk trail at VOI Ambohimagneva"
+          "alt": "Guide Adrien on the boardwalk trail at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-group-waterfall.jpg",
-          "alt": "A group in “Cascade Ambohimagneva” T-shirts beside a waterfall at VOI Ambohimagneva"
+          "alt": "A group in “Cascade Ambohimagneva” T-shirts beside a waterfall at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-mantis.jpg",
-          "alt": "A brown mantis on a visitor's hand at VOI Ambohimagneva"
+          "alt": "A brown mantis on a visitor's hand at Ambohimagneva Community Reserve"
         },
         {
           "src": "images/voi-ambohimagneva-crab.jpg",
-          "alt": "A small freshwater crab on a wet rock at VOI Ambohimagneva"
+          "alt": "A small freshwater crab on a wet rock at Ambohimagneva Community Reserve"
         }
       ],
-      "desc": "A 75-hectare reserve bordering the national park, run by the local community association (the VOI) under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
+      "desc": "A 75-hectare reserve bordering the national park, run by the local community association, VOI An-tsaha Magneva Miray, under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
       "tips": [
         "Access on foot, roughly 3 km from town",
         "Contact them first: visitor access is still being set up"
@@ -4541,8 +4553,8 @@
         "A VOI is a local community association that has taken over the management of its forest from the state, under Madagascar’s community forest-management law, GELOSE. Around Ranomafana, two (2) VOIs welcome visitors.",
         "## VOI Mitsinjo, Ambatolahy",
         "Run by VOI Ambatolahy, this community-managed forest reserve offers day and night walks with community guides, and the fees go straight to the village rather than to the national park. No park ticket is needed.",
-        "## VOI Ambohimagneva",
-        "A 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are being opened to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio. Access is still being set up, so ask before you go.",
+        "## Ambohimagneva Community Reserve",
+        "Run by VOI An-tsaha Magneva Miray, a 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are being opened to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio. Access is still being set up, so ask before you go.",
         "Visiting a community reserve puts money directly into the hands of the people who look after the forest."
       ]
     }

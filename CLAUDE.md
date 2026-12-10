@@ -932,6 +932,11 @@ Kyle's other photos of 26 October 2026 (WhatsApp copies, used as received):
   On 1 Nov 2026 Kyle sent three more (nine in all): the roadside sign, the paved drive
   in, and the "Entrée Parc" gateway. The sign lists a pool and snack bar, a children's
   play area and a picnic area, which the description now repeats.
+- **Ambohimagneva Community Reserve** (renamed from "VOI Ambohimagneva Community Reserve"
+  on 10 Dec 2026, Kyle; the VOI that runs it is **VOI An-tsaha Magneva Miray**, named in its
+  description and the "How a VOI Works" story). Slug `voi-ambohimagneva` and the
+  `voi-ambohimagneva-*` photo files keep the old name, because the link is online. Notes
+  below still say "VOI Ambohimagneva" for the same place.
 - **VOI Ambohimagneva** (27 Oct 2026, Kyle: "limit … to top 12 photos and remove any
   similar images"): its gallery holds 12. Left out as look-alikes: waterfall-pool,
   waterfall-1, waterfall-sunlit, river-pool-2, river, water-channel, forest-view,
@@ -1211,6 +1216,8 @@ and small grocery open at all hours; and +261 34 73 858 38 (now first) and
 rakotomalalajosue@gmail.com (replacing satsecretaire1@gmail.com); the old +261 34 31 318 09 was
 removed at Kyle's request. Open questions (La Palmeraie's old number) are in section 7 of
 `PHOTO-AND-DATA-GAPS.md`.
+
+Kyle's **Mirary Hotel** banner, two photos and menu, 10 Dec 2026: rooms start at 50,000 Ar a night (his word; price line "From 50,000 Ar / night"). The two pink bungalows are the card photo; `mirary-hotel-exterior.jpg` is cut from the left of the banner, without its text; a veranda photo is added. The banner and menu gave miraryhotel@gmail.com and three phones, listed ahead of the number from his notes. The menu (not on the site; copies in `photo-originals/2026-12-10 Mirary Hotel/`) is summarised as ranges in `meals`. Questions in section 7 of `PHOTO-AND-DATA-GAPS.md`.
 
 Kyle's four photos of **Hotel Thermal's thermal basins**, 9 Dec 2026 (his own; resized from WebP): all four lead the Hot-Spring Pools listing (`hotel-thermal-pools`), the sunny garden basin as its card photo, and two (garden, "Bassin Letchi") follow the stone room blocks in the hotel's gallery. Kyle the same day: 20,000 Ar per person, booked at the hotel's reception at least 24 hours ahead, open to people not staying at the hotel when a pool is free. Not to be confused with the public Station Thermale.
 

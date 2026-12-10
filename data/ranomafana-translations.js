@@ -2563,10 +2563,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Hotely milamina misy bungalow mitokana ao an-jaridaina sy efitrano roa olona, efitra fandroana manokana, fidinana amin'ny renirano, trano fisakafoana tahaka ny hotely malagasy, ary akaiky ireo toerana fiaingana amin'ny dia an-tongotra."
       },
       "price": {
-        "en": "50,000–80,000 Ar / night",
-        "fr": "50 000–80 000 Ar / nuit",
-        "de": "50.000–80.000 Ar / Nacht",
-        "mg": "50 000–80 000 Ar / alina"
+        "en": "From 50,000 Ar / night",
+        "fr": "À partir de 50 000 Ar / nuit",
+        "de": "Ab 50.000 Ar / Nacht",
+        "mg": "Manomboka amin'ny 50 000 Ar / alina"
       },
       "wifiNote": { "en": "In the rooms", "fr": "Dans les chambres", "de": "In den Zimmern", "mg": "Ao amin'ny efitrano" },
       "rooms": {
@@ -2588,10 +2588,10 @@ const LISTING_TRANSLATIONS = {
         ]
       },
       "meals": {
-        "en": ["Hotely-style restaurant: simple Malagasy plates"],
-        "fr": ["Restaurant de type hotely : plats malgaches simples"],
-        "de": ["Restaurant im Hotely-Stil: einfache madagassische Gerichte"],
-        "mg": ["Trano fisakafoana tahaka ny hotely: sakafo malagasy tsotra"]
+        "en": ["Breakfast: rice with eggs, kitoza, sausage, chicken or meatballs 2,500 Ar; tea 500 Ar, coffee 1,000 Ar, hot chocolate 1,500 Ar, bread with butter or jam 3,000 Ar, crêpe 1,000 Ar", "Lunch: Malagasy plates (beef, pork, chops, fish, local chicken, duck with green pepper) 7,000–9,000 Ar, with greens and achard", "Plates with chips or sautéed vegetables 10,000–13,000 Ar; min-sao (fried noodles) 4,000–10,000 Ar; soups 1,000–9,000 Ar", "Salads 3,000–8,000 Ar; snacks such as nems, samosas and zebu skewers; fruit salad 2,000 Ar, homemade yoghurt 1,000 Ar", "Drinks: fresh juice, soft drinks, bottled water, THB beer 4,000–5,000 Ar, rhum arrangé"],
+        "fr": ["Petit-déjeuner : riz avec œufs, kitoza, saucisse, poulet ou boulettes 2 500 Ar ; thé 500 Ar, café 1 000 Ar, chocolat chaud 1 500 Ar, pain beurre ou confiture 3 000 Ar, crêpe 1 000 Ar", "Déjeuner : plats malgaches (bœuf, porc, côtelette, poisson, poulet gasy, canard au poivre vert) 7 000–9 000 Ar, avec brèdes et achards", "Assiettes avec frites ou légumes sautés 10 000–13 000 Ar ; min-sao (nouilles sautées) 4 000–10 000 Ar ; soupes 1 000–9 000 Ar", "Crudités 3 000–8 000 Ar ; snacks : nems, samoussas, brochettes de zébu ; salade de fruits 2 000 Ar, yaourt maison 1 000 Ar", "Boissons : jus naturels, sodas, eau en bouteille, bière THB 4 000–5 000 Ar, rhum arrangé"],
+        "de": ["Frühstück: Reis mit Ei, Kitoza, Wurst, Huhn oder Fleischbällchen 2.500 Ar; Tee 500 Ar, Kaffee 1.000 Ar, heiße Schokolade 1.500 Ar, Brot mit Butter oder Marmelade 3.000 Ar, Crêpe 1.000 Ar", "Mittagessen: madagassische Gerichte (Rind, Schwein, Kotelett, Fisch, Landhuhn, Ente mit grünem Pfeffer) 7.000–9.000 Ar, mit Blattgemüse und Achard", "Teller mit Pommes frites oder gebratenem Gemüse 10.000–13.000 Ar; Min-sao (gebratene Nudeln) 4.000–10.000 Ar; Suppen 1.000–9.000 Ar", "Salate 3.000–8.000 Ar; Snacks wie Nems, Samosas und Zebu-Spieße; Obstsalat 2.000 Ar, hausgemachter Joghurt 1.000 Ar", "Getränke: frische Säfte, Limonaden, Wasser in Flaschen, THB-Bier 4.000–5.000 Ar, Rhum arrangé"],
+        "mg": ["Sakafo maraina: vary amin'ny atody, kitoza, saosisy, akoho na boulette 2 500 Ar; dite 500 Ar, kafe 1 000 Ar, sôkôla mafana 1 500 Ar, mofo misy dibera na confiture 3 000 Ar, crêpe 1 000 Ar", "Sakafo antoandro: sakafo malagasy (hen'omby, hena kisoa, côtelette, trondro, akoho gasy, gana amin'ny poivre vert) 7 000–9 000 Ar, miaraka amin'ny anana sy lasary", "Lovia misy frites na legioma nendasina 10 000–13 000 Ar; min-sao 4 000–10 000 Ar; lasopy 1 000–9 000 Ar", "Salady 3 000–8 000 Ar; sakafo maivana toy ny nem, sambos ary brochette hen'omby; salady voankazo 2 000 Ar, yaourt vita an-trano 1 000 Ar", "Zava-pisotro: ranom-boankazo, zava-pisotro misy gazy, rano anaty tavoahangy, labiera THB 4 000–5 000 Ar, rhum arrangé"]
       },
       "features": {
         "en": ["River access"],
@@ -2599,27 +2599,36 @@ const LISTING_TRANSLATIONS = {
         "de": ["Zugang zum Fluss"],
         "mg": ["Fidinana amin'ny renirano"]
       },
+      "contact.note": { "en": "If one number doesn't answer, try the others.", "fr": "Si un numéro ne répond pas, essayez les autres.", "de": "Wenn eine Nummer nicht antwortet, versuchen Sie die anderen.", "mg": "Raha tsy mamaly ny laharana iray, andramo ireo hafa." },
       "gallery[].alt": {
         "en": [
-          "Mirary Hotel exterior",
+          "Two pink bungalows above a garden and a cobbled path, Mirary Hotel",
+          "The two-storey main building with its balcony and outside stair, among palms, Mirary Hotel",
+          "A covered veranda along the rooms, looking out over greenery, Mirary Hotel",
           "Room at Mirary Hotel",
           "Restaurant or common area at Mirary Hotel",
           "View from Mirary Hotel"
         ],
         "fr": [
-          "Mirary Hotel : vue extérieure",
-          "Mirary Hotel : une chambre",
-          "Mirary Hotel : restaurant ou espace commun",
-          "Mirary Hotel : la vue"
+          "Mirary Hotel : deux bungalows roses au-dessus d’un jardin et d’une allée pavée",
+          "Mirary Hotel : le bâtiment principal à étage, avec son balcon et son escalier extérieur, parmi les palmiers",
+          "Mirary Hotel : une véranda couverte le long des chambres, face à la verdure",
+          "Mirary Hotel : une chambre",
+          "Mirary Hotel : restaurant ou espace commun",
+          "Mirary Hotel : la vue"
         ],
         "de": [
-          "Mirary Hotel: Außenansicht",
+          "Mirary Hotel: zwei rosa Bungalows über einem Garten und einem gepflasterten Weg",
+          "Mirary Hotel: das zweistöckige Hauptgebäude mit Balkon und Außentreppe zwischen Palmen",
+          "Mirary Hotel: eine überdachte Veranda entlang der Zimmer mit Blick ins Grüne",
           "Mirary Hotel: ein Zimmer",
           "Mirary Hotel: Restaurant oder Gemeinschaftsbereich",
           "Mirary Hotel: die Aussicht"
         ],
         "mg": [
-          "Mirary Hotel: ny ivelany",
+          "Mirary Hotel: bungalow mavokely roa ambonin'ny zaridaina sy lalana voarafitra vato",
+          "Mirary Hotel: ny trano lehibe misy rihana, misy lavarangana sy tohatra any ivelany, eo anelanelan'ny rofia",
+          "Mirary Hotel: lavarangana misy tafo manaraka ny efitrano, manatrika ny maitso",
           "Mirary Hotel: efitrano iray",
           "Mirary Hotel: trano fisakafoana na toerana iombonana",
           "Mirary Hotel: ny fijery"
@@ -5765,16 +5774,16 @@ const LISTING_TRANSLATIONS = {
     },
     "voi-ambohimagneva": {
       "name": {
-        "en": "VOI Ambohimagneva Community Reserve",
-        "fr": "Réserve communautaire VOI Ambohimagneva",
-        "de": "Gemeindereservat VOI Ambohimagneva",
-        "mg": "Tahirin'ny fiaraha-monina VOI Ambohimagneva"
+        "en": "Ambohimagneva Community Reserve",
+        "fr": "Réserve communautaire d’Ambohimagneva",
+        "de": "Gemeindereservat Ambohimagneva",
+        "mg": "Tahirin'ny fiaraha-monina Ambohimagneva"
       },
       "desc": {
-        "en": "A 75-hectare reserve bordering the national park, run by the local community association (the VOI) under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
-        "fr": "Une réserve de 75 hectares gérée par la communauté, en bordure du parc national, administrée par un VOI dans le cadre de la loi malgache GELOSE, avec des guides agréés par MNP et des recherches menées avec le Centre ValBio. Des sentiers et une cascade sur la rivière sont en cours d’ouverture aux visiteurs. Les droits payés par les visiteurs vont directement au village et à ses habitants.",
-        "de": "Ein 75 Hektar großes, von der Gemeinde verwaltetes Reservat am Rand des Nationalparks, geführt über eine VOI-Partnerschaft nach Madagaskars GELOSE-Gesetz, mit von MNP zertifizierten Guides und Forschungszusammenarbeit mit dem Centre ValBio. Wege und ein Wasserfall am Fluss werden für Besucher geöffnet. Die Besuchergebühren gehen direkt an das Dorf und seine Bewohner.",
-        "mg": "Tahiry 75 hektara tantanan'ny fiaraha-monina, mifanila amin'ny valan-javaboahary, tantanana amin'ny alalan'ny fiaraha-miasa amin'ny VOI araka ny lalàna GELOSE eto Madagasikara, misy mpitari-dalana nahazo fahazoan-dalana avy amin'ny MNP ary fiaraha-miasa amin'ny Centre ValBio amin'ny fikarohana. Efa sokafana ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano. Mankany amin'ny tanàna sy ny mponina ao aminy mivantana ny saran'ny mpitsidika."
+        "en": "A 75-hectare reserve bordering the national park, run by the local community association, VOI An-tsaha Magneva Miray, under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
+        "fr": "Une réserve de 75 hectares gérée par la communauté, en bordure du parc national, administrée par le VOI An-tsaha Magneva Miray dans le cadre de la loi malgache GELOSE, avec des guides agréés par MNP et des recherches menées avec le Centre ValBio. Des sentiers et une cascade sur la rivière sont en cours d’ouverture aux visiteurs. Les droits payés par les visiteurs vont directement au village et à ses habitants.",
+        "de": "Ein 75 Hektar großes, von der Gemeinde verwaltetes Reservat am Rand des Nationalparks, geführt vom Gemeindeverein VOI An-tsaha Magneva Miray nach Madagaskars GELOSE-Gesetz, mit von MNP zertifizierten Guides und Forschungszusammenarbeit mit dem Centre ValBio. Wege und ein Wasserfall am Fluss werden für Besucher geöffnet. Die Besuchergebühren gehen direkt an das Dorf und seine Bewohner.",
+        "mg": "Tahiry 75 hektara tantanan'ny fiaraha-monina, mifanila amin'ny valan-javaboahary, tantanan'ny VOI An-tsaha Magneva Miray araka ny lalàna GELOSE eto Madagasikara, misy mpitari-dalana nahazo fahazoan-dalana avy amin'ny MNP ary fiaraha-miasa amin'ny Centre ValBio amin'ny fikarohana. Efa sokafana ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano. Mankany amin'ny tanàna sy ny mponina ao aminy mivantana ny saran'ny mpitsidika."
       },
       "price": {
         "en": "Entry 35,000 Ar per person (Malagasy visitors 2,000 Ar), plus a guide from 35,000 Ar per group of 1–4",
@@ -6083,64 +6092,64 @@ const LISTING_TRANSLATIONS = {
       },
       "gallery[].alt": {
         "en": [
-          "Tall waterfall inside the reserve at VOI Ambohimagneva",
-          "A large boa crossing a muddy path at VOI Ambohimagneva",
-          "A visitor with arms outstretched in front of a waterfall at VOI Ambohimagneva",
-          "Mossy leaf-tailed gecko camouflaged on a branch at VOI Ambohimagneva",
-          "A mossy cascade spilling into a forest pool at VOI Ambohimagneva",
-          "A large pink-and-orange moth with eyespots, resting on moss at VOI Ambohimagneva",
-          "View over the valley near VOI Ambohimagneva",
-          "Several tree frogs resting together on a branch in front of the waterfall at VOI Ambohimagneva",
-          "A red, white-spotted longhorn beetle on a broken stem at VOI Ambohimagneva",
-          "Guide Adrien on the boardwalk trail at VOI Ambohimagneva",
-          "A group in “Cascade Ambohimagneva” T-shirts beside a waterfall at VOI Ambohimagneva",
-          "A brown mantis on a visitor's hand at VOI Ambohimagneva",
-          "A small freshwater crab on a wet rock at VOI Ambohimagneva"
+          "Tall waterfall inside Ambohimagneva Community Reserve",
+          "A large boa crossing a muddy path at Ambohimagneva Community Reserve",
+          "A visitor with arms outstretched in front of a waterfall at Ambohimagneva Community Reserve",
+          "Mossy leaf-tailed gecko camouflaged on a branch at Ambohimagneva Community Reserve",
+          "A mossy cascade spilling into a forest pool at Ambohimagneva Community Reserve",
+          "A large pink-and-orange moth with eyespots, resting on moss at Ambohimagneva Community Reserve",
+          "View over the valley near Ambohimagneva Community Reserve",
+          "Several tree frogs resting together on a branch in front of the waterfall at Ambohimagneva Community Reserve",
+          "A red, white-spotted longhorn beetle on a broken stem at Ambohimagneva Community Reserve",
+          "Guide Adrien on the boardwalk trail at Ambohimagneva Community Reserve",
+          "A group in “Cascade Ambohimagneva” T-shirts beside a waterfall at Ambohimagneva Community Reserve",
+          "A brown mantis on a visitor's hand at Ambohimagneva Community Reserve",
+          "A small freshwater crab on a wet rock at Ambohimagneva Community Reserve"
         ],
         "fr": [
-          "Une haute cascade dans la réserve VOI Ambohimagneva",
-          "Un grand boa traverse un sentier boueux à VOI Ambohimagneva",
-          "Une personne, bras grands ouverts, devant une cascade à VOI Ambohimagneva",
-          "Un uroplate de Sikora camouflé sur une branche, VOI Ambohimagneva",
-          "Une cascade moussue qui se déverse dans un bassin en forêt, VOI Ambohimagneva",
-          "Un grand papillon de nuit rose et orangé, à ocelles, posé sur la mousse à VOI Ambohimagneva",
-          "Vue sur la vallée près de VOI Ambohimagneva",
-          "Plusieurs rainettes qui se reposent ensemble sur une branche devant la cascade, à VOI Ambohimagneva",
-          "Un longicorne rouge tacheté de blanc sur une tige cassée, VOI Ambohimagneva",
-          "Le guide Adrien sur la passerelle du sentier de VOI Ambohimagneva",
-          "Un groupe en t-shirts « Cascade Ambohimagneva » près d’une cascade, VOI Ambohimagneva",
-          "Une mante brune sur la main d’un visiteur, VOI Ambohimagneva",
-          "Un petit crabe d’eau douce sur un rocher mouillé, VOI Ambohimagneva"
+          "Une haute cascade dans la réserve communautaire d’Ambohimagneva",
+          "Un grand boa traverse un sentier boueux dans la réserve communautaire d’Ambohimagneva",
+          "Une personne, bras grands ouverts, devant une cascade dans la réserve communautaire d’Ambohimagneva",
+          "Un uroplate de Sikora camouflé sur une branche, réserve communautaire d’Ambohimagneva",
+          "Une cascade moussue qui se déverse dans un bassin en forêt, réserve communautaire d’Ambohimagneva",
+          "Un grand papillon de nuit rose et orangé, à ocelles, posé sur la mousse dans la réserve communautaire d’Ambohimagneva",
+          "Vue sur la vallée près de la réserve communautaire d’Ambohimagneva",
+          "Plusieurs rainettes qui se reposent ensemble sur une branche devant la cascade, dans la réserve communautaire d’Ambohimagneva",
+          "Un longicorne rouge tacheté de blanc sur une tige cassée, réserve communautaire d’Ambohimagneva",
+          "Le guide Adrien sur la passerelle du sentier de la réserve communautaire d’Ambohimagneva",
+          "Un groupe en t-shirts « Cascade Ambohimagneva » près d’une cascade, réserve communautaire d’Ambohimagneva",
+          "Une mante brune sur la main d’un visiteur, réserve communautaire d’Ambohimagneva",
+          "Un petit crabe d’eau douce sur un rocher mouillé, réserve communautaire d’Ambohimagneva"
         ],
         "de": [
-          "Hoher Wasserfall im Reservat VOI Ambohimagneva",
-          "Eine große Boa überquert einen schlammigen Pfad, VOI Ambohimagneva",
-          "Eine Person mit ausgebreiteten Armen vor einem Wasserfall, VOI Ambohimagneva",
-          "Moosiger Plattschwanzgecko, getarnt auf einem Ast, VOI Ambohimagneva",
-          "Eine moosige Kaskade ergießt sich in ein Waldbecken, VOI Ambohimagneva",
-          "Ein großer rosa-orangefarbener Nachtfalter mit Augenflecken auf Moos, VOI Ambohimagneva",
-          "Blick über das Tal bei VOI Ambohimagneva",
-          "Mehrere Laubfrösche ruhen gemeinsam auf einem Zweig vor dem Wasserfall, VOI Ambohimagneva",
-          "Ein roter, weiß gefleckter Bockkäfer auf einem abgebrochenen Stängel, VOI Ambohimagneva",
-          "Guide Adrien auf dem Bohlenweg in VOI Ambohimagneva",
-          "Eine Gruppe in „Cascade Ambohimagneva“-T-Shirts an einem Wasserfall, VOI Ambohimagneva",
-          "Eine braune Gottesanbeterin auf der Hand eines Besuchers, VOI Ambohimagneva",
-          "Eine kleine Süßwasserkrabbe auf einem nassen Felsen, VOI Ambohimagneva"
+          "Hoher Wasserfall im Gemeindereservat Ambohimagneva",
+          "Eine große Boa überquert einen schlammigen Pfad, Gemeindereservat Ambohimagneva",
+          "Eine Person mit ausgebreiteten Armen vor einem Wasserfall, Gemeindereservat Ambohimagneva",
+          "Moosiger Plattschwanzgecko, getarnt auf einem Ast, Gemeindereservat Ambohimagneva",
+          "Eine moosige Kaskade ergießt sich in ein Waldbecken, Gemeindereservat Ambohimagneva",
+          "Ein großer rosa-orangefarbener Nachtfalter mit Augenflecken auf Moos, Gemeindereservat Ambohimagneva",
+          "Blick über das Tal beim Gemeindereservat Ambohimagneva",
+          "Mehrere Laubfrösche ruhen gemeinsam auf einem Zweig vor dem Wasserfall, Gemeindereservat Ambohimagneva",
+          "Ein roter, weiß gefleckter Bockkäfer auf einem abgebrochenen Stängel, Gemeindereservat Ambohimagneva",
+          "Guide Adrien auf dem Bohlenweg im Gemeindereservat Ambohimagneva",
+          "Eine Gruppe in „Cascade Ambohimagneva“-T-Shirts an einem Wasserfall, Gemeindereservat Ambohimagneva",
+          "Eine braune Gottesanbeterin auf der Hand eines Besuchers, Gemeindereservat Ambohimagneva",
+          "Eine kleine Süßwasserkrabbe auf einem nassen Felsen, Gemeindereservat Ambohimagneva"
         ],
         "mg": [
-          "Riandrano avo ao anatin'ny tahiry VOI Ambohimagneva",
-          "Do lehibe miampita lalana feno fotaka ao VOI Ambohimagneva",
-          "Mpitsidika manitatra ny sandriny eo anoloan'ny riandrano iray ao VOI Ambohimagneva",
-          "Androngo rambo ravina (Uroplatus sikorae) miafina eo amin'ny sampan-kazo, VOI Ambohimagneva",
-          "Riandrano misy volon-ketsa milatsaka ao anaty dobo an'ala, VOI Ambohimagneva",
-          "Lolo lehibe mavokely sy volom-boasary misy pentina toy ny maso, mipetraka eo amin'ny volon-ketsa, VOI Ambohimagneva",
-          "Fijery ny lohasaha akaikin'ny VOI Ambohimagneva",
-          "Sahona maromaro mipetraka miaraka eo amin'ny sampan-kazo eo anoloan'ny riandrano, ao amin'ny VOI Ambohimagneva",
-          "Voangory mena misy pentina fotsy sy tsamatsama lava, eo amin'ny tahon-kazo tapaka, VOI Ambohimagneva",
-          "Adrien, mpitari-dalana, eo amin'ny tetezana hazo ao VOI Ambohimagneva",
-          "Vondron'olona manao akanjo “Cascade Ambohimagneva” eo akaikin'ny riandrano iray, VOI Ambohimagneva",
-          "Bibikely mante volontany eo amin'ny tanan'ny mpitsidika, VOI Ambohimagneva",
-          "Foza kely an-dranomamy eo amin'ny vato mando, VOI Ambohimagneva"
+          "Riandrano avo ao anatin'ny tahiry Ambohimagneva",
+          "Do lehibe miampita lalana feno fotaka ao Ambohimagneva",
+          "Mpitsidika manitatra ny sandriny eo anoloan'ny riandrano iray ao Ambohimagneva",
+          "Androngo rambo ravina (Uroplatus sikorae) miafina eo amin'ny sampan-kazo, Ambohimagneva",
+          "Riandrano misy volon-ketsa milatsaka ao anaty dobo an'ala, Ambohimagneva",
+          "Lolo lehibe mavokely sy volom-boasary misy pentina toy ny maso, mipetraka eo amin'ny volon-ketsa, Ambohimagneva",
+          "Fijery ny lohasaha akaikin'ny Ambohimagneva",
+          "Sahona maromaro mipetraka miaraka eo amin'ny sampan-kazo eo anoloan'ny riandrano, ao amin'ny Ambohimagneva",
+          "Voangory mena misy pentina fotsy sy tsamatsama lava, eo amin'ny tahon-kazo tapaka, Ambohimagneva",
+          "Adrien, mpitari-dalana, eo amin'ny tetezana hazo ao Ambohimagneva",
+          "Vondron'olona manao akanjo “Cascade Ambohimagneva” eo akaikin'ny riandrano iray, Ambohimagneva",
+          "Bibikely mante volontany eo amin'ny tanan'ny mpitsidika, Ambohimagneva",
+          "Foza kely an-dranomamy eo amin'ny vato mando, Ambohimagneva"
         ]
       }
     }
@@ -7171,32 +7180,32 @@ const LISTING_TRANSLATIONS = {
           "A VOI is a local community association that has taken over the management of its forest from the state, under Madagascar’s community forest-management law, GELOSE. Around Ranomafana, two (2) VOIs welcome visitors.",
           "## VOI Mitsinjo, Ambatolahy",
           "Run by VOI Ambatolahy, this community-managed forest reserve offers day and night walks with community guides, and the fees go straight to the village rather than to the national park. No park ticket is needed.",
-          "## VOI Ambohimagneva",
-          "A 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are being opened to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio. Access is still being set up, so ask before you go.",
+          "## Ambohimagneva Community Reserve",
+          "Run by VOI An-tsaha Magneva Miray, a 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are being opened to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio. Access is still being set up, so ask before you go.",
           "Visiting a community reserve puts money directly into the hands of the people who look after the forest."
         ],
         "fr": [
           "Un VOI est une association communautaire locale qui a repris à l’État la gestion de sa forêt, dans le cadre de la loi malgache sur la gestion communautaire des forêts, la GELOSE. Autour de Ranomafana, deux VOI accueillent des visiteurs.",
           "## VOI Mitsinjo, Ambatolahy",
           "Gérée par le VOI Ambatolahy, cette réserve forestière communautaire propose des balades de jour et de nuit avec des guides communautaires, et les droits vont directement au village plutôt qu’au parc national. Pas besoin de billet du parc.",
-          "## VOI Ambohimagneva",
-          "Une réserve de 75 hectares en bordure du parc national, à environ 3 km du village à pied. Des sentiers et une cascade sur la rivière sont en cours d’ouverture aux visiteurs, avec des guides agréés par Madagascar National Parks et des liens de recherche avec le Centre ValBio. L’accueil est encore en cours de mise en place : renseignez-vous avant de partir.",
+          "## Réserve communautaire d’Ambohimagneva",
+          "Gérée par le VOI An-tsaha Magneva Miray, une réserve de 75 hectares en bordure du parc national, à environ 3 km du village à pied. Des sentiers et une cascade sur la rivière sont en cours d’ouverture aux visiteurs, avec des guides agréés par Madagascar National Parks et des liens de recherche avec le Centre ValBio. L’accueil est encore en cours de mise en place : renseignez-vous avant de partir.",
           "Visiter une réserve communautaire, c’est mettre de l’argent directement entre les mains de ceux qui prennent soin de la forêt."
         ],
         "de": [
           "Ein VOI ist ein örtlicher Gemeindeverein, der die Verwaltung seines Waldes vom Staat übernommen hat, nach Madagaskars Gesetz über die gemeinschaftliche Waldverwaltung, GELOSE. Rund um Ranomafana empfangen zwei VOIs Besucher.",
           "## VOI Mitsinjo, Ambatolahy",
           "Dieses gemeindeverwaltete Waldreservat wird von VOI Ambatolahy geführt und bietet Tag- und Nachtwanderungen mit Gemeinde-Guides an; die Gebühren gehen direkt an das Dorf statt an den Nationalpark. Ein Parkticket ist nicht nötig.",
-          "## VOI Ambohimagneva",
-          "Ein 75 Hektar großes Reservat am Rand des Nationalparks, etwa 3 km zu Fuß vom Ort. Wege und ein Wasserfall am Fluss werden für Besucher geöffnet, mit von Madagascar National Parks zertifizierten Guides und Forschungsverbindungen zum Centre ValBio. Der Zugang wird noch eingerichtet, also fragen Sie vorher.",
+          "## Gemeindereservat Ambohimagneva",
+          "Ein 75 Hektar großes Reservat des VOI An-tsaha Magneva Miray am Rand des Nationalparks, etwa 3 km zu Fuß vom Ort. Wege und ein Wasserfall am Fluss werden für Besucher geöffnet, mit von Madagascar National Parks zertifizierten Guides und Forschungsverbindungen zum Centre ValBio. Der Zugang wird noch eingerichtet, also fragen Sie vorher.",
           "Wer ein Gemeindereservat besucht, gibt das Geld direkt den Menschen, die sich um den Wald kümmern."
         ],
         "mg": [
           "Ny VOI dia fikambanan'ny fiaraha-monina eto an-toerana izay nandray tamin'ny fanjakana ny fitantanana ny alany, araka ny lalàna malagasy momba ny fitantanana ny ala ataon'ny fiaraha-monina, ny GELOSE. Manodidina an'i Ranomafana dia VOI roa no mandray mpitsidika.",
           "## VOI Mitsinjo, Ambatolahy",
           "Tantanan'ny VOI Ambatolahy, ity ala tahiry tantanan'ny fiaraha-monina ity dia manolotra fitsangatsanganana atoandro sy alina miaraka amin'ny mpitari-dalana avy amin'ny fiaraha-monina, ary mankany amin'ny tanàna mivantana ny sarany fa tsy any amin'ny valan-javaboahary. Tsy ilaina ny tapakilan'ny valan-javaboahary.",
-          "## VOI Ambohimagneva",
-          "Tahiry 75 hektara mifanila amin'ny valan-javaboahary, 3 km eo ho eo an-tongotra miala ny tanàna. Efa sokafana ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano, miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana avy amin'ny Madagascar National Parks ary fifandraisana amin'ny Centre ValBio amin'ny fikarohana. Mbola eo am-panomanana ny fidirana, ka manontania alohan'ny handehananao.",
+          "## Tahirin'ny fiaraha-monina Ambohimagneva",
+          "Tahiry 75 hektara tantanan'ny VOI An-tsaha Magneva Miray, mifanila amin'ny valan-javaboahary, 3 km eo ho eo an-tongotra miala ny tanàna. Efa sokafana ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano, miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana avy amin'ny Madagascar National Parks ary fifandraisana amin'ny Centre ValBio amin'ny fikarohana. Mbola eo am-panomanana ny fidirana, ka manontania alohan'ny handehananao.",
           "Ny fitsidihana tahirin'ny fiaraha-monina dia mametraka vola mivantana eo an-tanan'ireo olona mikarakara ny ala."
         ]
       }

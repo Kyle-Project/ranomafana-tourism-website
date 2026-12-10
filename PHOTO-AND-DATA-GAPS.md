@@ -713,7 +713,7 @@ Exterior/approach · a made-up room · restaurant or common area · the view.
 | **Ny Tanàna Hotel** | `ny-tanana-hotel-view.jpg` — the view from the hotel (the other slots are in, 1 Nov 2026) |
 | **Lemur Coffee Hotel** | `lemur-coffee-hotel-exterior.jpg` · `lemur-coffee-hotel-view.jpg` (the room and restaurant slots are in, 4 Nov 2026) |
 | **Chez Liantsoa** | `chez-liantsoa-restaurant.jpg` · `chez-liantsoa-view.jpg` (the exterior and room slots are in, 18 Nov 2026) |
-| **Mirary Hotel** | `mirary-hotel-exterior.jpg` · `mirary-hotel-room.jpg` · `mirary-hotel-restaurant.jpg` · `mirary-hotel-view.jpg` |
+| **Mirary Hotel** | `mirary-hotel-room.jpg` · `mirary-hotel-restaurant.jpg` · `mirary-hotel-view.jpg` (the exterior is in, with two more photos, 10 Dec 2026) |
 | **Chez Rose** | `chez-rose-exterior.jpg` · `chez-rose-room.jpg` · `chez-rose-restaurant.jpg` · `chez-rose-view.jpg` |
 | **Hotel In-Kavana** | `hotel-in-kavana-exterior.jpg` · `hotel-in-kavana-room.jpg` · `hotel-in-kavana-restaurant.jpg` · `hotel-in-kavana-view.jpg` |
 
@@ -1026,6 +1026,25 @@ and toilet; no hot water on tap, but staff heat water on request; Malagasy dishe
 3,000–12,000 Ar; a bar and small grocery, open at all hours. Both Coin d’or listings now
 say so ("shared bathrooms" and "hot water" from your notes of 11 Oct are gone). The second
 canopy-room view and the staircase are still left out as look-alikes.
+
+### Mirary Hotel (sent 10 Dec 2026)
+
+Kyle sent the hotel's banner, two photos and its two-page menu (copies in
+`photo-originals/2026-12-10 Mirary Hotel/`), and said rooms start at 50,000 Ar a night
+(the price line now reads "From 50,000 Ar / night"; the room list from his notes of
+11 Oct is kept). The two pink bungalows are the card photo; the main building, cut from
+the left of the banner without its text, fills `exterior`; the veranda is added. The
+menus are not on the site. The banner and menu give **miraryhotel@gmail.com** and
+**+261 34 58 297 03**, the banner also **+261 38 53 554 87** and **+261 34 09 491 33**;
+they are on the listing ahead of the +261 34 38 530 71 from his notes. The menu is
+summarised as price ranges (breakfast, Malagasy lunch plates, noodles, soups, salads,
+snacks, drinks).
+
+Still open:
+1. Is +261 34 38 530 71 (your notes) still the hotel's, and is the old +261 34 19 554 02 gone?
+2. Is the 80,000 Ar triple room still right, and are there other room types or prices?
+3. A few snack prices on the menu were hard to read (the pakopako, the grilled pistolet),
+   so they are not given.
 
 ### Web search for the missing photos and details (8 Dec 2026)
 
