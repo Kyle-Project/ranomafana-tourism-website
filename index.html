@@ -475,6 +475,18 @@
     }
 
     /* ----------------------------------------------------- HOME: layers */
+    .layers-head { align-items: flex-end; gap: 32px; margin-bottom: 56px; }
+    .layers-head > .stack { flex: 1 1 480px; max-width: 760px; }
+    .layers-index { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 18px; }
+    .layers-jump { display: grid; grid-template-columns: repeat(4, 112px); gap: 12px; }
+    .layer-jump { display: flex; flex-direction: column; gap: 8px; padding: 0; background: none; border: 0; color: var(--lichen); font: inherit; font-size: 13px; font-weight: 600; text-align: left; cursor: pointer; min-height: 44px; }
+    .layer-jump-img { display: block; height: 84px; border-radius: 4px; overflow: hidden; background: var(--ph); }
+    .layer-jump-img img { width: 100%; height: 100%; object-fit: cover; }
+    .layer-jump:hover, .layer-jump:focus-visible { color: var(--gold); }
+    .layer-jump:hover .layer-jump-img img { transform: scale(1.04); }
+    .layer-jump:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px; }
+    .layer-jump:active .layer-jump-img { opacity: .85; }
+    @media (max-width: 1100px) { .layers-jump { grid-template-columns: repeat(4, 92px); } .layer-jump-img { height: 68px; } }
     .layers { display: flex; flex-direction: column; }
     .layer { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: center; padding: 0 0 72px; }
     .layer:last-child { padding-bottom: 0; }
@@ -1641,9 +1653,22 @@
 
       <!-- Four layers of one forest -->
       <section id="layers" class="wrap pad-y" aria-labelledby="ly-h">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="layersEyebrow">From canopy to spring</span>
-          <h2 id="ly-h" class="display d-72" data-i18n="layersHeading">Four (4) layers of one forest.</h2>
+        <div class="section-head-row layers-head">
+          <div class="stack g-14">
+            <span class="eyebrow" data-i18n="layersEyebrow">Things to do</span>
+            <h2 id="ly-h" class="display d-72" data-i18n="layersHeading">From the canopy to the hot springs</h2>
+          </div>
+          <!-- Fills the header's right side on wide screens: one photo per layer below (tap to
+               scroll to it) and the link to every listing. Phones skip it: the layers are short there. -->
+          <div class="layers-index only-lg">
+            <div class="layers-jump" role="group" aria-labelledby="ly-h">
+              <button type="button" class="layer-jump" data-jump="0"><span class="layer-jump-img zoom"><img src="images/ranomafana-national-park-bamboo-lemur-feeding.jpg" alt="" sizes="120px" loading="lazy"></span><span data-i18n="layer1Label">Canopy</span></button>
+              <button type="button" class="layer-jump" data-jump="1"><span class="layer-jump-img zoom"><img src="images/satanic-leaf-gecko.jpg" alt="" sizes="120px" loading="lazy"></span><span data-i18n="layer2Label">Understory</span></button>
+              <button type="button" class="layer-jump" data-jump="2"><span class="layer-jump-img zoom"><img src="images/voi-ambohimagneva-river-pool.jpg" alt="" sizes="120px" loading="lazy"></span><span data-i18n="layer3Label">River</span></button>
+              <button type="button" class="layer-jump" data-jump="3"><span class="layer-jump-img zoom"><img src="images/station-thermale-pool.jpg" alt="" sizes="120px" loading="lazy" onerror="this.onerror=null; this.src=localImage('images/placeholder-station-thermale.jpg')"></span><span data-i18n="layer4Label">Hot water</span></button>
+            </div>
+            <a class="text-link" href="#do"><span data-i18n="doAllLink">All {dos} things to do</span></a>
+          </div>
         </div>
         <div class="layers">
           <article class="layer">
@@ -3621,7 +3646,7 @@
         paceEyebrow: "Itineraries", paceHeading: "What kind of traveller are you?", paceIntro: "Choose one and we’ll suggest a plan.",
         paceWildlife: "Wildlife watcher", paceHiker: "Serious hiker", paceBirder: "Birder", paceFamily: "Family", pacePassing: "Passing through",
         paceCta: "See the full plan",
-        stayEyebrow: "Stay", stayFeatureHeading: "Where to stay", stayAllLink: "All {stays} places", staySeeAll: "See all {stays} places",
+        stayEyebrow: "Stay", stayFeatureHeading: "Where to stay", doAllLink: "All {dos} things to do", stayAllLink: "All {stays} places", staySeeAll: "See all {stays} places",
         stayBrowseText: "From 20,000 Ar village rooms to riverside bungalows.", stayBrowseLink: "Browse all stays",
         storyHeading: "The lemur that led to a national park",
         statLemurs: "lemur species", statBirds: "bird species", statFounded: "national park founded", statUnesco: "UNESCO World Heritage",
@@ -4352,7 +4377,7 @@
         paceEyebrow: "Itinéraires", paceHeading: "Quel voyageur êtes-vous ?", paceIntro: "Choisissez, et nous vous proposons un programme.",
         paceWildlife: "Amateur de faune", paceHiker: "Randonneur aguerri", paceBirder: "Ornithologue", paceFamily: "En famille", pacePassing: "De passage",
         paceCta: "Voir le programme complet",
-        stayEyebrow: "Dormir", stayFeatureHeading: "Où dormir", stayAllLink: "Les {stays} adresses", staySeeAll: "Voir les {stays} adresses",
+        stayEyebrow: "Dormir", stayFeatureHeading: "Où dormir", doAllLink: "Les {dos} activités", stayAllLink: "Les {stays} adresses", staySeeAll: "Voir les {stays} adresses",
         stayBrowseText: "Des chambres à 20 000 Ar au village aux bungalows au bord de la rivière.", stayBrowseLink: "Tous les hébergements",
         storyHeading: "Le lémurien à l’origine du parc national",
         statLemurs: "espèces de lémuriens", statBirds: "espèces d’oiseaux", statFounded: "création du parc national", statUnesco: "Patrimoine mondial de l’UNESCO",
@@ -5074,7 +5099,7 @@
         paceEyebrow: "Reiserouten", paceHeading: "Was für ein Reisetyp sind Sie?", paceIntro: "Wählen Sie, und wir schlagen einen Plan vor.",
         paceWildlife: "Tierbeobachter", paceHiker: "Ambitionierte Wanderer", paceBirder: "Vogelfreunde", paceFamily: "Familie", pacePassing: "Auf der Durchreise",
         paceCta: "Ganzen Plan ansehen",
-        stayEyebrow: "Übernachten", stayFeatureHeading: "Unterkünfte", stayAllLink: "Alle {stays} Unterkünfte", staySeeAll: "Alle {stays} Unterkünfte ansehen",
+        stayEyebrow: "Übernachten", stayFeatureHeading: "Unterkünfte", doAllLink: "Alle {dos} Erlebnisse", stayAllLink: "Alle {stays} Unterkünfte", staySeeAll: "Alle {stays} Unterkünfte ansehen",
         stayBrowseText: "Von Dorfzimmern für 20.000 Ar bis zu Bungalows am Fluss.", stayBrowseLink: "Alle Unterkünfte",
         storyHeading: "Der Lemur, der zum Nationalpark führte",
         statLemurs: "Lemurenarten", statBirds: "Vogelarten", statFounded: "Gründung des Nationalparks", statUnesco: "UNESCO-Welterbe",
@@ -5796,7 +5821,7 @@
         paceEyebrow: "Fandaharana", paceHeading: "Mpitsidika manao ahoana ianao?", paceIntro: "Mifidiana iray dia hanolotra drafitra izahay.",
         paceWildlife: "Mpijery biby", paceHiker: "Mpandeha an-tongotra mahery", paceBirder: "Mpijery vorona", paceFamily: "Fianakaviana", pacePassing: "Mandalo fotsiny",
         paceCta: "Jereo ny drafitra feno",
-        stayEyebrow: "Hatoriana", stayFeatureHeading: "Toerana hatoriana", stayAllLink: "Ireo toerana {stays} rehetra", staySeeAll: "Jereo ireo toerana {stays} rehetra",
+        stayEyebrow: "Hatoriana", stayFeatureHeading: "Toerana hatoriana", doAllLink: "Ireo zavatra atao {dos} rehetra", stayAllLink: "Ireo toerana {stays} rehetra", staySeeAll: "Jereo ireo toerana {stays} rehetra",
         stayBrowseText: "Manomboka amin'ny efitrano 20 000 Ar ao an-tanàna ka hatramin'ny bungalow amoron-drano.", stayBrowseLink: "Jereo ny toerana hatoriana rehetra",
         storyHeading: "Ilay gidro nahatonga ny valan-javaboahary",
         statLemurs: "karazana gidro", statBirds: "karazana vorona", statFounded: "naorina ny valan-javaboahary", statUnesco: "Lova iraisam-pirenena UNESCO",
@@ -8894,6 +8919,11 @@
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     document.addEventListener('DOMContentLoaded', () => {
       buildSectionTabs();
+      // Home "Things to do" header: each photo scrolls to its layer below.
+      document.querySelectorAll('.layer-jump').forEach(btn => btn.addEventListener('click', () => {
+        const target = document.querySelectorAll('#layers .layer')[+btn.dataset.jump];
+        if (target) target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }));
       TOK = tokenValues();
       const [hashPage, startSlug] = decodeURIComponent(location.hash.slice(1)).split('/');
       const start = PAGE_ALIAS[hashPage] || hashPage;
