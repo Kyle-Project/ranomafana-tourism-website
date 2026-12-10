@@ -2579,21 +2579,19 @@
       "type": "snack",
       "rating": "—",
       "price": "$",
-      "img": "images/ellies-snack-menu.jpg",
-      "imgPosition": "center 15%",
+      "img": "images/ellies-snack-exterior.jpg",
+      "imgPosition": "center 40%",
       "verified": true,
       "asOf": "2026-12",
       "photoNeeded": false,
-      "sourceNote": "Name, dishes, prices and phone from its own two-page menu ('Elie Snack - Ranomafana', undated), photographed by Kyle, 8 Dec 2026; it was 'Ellie's Snack' in the original site draft, whose samosas, coconut cakes and juices are not on the menu and were taken out. Kyle's frontage photo the same day shows the 'Elie Snack' sign upstairs, reached by an outside staircase, above a small grocery. The frontage and coffee-and-tart photos are pre-wired (exterior, dish slots). A third menu photo, a repeat of page 1, is in photo-originals/2026-12-08 Elie Snack/. Hours and exact location not known.",
+      "sourceNote": "Name, dishes, prices and phone from its own two-page menu ('Elie Snack - Ranomafana', undated), photographed by Kyle, 8 Dec 2026; it was 'Ellie's Snack' in the original site draft, whose samosas, coconut cakes and juices are not on the menu and were taken out. Kyle's frontage photo the same day shows the 'Elie Snack' sign upstairs, reached by an outside staircase, above a small grocery. Its frontage and coffee-and-tart photos (Kyle, 10 Dec 2026, WebP originals in the same folder) fill the exterior and dish slots; the frontage is the card photo. A third menu photo, a repeat of page 1, is in photo-originals/2026-12-08 Elie Snack/. Hours and exact location not known.",
       "gallery": [
         {
           "src": "images/ellies-snack-exterior.jpg",
-          "fallback": "images/placeholder-ellies-snack.jpg",
           "alt": "The “Elie Snack” sign, with pictures of mine-sao, a burger, spaghetti and steak, above a small grocery, with a white staircase up to the restaurant"
         },
         {
           "src": "images/ellies-snack-dish.jpg",
-          "fallback": "images/placeholder-ellies-snack.jpg",
           "alt": "A cup of coffee and a slice of yellow tart on a white table at Elie Snack, with the drinks counter behind"
         },
         {

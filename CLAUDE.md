@@ -1225,8 +1225,10 @@ Kyle's photos of **Elie Snack**, 8 Dec 2026: its two-page menu settled the name 
 listing was "Ellie’s Snack"; the slug `ellies-snack` and slot files keep that spelling,
 because the link was online) and gave its dishes, prices and phone (+261 34 68 511 66).
 The old samosas/coconut cake/juice text was not on the menu and is gone. The menu pages
-are in; his frontage and coffee-and-tart photos are pre-wired as `ellies-snack-exterior.jpg`
-and `ellies-snack-dish.jpg` (alt text already written). Hours and location unknown.
+are in, and on 10 Dec 2026 his frontage and coffee-and-tart photos filled
+`ellies-snack-exterior.jpg` and `ellies-snack-dish.jpg` (574 px, as received); the frontage
+is the card photo (Kyle: "put the external photo as the hero for the thumbnail"). Hours and
+location unknown.
 
 The park office notice board (photo, 19 Oct 2026; copy in `photo-originals/2026-10-19
 Park office/`) confirms the entry and guide fees the site shows. It also posts new guide
