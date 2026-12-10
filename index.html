@@ -1109,6 +1109,11 @@
     .pcdt-center .text-link { align-self: center; }
     .pcdt-head.pcdt-center { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 28px; max-width: 68ch; }
     .pcdt-head.pcdt-center .pcdt-logo { max-width: 300px; }
+    /* Home's "Plan with people who live here" box, with PCDT-R in it (10 Dec 2026). */
+    .cta-box.cta-pcdt { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); align-items: center; gap: 56px; }
+    .cta-pcdt .cta-copy { max-width: 760px; }
+    .cta-pcdt .pcdt-desc { font-size: 17px; line-height: 1.6; color: var(--fern); }
+    @media (max-width: 760px) { .cta-box.cta-pcdt { grid-template-columns: minmax(0, 1fr); gap: 20px; } .cta-pcdt .pcdt-logo { max-width: 180px; } }
 
     /* ----------------------------------------------------- why visit: maps and photo cards */
     .map-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
@@ -1808,30 +1813,20 @@
         <div class="story-cards" id="homeStories"></div>
       </section>
 
-      <!-- PCDT-R, the tourism platform (Kyle, 8 Dec 2026: "add it to the home page and the
-           contact page"). Same text as the Contact page, same keys. -->
-      <section class="wrap pad-b" aria-labelledby="hp-pcdt-h">
-        <div class="pcdt-head pcdt-center">
-          <img class="pcdt-logo" src="images/logo-pcdt-r-large.webp" alt="PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable" width="720" height="649" loading="lazy" data-i18n-alt="altPcdtLogo">
-          <div class="stack g-16 pcdt-about">
-            <h2 id="hp-pcdt-h" class="display d-56" data-i18n="pcdtHeading">PCDT-R, Ranomafana’s tourism platform</h2>
-            <p data-i18n="pcdtCommune">The rural commune of Ranomafana lies in Ifanadiana district, Vatovavy region, in south-east Madagascar. It covers about 245&nbsp;km² and had 9,705 inhabitants at the 2018 census. With its national park, its exceptional biodiversity, its culture and its natural heritage, Ranomafana has strong potential for tourism.</p>
-            <p data-i18n="pcdtMission">The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.</p>
-            <a class="text-link" href="#contact"><span data-i18n="contactHeading">Contact PCDT-R</span></a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Plan with people who live here -->
+      <!-- Plan with people who live here: PCDT-R (Kyle, 10 Dec 2026: "integrate the planning
+           segment with the PCDT where contact will lead guests into the plan their visit"). One
+           box: the logo, the platform's description, and its contacts as the way to plan. -->
       <section class="wrap pad-b" aria-labelledby="pl-h">
-        <div class="cta-box">
+        <div class="cta-box cta-pcdt">
+          <img class="pcdt-logo" src="images/logo-pcdt-r-large.webp" alt="PCDT-R logo: Plateforme de Concertation et de Développement Touristique de Ranomafana, Une destination durable" width="720" height="649" loading="lazy" data-i18n-alt="altPcdtLogo">
           <div class="stack g-16 cta-copy">
             <h2 id="pl-h" class="display d-64" data-i18n="planCtaHeading" data-i18n-html>Plan with people who <em>live here.</em></h2>
-            <p class="lede" data-i18n="planCtaText">Peace Corps Volunteer Kyle Schmidt made this guide with local partners. Ask us about getting here, guides or where to stay.</p>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn-gold btn-lg" href="mailto:pcdt.ranomafana312@gmail.com?subject=Ranomafana%20trip%20planning" data-team-mail="Ranomafana trip planning" data-i18n="emailTeamBtn">Email the team</a>
-            <a class="btn btn-ghost btn-lg" href="#contact" data-i18n="meetTeamBtn">Meet the team</a>
+            <p class="pcdt-desc" data-i18n="pcdtMission">The Plateforme de Concertation et de Développement Touristique de Ranomafana (PCDT-R) brings public, private and community actors together to talk and work as one. It strengthens cooperation in the area, supports local initiatives and works toward a shared aim: making Ranomafana a sustainable, inclusive destination known for its nature, its culture and its science.</p>
+            <p class="lede" data-i18n="planCtaText">Contact PCDT-R to plan your visit: getting here, guides or where to stay.</p>
+            <div class="btn-row">
+              <a class="btn btn-gold btn-lg" href="mailto:pcdt.ranomafana312@gmail.com?subject=Ranomafana%20trip%20planning" data-team-mail="Ranomafana trip planning" data-i18n="pcdtEmailBtn">Email PCDT-R</a>
+              <a class="btn btn-ghost btn-lg" href="#contact" data-i18n="contactHeading">Contact PCDT-R</a>
+            </div>
           </div>
         </div>
       </section>
@@ -3785,7 +3780,7 @@
         money5Title: "Beds, meals and crafts",
         money5Text: "Goes to the hotels, restaurants and artisans of Ranomafana, and the people who work for them. Book direct where you can, so all of it reaches the place you chose.",
         planCtaHeading: "Plan with people who <em>live here</em>",
-        planCtaText: "Peace Corps Volunteer Kyle Schmidt made this guide with local partners. Ask us about getting here, guides or where to stay.",
+        planCtaText: "Contact PCDT-R to plan your visit: getting here, guides or where to stay.",
         emailTeamBtn: "Email the team", meetTeamBtn: "Meet the team",
         // directories
         stayHeading: "Places to stay",
@@ -4516,7 +4511,7 @@
         money5Title: "Lits, repas et artisanat",
         money5Text: "Font vivre les hôtels, restaurants et artisans de Ranomafana, et ceux qui y travaillent. Réservez en direct quand c’est possible, pour que tout aille à l’endroit choisi.",
         planCtaHeading: "Préparez votre voyage avec ceux qui <em>vivent ici</em>",
-        planCtaText: "Kyle Schmidt, volontaire du Peace Corps, a réalisé ce guide avec des partenaires locaux. Posez-nous vos questions sur l’accès, les guides ou l’hébergement.",
+        planCtaText: "Contactez le PCDT-R pour préparer votre visite : l’accès, les guides ou l’hébergement.",
         emailTeamBtn: "Écrire à l’équipe", meetTeamBtn: "Rencontrer l’équipe",
         stayHeading: "Hébergements",
         staySubtitle: "{stays} adresses, des dortoirs de la station de recherche à l’orée du parc aux bungalows en bord de rivière et aux maisons d’hôtes du village. Réservez en direct quand c’est possible : tout ce que vous payez revient à votre hébergement.",
@@ -5238,7 +5233,7 @@
         money5Title: "Betten, Essen und Handwerk",
         money5Text: "Bezahlen die Hotels, Restaurants und Kunsthandwerker von Ranomafana und die Menschen, die dort arbeiten. Buchen Sie wenn möglich direkt, damit alles dort ankommt, wo Sie es ausgeben.",
         planCtaHeading: "Planen Sie mit Menschen, <em>die hier leben</em>",
-        planCtaText: "Der Peace-Corps-Freiwillige Kyle Schmidt hat diesen Führer mit lokalen Partnern erstellt. Fragen Sie uns zu Anreise, Guides oder Unterkünften.",
+        planCtaText: "Kontaktieren Sie PCDT-R, um Ihren Besuch zu planen: Anreise, Guides oder Unterkünfte.",
         emailTeamBtn: "E-Mail ans Team", meetTeamBtn: "Das Team kennenlernen",
         stayHeading: "Unterkünfte",
         staySubtitle: "{stays} Unterkünfte, von Schlafsälen der Forschungsstation am Parkrand bis zu Bungalows am Fluss und Gästehäusern im Dorf. Buchen Sie wenn möglich direkt, dann kommt Ihre ganze Zahlung bei Ihrer Unterkunft an.",
@@ -5960,7 +5955,7 @@
         money5Title: "Fandriana, sakafo ary asa-tanana",
         money5Text: "Mamelona ny hotely, ny trano fisakafoanana ary ny mpanao asa-tanana eto Ranomafana, sy ireo miasa ao aminy. Mamandrika mivantana raha azo atao, mba ho tonga manontolo any amin'ny toerana nofidinao ny volanao.",
         planCtaHeading: "Omano ny dianao miaraka amin'ireo <em>monina eto</em>",
-        planCtaText: "Kyle Schmidt, mpilatsaka an-tsitrapo ao amin'ny Peace Corps, no nanao ity torolàlana ity niaraka tamin'ireo mpiara-miasa eto an-toerana. Anontanio izahay momba ny fomba ahatongavana, ny mpitari-dalana na ny toerana hatoriana.",
+        planCtaText: "Mifandraisa amin'ny PCDT-R hanomanana ny fitsidihanao: ny fomba ahatongavana, ny mpitari-dalana na ny toerana hatoriana.",
         emailTeamBtn: "Mandefasa mailaka", meetTeamBtn: "Fantaro ny ekipa",
         stayHeading: "Toerana hatoriana",
         staySubtitle: "Toerana {stays}: manomboka amin'ny efitrano iombonan'ny foibem-pikarohana eo amoron'ny valan-javaboahary ka hatramin'ny bungalow amoron-drano sy trano fandraisam-bahiny ao an-tanàna. Mamandriha mivantana raha azo atao, dia tonga feno any amin'ny toerana hipetrahanao ny vola aloanao.",

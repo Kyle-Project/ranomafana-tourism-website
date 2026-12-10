@@ -487,9 +487,11 @@ Field reference lives in `data/README.md`.
 
 **Credit the guide correctly.** It was made by Peace Corps Volunteer Kyle Schmidt,
 with funding from PIC3 and support from PCDT-R and the Commune of Ranomafana. That
-credit appears in the "Plan with people who live here" boxes (`planCtaText`) and the
-footer (`footerCredit`), in all four languages (the Contact page dropped it on 2 Dec
-2026: it is PCDT-R only). The footer is the
+credit appears in the footer (`footerCredit`), in all four languages (the Contact page
+dropped it on 2 Dec 2026: it is PCDT-R only; Home's "Plan with people who live here" box
+dropped it on 10 Dec 2026, Kyle: "integrate the planning segment with the PCDT": the box
+now holds PCDT-R's logo, its description (`pcdtMission`), "Contact PCDT-R to plan your
+visit" (`planCtaText`) and "Email PCDT-R" / "Contact PCDT-R"). The footer is the
 main place for it, kept to one short dot-separated line (Kyle, 11 Oct 2026: "make it
 succinct"); the home-page welcome does not carry it. Kyle had the first welcome
 paragraphs (which opened with the credit) removed on 11 Oct, then asked on 12 Oct for
