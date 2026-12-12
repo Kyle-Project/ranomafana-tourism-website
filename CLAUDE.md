@@ -993,13 +993,16 @@ Kyle's photos of 1 November 2026 (used as received):
   email and meal prices come from the hotel's own rate sheet and menus. The sheet writes
   the email with an underscore, so it is given on the hotel's confirmed
   nytanana-hotel-ranomafana.mg domain (Kyle confirmed it); whether breakfast is included isn't stated.
-- **Centrest Sejour Hotel:** the hotel's own description (`Centrest Hôtel Ranomafana -
+- **Centrest Hôtel** (was "Centrest Sejour Hotel"): the hotel's own description (`Centrest Hôtel Ranomafana -
   Description.docx`) and its 12 photos replaced the old five-photo gallery (the old files
   stay in `images/`, unused). New rates (204,000–274,000 Ar), meals, facilities, WhatsApp
   (a French +33 number) and contact@centrest-sejour.com; the old number and gmail address
   are kept. Its Facebook link was a bare facebook.com, so the old page stays. "Breakfast
   included" was taken off. It lists "Mahakajy Private Park" as a facility: asked of Kyle
-  whether Centrest runs the Mahakajy Reserve.
+  whether Centrest runs the Mahakajy Reserve. On 12 Dec 2026 the hotel wrote (via Kyle): its
+  name is Centrest Hôtel, not Centrest Séjour Hôtel, and contact@centrest-sejour.com is its
+  only email, so centrestsejour@gmail.com is gone; don't add it back. Slugs and photo files
+  keep `centrest-sejour`, because the links are online. It will send new photos.
 
 Kyle's photos of 3 November 2026 (Kyle: "choose the best while removing duplicates or
 distracting photos"): **Cristo Hotel** has ten of his 22, the sign before the yellow

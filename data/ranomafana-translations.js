@@ -510,67 +510,67 @@ const LISTING_TRANSLATIONS = {
         "mg": ["Dobo filomanosana sy ny manodidina azy", "Fanorana sy fahasalamana", "Kianja basikety sy petanka", "Biliara", "Trano fisakafoana sy bara", "Valan-javaboahary tsy miankina Mahakajy"]
       },
       "contact.note": {
-        "en": "Also centrestsejour@gmail.com. Contact the hotel directly to confirm availability.",
-        "fr": "Aussi centrestsejour@gmail.com. Contactez directement l’hôtel pour vérifier les disponibilités.",
-        "de": "Auch centrestsejour@gmail.com. Verfügbarkeit bitte direkt beim Hotel erfragen.",
-        "mg": "Misy koa centrestsejour@gmail.com. Mifandraisa mivantana amin'ny hotely hanamarinana raha mbola misy toerana."
+        "en": "Contact the hotel directly to confirm availability.",
+        "fr": "Contactez directement l’hôtel pour vérifier les disponibilités.",
+        "de": "Verfügbarkeit bitte direkt beim Hotel erfragen.",
+        "mg": "Mifandraisa mivantana amin'ny hotely hanamarinana raha mbola misy toerana."
       },
       "gallery[].alt": {
         "en": [
-          "Centrest Sejour Hotel's gardens behind its name wall, with misty forested hills",
-          "Reception and courtyard at Centrest Sejour Hotel",
-          "Red-roofed bungalows at Centrest Sejour Hotel, seen from above",
-          "The swimming pool at Centrest Sejour Hotel, seen from above",
-          "Double room at Centrest Sejour Hotel with a glass door to the garden",
-          "Double bed with towel swans and flowers at Centrest Sejour Hotel",
-          "Twin room at Centrest Sejour Hotel",
-          "Triple room at Centrest Sejour Hotel",
-          "Restaurant and lounge bar at Centrest Sejour Hotel",
-          "Breakfast of eggs, fruit, coffee and a pastry at Centrest Sejour Hotel",
-          "A massage at Centrest Sejour Hotel",
-          "The basketball court at Centrest Sejour Hotel in the rain"
+          "Centrest Hôtel's gardens behind its name wall, with misty forested hills",
+          "Reception and courtyard at Centrest Hôtel",
+          "Red-roofed bungalows at Centrest Hôtel, seen from above",
+          "The swimming pool at Centrest Hôtel, seen from above",
+          "Double room at Centrest Hôtel with a glass door to the garden",
+          "Double bed with towel swans and flowers at Centrest Hôtel",
+          "Twin room at Centrest Hôtel",
+          "Triple room at Centrest Hôtel",
+          "Restaurant and lounge bar at Centrest Hôtel",
+          "Breakfast of eggs, fruit, coffee and a pastry at Centrest Hôtel",
+          "A massage at Centrest Hôtel",
+          "The basketball court at Centrest Hôtel in the rain"
         ],
         "fr": [
-          "Centrest Sejour Hotel : les jardins derrière le mur à son nom, sur fond de collines boisées dans la brume",
-          "Centrest Sejour Hotel : la réception et la cour",
-          "Centrest Sejour Hotel : les bungalows aux toits rouges, vus d’en haut",
-          "Centrest Sejour Hotel : la piscine, vue d’en haut",
-          "Centrest Sejour Hotel : une chambre double avec porte vitrée sur le jardin",
-          "Centrest Sejour Hotel : un lit double orné de cygnes en serviettes et de fleurs",
-          "Centrest Sejour Hotel : une chambre twin",
-          "Centrest Sejour Hotel : une chambre triple",
-          "Centrest Sejour Hotel : le restaurant et le lounge-bar",
-          "Centrest Sejour Hotel : petit-déjeuner d’œufs, fruits, café et viennoiserie",
-          "Centrest Sejour Hotel : un massage",
-          "Centrest Sejour Hotel : le terrain de basket sous la pluie"
+          "Centrest Hôtel : les jardins derrière le mur à son nom, sur fond de collines boisées dans la brume",
+          "Centrest Hôtel : la réception et la cour",
+          "Centrest Hôtel : les bungalows aux toits rouges, vus d’en haut",
+          "Centrest Hôtel : la piscine, vue d’en haut",
+          "Centrest Hôtel : une chambre double avec porte vitrée sur le jardin",
+          "Centrest Hôtel : un lit double orné de cygnes en serviettes et de fleurs",
+          "Centrest Hôtel : une chambre twin",
+          "Centrest Hôtel : une chambre triple",
+          "Centrest Hôtel : le restaurant et le lounge-bar",
+          "Centrest Hôtel : petit-déjeuner d’œufs, fruits, café et viennoiserie",
+          "Centrest Hôtel : un massage",
+          "Centrest Hôtel : le terrain de basket sous la pluie"
         ],
         "de": [
-          "Centrest Sejour Hotel: die Gärten hinter der Mauer mit seinem Namen, vor nebligen bewaldeten Hügeln",
-          "Centrest Sejour Hotel: Rezeption und Innenhof",
-          "Centrest Sejour Hotel: die Bungalows mit roten Dächern von oben",
-          "Centrest Sejour Hotel: das Schwimmbad von oben",
-          "Centrest Sejour Hotel: ein Doppelzimmer mit Glastür zum Garten",
-          "Centrest Sejour Hotel: ein Doppelbett mit Handtuchschwänen und Blumen",
-          "Centrest Sejour Hotel: ein Zweibettzimmer",
-          "Centrest Sejour Hotel: ein Dreibettzimmer",
-          "Centrest Sejour Hotel: Restaurant und Lounge-Bar",
-          "Centrest Sejour Hotel: Frühstück mit Eiern, Obst, Kaffee und Gebäck",
-          "Centrest Sejour Hotel: eine Massage",
-          "Centrest Sejour Hotel: der Basketballplatz im Regen"
+          "Centrest Hôtel: die Gärten hinter der Mauer mit seinem Namen, vor nebligen bewaldeten Hügeln",
+          "Centrest Hôtel: Rezeption und Innenhof",
+          "Centrest Hôtel: die Bungalows mit roten Dächern von oben",
+          "Centrest Hôtel: das Schwimmbad von oben",
+          "Centrest Hôtel: ein Doppelzimmer mit Glastür zum Garten",
+          "Centrest Hôtel: ein Doppelbett mit Handtuchschwänen und Blumen",
+          "Centrest Hôtel: ein Zweibettzimmer",
+          "Centrest Hôtel: ein Dreibettzimmer",
+          "Centrest Hôtel: Restaurant und Lounge-Bar",
+          "Centrest Hôtel: Frühstück mit Eiern, Obst, Kaffee und Gebäck",
+          "Centrest Hôtel: eine Massage",
+          "Centrest Hôtel: der Basketballplatz im Regen"
         ],
         "mg": [
-          "Centrest Sejour Hotel: ny zaridaina ao ambadiky ny rindrina misy ny anarany, sy ny havoana feno ala rakotra zavona",
-          "Centrest Sejour Hotel: ny fandraisana sy ny tokotany",
-          "Centrest Sejour Hotel: ireo bungalow mena tafo, jerena avy any ambony",
-          "Centrest Sejour Hotel: ny dobo filomanosana, jerena avy any ambony",
-          "Centrest Sejour Hotel: efitrano roa olona misy varavarana fitaratra mivoaka amin'ny zaridaina",
-          "Centrest Sejour Hotel: fandriana roa olona voaravaka sisina vita amin'ny servieta sy voninkazo",
-          "Centrest Sejour Hotel: efitrano misy fandriana kely roa",
-          "Centrest Sejour Hotel: efitrano telo olona",
-          "Centrest Sejour Hotel: ny trano fisakafoana sy ny bara",
-          "Centrest Sejour Hotel: sakafo maraina misy atody, voankazo, kafe ary mofomamy",
-          "Centrest Sejour Hotel: fanorana",
-          "Centrest Sejour Hotel: ny kianja basikety amin'ny andro orana"
+          "Centrest Hôtel: ny zaridaina ao ambadiky ny rindrina misy ny anarany, sy ny havoana feno ala rakotra zavona",
+          "Centrest Hôtel: ny fandraisana sy ny tokotany",
+          "Centrest Hôtel: ireo bungalow mena tafo, jerena avy any ambony",
+          "Centrest Hôtel: ny dobo filomanosana, jerena avy any ambony",
+          "Centrest Hôtel: efitrano roa olona misy varavarana fitaratra mivoaka amin'ny zaridaina",
+          "Centrest Hôtel: fandriana roa olona voaravaka sisina vita amin'ny servieta sy voninkazo",
+          "Centrest Hôtel: efitrano misy fandriana kely roa",
+          "Centrest Hôtel: efitrano telo olona",
+          "Centrest Hôtel: ny trano fisakafoana sy ny bara",
+          "Centrest Hôtel: sakafo maraina misy atody, voankazo, kafe ary mofomamy",
+          "Centrest Hôtel: fanorana",
+          "Centrest Hôtel: ny kianja basikety amin'ny andro orana"
         ]
       }
     },
@@ -3203,10 +3203,10 @@ const LISTING_TRANSLATIONS = {
     },
     "centrest-restaurant": {
       "name": {
-        "en": "Centrest Sejour Restaurant",
-        "fr": "Restaurant du Centrest Séjour",
-        "de": "Restaurant des Centrest Sejour",
-        "mg": "Trano fisakafoan'ny Centrest Sejour"
+        "en": "Centrest Hôtel Restaurant",
+        "fr": "Restaurant du Centrest Hôtel",
+        "de": "Restaurant des Centrest Hôtel",
+        "mg": "Trano fisakafoan'ny Centrest Hôtel"
       },
       "desc": {
         "en": "Hotel restaurant and lounge bar at the village entrance serving both Malagasy and French cuisine, open to non-residents.",
@@ -3234,12 +3234,6 @@ const LISTING_TRANSLATIONS = {
           "Sakafo maraina: 40 000 Ar kaontinantaly, 45 000 Ar amerikanina",
           "Sakafo antoandro na hariva: manomboka amin'ny 35 000 Ar"
         ]
-      },
-      "contact.note": {
-        "en": "Also centrestsejour@gmail.com.",
-        "fr": "Aussi centrestsejour@gmail.com.",
-        "de": "Auch centrestsejour@gmail.com.",
-        "mg": "Misy koa centrestsejour@gmail.com."
       }
     },
     "cristo-bar-restaurant": {

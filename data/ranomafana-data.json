@@ -336,7 +336,7 @@
     },
     {
       "slug": "centrest-sejour",
-      "name": "Centrest Sejour Hotel",
+      "name": "Centrest Hôtel",
       "type": "hotel",
       "price": "204,000–274,000 Ar / night",
       "toGate": 5.5,
@@ -349,7 +349,7 @@
       "wifiNote": "Free, throughout the hotel",
       "verified": true,
       "asOf": "2026-11",
-      "sourceNote": "Rates, meals, facilities, rating, the +261 38 60 594 02 phone, WhatsApp (+33 7 88 68 49 25) and contact@centrest-sejour.com from the hotel's own description (Kyle, 1 Nov 2026), with its 12 photos (used as received). It replaces the rates in Kyle's notes of 11 Oct 2026 (165,000–220,000 Ar, breakfast 25,000–30,000 Ar, meals from 40,000 Ar), which also said 'breakfast included': the hotel's description prices breakfast separately and doesn't say it is included, so that line was taken off. +261 34 16 524 33 (Kyle's notes) and centrestsejour@gmail.com are kept from before. The description's Facebook link is a bare facebook.com address, so the earlier page is kept. Its facilities list includes 'Mahakajy Private Park' (see the Mahakajy Reserve listing).",
+      "sourceNote": "Rates, meals, facilities, rating, the +261 38 60 594 02 phone, WhatsApp (+33 7 88 68 49 25) and contact@centrest-sejour.com from the hotel's own description (Kyle, 1 Nov 2026), with its 12 photos (used as received). It replaces the rates in Kyle's notes of 11 Oct 2026 (165,000–220,000 Ar, breakfast 25,000–30,000 Ar, meals from 40,000 Ar), which also said 'breakfast included': the hotel's description prices breakfast separately and doesn't say it is included, so that line was taken off. +261 34 16 524 33 (Kyle's notes) is kept from before. 12 Dec 2026, the hotel via Kyle: its name is Centrest Hôtel (not Centrest Séjour Hôtel) and its only email is contact@centrest-sejour.com, so centrestsejour@gmail.com was removed. The description's Facebook link is a bare facebook.com address, so the earlier page is kept. Its facilities list includes 'Mahakajy Private Park' (see the Mahakajy Reserve listing).",
       "desc": "Hotel at the entrance to Ranomafana village since 2000, with a welcome inspired by Tanala culture. Rooms and bungalows sit in landscaped gardens around a swimming pool, with massage, basketball and bocce courts, billiards, and a restaurant and lounge bar serving Malagasy and French food. Registered with the Ministry of Tourism.",
       "rooms": [
         {
@@ -384,51 +384,51 @@
       "gallery": [
         {
           "src": "images/centrest-sejour-panorama.jpg",
-          "alt": "Centrest Sejour Hotel's gardens behind its name wall, with misty forested hills"
+          "alt": "Centrest Hôtel's gardens behind its name wall, with misty forested hills"
         },
         {
           "src": "images/centrest-sejour-reception.jpg",
-          "alt": "Reception and courtyard at Centrest Sejour Hotel"
+          "alt": "Reception and courtyard at Centrest Hôtel"
         },
         {
           "src": "images/centrest-sejour-bungalows.jpg",
-          "alt": "Red-roofed bungalows at Centrest Sejour Hotel, seen from above"
+          "alt": "Red-roofed bungalows at Centrest Hôtel, seen from above"
         },
         {
           "src": "images/centrest-sejour-pool.jpg",
-          "alt": "The swimming pool at Centrest Sejour Hotel, seen from above"
+          "alt": "The swimming pool at Centrest Hôtel, seen from above"
         },
         {
           "src": "images/centrest-sejour-room-garden.jpg",
-          "alt": "Double room at Centrest Sejour Hotel with a glass door to the garden"
+          "alt": "Double room at Centrest Hôtel with a glass door to the garden"
         },
         {
           "src": "images/centrest-sejour-room-double.jpg",
-          "alt": "Double bed with towel swans and flowers at Centrest Sejour Hotel"
+          "alt": "Double bed with towel swans and flowers at Centrest Hôtel"
         },
         {
           "src": "images/centrest-sejour-room-twin.jpg",
-          "alt": "Twin room at Centrest Sejour Hotel"
+          "alt": "Twin room at Centrest Hôtel"
         },
         {
           "src": "images/centrest-sejour-room-triple.jpg",
-          "alt": "Triple room at Centrest Sejour Hotel"
+          "alt": "Triple room at Centrest Hôtel"
         },
         {
           "src": "images/centrest-sejour-restaurant-bar.jpg",
-          "alt": "Restaurant and lounge bar at Centrest Sejour Hotel"
+          "alt": "Restaurant and lounge bar at Centrest Hôtel"
         },
         {
           "src": "images/centrest-sejour-breakfast.jpg",
-          "alt": "Breakfast of eggs, fruit, coffee and a pastry at Centrest Sejour Hotel"
+          "alt": "Breakfast of eggs, fruit, coffee and a pastry at Centrest Hôtel"
         },
         {
           "src": "images/centrest-sejour-massage.jpg",
-          "alt": "A massage at Centrest Sejour Hotel"
+          "alt": "A massage at Centrest Hôtel"
         },
         {
           "src": "images/centrest-sejour-basketball.jpg",
-          "alt": "The basketball court at Centrest Sejour Hotel in the rain"
+          "alt": "The basketball court at Centrest Hôtel in the rain"
         }
       ],
       "contact": {
@@ -437,7 +437,7 @@
         "email": "contact@centrest-sejour.com",
         "website": "",
         "social": "https://www.facebook.com/profile.php?id=61579310794179",
-        "note": "Also centrestsejour@gmail.com. Contact the hotel directly to confirm availability."
+        "note": "Contact the hotel directly to confirm availability."
       }
     },
     {
@@ -2320,7 +2320,7 @@
     },
     {
       "slug": "centrest-restaurant",
-      "name": "Centrest Sejour Restaurant",
+      "name": "Centrest Hôtel Restaurant",
       "type": "french",
       "rating": "3.5 (Tripadvisor, 212 reviews)",
       "price": "$$",
@@ -2342,7 +2342,7 @@
         "email": "contact@centrest-sejour.com",
         "website": "",
         "social": "https://www.facebook.com/profile.php?id=61579310794179",
-        "note": "Also centrestsejour@gmail.com."
+        "note": ""
       }
     },
     {
