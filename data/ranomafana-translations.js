@@ -132,17 +132,17 @@ const LISTING_TRANSLATIONS = {
         ]
       },
       "meals": {
-        "en": ["Breakfast: 25,000 Ar continental, 30,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
+        "en": ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
         "fr": [
-          "Petit-déjeuner : 25 000 Ar continental, 30 000 Ar américain",
+          "Petit-déjeuner : 40 000 Ar continental, 45 000 Ar américain",
           "Déjeuner ou dîner : menu à 70 000 Ar"
         ],
         "de": [
-          "Frühstück: 25.000 Ar kontinental, 30.000 Ar amerikanisch",
+          "Frühstück: 40.000 Ar kontinental, 45.000 Ar amerikanisch",
           "Mittag- oder Abendessen: Menü für 70.000 Ar"
         ],
         "mg": [
-          "Sakafo maraina: 25 000 Ar kaontinantaly, 30 000 Ar amerikanina",
+          "Sakafo maraina: 40 000 Ar kaontinantaly, 45 000 Ar amerikanina",
           "Sakafo antoandro na hariva: sakafo voalamina 70 000 Ar"
         ]
       },
@@ -1116,16 +1116,16 @@ const LISTING_TRANSLATIONS = {
     },
     "soa-lodge": {
       "desc": {
-        "en": "A small family-run lodge with three (3) hand-painted bungalows on a hillside, panoramic views, a restaurant and bar, laundry, and packed lunches for park days. Expect a lot of steps.",
-        "fr": "Un petit lodge familial avec trois (3) bungalows peints à la main sur une colline, une vue panoramique, un restaurant et un bar, une blanchisserie et des paniers-repas pour les journées au parc. Prévoyez beaucoup de marches.",
-        "de": "Eine kleine, familiengeführte Lodge mit drei (3) handbemalten Bungalows am Hang, Panoramablick, Restaurant und Bar, Wäscheservice und Lunchpaketen für Parktage. Rechnen Sie mit vielen Stufen.",
-        "mg": "Lodge kely tantanan'ny fianakaviana iray, misy bungalow telo (3) voaloko tanana eo amin'ny havoana, fijery manodidina, trano fisakafoana sy bar, fanasana lamba, ary sakafo entina ho an'ny andro any amin'ny valan-javaboahary. Tohatra maro no hiakarana."
+        "en": "A small family-run lodge with three (3) hand-painted bungalows on a hillside, panoramic views, a bar, laundry, and packed lunches for park days. Expect a lot of steps.",
+        "fr": "Un petit lodge familial avec trois (3) bungalows peints à la main sur une colline, une vue panoramique, un bar, une blanchisserie et des paniers-repas pour les journées au parc. Prévoyez beaucoup de marches.",
+        "de": "Eine kleine, familiengeführte Lodge mit drei (3) handbemalten Bungalows am Hang, Panoramablick, Bar, Wäscheservice und Lunchpaketen für Parktage. Rechnen Sie mit vielen Stufen.",
+        "mg": "Lodge kely tantanan'ny fianakaviana iray, misy bungalow telo (3) voaloko tanana eo amin'ny havoana, fijery manodidina, bar, fanasana lamba, ary sakafo entina ho an'ny andro any amin'ny valan-javaboahary. Tohatra maro no hiakarana."
       },
       "price": {
-        "en": "100,000–180,000 Ar / night",
-        "fr": "100 000–180 000 Ar / nuit",
-        "de": "100.000–180.000 Ar / Nacht",
-        "mg": "100 000–180 000 Ar / alina"
+        "en": "120,000–250,000 Ar / night",
+        "fr": "120 000–250 000 Ar / nuit",
+        "de": "120.000–250.000 Ar / Nacht",
+        "mg": "120 000–250 000 Ar / alina"
       },
       "wifiNote": {
         "en": "Available, but poor",
@@ -1135,53 +1135,50 @@ const LISTING_TRANSLATIONS = {
       },
       "rooms": {
         "en": [
-          { "type": "Double", "price": "100,000 Ar" },
-          { "type": "Triple", "price": "130,000 Ar" },
-          { "type": "Triple with loft bed", "price": "160,000 Ar" },
-          { "type": "Family with loft bed (1 double + 3 single beds)", "price": "180,000 Ar" }
+          { "type": "Double", "price": "120,000 Ar" },
+          { "type": "Family room for 4", "price": "200,000 Ar" },
+          { "type": "Studio for 2, with kitchen", "price": "250,000 Ar" },
+          { "type": "Extra bed", "price": "40,000 Ar" }
         ],
         "fr": [
-          { "type": "Double", "price": "100 000 Ar" },
-          { "type": "Triple", "price": "130 000 Ar" },
-          { "type": "Triple avec lit en mezzanine", "price": "160 000 Ar" },
-          { "type": "Familiale avec lit en mezzanine (1 lit double + 3 lits simples)", "price": "180 000 Ar" }
+          { "type": "Double", "price": "120 000 Ar" },
+          { "type": "Chambre familiale pour 4", "price": "200 000 Ar" },
+          { "type": "Studio pour 2, avec cuisine", "price": "250 000 Ar" },
+          { "type": "Lit supplémentaire", "price": "40 000 Ar" }
         ],
         "de": [
-          { "type": "Doppelzimmer", "price": "100.000 Ar" },
-          { "type": "Dreibettzimmer", "price": "130.000 Ar" },
-          { "type": "Dreibettzimmer mit Hochbett", "price": "160.000 Ar" },
-          { "type": "Familienzimmer mit Hochbett (1 Doppelbett + 3 Einzelbetten)", "price": "180.000 Ar" }
+          { "type": "Doppelzimmer", "price": "120.000 Ar" },
+          { "type": "Familienzimmer für 4", "price": "200.000 Ar" },
+          { "type": "Studio für 2, mit Küche", "price": "250.000 Ar" },
+          { "type": "Zusatzbett", "price": "40.000 Ar" }
         ],
         "mg": [
-          { "type": "Fandriana roa olona", "price": "100 000 Ar" },
-          { "type": "Telo olona", "price": "130 000 Ar" },
-          { "type": "Telo olona misy fandriana ambony rihana", "price": "160 000 Ar" },
-          {
-            "type": "Fianakaviana misy fandriana ambony rihana (fandriana roa olona 1 + fandriana kely 3)",
-            "price": "180 000 Ar"
-          }
+          { "type": "Fandriana roa olona", "price": "120 000 Ar" },
+          { "type": "Efitrano ho an'ny fianakaviana, olona 4", "price": "200 000 Ar" },
+          { "type": "Studio ho an'ny olona 2, misy lakozia", "price": "250 000 Ar" },
+          { "type": "Fandriana fanampiny", "price": "40 000 Ar" }
         ]
       },
       "meals": {
         "en": [
-          "Meals are cooked to order — ask ahead",
-          "Breakfast: 15,000 Ar continental, 20,000 Ar American",
-          "Lunch or dinner: 25,000–40,000 Ar"
+          "The restaurant is not finished yet. Order meals ahead, breakfast too",
+          "Breakfast: 20,000–28,000 Ar",
+          "Lunch or dinner: 25,000–60,000 Ar"
         ],
         "fr": [
-          "Les repas sont préparés à la commande — demandez à l’avance",
-          "Petit-déjeuner : 15 000 Ar continental, 20 000 Ar américain",
-          "Déjeuner ou dîner : 25 000–40 000 Ar"
+          "Le restaurant n’est pas encore terminé. Commandez les repas à l’avance, y compris le petit-déjeuner",
+          "Petit-déjeuner : 20 000–28 000 Ar",
+          "Déjeuner ou dîner : 25 000–60 000 Ar"
         ],
         "de": [
-          "Die Mahlzeiten werden auf Bestellung gekocht – vorher Bescheid geben",
-          "Frühstück: 15.000 Ar kontinental, 20.000 Ar amerikanisch",
-          "Mittag- oder Abendessen: 25.000–40.000 Ar"
+          "Das Restaurant ist noch nicht fertig. Bestellen Sie die Mahlzeiten im Voraus, auch das Frühstück",
+          "Frühstück: 20.000–28.000 Ar",
+          "Mittag- oder Abendessen: 25.000–60.000 Ar"
         ],
         "mg": [
-          "Masaka araka ny baiko ny sakafo — anontanio mialoha",
-          "Sakafo maraina: 15 000 Ar kaontinantaly, 20 000 Ar amerikanina",
-          "Sakafo antoandro na hariva: 25 000–40 000 Ar"
+          "Mbola tsy vita ny trano fisakafoana. Baikoy mialoha ny sakafo, anisan'izany ny sakafo maraina",
+          "Sakafo maraina: 20 000–28 000 Ar",
+          "Sakafo antoandro na hariva: 25 000–60 000 Ar"
         ]
       },
       "features": {
@@ -3282,17 +3279,17 @@ const LISTING_TRANSLATIONS = {
         "mg": ["Sakafo voalamina", "Fijery ny tampon'ny ala", "Toerana 70 — tongasoa ny vondrona"]
       },
       "meals": {
-        "en": ["Breakfast: 25,000 Ar continental, 30,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
+        "en": ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
         "fr": [
-          "Petit-déjeuner : 25 000 Ar continental, 30 000 Ar américain",
+          "Petit-déjeuner : 40 000 Ar continental, 45 000 Ar américain",
           "Déjeuner ou dîner : menu à 70 000 Ar"
         ],
         "de": [
-          "Frühstück: 25.000 Ar kontinental, 30.000 Ar amerikanisch",
+          "Frühstück: 40.000 Ar kontinental, 45.000 Ar amerikanisch",
           "Mittag- oder Abendessen: Menü für 70.000 Ar"
         ],
         "mg": [
-          "Sakafo maraina: 25 000 Ar kaontinantaly, 30 000 Ar amerikanina",
+          "Sakafo maraina: 40 000 Ar kaontinantaly, 45 000 Ar amerikanina",
           "Sakafo antoandro na hariva: sakafo voalamina 70 000 Ar"
         ]
       },
@@ -3496,56 +3493,60 @@ const LISTING_TRANSLATIONS = {
           "en": [
             "Mine-sao and soups",
             "Breakfast from 6,000 Ar",
-            "Pizza to take away"
+            "Pizza from 20,000 Ar"
           ],
           "fr": [
             "Mine-sao et soupes",
             "Petit-déjeuner dès 6 000 Ar",
-            "Pizza à emporter"
+            "Pizza dès 20 000 Ar"
           ],
           "de": [
             "Mine-Sao und Suppen",
             "Frühstück ab 6.000 Ar",
-            "Pizza zum Mitnehmen"
+            "Pizza ab 20.000 Ar"
           ],
           "mg": [
             "Mine-sao sy lasopy",
             "Sakafo maraina manomboka amin'ny 6 000 Ar",
-            "Pizza azo entina"
+            "Pizza manomboka amin'ny 20 000 Ar"
           ]
         },
         "meals": {
           "en": [
-            "Soups 2,000–8,000 Ar · mine-sao 6,000–12,000 Ar · Cantonese rice 6,000–10,000 Ar",
-            "Tacos 8,000–10,000 Ar · sandwiches 6,000–10,000 Ar · spaghetti 7,000–10,000 Ar",
-            "Pizza 20,000 Ar (a box to take away is 2,000 Ar more)",
-            "Steak or chicken with chips 10,000 Ar, with spaghetti 12,000 Ar",
-            "Breakfast: simple 6,000 Ar, full 10,000 Ar",
+            "Soups 3,000–10,000 Ar · mine-sao 6,000–12,000 Ar · Cantonese rice 8,000–12,000 Ar",
+            "Tacos 10,000–12,000 Ar · sandwiches 8,000–12,000 Ar · spaghetti 7,000–10,000 Ar",
+            "Pizza 20,000 Ar, seafood 22,000 Ar",
+            "Steak or chicken with chips 12,000–13,000 Ar, in sauce with spaghetti 13,000 Ar · chicken tenders 15,000 Ar",
+            "Skewers 500 Ar each · chips 2,000 Ar, with cheese 5,000 Ar · raw vegetable salad 5,000 Ar",
+            "Breakfast: simple 6,000 Ar, full 10,000 Ar · bread, egg and a hot drink 7,000 Ar · vary amin’anana (rice with greens) 3,000 Ar",
             "Coffee or tea 1,000–2,000 Ar · hot chocolate 3,000 Ar"
           ],
           "fr": [
-            "Soupes 2 000–8 000 Ar · mine-sao 6 000–12 000 Ar · riz cantonais 6 000–10 000 Ar",
-            "Tacos 8 000–10 000 Ar · sandwichs 6 000–10 000 Ar · spaghettis 7 000–10 000 Ar",
-            "Pizza 20 000 Ar (2 000 Ar de plus pour le carton à emporter)",
-            "Steak ou poulet frites 10 000 Ar, avec spaghettis 12 000 Ar",
-            "Petit-déjeuner : simple 6 000 Ar, complet 10 000 Ar",
-            "Café ou thé 1 000–2 000 Ar · chocolat chaud 3 000 Ar"
+            "Soupes 3 000–10 000 Ar · mine-sao 6 000–12 000 Ar · riz cantonais 8 000–12 000 Ar",
+            "Tacos 10 000–12 000 Ar · sandwichs 8 000–12 000 Ar · spaghettis 7 000–10 000 Ar",
+            "Pizza 20 000 Ar, aux fruits de mer 22 000 Ar",
+            "Steak ou poulet frites 12 000–13 000 Ar, en sauce avec spaghettis 13 000 Ar · tenders de poulet 15 000 Ar",
+            "Brochette 500 Ar · frites 2 000 Ar, au fromage 5 000 Ar · crudités 5 000 Ar",
+            "Petit-déjeuner : simple 6 000 Ar, complet 10 000 Ar · pain, œuf et boisson chaude 7 000 Ar · vary amin’anana (riz aux brèdes) 3 000 Ar",
+            "Café ou thé 1 000–2 000 Ar · chocolat chaud 3 000 Ar"
           ],
           "de": [
-            "Suppen 2.000–8.000 Ar · Mine-Sao 6.000–12.000 Ar · kantonesischer Reis 6.000–10.000 Ar",
-            "Tacos 8.000–10.000 Ar · Sandwiches 6.000–10.000 Ar · Spaghetti 7.000–10.000 Ar",
-            "Pizza 20.000 Ar (Karton zum Mitnehmen 2.000 Ar extra)",
-            "Steak oder Hähnchen mit Pommes 10.000 Ar, mit Spaghetti 12.000 Ar",
-            "Frühstück: einfach 6.000 Ar, komplett 10.000 Ar",
-            "Kaffee oder Tee 1.000–2.000 Ar · heiße Schokolade 3.000 Ar"
+            "Suppen 3.000–10.000 Ar · Mine-Sao 6.000–12.000 Ar · kantonesischer Reis 8.000–12.000 Ar",
+            "Tacos 10.000–12.000 Ar · Sandwiches 8.000–12.000 Ar · Spaghetti 7.000–10.000 Ar",
+            "Pizza 20.000 Ar, mit Meeresfrüchten 22.000 Ar",
+            "Steak oder Hähnchen mit Pommes 12.000–13.000 Ar, in Soße mit Spaghetti 13.000 Ar · Chicken Tenders 15.000 Ar",
+            "Spieß 500 Ar · Pommes 2.000 Ar, mit Käse 5.000 Ar · Rohkost 5.000 Ar",
+            "Frühstück: einfach 6.000 Ar, komplett 10.000 Ar · Brot, Ei und Heißgetränk 7.000 Ar · Vary amin’anana (Reis mit Blattgemüse) 3.000 Ar",
+            "Kaffee oder Tee 1.000–2.000 Ar · heiße Schokolade 3.000 Ar"
           ],
           "mg": [
-            "Lasopy 2 000–8 000 Ar · mine-sao 6 000–12 000 Ar · vary kantoney 6 000–10 000 Ar",
-            "Tacos 8 000–10 000 Ar · sandwich 6 000–10 000 Ar · spaghetti 7 000–10 000 Ar",
-            "Pizza 20 000 Ar (2 000 Ar fanampiny ny baoritra raha entina)",
-            "Steak na akoho miaraka amin'ny frites 10 000 Ar, miaraka amin'ny spaghetti 12 000 Ar",
-            "Sakafo maraina: tsotra 6 000 Ar, feno 10 000 Ar",
-            "Kafe na dite 1 000–2 000 Ar · sôkôla mafana 3 000 Ar"
+            "Lasopy 3 000–10 000 Ar · mine-sao 6 000–12 000 Ar · vary kantoney 8 000–12 000 Ar",
+            "Tacos 10 000–12 000 Ar · sandwich 8 000–12 000 Ar · spaghetti 7 000–10 000 Ar",
+            "Pizza 20 000 Ar, misy hazan-dranomasina 22 000 Ar",
+            "Steak na akoho miaraka amin'ny frites 12 000–13 000 Ar, misy saosy miaraka amin'ny spaghetti 13 000 Ar · tenders akoho 15 000 Ar",
+            "Brochette 500 Ar · frites 2 000 Ar, misy fromazy 5 000 Ar · crudités 5 000 Ar",
+            "Sakafo maraina: tsotra 6 000 Ar, feno 10 000 Ar · mofo, atody ary zava-pisotro mafana 7 000 Ar · vary amin'anana 3 000 Ar",
+            "Kafe na dite 1 000–2 000 Ar · sôkôla mafana 3 000 Ar"
           ]
         },
         "gallery[].alt": {

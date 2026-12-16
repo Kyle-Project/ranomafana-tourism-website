@@ -153,15 +153,15 @@ const stayData = [
     wifi: true, hotWater: true, restaurant: true, parking: true,
     wifiNote: "In the restaurant",
     verified: true,
-    asOf: "2026-11",
-    sourceNote: "Contacts corrected from setam-madagascar.com and FHORM. The previously listed setam-lodge.com and setamlodge@yahoo.fr are not the property's own details. Room rates and the 70,000 Ar set menu from Kyle, 4 Nov 2026 (they replace the 160,000–200,000 Ar rooms and 50,000 Ar menu in his notes of 11 Oct 2026). Breakfast prices, amenities and the 800 m distance from Kyle's notes ('Website information.docx', received 11 Oct 2026), which confirm the phone and email. 'The closest place to stay' was dropped on 23 Oct 2026: Centre ValBio, beside the gate, is closer (OpenStreetMap). Photos: Kyle's ten of 4 Nov 2026 lead the gallery, ahead of the four older web photos.",
+    asOf: "2026-12",
+    sourceNote: "Contacts corrected from setam-madagascar.com and FHORM. The previously listed setam-lodge.com and setamlodge@yahoo.fr are not the property's own details. Room rates and the 70,000 Ar set menu from Kyle, 4 Nov 2026 (they replace the 160,000–200,000 Ar rooms and 50,000 Ar menu in his notes of 11 Oct 2026). Breakfast prices, amenities and the 800 m distance from Kyle's notes ('Website information.docx', received 11 Oct 2026), which confirm the phone and email. 'The closest place to stay' was dropped on 23 Oct 2026: Centre ValBio, beside the gate, is closer (OpenStreetMap). Photos: Kyle's ten of 4 Nov 2026 lead the gallery, ahead of the four older web photos. On 16 Dec 2026 the lodge sent changes (WhatsApp, via Kyle): +261 34 59 310 71 for phone and WhatsApp, replacing +261 34 07 324 33; breakfast 40,000 / 45,000 Ar (was 25,000 / 30,000; its message reads '45.0000', taken as 45,000); and a bar photo with nobody in it, now a crop of Kyle's.",
     desc: "Twenty (20) bungalows on a ridge an 800 m walk from the park entrance, each looking out over the rainforest canopy, with private hot-water bathrooms and a 70-seat bar and restaurant. The largest and most established lodge in Ranomafana.",
     rooms: [
       { type: "Single, double or twin", price: "200,000 Ar" },
       { type: "Family, for 3 people", price: "225,000 Ar" },
       { type: "Family, for 4 people", price: "250,000 Ar" }
     ],
-    meals: ["Breakfast: 25,000 Ar continental, 30,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
+    meals: ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
     features: ["An 800 m walk from the park entrance", "Fan or heater in the rooms", "Look for giraffe-necked weevils in the grounds"],
     gallery: [
       { src: "images/setam-lodge-bungalows-hillside.jpg", alt: "Bungalows on a green hillside below the rainforest at Setam Lodge" },
@@ -172,13 +172,13 @@ const stayData = [
       { src: "images/setam-lodge-room-desk.jpg", alt: "A desk and framed photographs in a room at Setam Lodge" },
       { src: "images/setam-lodge-bathroom.jpg", alt: "A bathroom with a shower at Setam Lodge" },
       { src: "images/setam-lodge-valley-view.jpg", alt: "Forested hills seen from the terrace at Setam Lodge" },
-      { src: "images/setam-lodge-bar.jpg", alt: "The wooden bar at Setam Lodge" },
+      { src: "images/setam-lodge-bar-counter.jpg", alt: "The wooden bar at Setam Lodge" },
       { src: "images/setam-lodge-gift-table.jpg", alt: "Woven bags and toy lemurs on a table in the dining room at Setam Lodge" },
       { src: "images/setam-lodge-terrace-view.jpg", alt: "Terrace view at Setam Lodge" }
     ],
     contact: {
-      phone: "+261 34 07 324 33",
-      whatsapp: "+261 34 07 324 33",
+      phone: "+261 34 59 310 71",
+      whatsapp: "+261 34 59 310 71",
       email: "setamlodgeresa@gmail.com",
       website: "https://setam-madagascar.com/en/lodge",
       social: "https://www.facebook.com/setam.lodge/",
@@ -264,7 +264,7 @@ const stayData = [
     wifiNote: "Free, throughout the hotel",
     verified: true,
     asOf: "2026-11",
-    sourceNote: "Rates, meals, facilities, rating, the +261 38 60 594 02 phone, WhatsApp (+33 7 88 68 49 25) and contact@centrest-sejour.com from the hotel's own description (Kyle, 1 Nov 2026), with its 12 photos (used as received). It replaces the rates in Kyle's notes of 11 Oct 2026 (165,000–220,000 Ar, breakfast 25,000–30,000 Ar, meals from 40,000 Ar), which also said 'breakfast included': the hotel's description prices breakfast separately and doesn't say it is included, so that line was taken off. +261 34 16 524 33 (Kyle's notes) is kept from before. 12 Dec 2026, the hotel via Kyle: its name is Centrest Hôtel (not Centrest Séjour Hôtel) and its only email is contact@centrest-sejour.com, so centrestsejour@gmail.com was removed. The description's Facebook link is a bare facebook.com address, so the earlier page is kept. Its facilities list includes 'Mahakajy Private Park' (see the Mahakajy Reserve listing).",
+    sourceNote: "Rates, meals, facilities, rating, the +261 38 60 594 02 phone, WhatsApp (+33 7 88 68 49 25) and contact@centrest-sejour.com from the hotel's own description (Kyle, 1 Nov 2026), with its 12 photos (used as received). It replaces the rates in Kyle's notes of 11 Oct 2026 (165,000–220,000 Ar, breakfast 25,000–30,000 Ar, meals from 40,000 Ar), which also said 'breakfast included': the hotel's description prices breakfast separately and doesn't say it is included, so that line was taken off. 12 Dec 2026, the hotel via Kyle: its name is Centrest Hôtel (not Centrest Séjour Hôtel) and its only email is contact@centrest-sejour.com, so centrestsejour@gmail.com was removed. 16 Dec 2026, the hotel via Kyle: +261 38 60 594 02 is its only reservation number; +261 34 16 524 33 no longer works and was removed. The description's Facebook link is a bare facebook.com address, so the earlier page is kept. Its facilities list includes 'Mahakajy Private Park' (see the Mahakajy Reserve listing).",
     desc: "Hotel at the entrance to Ranomafana village since 2000, with a welcome inspired by Tanala culture. Rooms and bungalows sit in landscaped gardens around a swimming pool, with massage, basketball and bocce courts, billiards, and a restaurant and lounge bar serving Malagasy and French food. Registered with the Ministry of Tourism.",
     rooms: [
       { type: "Double or twin room", price: "204,000 Ar" },
@@ -288,7 +288,7 @@ const stayData = [
       { src: "images/centrest-sejour-massage.jpg", alt: "A massage at Centrest Hôtel" },
       { src: "images/centrest-sejour-basketball.jpg", alt: "The basketball court at Centrest Hôtel in the rain" }
     ],
-    contact: { phone: "+261 38 60 594 02 / +261 34 16 524 33", whatsapp: "+33 7 88 68 49 25", email: "contact@centrest-sejour.com", website: "", social: "https://www.facebook.com/profile.php?id=61579310794179", note: "Contact the hotel directly to confirm availability." }
+    contact: { phone: "+261 38 60 594 02", whatsapp: "+33 7 88 68 49 25", email: "contact@centrest-sejour.com", website: "", social: "https://www.facebook.com/profile.php?id=61579310794179", note: "Contact the hotel directly to confirm availability." }
   },
   {
     slug: "cristo-hotel",
@@ -458,13 +458,14 @@ const stayData = [
     slug: "soa-lodge",
     name: "Soa Lodge",
     type: "guest",
-    price: "100,000–180,000 Ar / night",
+    price: "120,000–250,000 Ar / night",
     rating: "4.1 (Tripadvisor, 23 reviews)",
     img: "images/soa-lodge-exterior.jpg",
-    wifi: true, hotWater: true, restaurant: true, parking: true,
+    wifi: true, hotWater: true, restaurant: false, parking: true,
     wifiNote: "Available, but poor",
     verified: true,
-    sourceNote: "Photos: Kyle, 4 Nov 2026 (the reception desk cropped to take out a passer-by's leg). Listed on Tripadvisor as 'Soa Lodge', not 'Soa Guest Lodge'. Contacts corrected — the previously listed +261 34 50 112 40 and soaguestlodge@gmail.com were not the property's details. Rates, meals-to-order and the Antsirabe sister hotel from Kyle's notes (received 11 Oct 2026, where it is called 'Soa Guest'), which confirm both phone numbers.",
+    asOf: "2026-12",
+    sourceNote: "Photos: Kyle, 4 Nov 2026 (the reception desk cropped to take out a passer-by's leg). Listed on Tripadvisor as 'Soa Lodge', not 'Soa Guest Lodge'. Contacts corrected — the previously listed +261 34 50 112 40 and soaguestlodge@gmail.com were not the property's details. The Antsirabe sister hotel and the poor Wi-Fi from Kyle's notes (received 11 Oct 2026, where it is called 'Soa Guest'). Rates, extra bed, breakfast and meal prices (order ahead), the phones +261 34 65 653 26 and +261 37 41 016 24, Wi-Fi (yes) and the restaurant ('en cours', so not listed as open) from the lodge's own message, sent by Kyle on 16 Dec 2026, where it calls itself 'Soa Guest Lodge'. It replaced the rates in his notes (double 100,000, triple 130,000, triple with loft bed 160,000, family 180,000 Ar; breakfast 15,000–20,000 Ar; meals 25,000–40,000 Ar) and the older phones, +261 33 15 279 90 and +261 32 02 279 90 (Tripadvisor and his notes).",
     gallery: [
       { src: "images/soa-lodge-exterior.jpg", alt: "Two timber bungalows with steep roofs among the garden plants on the hillside at Soa Lodge" },
       { src: "images/soa-lodge-view.jpg", alt: "The view from Soa Lodge over the village and valley, with timber bungalows on the slope and green hills beyond" },
@@ -480,16 +481,16 @@ const stayData = [
       { src: "images/soa-lodge-terrace.jpg", alt: "The valley seen between carved wooden figures on the covered terrace at Soa Lodge" },
       { src: "images/soa-lodge-washroom.jpg", alt: "A tiled washroom at Soa Lodge with three basins and a shower" }
     ],
-    desc: "A small family-run lodge with three (3) hand-painted bungalows on a hillside, panoramic views, a restaurant and bar, laundry, and packed lunches for park days. Expect a lot of steps.",
+    desc: "A small family-run lodge with three (3) hand-painted bungalows on a hillside, panoramic views, a bar, laundry, and packed lunches for park days. Expect a lot of steps.",
     rooms: [
-      { type: "Double", price: "100,000 Ar" },
-      { type: "Triple", price: "130,000 Ar" },
-      { type: "Triple with loft bed", price: "160,000 Ar" },
-      { type: "Family with loft bed (1 double + 3 single beds)", price: "180,000 Ar" }
+      { type: "Double", price: "120,000 Ar" },
+      { type: "Family room for 4", price: "200,000 Ar" },
+      { type: "Studio for 2, with kitchen", price: "250,000 Ar" },
+      { type: "Extra bed", price: "40,000 Ar" }
     ],
-    meals: ["Meals are cooked to order — ask ahead", "Breakfast: 15,000 Ar continental, 20,000 Ar American", "Lunch or dinner: 25,000–40,000 Ar"],
+    meals: ["The restaurant is not finished yet. Order meals ahead, breakfast too", "Breakfast: 20,000–28,000 Ar", "Lunch or dinner: 25,000–60,000 Ar"],
     features: ["Sister hotel in Antsirabe"],
-    contact: { phone: "+261 33 15 279 90 / +261 32 02 279 90", email: "soa_guesthouse@outlook.com", website: "", social: "", note: "Wi-Fi can be intermittent." }
+    contact: { phone: "+261 34 65 653 26 / +261 37 41 016 24", email: "soa_guesthouse@outlook.com", website: "", social: "", note: "Wi-Fi can be intermittent." }
   },
   {
     slug: "la-palmeraie",
@@ -1127,7 +1128,7 @@ const eatData = [
     desc: "Hotel restaurant and lounge bar at the village entrance serving both Malagasy and French cuisine, open to non-residents.",
     highlights: ["Malagasy and French menu", "Lounge bar", "Village entrance"],
     meals: ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: from 35,000 Ar"],
-    contact: { phone: "+261 38 60 594 02 / +261 34 16 524 33", whatsapp: "+33 7 88 68 49 25", email: "contact@centrest-sejour.com", website: "", social: "https://www.facebook.com/profile.php?id=61579310794179", note: "" }
+    contact: { phone: "+261 38 60 594 02", whatsapp: "+33 7 88 68 49 25", email: "contact@centrest-sejour.com", website: "", social: "https://www.facebook.com/profile.php?id=61579310794179", note: "" }
   },
   {
     slug: "cristo-bar-restaurant",
@@ -1150,18 +1151,18 @@ const eatData = [
     type: "french",
     rating: "3.6 (Tripadvisor, 294 reviews)",
     price: "$$$",
-    img: "images/setam-lodge-bar.jpg",
+    img: "images/setam-lodge-bar-counter.jpg",
     verified: true,
-    asOf: "2026-11",
-    sourceNote: "The 70,000 Ar set menu from Kyle, 4 Nov 2026 (the same as on the Setam Lodge listing). Breakfast prices from his notes of 11 Oct 2026. The bar and terrace view are from Kyle's photos of 4 Nov 2026.",
+    asOf: "2026-12",
+    sourceNote: "The 70,000 Ar set menu from Kyle, 4 Nov 2026 (the same as on the Setam Lodge listing). Breakfast prices from his notes of 11 Oct 2026. The bar and terrace view are from Kyle's photos of 4 Nov 2026. On 16 Dec 2026 the lodge sent changes (WhatsApp, via Kyle): +261 34 59 310 71 for phone and WhatsApp, replacing +261 34 07 324 33; breakfast 40,000 / 45,000 Ar (was 25,000 / 30,000; its message reads '45.0000', taken as 45,000); and a bar photo with nobody in it, now a crop of Kyle's.",
     desc: "A 70-seat bar and restaurant above the canopy — the largest and most formal dining room in the area. Reserve ahead if you are not staying at the lodge.",
     highlights: ["Set menus", "Canopy views", "70 seats — groups welcome"],
-    meals: ["Breakfast: 25,000 Ar continental, 30,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
+    meals: ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: 70,000 Ar set price"],
     gallery: [
-      { src: "images/setam-lodge-bar.jpg", alt: "The wooden bar at Setam Lodge" },
+      { src: "images/setam-lodge-bar-counter.jpg", alt: "The wooden bar at Setam Lodge" },
       { src: "images/setam-lodge-valley-view.jpg", alt: "Forested hills seen from the terrace at Setam Lodge" }
     ],
-    contact: { phone: "+261 34 07 324 33", email: "setamlodgeresa@gmail.com", website: "https://setam-madagascar.com/en/lodge", social: "https://www.facebook.com/setam.lodge/" }
+    contact: { phone: "+261 34 59 310 71", email: "setamlodgeresa@gmail.com", website: "https://setam-madagascar.com/en/lodge", social: "https://www.facebook.com/setam.lodge/" }
   },
   {
     slug: "ihary-restaurant",
@@ -1251,7 +1252,7 @@ const eatData = [
     verified: true,
     asOf: "2026-12",
     photoNeeded: false,
-    sourceNote: "Name, dishes, prices and phone from its own two-page menu ('Elie Snack - Ranomafana', undated), photographed by Kyle, 8 Dec 2026; it was 'Ellie's Snack' in the original site draft, whose samosas, coconut cakes and juices are not on the menu and were taken out. Kyle's frontage photo the same day shows the 'Elie Snack' sign upstairs, reached by an outside staircase, above a small grocery. Its frontage and coffee-and-tart photos (Kyle, 10 Dec 2026, WebP originals in the same folder) fill the exterior and dish slots; the frontage is the card photo. A third menu photo, a repeat of page 1, is in photo-originals/2026-12-08 Elie Snack/. Hours and exact location not known.",
+    sourceNote: "Dishes, prices and phone from its own new two-page menu (undated), photographed by Kyle, 16 Dec 2026, which replaced the menu he photographed on 8 Dec 2026 (old pages in photo-originals/2026-12-08 Elie Snack/). The new menu no longer mentions a take-away pizza box. The name is from the menu; it was 'Ellie's Snack' in the original site draft, whose samosas, coconut cakes and juices are not on the menu and were taken out. Kyle's frontage photo the same day shows the 'Elie Snack' sign upstairs, reached by an outside staircase, above a small grocery. Its frontage and coffee-and-tart photos (Kyle, 10 Dec 2026, WebP originals in the same folder) fill the exterior and dish slots; the frontage is the card photo. Hours and exact location not known.",
     gallery: [
       { src: "images/ellies-snack-exterior.jpg", alt: "The “Elie Snack” sign, with pictures of mine-sao, a burger, spaghetti and steak, above a small grocery, with a white staircase up to the restaurant" },
       { src: "images/ellies-snack-dish.jpg", alt: "A cup of coffee and a slice of yellow tart on a white table at Elie Snack, with the drinks counter behind" },
@@ -1260,13 +1261,14 @@ const eatData = [
       { src: "images/ellies-snack-dining.jpg", fallback: "images/placeholder-ellies-snack.jpg", alt: "Dining room at Elie Snack" }
     ],
     desc: "Snack restaurant up an outside staircase, above a small grocery. The menu runs from Chinese-style soups, mine-sao (fried noodles) and Cantonese rice to tacos, sandwiches, spaghetti, pizza, and steak or chicken with chips, plus breakfasts and hot drinks.",
-    highlights: ["Mine-sao and soups", "Breakfast from 6,000 Ar", "Pizza to take away"],
+    highlights: ["Mine-sao and soups", "Breakfast from 6,000 Ar", "Pizza from 20,000 Ar"],
     meals: [
-      "Soups 2,000–8,000 Ar · mine-sao 6,000–12,000 Ar · Cantonese rice 6,000–10,000 Ar",
-      "Tacos 8,000–10,000 Ar · sandwiches 6,000–10,000 Ar · spaghetti 7,000–10,000 Ar",
-      "Pizza 20,000 Ar (a box to take away is 2,000 Ar more)",
-      "Steak or chicken with chips 10,000 Ar, with spaghetti 12,000 Ar",
-      "Breakfast: simple 6,000 Ar, full 10,000 Ar",
+      "Soups 3,000–10,000 Ar · mine-sao 6,000–12,000 Ar · Cantonese rice 8,000–12,000 Ar",
+      "Tacos 10,000–12,000 Ar · sandwiches 8,000–12,000 Ar · spaghetti 7,000–10,000 Ar",
+      "Pizza 20,000 Ar, seafood 22,000 Ar",
+      "Steak or chicken with chips 12,000–13,000 Ar, in sauce with spaghetti 13,000 Ar · chicken tenders 15,000 Ar",
+      "Skewers 500 Ar each · chips 2,000 Ar, with cheese 5,000 Ar · raw vegetable salad 5,000 Ar",
+      "Breakfast: simple 6,000 Ar, full 10,000 Ar · bread, egg and a hot drink 7,000 Ar · vary amin’anana (rice with greens) 3,000 Ar",
       "Coffee or tea 1,000–2,000 Ar · hot chocolate 3,000 Ar"
     ],
     contact: { phone: "+261 34 68 511 66", email: "", website: "", social: "" }

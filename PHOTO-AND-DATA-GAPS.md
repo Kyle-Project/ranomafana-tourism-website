@@ -71,9 +71,9 @@ the properties' real details. All are now replaced with sourced ones.
 | Listing | Was | Now | Source |
 |---|---|---|---|
 | **Karibotel** | +261 34 05 601 20 · karibotel.ranomafana@gmail.com | **+261 33 15 629 50 · resa.karibotelranomafana@gmail.com** · karibotel.com (no longer exists, 22 Oct 2026; link removed) | FHORM |
-| **Setam Lodge** | +261 34 02 092 06 · setamlodge@yahoo.fr · setam-lodge.com | **+261 34 07 324 33 · setamlodgeresa@gmail.com · setam-madagascar.com/en/lodge** | Property site + FHORM |
+| **Setam Lodge** | +261 34 02 092 06 · setamlodge@yahoo.fr · setam-lodge.com | **+261 34 07 324 33 · setamlodgeresa@gmail.com · setam-madagascar.com/en/lodge** | Property site + FHORM; phone replaced 16 Dec 2026 by the lodge's own, +261 34 59 310 71 |
 | **Kambana Résidence** | +261 34 04 882 11 · kambana.residence@gmail.com | **+261 34 95 932 86 · navalona40@gmail.com · kambanaresidence.com** | Property site + Aty Aminay |
-| **Soa Lodge** | +261 34 50 112 40 · soaguestlodge@gmail.com | **+261 33 15 279 90 / +261 32 02 279 90 · soa_guesthouse@outlook.com** | Tripadvisor |
+| **Soa Lodge** | +261 34 50 112 40 · soaguestlodge@gmail.com | **+261 33 15 279 90 / +261 32 02 279 90 · soa_guesthouse@outlook.com** | Tripadvisor; phones replaced 16 Dec 2026 by the lodge's own (see section 7) |
 | **Ihary Hotel** | +261 34 20 185 91 · iharyhotel.ranomafana@gmail.com | **+261 20 76 296 96** (email removed) | Gondwana Explorer |
 | **Hotel Thermal** | +261 32 12 511 26 | **+261 34 75 512 26** (old number kept as an alternate line) | FHORM + Madagascar-Tourisme |
 
@@ -547,11 +547,15 @@ as received.
 Your prices replace those in your notes of 11 Oct 2026: single, double or twin 200,000 Ar,
 family room for 3 at 225,000 Ar, for 4 at 250,000 Ar, and the set menu 70,000 Ar (on both
 listings, and in the "Eating in Ranomafana" story's price line). The old Triple and
-Family rooms with their bed layouts are gone. **Still to check:** breakfast (25,000 Ar
-continental, 30,000 Ar American) is still from your October notes: has it changed too?
-Is the 70,000 Ar menu for both lunch and dinner, as the 50,000 Ar one was? A woman's
-face can be seen in the bar photo (`setam-lodge-bar.jpg`); you confirmed on 4 Nov 2026
-that it can be shown.
+Family rooms with their bed layouts are gone. **Still to check:** is the 70,000 Ar menu
+for both lunch and dinner, as the 50,000 Ar one was?
+
+**Updated 16 December 2026, from the lodge's message:** phone and WhatsApp are now
++261 34 59 310 71 (the old +261 34 07 324 33 is off the site), breakfast is 40,000 Ar
+continental or 45,000 Ar American (its message says "45.0000", read as 45,000), and the
+bar photo with a woman in it is off the site at the lodge's request. In its place is the
+left part of the same photo, with nobody in it (`setam-lodge-bar-counter.jpg`). A new
+photo of the whole bar, empty, would be better if the lodge can send one.
 
 ### Added 4 November 2026 — Studio oloNala
 
@@ -655,6 +659,22 @@ passwords show.
   have their own bathroom? The listing doesn't say.
 - The new French, German and Malagasy descriptions need the usual native-speaker check.
 
+### Updated 16 December 2026 — Soa Lodge's own details
+
+From the lodge's message: double 120,000 Ar, family room for 4 200,000 Ar, studio for 2 with
+kitchen 250,000 Ar, extra bed 40,000 Ar; breakfast 20,000–28,000 Ar and lunch or dinner
+25,000–60,000 Ar, ordered ahead; phones 034 65 653 26 and 037 41 016 24; Wi-Fi, yes. These
+replace the old rates, meal prices and phones. The triple rooms are gone: the lodge didn't
+list any.
+
+**Still to check:**
+- The lodge calls itself "Soa Guest Lodge". The site says "Soa Lodge", as on Tripadvisor.
+  Which name should it show? (Its link stays the same either way.)
+- Its restaurant is "en cours". Tell me when it opens.
+- The site still says the Wi-Fi is "available, but poor", from your notes. Is it better now?
+- It didn't mention its email, so soa_guesthouse@outlook.com stays. Is it still used?
+- The new French, German and Malagasy lines need the usual native-speaker check.
+
 ### Added 4 November 2026 — Karibotel and its restaurant
 
 Ten of your 17 photos, the listings' first real ones: the bungalows above the lawn (now the
@@ -730,7 +750,7 @@ Frontage · dining room · a signature dish.
 | **Ihary Hotel Restaurant** | `ihary-restaurant-exterior.jpg` · `ihary-restaurant-dish.jpg` (the dining room and bar are in, 18 Nov 2026, shared with the hotel) |
 | **Coin d’or** | `coin-dor-restaurant-dish.jpg` (the frontage and dining room are in, 3 Dec 2026, shared with the hotel) |
 | **Park Entrance Restaurant** | `park-entrance-restaurant-exterior.jpg` · `park-entrance-restaurant-dining.jpg` · `park-entrance-restaurant-dish.jpg` |
-| **Elie Snack** | `ellies-snack-exterior.jpg` (your frontage photo of 8 Dec 2026) · `ellies-snack-dish.jpg` (your coffee-and-tart photo of 8 Dec 2026) · `ellies-snack-dining.jpg` — the two menu pages are in |
+| **Elie Snack** | `ellies-snack-dining.jpg` — the frontage, the coffee and tart and the two pages of the new menu (16 Dec 2026) are in |
 
 ### Things to do — 2–4 frames each
 
@@ -1064,9 +1084,7 @@ can't be copied onto the site. The quickest way to fill a slot is to ask the own
 WhatsApp for two or three photos and their OK to use them, or to take them yourself.
 Commons does hold three more Station Thermale photos (2009 and 2013), but all show
 the big pool full of swimmers, which the listing already has twice; none shows the
-private baths (`station-thermale-baths.jpg`) or the massage room. Elie Snack's frontage
-and coffee-and-tart photos are not on this computer: `photo-originals/2026-12-08 Elie
-Snack/` holds only a menu page. Please send them again.
+private baths (`station-thermale-baths.jpg`) or the massage room.
 
 **Details found, for you to check** (none put on the site, because each comes from a
 source anyone can edit, and the site already has the owner's own figure):

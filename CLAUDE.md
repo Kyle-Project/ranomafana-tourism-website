@@ -996,12 +996,12 @@ Kyle's photos of 1 November 2026 (used as received):
 - **Centrest Hôtel** (was "Centrest Sejour Hotel"): the hotel's own description (`Centrest Hôtel Ranomafana -
   Description.docx`) and its 12 photos replaced the old five-photo gallery (the old files
   stay in `images/`, unused). New rates (204,000–274,000 Ar), meals, facilities, WhatsApp
-  (a French +33 number) and contact@centrest-sejour.com; the old number and gmail address
-  are kept. Its Facebook link was a bare facebook.com, so the old page stays. "Breakfast
+  (a French +33 number) and contact@centrest-sejour.com; the old number and gmail address were
+  kept then, and removed in December (below). Its Facebook link was a bare facebook.com, so the old page stays. "Breakfast
   included" was taken off. It lists "Mahakajy Private Park" as a facility: asked of Kyle
   whether Centrest runs the Mahakajy Reserve. On 12 Dec 2026 the hotel wrote (via Kyle): its
   name is Centrest Hôtel, not Centrest Séjour Hôtel, and contact@centrest-sejour.com is its
-  only email, so centrestsejour@gmail.com is gone; don't add it back. Slugs and photo files
+  only email, so centrestsejour@gmail.com is gone; don't add it back. On 16 Dec 2026 it wrote that +261 38 60 594 02 is its only reservation number and +261 34 16 524 33 no longer works: don't add that back either. Slugs and photo files
   keep `centrest-sejour`, because the links are online. It will send new photos.
 
 Kyle's photos of 3 November 2026 (Kyle: "choose the best while removing duplicates or
@@ -1034,14 +1034,18 @@ Kyle's four photos of the park's interpretation centre, 4 November 2026 (used as
 received), follow the two older ones in the park gallery: the painted sign, the desk,
 the Tanala village display and the wildlife artwork. The artwork is marked "Artwork:
 Jessie Jordan ©", so its description names the artist; Kyle confirmed permission the same
-day, and for the faces in the desk photo and in Setam Lodge's bar photo.
+day, and for the faces in the desk photo.
 
 Kyle's ten photos of **Setam Lodge**, 4 November 2026, lead its gallery, ahead of the four
 older web photos, and the bungalows on the hillside are its card photo; the bar and the
 valley view are also in the Setam Lodge Dining Hall pop-up. Kyle gave its prices the same
 day: single, double or twin 200,000 Ar, family for 3 225,000 Ar, for 4 250,000 Ar, and a
 70,000 Ar menu (both listings and the "Eating in Ranomafana" story's price line). Breakfast
-is still from his notes of 11 Oct 2026.
+was from his notes of 11 Oct 2026 until 16 Dec 2026, when the lodge sent its changes (via
+Kyle): breakfast 40,000 / 45,000 Ar, +261 34 59 310 71 for phone and WhatsApp (don't add
++261 34 07 324 33 back), and no person in the bar photo. `setam-lodge-bar-counter.jpg` is a
+crop of it without her; the full photo is in `photo-originals/2026-12-16 Setam Lodge/`:
+don't put it back.
 
 Kyle's two photos of **Studio oloNala**, 4 November 2026 (used as received), end its
 gallery: an artist at the worktable with a white cat, and the sketchbook close up. No name
@@ -1084,6 +1088,11 @@ received. Left out: one gate photo showing a woman's face, the bed close-up, a b
 garden shot and two more of the same washroom. Asked of Kyle: "hand-painted bungalows" in
 the description doesn't match the plain timber in the photos, and whether the washroom is
 shared. Details in section 7 of `PHOTO-AND-DATA-GAPS.md`.
+On 16 Dec 2026 the lodge sent its own corrections (via Kyle): new rates (120,000–250,000 Ar,
+with a studio with kitchen and an extra bed), meal prices, and two phones (034 65 653 26,
+037 41 016 24) that replaced the Tripadvisor ones. Its restaurant is "en cours", so
+`restaurant` is false until it opens; meals are to order. It calls itself "Soa Guest Lodge";
+the site still says Soa Lodge until Kyle decides.
 
 Kyle's 17 photos of **Karibotel**, 4 November 2026 ("choose the best images, do not use
 duplicate or similar images"): ten are in, its first real ones, filling all four slots and
@@ -1230,8 +1239,10 @@ because the link was online) and gave its dishes, prices and phone (+261 34 68 5
 The old samosas/coconut cake/juice text was not on the menu and is gone. The menu pages
 are in, and on 10 Dec 2026 his frontage and coffee-and-tart photos filled
 `ellies-snack-exterior.jpg` and `ellies-snack-dish.jpg` (574 px, as received); the frontage
-is the card photo (Kyle: "put the external photo as the hero for the thumbnail"). Hours and
-location unknown.
+is the card photo (Kyle: "put the external photo as the hero for the thumbnail"). On
+16 Dec 2026 Kyle sent its new menu: both menu photos and all prices were replaced (old pages
+in `photo-originals/2026-12-08 Elie Snack/`), and "Pizza to take away" went, as the new menu
+has no take-away box. Hours and location unknown.
 
 The park office notice board (photo, 19 Oct 2026; copy in `photo-originals/2026-10-19
 Park office/`) confirms the entry and guide fees the site shows. It also posts new guide
