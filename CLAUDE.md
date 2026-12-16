@@ -1081,7 +1081,7 @@ lists them on their own line. The menu cover adds otelmanja@gmail.com (in the co
 and confirms the three phones. What was left out, and the questions for Kyle, are in
 section 7 of `PHOTO-AND-DATA-GAPS.md`.
 
-Kyle's 18 photos of **Soa Lodge**, 4 November 2026: 13 are in, its first real ones,
+Kyle's 18 photos of **Soa Guest Lodge**, 4 November 2026: 13 are in, its first real ones,
 filling all four slots and adding nine. The two bungalows are the card photo. The desk
 photo (`soa-lodge-reception.jpg`) is cropped to take out a leg at its edge; the rest are as
 received. Left out: one gate photo showing a woman's face, the bed close-up, a blown-out
@@ -1091,8 +1091,8 @@ shared. Details in section 7 of `PHOTO-AND-DATA-GAPS.md`.
 On 16 Dec 2026 the lodge sent its own corrections (via Kyle): new rates (120,000–250,000 Ar,
 with a studio with kitchen and an extra bed), meal prices, and two phones (034 65 653 26,
 037 41 016 24) that replaced the Tripadvisor ones. Its restaurant is "en cours", so
-`restaurant` is false until it opens; meals are to order. It calls itself "Soa Guest Lodge";
-the site still says Soa Lodge until Kyle decides.
+`restaurant` is false until it opens; meals are to order. Kyle renamed it
+Soa Guest Lodge the same day (it was "Soa Lodge"); the slug and photo files keep `soa-lodge`.
 
 Kyle's 17 photos of **Karibotel**, 4 November 2026 ("choose the best images, do not use
 duplicate or similar images"): ten are in, its first real ones, filling all four slots and
@@ -1274,7 +1274,7 @@ cite them by code. Phase 1 (F1–F4, F9, F10, A1, A2, A7, B3) was done on 22–2
 - drafts are hidden and read times worked out from the text, with four excerpts
   rewritten to match their stories;
 - the team cards are hidden;
-- "best-rated" and "most-reviewed" were removed from Soa Lodge, Grenat and Hotel
+- "best-rated" and "most-reviewed" were removed from Soa Guest Lodge, Grenat and Hotel
   Manja (the site's own ratings contradicted them) — don't add rankings back;
 - "Centre ValBio" is spelled that way everywhere, and the footer copyright uses the
   guide's name;
@@ -1300,7 +1300,7 @@ recommendations"):
 - **WhatsApp:** `contact.whatsapp` on Setam Lodge and Kambana, from their own notes.
   Add others only on the business's word. (Au Domnatur, hotel and restaurant, was
   removed from the site at Kyle's request, 16 Nov 2026; don't add it back.)
-- **Park-gate distances:** `toGate` on 22 stays (not Soa Lodge, which is not on
+- **Park-gate distances:** `toGate` on 22 stays (not Soa Guest Lodge, which is not on
   OpenStreetMap), measured by OpenStreetMap routing to the park reception
   (-21.25625, 47.42129). By road the village centre is about 5.8 km from the gate;
   the site's "6.5 km" and "about 7 km" (MNP and Kyle's notes) were left as they are.

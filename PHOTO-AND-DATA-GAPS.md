@@ -42,8 +42,8 @@ stated. Please check these:
 | 24 | **The waterfall walk from the piscine** | not named | "Jirama Waterfall Hike", unconfirmed | Your route added to the Jirama listing. **Resolved 11 Oct:** you identified your big-falls photos as this walk, so it is now verified and illustrated — unconfirmed. Is this the Jirama cascade? |
 | 25 | **Donation link and town map** | headings with nothing under them | — | Nothing added. Send the MNP donation link and a map when you have them |
 
-Your notes also gave hotel names slightly differently — "Karibou Hotel", "Soa Guest",
-"Centrest" — and the site keeps the registered names (Karibotel, Soa Lodge, Centrest
+Your notes also gave hotel names slightly differently — "Karibou Hotel",
+"Centrest" — and the site keeps the registered names (Karibotel, Centrest
 Sejour Hotel) so existing links and photo slots keep working.
 
 **La Palmeraie** (section 2): your notes list it among the village hotelies, which
@@ -73,7 +73,7 @@ the properties' real details. All are now replaced with sourced ones.
 | **Karibotel** | +261 34 05 601 20 · karibotel.ranomafana@gmail.com | **+261 33 15 629 50 · resa.karibotelranomafana@gmail.com** · karibotel.com (no longer exists, 22 Oct 2026; link removed) | FHORM |
 | **Setam Lodge** | +261 34 02 092 06 · setamlodge@yahoo.fr · setam-lodge.com | **+261 34 07 324 33 · setamlodgeresa@gmail.com · setam-madagascar.com/en/lodge** | Property site + FHORM; phone replaced 16 Dec 2026 by the lodge's own, +261 34 59 310 71 |
 | **Kambana Résidence** | +261 34 04 882 11 · kambana.residence@gmail.com | **+261 34 95 932 86 · navalona40@gmail.com · kambanaresidence.com** | Property site + Aty Aminay |
-| **Soa Lodge** | +261 34 50 112 40 · soaguestlodge@gmail.com | **+261 33 15 279 90 / +261 32 02 279 90 · soa_guesthouse@outlook.com** | Tripadvisor; phones replaced 16 Dec 2026 by the lodge's own (see section 7) |
+| **Soa Guest Lodge** | +261 34 50 112 40 · soaguestlodge@gmail.com | **+261 33 15 279 90 / +261 32 02 279 90 · soa_guesthouse@outlook.com** | Tripadvisor; phones replaced 16 Dec 2026 by the lodge's own (see section 7) |
 | **Ihary Hotel** | +261 34 20 185 91 · iharyhotel.ranomafana@gmail.com | **+261 20 76 296 96** (email removed) | Gondwana Explorer |
 | **Hotel Thermal** | +261 32 12 511 26 | **+261 34 75 512 26** (old number kept as an alternate line) | FHORM + Madagascar-Tourisme |
 
@@ -90,7 +90,7 @@ yet" rather than a number that rings nobody.
 | Was | Now | Why |
 |---|---|---|
 | Foret Astral | **Forêt Australe** | Tripadvisor and Petit Futé both list it this way; at Ambatolahy |
-| Soa Guest Lodge | **Soa Lodge** | Its registered trading name |
+| Soa Lodge | **Soa Guest Lodge** | The lodge’s own name (Kyle, 16 Dec 2026); Tripadvisor still says Soa Lodge |
 | Chez Minerva | **Minerva Apart** | Renamed; still on Booking.com under both. The listing was taken off the site at Kyle's request, 16 Nov 2026 |
 | Hotel Palmarie | **La Palmeraie** | Petit Futé listing — see the warning below |
 | Kambana Residence | **Kambana Résidence** | Property's own spelling |
@@ -227,7 +227,7 @@ been removed — the charge exists but isn't published anywhere.
 - **Four restaurants**: Karibotel Restaurant, Ihary Hotel Restaurant, Rianala Gite
   Restaurant, and Lemur Coffee (the café side of Lemur Coffee Hotel).
 - **Real Tripadvisor ratings on every listing that has one** — now shown on the
-  cards. Best-rated stay is Soa Lodge (4.1); best-rated restaurant is Grenat (4.0).
+  cards. Best-rated stay is Soa Guest Lodge (4.1); best-rated restaurant is Grenat (4.0).
   *(22 Oct 2026: those "best-rated" labels were taken out of the descriptions, since
   other listings now rate higher.)*
 - **Varibolo**: +261 34 90 823 03, inflatable Sea Eagle kayaks, 2–3 hour guided
@@ -634,7 +634,7 @@ The photo called the loft is the rate sheet's Mezzanine.
   yet. Should it?
 - The new French, German and Malagasy text needs the usual native-speaker check.
 
-### Added 4 November 2026 — Soa Lodge
+### Added 4 November 2026 — Soa Guest Lodge
 
 Thirteen of your 18 photos, the listing's first real ones, used as received except the
 desk: the two bungalows (now the card photo), the view over the village and valley, the
@@ -659,7 +659,7 @@ passwords show.
   have their own bathroom? The listing doesn't say.
 - The new French, German and Malagasy descriptions need the usual native-speaker check.
 
-### Updated 16 December 2026 — Soa Lodge's own details
+### Updated 16 December 2026 — Soa Guest Lodge's own details
 
 From the lodge's message: double 120,000 Ar, family room for 4 200,000 Ar, studio for 2 with
 kitchen 250,000 Ar, extra bed 40,000 Ar; breakfast 20,000–28,000 Ar and lunch or dinner
@@ -668,8 +668,6 @@ replace the old rates, meal prices and phones. The triple rooms are gone: the lo
 list any.
 
 **Still to check:**
-- The lodge calls itself "Soa Guest Lodge". The site says "Soa Lodge", as on Tripadvisor.
-  Which name should it show? (Its link stays the same either way.)
 - Its restaurant is "en cours". Tell me when it opens.
 - The site still says the Wi-Fi is "available, but poor", from your notes. Is it better now?
 - It didn't mention its email, so soa_guesthouse@outlook.com stays. Is it still used?
@@ -1193,7 +1191,7 @@ the site wherever the facts were already known. These need you or a partner:
 - **Weekly events.** Is the Saturday artisan market real, and on which day? Do the
   Wednesday Centre ValBio talks still run? Until confirmed they show only on What's
   on.
-- **Distances.** Soa Lodge is the one stay with no "km to the park gate": where is
+- **Distances.** Soa Guest Lodge is the one stay with no "km to the park gate": where is
   it? The other 22 were measured on OpenStreetMap (the village centre is about
   5.8 km from the gate by road).
 - **WhatsApp.** Only Setam Lodge and Kambana have a WhatsApp button,

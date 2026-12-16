@@ -456,7 +456,7 @@ const stayData = [
   },
   {
     slug: "soa-lodge",
-    name: "Soa Lodge",
+    name: "Soa Guest Lodge",
     type: "guest",
     price: "120,000–250,000 Ar / night",
     rating: "4.1 (Tripadvisor, 23 reviews)",
@@ -465,21 +465,21 @@ const stayData = [
     wifiNote: "Available, but poor",
     verified: true,
     asOf: "2026-12",
-    sourceNote: "Photos: Kyle, 4 Nov 2026 (the reception desk cropped to take out a passer-by's leg). Listed on Tripadvisor as 'Soa Lodge', not 'Soa Guest Lodge'. Contacts corrected — the previously listed +261 34 50 112 40 and soaguestlodge@gmail.com were not the property's details. The Antsirabe sister hotel and the poor Wi-Fi from Kyle's notes (received 11 Oct 2026, where it is called 'Soa Guest'). Rates, extra bed, breakfast and meal prices (order ahead), the phones +261 34 65 653 26 and +261 37 41 016 24, Wi-Fi (yes) and the restaurant ('en cours', so not listed as open) from the lodge's own message, sent by Kyle on 16 Dec 2026, where it calls itself 'Soa Guest Lodge'. It replaced the rates in his notes (double 100,000, triple 130,000, triple with loft bed 160,000, family 180,000 Ar; breakfast 15,000–20,000 Ar; meals 25,000–40,000 Ar) and the older phones, +261 33 15 279 90 and +261 32 02 279 90 (Tripadvisor and his notes).",
+    sourceNote: "Photos: Kyle, 4 Nov 2026 (the reception desk cropped to take out a passer-by's leg). Named 'Soa Guest Lodge' on the lodge's word and Kyle's, 16 Dec 2026 (Google Maps agrees); it was 'Soa Lodge' here until then, as on Tripadvisor. The slug and photo files keep soa-lodge, because the link is online. Contacts corrected — the previously listed +261 34 50 112 40 and soaguestlodge@gmail.com were not the property's details. The Antsirabe sister hotel and the poor Wi-Fi from Kyle's notes (received 11 Oct 2026, where it is called 'Soa Guest'). Rates, extra bed, breakfast and meal prices (order ahead), the phones +261 34 65 653 26 and +261 37 41 016 24, Wi-Fi (yes) and the restaurant ('en cours', so not listed as open) from the lodge's own message, sent by Kyle on 16 Dec 2026, where it calls itself 'Soa Guest Lodge'. It replaced the rates in his notes (double 100,000, triple 130,000, triple with loft bed 160,000, family 180,000 Ar; breakfast 15,000–20,000 Ar; meals 25,000–40,000 Ar) and the older phones, +261 33 15 279 90 and +261 32 02 279 90 (Tripadvisor and his notes).",
     gallery: [
-      { src: "images/soa-lodge-exterior.jpg", alt: "Two timber bungalows with steep roofs among the garden plants on the hillside at Soa Lodge" },
-      { src: "images/soa-lodge-view.jpg", alt: "The view from Soa Lodge over the village and valley, with timber bungalows on the slope and green hills beyond" },
-      { src: "images/soa-lodge-gate.jpg", alt: "Gateposts painted Tongasoa and Welcome at the foot of Soa Lodge's stone steps, with two people climbing them" },
-      { src: "images/soa-lodge-steps.jpg", alt: "Stone steps with a rope handrail up to a timber building at Soa Lodge" },
-      { src: "images/soa-lodge-room.jpg", alt: "A room at Soa Lodge through its open doors, with a double bed, a mosquito net and a sunburst of dark wood on the wall" },
-      { src: "images/soa-lodge-loft.jpg", alt: "Three beds under the sloping timber roof of a loft at Soa Lodge" },
-      { src: "images/soa-lodge-loft-stairs.jpg", alt: "Wooden stairs up to the loft at Soa Lodge, the rail cut into figures carrying pots on their heads" },
-      { src: "images/soa-lodge-restaurant.jpg", alt: "Wooden tables in the dining room at Soa Lodge, with a hatch through to the kitchen" },
-      { src: "images/soa-lodge-reception.jpg", alt: "A wooden desk at Soa Lodge with three white cut-out figures, lit from behind" },
-      { src: "images/soa-lodge-verandah.jpg", alt: "A timber verandah with a table and a view of the forested hills at Soa Lodge" },
-      { src: "images/soa-lodge-balcony.jpg", alt: "A chair made of branches on a balcony above the bungalows at Soa Lodge" },
-      { src: "images/soa-lodge-terrace.jpg", alt: "The valley seen between carved wooden figures on the covered terrace at Soa Lodge" },
-      { src: "images/soa-lodge-washroom.jpg", alt: "A tiled washroom at Soa Lodge with three basins and a shower" }
+      { src: "images/soa-lodge-exterior.jpg", alt: "Two timber bungalows with steep roofs among the garden plants on the hillside at Soa Guest Lodge" },
+      { src: "images/soa-lodge-view.jpg", alt: "The view from Soa Guest Lodge over the village and valley, with timber bungalows on the slope and green hills beyond" },
+      { src: "images/soa-lodge-gate.jpg", alt: "Gateposts painted Tongasoa and Welcome at the foot of Soa Guest Lodge's stone steps, with two people climbing them" },
+      { src: "images/soa-lodge-steps.jpg", alt: "Stone steps with a rope handrail up to a timber building at Soa Guest Lodge" },
+      { src: "images/soa-lodge-room.jpg", alt: "A room at Soa Guest Lodge through its open doors, with a double bed, a mosquito net and a sunburst of dark wood on the wall" },
+      { src: "images/soa-lodge-loft.jpg", alt: "Three beds under the sloping timber roof of a loft at Soa Guest Lodge" },
+      { src: "images/soa-lodge-loft-stairs.jpg", alt: "Wooden stairs up to the loft at Soa Guest Lodge, the rail cut into figures carrying pots on their heads" },
+      { src: "images/soa-lodge-restaurant.jpg", alt: "Wooden tables in the dining room at Soa Guest Lodge, with a hatch through to the kitchen" },
+      { src: "images/soa-lodge-reception.jpg", alt: "A wooden desk at Soa Guest Lodge with three white cut-out figures, lit from behind" },
+      { src: "images/soa-lodge-verandah.jpg", alt: "A timber verandah with a table and a view of the forested hills at Soa Guest Lodge" },
+      { src: "images/soa-lodge-balcony.jpg", alt: "A chair made of branches on a balcony above the bungalows at Soa Guest Lodge" },
+      { src: "images/soa-lodge-terrace.jpg", alt: "The valley seen between carved wooden figures on the covered terrace at Soa Guest Lodge" },
+      { src: "images/soa-lodge-washroom.jpg", alt: "A tiled washroom at Soa Guest Lodge with three basins and a shower" }
     ],
     desc: "A small family-run lodge with three (3) hand-painted bungalows on a hillside, panoramic views, a bar, laundry, and packed lunches for park days. Expect a lot of steps.",
     rooms: [
@@ -787,8 +787,8 @@ const stayData = [
     wifi: false, hotWater: true, restaurant: false, parking: true,
     verified: true,
     asOf: "2026-11",
-    sourceNote: "Local listing from Kyle's own records — not present on Tripadvisor or Petit Futé. Dormitory and room prices and the reservations number (034 76 414 21), and that prices are per person per night, bathrooms shared in the dormitory and private with the rooms: Kyle, 18 Nov 2026, with his 16 photos (11 used; originals in photo-originals/2026-11-18 Akamasoa/). Map pin from the 'Akamasoa' bed and breakfast on Google Maps (checked 23 Oct 2026): a Google search for the listing's full name landed on Soa Lodge.",
-    mapPin: "-21.2632,47.4646",   // Google Maps "Akamasoa"; the name search finds Soa Lodge
+    sourceNote: "Local listing from Kyle's own records — not present on Tripadvisor or Petit Futé. Dormitory and room prices and the reservations number (034 76 414 21), and that prices are per person per night, bathrooms shared in the dormitory and private with the rooms: Kyle, 18 Nov 2026, with his 16 photos (11 used; originals in photo-originals/2026-11-18 Akamasoa/). Map pin from the 'Akamasoa' bed and breakfast on Google Maps (checked 23 Oct 2026): a Google search for the listing's full name landed on Soa Guest Lodge.",
+    mapPin: "-21.2632,47.4646",   // Google Maps "Akamasoa"; the name search finds Soa Guest Lodge
     rooms: [
       { type: "Dormitory bed — middle-school students", price: "4,000 Ar per person" },
       { type: "Dormitory bed — lycée students", price: "5,000 Ar per person" },
