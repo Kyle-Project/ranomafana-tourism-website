@@ -445,10 +445,10 @@ const LISTING_TRANSLATIONS = {
     },
     "centrest-sejour": {
       "desc": {
-        "en": "Hotel at the entrance to Ranomafana village since 2000, with a welcome inspired by Tanala culture. Rooms and bungalows sit in landscaped gardens around a swimming pool, with massage, basketball and bocce courts, billiards, and a restaurant and lounge bar serving Malagasy and French food. Registered with the Ministry of Tourism.",
-        "fr": "Hôtel à l’entrée du village de Ranomafana depuis 2000, à l’accueil inspiré de la culture tanala. Chambres et bungalows dans des jardins aménagés autour d’une piscine, avec massages, terrains de basket et de pétanque, billard, et un restaurant et lounge-bar à la cuisine malgache et française. Enregistré auprès du ministère du Tourisme.",
-        "de": "Hotel am Ortseingang von Ranomafana seit 2000, mit einem Empfang im Geist der Tanala-Kultur. Zimmer und Bungalows liegen in gepflegten Gärten um ein Schwimmbad, dazu Massagen, Basketball- und Boccia-Platz, Billard sowie Restaurant und Lounge-Bar mit madagassischer und französischer Küche. Beim Tourismusministerium registriert.",
-        "mg": "Hotely eo amin'ny fidirana ao an-tanànan'i Ranomafana nanomboka tamin'ny 2000, manana fandraisana vahiny aingam-panahy avy amin'ny kolontsaina tanala. Efitrano sy bungalow ao anaty zaridaina voakarakara manodidina dobo filomanosana, misy fanorana, kianja basikety sy petanka, biliara, ary trano fisakafoana sy bara manome sakafo malagasy sy frantsay. Voasoratra ao amin'ny Minisiteran'ny Fizahantany."
+        "en": "Hotel at the entrance to Ranomafana village since 2000, with a welcome inspired by Tanala culture. Its 34 rooms and bungalows sit in landscaped gardens around a swimming pool, with massage and wellness treatments, basketball and bocce courts, billiards, and a 70-seat restaurant and lounge bar serving Malagasy and French food. The hotel also has its own private park, the Domaine de Mahakajy, in the forest 9 km east of Ranomafana. Registered with the Ministry of Tourism.",
+        "fr": "Hôtel à l’entrée du village de Ranomafana depuis 2000, à l’accueil inspiré de la culture tanala. Ses 34 chambres et bungalows se trouvent dans des jardins aménagés autour d’une piscine, avec massages et soins bien-être, terrains de basket et de pétanque, billard, et un restaurant de 70 couverts avec lounge-bar, à la cuisine malgache et française. L’hôtel a aussi son propre parc privé, le Domaine de Mahakajy, en forêt, à 9 km à l’est de Ranomafana. Enregistré auprès du ministère du Tourisme.",
+        "de": "Hotel am Ortseingang von Ranomafana seit 2000, mit einem Empfang im Geist der Tanala-Kultur. Die 34 Zimmer und Bungalows liegen in gepflegten Gärten um ein Schwimmbad, dazu Massagen und Wellnessanwendungen, Basketball- und Boccia-Platz, Billard sowie ein Restaurant mit 70 Plätzen und Lounge-Bar mit madagassischer und französischer Küche. Zum Hotel gehört auch ein eigener Privatpark, die Domaine de Mahakajy, im Wald 9 km östlich von Ranomafana. Beim Tourismusministerium registriert.",
+        "mg": "Hotely eo amin'ny fidirana ao an-tanànan'i Ranomafana nanomboka tamin'ny 2000, manana fandraisana vahiny aingam-panahy avy amin'ny kolontsaina tanala. Efitrano sy bungalow 34 ao anaty zaridaina voakarakara manodidina dobo filomanosana, misy fanorana sy fikarakarana vatana, kianja basikety sy petanka, biliara, ary trano fisakafoana misy toerana 70 sy bara manome sakafo malagasy sy frantsay. Manana valan-javaboahary tsy miankina koa ny hotely, ny Domaine de Mahakajy, ao anaty ala, 9 km atsinanan'i Ranomafana. Voasoratra ao amin'ny Minisiteran'ny Fizahantany."
       },
       "price": {
         "en": "204,000–274,000 Ar / night",
@@ -504,10 +504,10 @@ const LISTING_TRANSLATIONS = {
         ]
       },
       "features": {
-        "en": ["Swimming pool and pool area", "Massage and wellness", "Basketball and bocce courts", "Billiards", "Restaurant and lounge bar", "Mahakajy private park"],
-        "fr": ["Piscine et espace détente", "Massages et bien-être", "Terrains de basket et de pétanque", "Billard", "Restaurant et lounge-bar", "Parc privé de Mahakajy"],
-        "de": ["Schwimmbad mit Liegebereich", "Massagen und Wellness", "Basketball- und Boccia-Platz", "Billard", "Restaurant und Lounge-Bar", "Privatpark Mahakajy"],
-        "mg": ["Dobo filomanosana sy ny manodidina azy", "Fanorana sy fahasalamana", "Kianja basikety sy petanka", "Biliara", "Trano fisakafoana sy bara", "Valan-javaboahary tsy miankina Mahakajy"]
+        "en": ["Swimming pool and pool area", "Massage and wellness", "Basketball and bocce courts", "Billiards", "Restaurant and lounge bar", "Mahakajy private park, 9 km east"],
+        "fr": ["Piscine et espace détente", "Massages et bien-être", "Terrains de basket et de pétanque", "Billard", "Restaurant et lounge-bar", "Parc privé de Mahakajy, à 9 km à l’est"],
+        "de": ["Schwimmbad mit Liegebereich", "Massagen und Wellness", "Basketball- und Boccia-Platz", "Billard", "Restaurant und Lounge-Bar", "Privatpark Mahakajy, 9 km östlich"],
+        "mg": ["Dobo filomanosana sy ny manodidina azy", "Fanorana sy fahasalamana", "Kianja basikety sy petanka", "Biliara", "Trano fisakafoana sy bara", "Valan-javaboahary tsy miankina Mahakajy, 9 km miantsinanana"]
       },
       "contact.note": {
         "en": "Contact the hotel directly to confirm availability.",
@@ -3206,16 +3206,16 @@ const LISTING_TRANSLATIONS = {
         "mg": "Trano fisakafoan'ny Centrest Hôtel"
       },
       "desc": {
-        "en": "Hotel restaurant and lounge bar at the village entrance serving both Malagasy and French cuisine, open to non-residents.",
-        "fr": "Restaurant et lounge-bar d’hôtel à l’entrée du village, avec une cuisine malgache et française, ouvert aux clients extérieurs.",
-        "de": "Hotelrestaurant mit Lounge-Bar am Ortseingang, mit madagassischer und französischer Küche, auch für Gäste, die nicht im Hotel wohnen.",
-        "mg": "Trano fisakafoana sy bara ao amin'ny hotely eo amin'ny fidirana ao an-tanàna, manome sakafo malagasy sy frantsay, misokatra ho an'ny vahiny tsy matory ao."
+        "en": "A 70-seat hotel restaurant and lounge bar at the village entrance serving both Malagasy and French cuisine, open to non-residents.",
+        "fr": "Restaurant d’hôtel de 70 couverts avec lounge-bar, à l’entrée du village, avec une cuisine malgache et française, ouvert aux clients extérieurs.",
+        "de": "Hotelrestaurant mit 70 Plätzen und Lounge-Bar am Ortseingang, mit madagassischer und französischer Küche, auch für Gäste, die nicht im Hotel wohnen.",
+        "mg": "Trano fisakafoana misy toerana 70 sy bara ao amin'ny hotely eo amin'ny fidirana ao an-tanàna, manome sakafo malagasy sy frantsay, misokatra ho an'ny vahiny tsy matory ao."
       },
       "highlights": {
-        "en": ["Malagasy and French menu", "Lounge bar", "Village entrance"],
-        "fr": ["Carte malgache et française", "Lounge-bar", "À l’entrée du village"],
-        "de": ["Madagassische und französische Karte", "Lounge-Bar", "Am Ortseingang"],
-        "mg": ["Sakafo malagasy sy frantsay", "Bara", "Eo amin'ny fidirana ao an-tanàna"]
+        "en": ["Malagasy and French menu", "70 seats", "Lounge bar", "Village entrance"],
+        "fr": ["Carte malgache et française", "70 couverts", "Lounge-bar", "À l’entrée du village"],
+        "de": ["Madagassische und französische Karte", "70 Plätze", "Lounge-Bar", "Am Ortseingang"],
+        "mg": ["Sakafo malagasy sy frantsay", "Toerana 70", "Bara", "Eo amin'ny fidirana ao an-tanàna"]
       },
       "meals": {
         "en": ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: from 35,000 Ar"],
@@ -4664,83 +4664,241 @@ const LISTING_TRANSLATIONS = {
     },
     "mahakaty-reserve": {
       "desc": {
-        "en": "A forest reserve with a painted welcome stone at its gate: “La Nature est là !” (nature is here). A log-cabin reception and a gravel courtyard lead through a wooden gateway into the trees, where a trail of stone steps climbs to a view over a river running through rocky rapids. A sign by the road also lists a pool and snack bar, a children's play area and a picnic area. Open every day from 08:00 to 15:30.",
-        "fr": "Une réserve forestière dont l’entrée est marquée par une pierre d’accueil peinte : « La Nature est là ! ». Un accueil en rondins et une cour de gravier mènent, par un portail en bois, sous les arbres, où un sentier de marches de pierre monte jusqu’à une vue sur une rivière qui file entre des rapides rocheux. Un panneau au bord de la route annonce aussi une piscine et un snack, une aire de jeux pour enfants et une aire de pique-nique. Ouvert tous les jours de 8 h à 15 h 30.",
-        "de": "Ein Waldreservat mit einem bemalten Begrüßungsstein am Tor: „La Nature est là !“ (Die Natur ist da). Vom Empfang im Blockhaus und einem Kieshof führt ein Holztor unter die Bäume, wo ein Pfad aus Steinstufen zu einem Blick auf einen Fluss mit felsigen Stromschnellen hinaufführt. Ein Schild an der Straße nennt außerdem ein Schwimmbad mit Snackbar, einen Kinderspielplatz und einen Picknickplatz. Täglich von 8:00 bis 15:30 Uhr geöffnet.",
-        "mg": "Tahiry ala misy vato fandraisana voaloko eo am-bavahadiny: « La Nature est là ! » (eto ny zavaboahary). Avy amin'ny fandraisana vahiny vita amin'ny vatan-kazo sy tokotany feno vatokely, misy vavahady hazo miditra any ambanin'ny hazo, ary lalankely misy tohatra vato miakatra mankany amin'ny toerana ahitana renirano mikoriana amin'ny riandrano kely be vato. Misy takelaka eo amoron-dalana milaza koa fa misy dobo filomanosana sy toeram-pisakafoana maivana, toerana filalaovan'ny ankizy ary toerana fanaovana pique-nique. Misokatra isan'andro, amin'ny 8 ora maraina ka hatramin'ny 3 ora sy sasany hariva."
+        "en": "Centrest Hôtel’s private 7-hectare estate in the forest, 9 km east of Ranomafana, for a day out with family, friends or colleagues. A log-cabin reception and a gravel courtyard lead through a wooden gateway into the nature park, where a trail of stone steps climbs to a view over a river running through rocky rapids. There is also a freshwater pool with a white-sand beach, a children’s play area and picnic chalets, and the sign by the road lists a snack bar. The estate hosts weddings, birthdays and team outings: call for a quote. Its ecolodge bungalows are due to open in April 2027.",
+        "fr": "Le domaine privé du Centrest Hôtel : 7 hectares en forêt, à 9 km à l’est de Ranomafana, pour une journée en famille, entre amis ou entre collègues. Un accueil en rondins et une cour de gravier mènent, par un portail en bois, au parc naturel, où un sentier de marches de pierre monte jusqu’à une vue sur une rivière qui file entre des rapides rocheux. On y trouve aussi une piscine d’eau fraîche avec une plage de sable blanc, une aire de jeux pour enfants et des chalets de pique-nique ; le panneau au bord de la route annonce un snack. Le domaine accueille mariages, anniversaires et sorties d’équipe : appelez pour un devis. L’ouverture de ses bungalows écolodges est prévue en avril 2027.",
+        "de": "Das private, 7 Hektar große Gelände des Centrest Hôtel im Wald, 9 km östlich von Ranomafana, für einen Tag mit Familie, Freunden oder Kollegen. Vom Empfang im Blockhaus und einem Kieshof führt ein Holztor in den Naturpark, wo ein Pfad aus Steinstufen zu einem Blick auf einen Fluss mit felsigen Stromschnellen hinaufführt. Dazu kommen ein Süßwasserbecken mit weißem Sandstrand, ein Kinderspielplatz und Picknickhütten; das Schild an der Straße nennt auch eine Snackbar. Hochzeiten, Geburtstage und Teamausflüge sind möglich: Angebot telefonisch anfragen. Die Ecolodge-Bungalows sollen im April 2027 öffnen.",
+        "mg": "Toerana tsy miankina an'ny Centrest Hôtel, mirefy 7 hektara ao anaty ala, 9 km atsinanan'i Ranomafana, ho an'ny fianakaviana, ny namana na ny mpiara-miasa. Avy amin'ny fandraisana vahiny vita amin'ny vatan-kazo sy tokotany feno vatokely, misy vavahady hazo miditra ao amin'ny valan-javaboahary, ary lalankely misy tohatra vato miakatra mankany amin'ny toerana ahitana renirano mikoriana amin'ny riandrano kely be vato. Misy koa dobo filomanosana rano mangatsiatsiaka misy torapasika fotsy, toerana filalaovan'ny ankizy ary trano kely fanaovana pique-nique; milaza toeram-pisakafoana maivana koa ny takelaka eo amoron-dalana. Mandray mariazy, tsingerintaona nahaterahana ary fivoahan'ny mpiara-miasa: antsoy raha hangataka vinavinam-bidy. Kasaina hisokatra amin'ny Aprily 2027 ny bungalow écolodge ao aminy."
       },
       "price": {
-        "en": "Ask at the reception for entry and guide rates",
-        "fr": "Renseignez-vous à l’accueil pour les droits d’entrée et les tarifs des guides",
-        "de": "Eintritts- und Guidepreise am Empfang erfragen",
-        "mg": "Manontania any amin'ny fandraisana vahiny momba ny saran'ny fidirana sy ny mpitarika"
+        "en": "Park visit 30,000 Ar (residents 5,000 Ar) · pool 20,000 Ar (residents 10,000 Ar) · picnic 10,000 Ar (residents 5,000 Ar), per person",
+        "fr": "Visite du parc 30 000 Ar (résidents 5 000 Ar) · piscine 20 000 Ar (résidents 10 000 Ar) · pique-nique 10 000 Ar (résidents 5 000 Ar), par personne",
+        "de": "Parkbesuch 30.000 Ar (Einwohner 5.000 Ar) · Pool 20.000 Ar (Einwohner 10.000 Ar) · Picknick 10.000 Ar (Einwohner 5.000 Ar), pro Person",
+        "mg": "Fitsidihana ny valan-javaboahary 30 000 Ar (mponina 5 000 Ar) · dobo filomanosana 20 000 Ar (mponina 10 000 Ar) · pique-nique 10 000 Ar (mponina 5 000 Ar), isan'olona"
+      },
+      "entryFees": {
+        "en": [
+          {
+            "for": "intl",
+            "who": "Park visit, foreign visitor",
+            "price": "30,000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Pool, foreign visitor",
+            "price": "20,000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Picnic, foreign visitor",
+            "price": "10,000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Park access for foreign researchers and photographers",
+            "price": "50,000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Park visit, resident",
+            "price": "5,000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Pool, resident",
+            "price": "10,000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Picnic, resident",
+            "price": "5,000 Ar"
+          }
+        ],
+        "fr": [
+          {
+            "for": "intl",
+            "who": "Visite du parc, visiteur étranger",
+            "price": "30 000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Piscine, visiteur étranger",
+            "price": "20 000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Pique-nique, visiteur étranger",
+            "price": "10 000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Accès au parc, chercheurs et photographes étrangers",
+            "price": "50 000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Visite du parc, résident",
+            "price": "5 000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Piscine, résident",
+            "price": "10 000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Pique-nique, résident",
+            "price": "5 000 Ar"
+          }
+        ],
+        "de": [
+          {
+            "for": "intl",
+            "who": "Parkbesuch, ausländische Gäste",
+            "price": "30.000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Pool, ausländische Gäste",
+            "price": "20.000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Picknick, ausländische Gäste",
+            "price": "10.000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Parkzugang für ausländische Forscher und Fotografen",
+            "price": "50.000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Parkbesuch, Einwohner",
+            "price": "5.000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Pool, Einwohner",
+            "price": "10.000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Picknick, Einwohner",
+            "price": "5.000 Ar"
+          }
+        ],
+        "mg": [
+          {
+            "for": "intl",
+            "who": "Fitsidihana ny valan-javaboahary, mpitsidika avy any ivelany",
+            "price": "30 000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Dobo filomanosana, mpitsidika avy any ivelany",
+            "price": "20 000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Pique-nique, mpitsidika avy any ivelany",
+            "price": "10 000 Ar"
+          },
+          {
+            "for": "intl",
+            "who": "Fidirana amin'ny valan-javaboahary, mpikaroka sy mpaka sary avy any ivelany",
+            "price": "50 000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Fitsidihana ny valan-javaboahary, mponina",
+            "price": "5 000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Dobo filomanosana, mponina",
+            "price": "10 000 Ar"
+          },
+          {
+            "for": "mg",
+            "who": "Pique-nique, mponina",
+            "price": "5 000 Ar"
+          }
+        ]
       },
       "tips": {
         "en": [
-          "Open 08:00–15:30, seven (7) days a week (the sign at the reception)",
-          "Ask at the reception for entry and guide rates",
+          "Open every day, 07:00–17:00",
+          "9 km from Ranomafana, heading east",
+          "Resident school and student groups of 30 or more pay a reduced rate",
+          "Call ahead to book or to ask for a quote for an event",
           "Wear shoes with grip: the trail has stone steps under fallen leaves"
         ],
         "fr": [
-          "Ouvert de 8 h à 15 h 30, sept jours sur sept (panneau de l’accueil)",
-          "Renseignez-vous à l’accueil pour les droits d’entrée et les tarifs des guides",
+          "Ouvert tous les jours, de 7 h à 17 h",
+          "À 9 km de Ranomafana, en direction de l’est",
+          "Tarif réduit pour les groupes scolaires et étudiants résidents, à partir de 30 personnes",
+          "Appelez pour réserver ou demander un devis pour un événement",
           "Portez des chaussures qui accrochent : le sentier a des marches de pierre sous les feuilles mortes"
         ],
         "de": [
-          "Täglich 8:00–15:30 Uhr geöffnet (Schild am Empfang)",
-          "Eintritts- und Guidepreise am Empfang erfragen",
+          "Täglich 7:00–17:00 Uhr geöffnet",
+          "9 km von Ranomafana, Richtung Osten",
+          "Ermäßigung für einheimische Schul- und Studentengruppen ab 30 Personen",
+          "Für Reservierungen oder ein Angebot für eine Feier vorher anrufen",
           "Schuhe mit gutem Profil tragen: Der Pfad hat Steinstufen unter Falllaub"
         ],
         "mg": [
-          "Misokatra 8 ora – 3 ora sy sasany, isan'andro (araka ny takelaka eo amin'ny fandraisana)",
-          "Manontania any amin'ny fandraisana vahiny momba ny saran'ny fidirana sy ny mpitarika",
+          "Misokatra isan'andro, 7 ora maraina – 5 ora hariva",
+          "9 km miala an'i Ranomafana, miantsinanana",
+          "Misy fihenam-bidy ho an'ny vondrona mpianatra mponina, 30 olona no ho miakatra",
+          "Miantsoa mialoha raha hamandrika na hangataka vinavinam-bidy ho an'ny lanonana",
           "Manaova kiraro tsy mampisolafaka: misy tohatra vato ambanin'ny ravina maina ny lalankely"
         ]
       },
       "gallery[].alt": {
         "en": [
-          "A river running through rocky rapids below forested hills, seen from the trail, Mahakajy Reserve",
-          "The hand-painted sign by the road: “Mahakajy · Parc Naturel · Piscine et Snack”, with a play area and picnic area, Mahakajy Reserve",
-          "The painted welcome stone at the gate: “La Nature est là ! Mahakajy Reserve”, Mahakajy Reserve",
-          "The entrance drive between two carved, tree-shaped posts, with a dog in front, Mahakajy Reserve",
-          "The paved drive in, between the carved tree-shaped posts and tall trees, Mahakajy Reserve",
-          "The log-cabin reception, with its “Accueil” sign and opening hours, Mahakajy Reserve",
-          "Crossing the gravel courtyard to the wooden gateway into the forest, Mahakajy Reserve",
-          "The wooden gateway into the forest, with its “Entrée Parc” sign, Mahakajy Reserve",
-          "A trail of stone steps under fallen leaves through the forest, Mahakajy Reserve"
+          "A river running through rocky rapids below forested hills, seen from the trail, Domaine de Mahakajy",
+          "The hand-painted sign by the road: “Mahakajy · Parc Naturel · Piscine et Snack”, with a play area and picnic area, Domaine de Mahakajy",
+          "The painted welcome stone at the gate: “La Nature est là ! Mahakajy Reserve”, Domaine de Mahakajy",
+          "A white 4x4 coming down the paved drive to the gate, between the tree-shaped posts, Domaine de Mahakajy",
+          "The paved drive in, between the carved tree-shaped posts and tall trees, Domaine de Mahakajy",
+          "The log-cabin reception, with its “Accueil” sign, Domaine de Mahakajy",
+          "Crossing the gravel courtyard to the wooden gateway into the forest, Domaine de Mahakajy",
+          "The wooden gateway into the forest, with its “Entrée Parc” sign, Domaine de Mahakajy",
+          "A trail of stone steps under fallen leaves through the forest, Domaine de Mahakajy"
         ],
         "fr": [
-          "Une rivière qui file entre des rapides rocheux sous des collines boisées, vue depuis le sentier, réserve de Mahakajy",
-          "Le panneau peint à la main au bord de la route : « Mahakajy · Parc Naturel · Piscine et Snack », avec aire de jeux et aire de pique-nique, réserve de Mahakajy",
-          "La pierre d’accueil peinte à l’entrée : « La Nature est là ! Mahakajy Reserve », réserve de Mahakajy",
-          "L’allée d’entrée entre deux poteaux sculptés en forme d’arbre, un chien devant, réserve de Mahakajy",
-          "L’allée pavée d’entrée, encadrée des poteaux sculptés en forme d’arbre et de grands arbres, réserve de Mahakajy",
-          "L’accueil en rondins, avec son enseigne « Accueil » et ses horaires d’ouverture, réserve de Mahakajy",
-          "La traversée de la cour de gravier jusqu’au portail en bois qui ouvre sur la forêt, réserve de Mahakajy",
-          "Le portail en bois qui ouvre sur la forêt, avec son panneau « Entrée Parc », réserve de Mahakajy",
-          "Un sentier de marches de pierre sous les feuilles mortes, à travers la forêt, réserve de Mahakajy"
+          "Une rivière qui file entre des rapides rocheux sous des collines boisées, vue depuis le sentier, Domaine de Mahakajy",
+          "Le panneau peint à la main au bord de la route : « Mahakajy · Parc Naturel · Piscine et Snack », avec aire de jeux et aire de pique-nique, Domaine de Mahakajy",
+          "La pierre d’accueil peinte à l’entrée : « La Nature est là ! Mahakajy Reserve », Domaine de Mahakajy",
+          "Un 4x4 blanc sur l’allée pavée, au portail encadré de poteaux en forme d’arbre, Domaine de Mahakajy",
+          "L’allée pavée d’entrée, encadrée des poteaux sculptés en forme d’arbre et de grands arbres, Domaine de Mahakajy",
+          "L’accueil en rondins, avec son enseigne « Accueil », Domaine de Mahakajy",
+          "La traversée de la cour de gravier jusqu’au portail en bois qui ouvre sur la forêt, Domaine de Mahakajy",
+          "Le portail en bois qui ouvre sur la forêt, avec son panneau « Entrée Parc », Domaine de Mahakajy",
+          "Un sentier de marches de pierre sous les feuilles mortes, à travers la forêt, Domaine de Mahakajy"
         ],
         "de": [
-          "Ein Fluss, der unter bewaldeten Hügeln durch felsige Stromschnellen läuft, vom Pfad aus gesehen, Reservat Mahakajy",
-          "Das handgemalte Schild an der Straße: „Mahakajy · Parc Naturel · Piscine et Snack“, dazu Spielplatz und Picknickplatz, Reservat Mahakajy",
-          "Der bemalte Begrüßungsstein am Tor: „La Nature est là ! Mahakajy Reserve“, Reservat Mahakajy",
-          "Die Einfahrt zwischen zwei geschnitzten, baumförmigen Pfosten, davor ein Hund, Reservat Mahakajy",
-          "Der gepflasterte Weg hinein, zwischen den geschnitzten, baumförmigen Pfosten und hohen Bäumen, Reservat Mahakajy",
-          "Der Empfang im Blockhaus mit seinem Schild „Accueil“ und den Öffnungszeiten, Reservat Mahakajy",
-          "Über den Kieshof zum Holztor in den Wald, Reservat Mahakajy",
-          "Das Holztor in den Wald mit seinem Schild „Entrée Parc“, Reservat Mahakajy",
-          "Ein Pfad aus Steinstufen unter Falllaub durch den Wald, Reservat Mahakajy"
+          "Ein Fluss, der unter bewaldeten Hügeln durch felsige Stromschnellen läuft, vom Pfad aus gesehen, Domaine de Mahakajy",
+          "Das handgemalte Schild an der Straße: „Mahakajy · Parc Naturel · Piscine et Snack“, dazu Spielplatz und Picknickplatz, Domaine de Mahakajy",
+          "Der bemalte Begrüßungsstein am Tor: „La Nature est là ! Mahakajy Reserve“, Domaine de Mahakajy",
+          "Ein weißer Geländewagen auf der gepflasterten Einfahrt am Tor mit den baumförmigen Pfosten, Domaine de Mahakajy",
+          "Der gepflasterte Weg hinein, zwischen den geschnitzten, baumförmigen Pfosten und hohen Bäumen, Domaine de Mahakajy",
+          "Der Empfang im Blockhaus mit seinem Schild „Accueil“, Domaine de Mahakajy",
+          "Über den Kieshof zum Holztor in den Wald, Domaine de Mahakajy",
+          "Das Holztor in den Wald mit seinem Schild „Entrée Parc“, Domaine de Mahakajy",
+          "Ein Pfad aus Steinstufen unter Falllaub durch den Wald, Domaine de Mahakajy"
         ],
         "mg": [
-          "Renirano mikoriana amin'ny riandrano kely be vato eo ambanin'ny havoana misy ala, hita avy eo amin'ny lalankely, Tahiry Mahakajy",
-          "Ny takelaka voaloko tanana eo amoron-dalana: « Mahakajy · Parc Naturel · Piscine et Snack », misy toerana filalaovana sy toerana fanaovana pique-nique, Tahiry Mahakajy",
-          "Ny vato fandraisana voaloko eo am-bavahady: « La Nature est là ! Mahakajy Reserve », Tahiry Mahakajy",
-          "Ny lalana fidirana eo anelanelan'ny andry roa voasokitra endrika hazo, misy alika eo aloha, Tahiry Mahakajy",
-          "Ny lalana voarafitra vato miditra, eo anelanelan'ny andry voasokitra endrika hazo sy hazo avo, Tahiry Mahakajy",
-          "Ny fandraisana vahiny vita amin'ny vatan-kazo, misy ny takelaka « Accueil » sy ny ora fisokafana, Tahiry Mahakajy",
-          "Mamakivaky ny tokotany feno vatokely mankany amin'ny vavahady hazo miditra any anaty ala, Tahiry Mahakajy",
-          "Ny vavahady hazo miditra any anaty ala, misy ny takelaka « Entrée Parc », Tahiry Mahakajy",
-          "Lalankely misy tohatra vato ambanin'ny ravina maina, mamakivaky ny ala, Tahiry Mahakajy"
+          "Renirano mikoriana amin'ny riandrano kely be vato eo ambanin'ny havoana misy ala, hita avy eo amin'ny lalankely, Domaine de Mahakajy",
+          "Ny takelaka voaloko tanana eo amoron-dalana: « Mahakajy · Parc Naturel · Piscine et Snack », misy toerana filalaovana sy toerana fanaovana pique-nique, Domaine de Mahakajy",
+          "Ny vato fandraisana voaloko eo am-bavahady: « La Nature est là ! Mahakajy Reserve », Domaine de Mahakajy",
+          "Fiarakodia 4x4 fotsy eo amin'ny lalana voarafitra vato, eo am-bavahady misy andry endrika hazo, Domaine de Mahakajy",
+          "Ny lalana voarafitra vato miditra, eo anelanelan'ny andry voasokitra endrika hazo sy hazo avo, Domaine de Mahakajy",
+          "Ny fandraisana vahiny vita amin'ny vatan-kazo, misy ny takelaka « Accueil », Domaine de Mahakajy",
+          "Mamakivaky ny tokotany feno vatokely mankany amin'ny vavahady hazo miditra any anaty ala, Domaine de Mahakajy",
+          "Ny vavahady hazo miditra any anaty ala, misy ny takelaka « Entrée Parc », Domaine de Mahakajy",
+          "Lalankely misy tohatra vato ambanin'ny ravina maina, mamakivaky ny ala, Domaine de Mahakajy"
         ]
       }
     },
@@ -6637,6 +6795,38 @@ const LISTING_TRANSLATIONS = {
         "fr": "Les cérémonies ancestrales de retournement des morts des hautes terres. Ce sont des événements familiaux privés — n’y assistez que sur véritable invitation.",
         "de": "Die Ahnenzeremonien des Hochlands, bei denen die Gebeine der Toten umgebettet werden. Es sind private Familienfeste – gehen Sie nur hin, wenn Sie wirklich eingeladen sind.",
         "mg": "Ny lanonana famadihana razana any afovoan-tany. Fotoana ara-pianakaviana manokana ireo — aza manatrika raha tsy tena nasaina."
+      }
+    },
+    "mahakajy-ecolodge-opening": {
+      "title": {
+        "en": "Mahakajy Ecolodge Bungalows Open",
+        "fr": "Ouverture des bungalows écolodges de Mahakajy",
+        "de": "Eröffnung der Ecolodge-Bungalows in Mahakajy",
+        "mg": "Fisokafan'ny bungalow écolodge ao Mahakajy"
+      },
+      "dayBadge": {
+        "en": "APR",
+        "fr": "AVR",
+        "de": "APR",
+        "mg": "APR"
+      },
+      "monthBadge": {
+        "en": "2027",
+        "fr": "2027",
+        "de": "2027",
+        "mg": "2027"
+      },
+      "whenLabel": {
+        "en": "April 2027 · Domaine de Mahakajy, 9 km east of Ranomafana",
+        "fr": "Avril 2027 · Domaine de Mahakajy, à 9 km à l’est de Ranomafana",
+        "de": "April 2027 · Domaine de Mahakajy, 9 km östlich von Ranomafana",
+        "mg": "Aprily 2027 · Domaine de Mahakajy, 9 km atsinanan'i Ranomafana"
+      },
+      "desc": {
+        "en": "Very soon, in April, the Domaine de Mahakajy opens its ecolodge bungalows on its forest estate. For information and bookings, call +261 34 43 972 13.",
+        "fr": "Très très bientôt, au mois d’avril, l’ouverture des bungalows écolodges du Domaine de Mahakajy, au cœur de la forêt. Renseignements et réservations : +261 34 43 972 13.",
+        "de": "Schon bald, im April, eröffnet die Domaine de Mahakajy ihre Ecolodge-Bungalows auf ihrem Waldgelände. Auskunft und Reservierung: +261 34 43 972 13.",
+        "mg": "Tsy ho ela, amin'ny volana Aprily, dia hisokatra ny bungalow écolodge ao amin'ny Domaine de Mahakajy, ao anaty ala. Fanazavana sy famandrihana: +261 34 43 972 13."
       }
     },
     "trail-ranomafana": {

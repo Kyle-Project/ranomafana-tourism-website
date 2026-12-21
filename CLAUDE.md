@@ -849,7 +849,7 @@ listings — was written without a native speaker and should be checked by one.
 
 ## Current state
 
-24 stays · 15 restaurants · 18 things to do · 6 itineraries · 9 events · 10 blog
+24 stays · 15 restaurants · 18 things to do · 6 itineraries · 10 events · 10 blog
 seeds. **Birdwatching** (`do`, slug `birdwatching`, 23 Oct 2026) is built only from
 facts on the park listing (125 species, Vohiparara, the specialist guide fee): when
 the park's guide fees change in January 2027, change its `price` too. All 24 stays are verified, against published sources or on Kyle's
@@ -932,6 +932,13 @@ Kyle's other photos of 26 October 2026 (WhatsApp copies, used as received):
   On 1 Nov 2026 Kyle sent three more (nine in all): the roadside sign, the paved drive
   in, and the "Entrée Parc" gateway. The sign lists a pool and snack bar, a children's
   play area and a picnic area, which the description now repeats.
+  **On 21 Dec 2026 it became "Domaine de Mahakajy"** (its own name, from the sheet it sent via
+  Kyle), now `verified: true`: 7 ha, 9 km east, open 07:00–17:00 every day (this replaces the
+  faded sign's 08:00–15:30), +261 34 43 972 13, and its fees as `entryFees` (its "residents"
+  rate shows under the Malagasy button). A gate photo with a 4x4 (`mahakaty-reserve-gate.jpg`)
+  replaced the one with a dog, taken off at Kyle's request (file in `photo-originals/2026-12-08
+  Removed from site/`); don't add it back. Its ecolodge bungalows open in April 2027: a one-off
+  `eventData` row, `mahakajy-ecolodge-opening`. Once they open, remove that row and add a stay.
 - **Ambohimagneva Community Reserve** (renamed from "VOI Ambohimagneva Community Reserve"
   on 10 Dec 2026, Kyle; the VOI that runs it is **VOI An-tsaha Magneva Miray**, named in its
   description and the "How a VOI Works" story). Slug `voi-ambohimagneva` and the
@@ -1002,7 +1009,7 @@ Kyle's photos of 1 November 2026 (used as received):
   whether Centrest runs the Mahakajy Reserve. On 12 Dec 2026 the hotel wrote (via Kyle): its
   name is Centrest Hôtel, not Centrest Séjour Hôtel, and contact@centrest-sejour.com is its
   only email, so centrestsejour@gmail.com is gone; don't add it back. On 16 Dec 2026 it wrote that +261 38 60 594 02 is its only reservation number and +261 34 16 524 33 no longer works: don't add that back either. Slugs and photo files
-  keep `centrest-sejour`, because the links are online. It will send new photos.
+  keep `centrest-sejour`, because the links are online. It will send new photos. On 21 Dec 2026 its new presentation text (via Kyle) added 34 rooms and bungalows, 70 restaurant seats, and that Mahakajy is its own private park, 9 km east; it gave no prices.
 
 Kyle's photos of 3 November 2026 (Kyle: "choose the best while removing duplicates or
 distracting photos"): **Cristo Hotel** has ten of his 22, the sign before the yellow
@@ -1257,7 +1264,7 @@ October 2026): 10,000 Ar / residents 2,000 Ar, pool closed Tuesdays. It has **no
 details of its own** — never fill them with Hotel Thermal's, which is what the site
 did until 11 October 2026.
 
-Open editorial work is tracked in `PHOTO-AND-DATA-GAPS.md`: 8 unconfirmed listings,
+Open editorial work is tracked in `PHOTO-AND-DATA-GAPS.md`: 7 unconfirmed listings,
 16 entries awaiting a real photograph (66 individual photo slots, all pre-wired),
 and the conflicts listed in its section 0. The placeholder team profiles were removed
 from the Contact page on 2 Dec 2026 (it is PCDT-R only now). Kyle's notes had headings for a donation link and a town map with no

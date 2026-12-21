@@ -264,8 +264,8 @@ const stayData = [
     wifiNote: "Free, throughout the hotel",
     verified: true,
     asOf: "2026-11",
-    sourceNote: "Rates, meals, facilities, rating, the +261 38 60 594 02 phone, WhatsApp (+33 7 88 68 49 25) and contact@centrest-sejour.com from the hotel's own description (Kyle, 1 Nov 2026), with its 12 photos (used as received). It replaces the rates in Kyle's notes of 11 Oct 2026 (165,000–220,000 Ar, breakfast 25,000–30,000 Ar, meals from 40,000 Ar), which also said 'breakfast included': the hotel's description prices breakfast separately and doesn't say it is included, so that line was taken off. 12 Dec 2026, the hotel via Kyle: its name is Centrest Hôtel (not Centrest Séjour Hôtel) and its only email is contact@centrest-sejour.com, so centrestsejour@gmail.com was removed. 16 Dec 2026, the hotel via Kyle: +261 38 60 594 02 is its only reservation number; +261 34 16 524 33 no longer works and was removed. The description's Facebook link is a bare facebook.com address, so the earlier page is kept. Its facilities list includes 'Mahakajy Private Park' (see the Mahakajy Reserve listing).",
-    desc: "Hotel at the entrance to Ranomafana village since 2000, with a welcome inspired by Tanala culture. Rooms and bungalows sit in landscaped gardens around a swimming pool, with massage, basketball and bocce courts, billiards, and a restaurant and lounge bar serving Malagasy and French food. Registered with the Ministry of Tourism.",
+    sourceNote: "Rates, meals, facilities, rating, the +261 38 60 594 02 phone, WhatsApp (+33 7 88 68 49 25) and contact@centrest-sejour.com from the hotel's own description (Kyle, 1 Nov 2026), with its 12 photos (used as received). It replaces the rates in Kyle's notes of 11 Oct 2026 (165,000–220,000 Ar, breakfast 25,000–30,000 Ar, meals from 40,000 Ar), which also said 'breakfast included': the hotel's description prices breakfast separately and doesn't say it is included, so that line was taken off. 12 Dec 2026, the hotel via Kyle: its name is Centrest Hôtel (not Centrest Séjour Hôtel) and its only email is contact@centrest-sejour.com, so centrestsejour@gmail.com was removed. 16 Dec 2026, the hotel via Kyle: +261 38 60 594 02 is its only reservation number; +261 34 16 524 33 no longer works and was removed. The description's Facebook link is a bare facebook.com address, so the earlier page is kept. Its facilities list includes 'Mahakajy Private Park' (see the Mahakajy Reserve listing). 21 Dec 2026, the hotel's new presentation text via Kyle: 34 rooms and bungalows, 70-seat restaurant, massage and wellness treatments, and the Domaine de Mahakajy as its own private park ('notre parc privé'), about 9 km east of Ranomafana; '26 years' matches the 2000 opening. It gives no prices, so the rates are still those of 1 Nov 2026.",
+    desc: "Hotel at the entrance to Ranomafana village since 2000, with a welcome inspired by Tanala culture. Its 34 rooms and bungalows sit in landscaped gardens around a swimming pool, with massage and wellness treatments, basketball and bocce courts, billiards, and a 70-seat restaurant and lounge bar serving Malagasy and French food. The hotel also has its own private park, the Domaine de Mahakajy, in the forest 9 km east of Ranomafana. Registered with the Ministry of Tourism.",
     rooms: [
       { type: "Double or twin room", price: "204,000 Ar" },
       { type: "Double or twin bungalow", price: "224,000 Ar" },
@@ -273,7 +273,7 @@ const stayData = [
       { type: "Family room (1 double + 2 single beds)", price: "274,000 Ar" }
     ],
     meals: ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: from 35,000 Ar"],
-    features: ["Swimming pool and pool area", "Massage and wellness", "Basketball and bocce courts", "Billiards", "Restaurant and lounge bar", "Mahakajy private park"],
+    features: ["Swimming pool and pool area", "Massage and wellness", "Basketball and bocce courts", "Billiards", "Restaurant and lounge bar", "Mahakajy private park, 9 km east"],
     gallery: [
       { src: "images/centrest-sejour-panorama.jpg", alt: "Centrest Hôtel's gardens behind its name wall, with misty forested hills" },
       { src: "images/centrest-sejour-reception.jpg", alt: "Reception and courtyard at Centrest Hôtel" },
@@ -1125,8 +1125,8 @@ const eatData = [
     price: "$$",
     img: "images/centrest-sejour-restaurant-bar.jpg",
     verified: true,
-    desc: "Hotel restaurant and lounge bar at the village entrance serving both Malagasy and French cuisine, open to non-residents.",
-    highlights: ["Malagasy and French menu", "Lounge bar", "Village entrance"],
+    desc: "A 70-seat hotel restaurant and lounge bar at the village entrance serving both Malagasy and French cuisine, open to non-residents.",
+    highlights: ["Malagasy and French menu", "70 seats", "Lounge bar", "Village entrance"],
     meals: ["Breakfast: 40,000 Ar continental, 45,000 Ar American", "Lunch or dinner: from 35,000 Ar"],
     contact: { phone: "+261 38 60 594 02", whatsapp: "+33 7 88 68 49 25", email: "contact@centrest-sejour.com", website: "", social: "https://www.facebook.com/profile.php?id=61579310794179", note: "" }
   },
@@ -1539,32 +1539,41 @@ const doData = [
   },
   {
     slug: "mahakaty-reserve",
-    name: "Mahakajy Reserve",
+    name: "Domaine de Mahakajy",
     category: "Nature reserve",
-    price: "Ask at the reception for entry and guide rates",
+    price: "Park visit 30,000 Ar (residents 5,000 Ar) · pool 20,000 Ar (residents 10,000 Ar) · picnic 10,000 Ar (residents 5,000 Ar), per person",
     rating: "\u2014",
     duration: "",
     status: "open",
     img: "images/mahakaty-reserve-river-view.jpg",
-    verified: false,
+    verified: true,
     photoNeeded: false,
-    asOf: "2026-10",
+    asOf: "2026-12",
     mapPin: "-21.2794454,47.530062",   // Google Maps' listing for the reserve; a name search finds other parks
-    sourceNote: "Added 26 Oct 2026 at Kyle's request, with his six photos of the same day (used as received). Name from the stone at its gate (\u201cLa Nature est l\u00e0 ! Mahakajy Reserve \u00b7 Bienvenue \u00b7 Welcome\u201d); first misread as 'Mahakaty' from the stylised J, corrected by Kyle on 1 Nov 2026 (the slug and photo file names keep the old spelling, as the listing's link was already online)). Opening hours read from the partly faded sign beside the reception door (\u201cHeure d'ouverture 8h \u00e0 15h 30mn 7j/7\u201d): confirm. Who runs it, entry and guide fees and contact details are not yet known: ask Kyle. Centrest Hôtel's own description (1 Nov 2026) lists 'Mahakajy Private Park' among its facilities, so it may be Centrest's. Three more photos from Kyle on 1 Nov 2026 (used as received): the roadside sign, which lists 'Parc Naturel, Piscine et Snack, Aire de Jeux Enfants, Aire de Pik Nik' (the source of the pool, snack bar, play area and picnic area in the description; the start of the last two lines is hidden by the hedge), the paved drive in, and the 'Entrée Parc' gateway. Map pin from Google Maps' own listing for the reserve (a park, plus code PGCJ+62F, near Kelilalina on the RN25; its photo shows the same rocky river, and it opens at 8 am like the sign), checked 27 Oct 2026: a Google search for the name plus 'Ranomafana Madagascar' found nothing and fell back on other parks, Andasibe's among them.",
-    desc: "A forest reserve with a painted welcome stone at its gate: “La Nature est là !” (nature is here). A log-cabin reception and a gravel courtyard lead through a wooden gateway into the trees, where a trail of stone steps climbs to a view over a river running through rocky rapids. A sign by the road also lists a pool and snack bar, a children's play area and a picnic area. Open every day from 08:00 to 15:30.",
-    tips: ["Open 08:00–15:30, seven (7) days a week (the sign at the reception)", "Ask at the reception for entry and guide rates", "Wear shoes with grip: the trail has stone steps under fallen leaves"],
-    gallery: [
-      { src: "images/mahakaty-reserve-river-view.jpg", alt: "A river running through rocky rapids below forested hills, seen from the trail, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-roadside-sign.jpg", alt: "The hand-painted sign by the road: “Mahakajy · Parc Naturel · Piscine et Snack”, with a play area and picnic area, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-sign.jpg", alt: "The painted welcome stone at the gate: “La Nature est là ! Mahakajy Reserve”, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-entrance.jpg", alt: "The entrance drive between two carved, tree-shaped posts, with a dog in front, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-entrance-path.jpg", alt: "The paved drive in, between the carved tree-shaped posts and tall trees, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-reception.jpg", alt: "The log-cabin reception, with its “Accueil” sign and opening hours, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-gateway.jpg", alt: "Crossing the gravel courtyard to the wooden gateway into the forest, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-entree-parc.jpg", alt: "The wooden gateway into the forest, with its “Entrée Parc” sign, Mahakajy Reserve" },
-      { src: "images/mahakaty-reserve-trail.jpg", alt: "A trail of stone steps under fallen leaves through the forest, Mahakajy Reserve" }
+    sourceNote: "Name (was 'Mahakajy Reserve'), size (7 ha), distance (9 km east), hours (07:00-17:00 every day, replacing 08:00-15:30 from the sign), fees, pool, picnic chalets, events and phone from the estate's own sheet, 'Domaine de Mahakajy.docx' (Kyle, 21 Dec 2026). The sheet doesn't say whether pool and picnic fees come on top of the park visit. Ecolodge bungalows opening in April from the estate's WhatsApp message of 19 Dec 2026, read as April 2027. The gate photo with a 4x4 (21 Dec 2026) replaced one with a dog, taken off at Kyle's request. Earlier: Added 26 Oct 2026 at Kyle's request, with his six photos of the same day (used as received). Name from the stone at its gate (\u201cLa Nature est l\u00e0 ! Mahakajy Reserve \u00b7 Bienvenue \u00b7 Welcome\u201d); first misread as 'Mahakaty' from the stylised J, corrected by Kyle on 1 Nov 2026 (the slug and photo file names keep the old spelling, as the listing's link was already online)). Opening hours read from the partly faded sign beside the reception door (\u201cHeure d'ouverture 8h \u00e0 15h 30mn 7j/7\u201d): confirm. Centrest Hôtel's own description (1 Nov 2026) lists 'Mahakajy Private Park' among its facilities, and its presentation text of 21 Dec 2026 calls the Domaine de Mahakajy 'notre parc privé' (our private park), so it is Centrest's. Three more photos from Kyle on 1 Nov 2026 (used as received): the roadside sign, which lists 'Parc Naturel, Piscine et Snack, Aire de Jeux Enfants, Aire de Pik Nik' (the source of the pool, snack bar, play area and picnic area in the description; the start of the last two lines is hidden by the hedge), the paved drive in, and the 'Entrée Parc' gateway. Map pin from Google Maps' own listing for the reserve (a park, plus code PGCJ+62F, near Kelilalina on the RN25; its photo shows the same rocky river, and it opens at 8 am like the sign), checked 27 Oct 2026: a Google search for the name plus 'Ranomafana Madagascar' found nothing and fell back on other parks, Andasibe's among them.",
+    desc: "Centrest Hôtel’s private 7-hectare estate in the forest, 9 km east of Ranomafana, for a day out with family, friends or colleagues. A log-cabin reception and a gravel courtyard lead through a wooden gateway into the nature park, where a trail of stone steps climbs to a view over a river running through rocky rapids. There is also a freshwater pool with a white-sand beach, a children’s play area and picnic chalets, and the sign by the road lists a snack bar. The estate hosts weddings, birthdays and team outings: call for a quote. Its ecolodge bungalows are due to open in April 2027.",
+    tips: ["Open every day, 07:00–17:00", "9 km from Ranomafana, heading east", "Resident school and student groups of 30 or more pay a reduced rate", "Call ahead to book or to ask for a quote for an event", "Wear shoes with grip: the trail has stone steps under fallen leaves"],
+    entryFees: [   // per person, from the estate's own sheet, Dec 2026; for: intl / mg drives the price switch ("mg" is its rate for residents)
+      { for: "intl", who: "Park visit, foreign visitor", price: "30,000 Ar" },
+      { for: "intl", who: "Pool, foreign visitor", price: "20,000 Ar" },
+      { for: "intl", who: "Picnic, foreign visitor", price: "10,000 Ar" },
+      { for: "intl", who: "Park access for foreign researchers and photographers", price: "50,000 Ar" },
+      { for: "mg", who: "Park visit, resident", price: "5,000 Ar" },
+      { for: "mg", who: "Pool, resident", price: "10,000 Ar" },
+      { for: "mg", who: "Picnic, resident", price: "5,000 Ar" }
     ],
-    contact: { phone: "", email: "", website: "", social: "" }
+    gallery: [
+      { src: "images/mahakaty-reserve-river-view.jpg", alt: "A river running through rocky rapids below forested hills, seen from the trail, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-roadside-sign.jpg", alt: "The hand-painted sign by the road: “Mahakajy · Parc Naturel · Piscine et Snack”, with a play area and picnic area, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-sign.jpg", alt: "The painted welcome stone at the gate: “La Nature est là ! Mahakajy Reserve”, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-gate.jpg", alt: "A white 4x4 coming down the paved drive to the gate, between the tree-shaped posts, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-entrance-path.jpg", alt: "The paved drive in, between the carved tree-shaped posts and tall trees, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-reception.jpg", alt: "The log-cabin reception, with its “Accueil” sign, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-gateway.jpg", alt: "Crossing the gravel courtyard to the wooden gateway into the forest, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-entree-parc.jpg", alt: "The wooden gateway into the forest, with its “Entrée Parc” sign, Domaine de Mahakajy" },
+      { src: "images/mahakaty-reserve-trail.jpg", alt: "A trail of stone steps under fallen leaves through the forest, Domaine de Mahakajy" }
+    ],
+    contact: { phone: "+261 34 43 972 13", email: "", website: "", social: "" }
   },
   {
     slug: "night-walk",
@@ -2097,6 +2106,21 @@ const eventData = [
     months: [4, 5],
     verified: true,
     desc: "The celebration of the first rice of the season, with church services and communal feasts across the surrounding countryside.",
+    date: null
+  },
+  {
+    // Announced by the estate (WhatsApp, 19 Dec 2026): "au mois d'avril",
+    // read as April 2027. A one-off: remove it once the bungalows are open, and add them to
+    // stayData then.
+    slug: "mahakajy-ecolodge-opening",
+    title: "Mahakajy Ecolodge Bungalows Open",
+    dayBadge: "APR",
+    monthBadge: "2027",
+    whenLabel: "April 2027 · Domaine de Mahakajy, 9 km east of Ranomafana",
+    recurring: false,
+    months: [4],
+    verified: true,
+    desc: "Very soon, in April, the Domaine de Mahakajy opens its ecolodge bungalows on its forest estate. For information and bookings, call +261 34 43 972 13.",
     date: null
   },
   {

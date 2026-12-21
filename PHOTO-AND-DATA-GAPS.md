@@ -260,11 +260,11 @@ see sections 0 and 7.)
 5. **VOI Mitsinjo Reserve** — entry and guide rates, and opening arrangements, to be
    confirmed with VOI Ambatolahy.
 6. **Weekly Village Artisan Market** (the What's on entry for item 2).
-7. **Mahakajy Reserve** (added 26 Oct 2026 from your six photos) — Centrest Hôtel's own description (1 Nov 2026) lists "Mahakajy Private Park" among its facilities: does Centrest run it? Also who runs it, entry
-   and guide fees, and a phone number. The hours (08:00–15:30, every day) were read from
-   the faded sign by the reception door: please check them. Its map is pinned (27 Oct
-   2026) to Google Maps' own listing for the reserve, near Kelilalina on the RN25: check
-   that is where it is.
+7. **Domaine de Mahakajy** (was "Mahakajy Reserve") — confirmed 21 Dec 2026 from its own
+   sheet: hours, fees, phone, size and distance. Centrest Hôtel's text of the same day calls it
+   "our private park", so Centrest runs it. Still to ask: do the pool and picnic fees come on top
+   of the park visit? And for the bungalows opening in April 2027: the exact date, photos, room
+   types and prices, so they can have a Hotels listing.
 8. **Hotely Zafimahery** (added 4 Nov 2026 from your five photos) — its map uses your own
    Google Maps pin, beside the RN25 east of the village (Google has no listing for it, and a
    name search lands on Mirary Hotel). Meals are 6,000–10,000 Ar (from you, 4 Nov 2026).
