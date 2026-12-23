@@ -939,6 +939,13 @@ Kyle's other photos of 26 October 2026 (WhatsApp copies, used as received):
   replaced the one with a dog, taken off at Kyle's request (file in `photo-originals/2026-12-08
   Removed from site/`); don't add it back. Its ecolodge bungalows open in April 2027: a one-off
   `eventData` row, `mahakajy-ecolodge-opening`. Once they open, remove that row and add a stay.
+  **On 23 Dec 2026** Kyle sent 26 photos ("choose the best photos and delete photos that are
+  overly similar or repetitive"): the gallery is now 15 (13 new, plus the reception and the
+  4x4 at the gate). River view, trail, "Entrée Parc" gateway and roadside sign were replaced
+  under the same file names; the welcome stone, the empty drive and the courtyard walk were
+  deleted. Not used: children in the pool and playground (two in swimwear), guests at lunch, a
+  wedding couple, a hand holding a boa, and softer or repeat nature shots. Don't add the
+  children's photos.
 - **Ambohimagneva Community Reserve** (renamed from "VOI Ambohimagneva Community Reserve"
   on 10 Dec 2026, Kyle; the VOI that runs it is **VOI An-tsaha Magneva Miray**, named in its
   description and the "How a VOI Works" story). Slug `voi-ambohimagneva` and the

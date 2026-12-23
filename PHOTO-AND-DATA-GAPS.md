@@ -1064,6 +1064,23 @@ Still open:
 3. A few snack prices on the menu were hard to read (the pakopako, the grilled pistolet),
    so they are not given.
 
+### Domaine de Mahakajy (sent 23 Dec 2026)
+
+Kyle sent 26 photos and asked for the best, with look-alikes deleted. The gallery holds 15:
+13 new ones, plus the reception and the 4x4 at the gate from before. Four had screenshot
+borders cropped off (originals in `photo-originals/2026-12-23 Mahakajy/`).
+
+Left out: three photos of children (two at the pool in swimwear, one at the playground); eight
+guests at lunch and a couple cutting their wedding cake, whose agreement isn't known; a hand
+holding a boa, which goes against the visitor promise; a second river pool, the inside of a
+picnic shelter and the stilt roots (repeats); a small lemur, a green orchid and blue berries (soft).
+
+Still open:
+1. Were all the wildlife and orchid photos taken on the estate? The description now says so.
+2. Is the lemur a red-bellied lemur? It is named from its white eye patches.
+3. Did the wedding couple and the lunch guests agree to be shown? If so, they can go in.
+4. A photo of the playground with no children in it.
+
 ### Web search for the missing photos and details (8 Dec 2026)
 
 Kyle asked for every missing photo and detail to be found online and added. What was
