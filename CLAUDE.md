@@ -47,9 +47,14 @@ Setam Lodge Dining Hall card is now its bar photo. **Thumbnails fill their frame
 (9 Dec 2026, Kyle: "the opening thumbnail for all items should fill the thumbnail so
 fit to frame"): the 8 Dec "Whole photos" rule (`object-fit: contain` everywhere) is
 gone; every card and tile photo is `object-fit: cover`, framed by `imgPosition`. The
-whole photo shows once opened: the slideshow (`.show-open`), the pop-up
-(`.lightbox-img`) and the full-screen view (`.pv-stage`) stay `contain`. Give a new
-thumbnail frame `object-fit: cover`. A gallery entry carries `credit` and `creditUrl`;
+whole photo shows once opened: a listing's large photo (`.gallery-feature`), the
+slideshow (`.show-open`), the pop-up (`.lightbox-img`) and the full-screen view
+(`.pv-stage`) stay `contain`. Give a new thumbnail frame `object-fit: cover`.
+**Listing photos are whole and full quality** (31 Dec 2026, Kyle: "other than the
+thumbnail, no photos are cut off or compressed for the listings"): the large photo in a
+listing's pop-up was cropped to a wide frame until then; it now shows whole, and `offer()`
+skips it so the live site loads the file from `images/`, not the 800 px copy. The park
+page's photo tiles and wildlife photos open the park pop-up on the photo tapped. A gallery entry carries `credit` and `creditUrl`;
 `photoCredit()` prints them under the listing's photos, in the Photo gallery caption
 and in its pop-up (a licence condition). Record each in `images/PHOTO-CREDITS.md`.
 
