@@ -298,7 +298,7 @@ cards — every fact taken from elsewhere on the site, with a Sources line. Serv
 town hall, Monday–Friday 09:00–11:30 and 14:00–16:30, the mayor Jose Rabemiafara
 (+261 32 91 327 11) and the deputy mayor (+261 34 90 404 60), as `contact.phones`
 (each with a label, one per line); under it, "The town hall", five of Kyle's photos
-(`COMMUNE_PHOTOS`; since 31 Dec 2026 the first two, the sign and the suggestion box, side by side above the card and the other three below it, as Kyle asked; also in the Photo gallery under Village & culture; originals in
+(`COMMUNE_PHOTOS`; since 31 Dec 2026 the first two, the sign and the suggestion box, side by side above the card and the other three below it, as Kyle asked, and never cropped (Kyle, the same day): each tile takes its photo's own shape from `w` and `h`, `.town-photos--whole`; also in the Photo gallery under Village & culture; originals in
 `photo-originals/2026-11-18 Commune/`). The Gendarmerie has only its 119 emergency number (below). Never fill the Gendarmerie or hospital with unconfirmed numbers.
 **Hospital** (`#hospital`, 2 Dec 2026, Kyle: "add these photos and information about
 the hospital"): Ranomafana's public health centre is a CSB II (Centre de Santé de Base

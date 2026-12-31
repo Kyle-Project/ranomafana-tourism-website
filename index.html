@@ -1109,7 +1109,16 @@
     .pcdt-card a, .pcdt-mail a { font-weight: 600; color: var(--gold); }
     .pcdt-about p { font-size: 17px; line-height: 1.6; color: var(--fern); max-width: 68ch; }
     .pcdt-about .text-link { align-self: flex-start; }
-    .pcdt-photos, .town-photos--pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    /* The Commune's photos are never cropped (Kyle, 31 Dec 2026): each tile takes its photo's
+       own shape (--r, width / height), so the photos in a row come out equally tall. */
+    .town-photos--whole { display: flex; flex-wrap: wrap; }
+    .town-photos--whole .town-photo:nth-child(n) { flex: var(--r) 1 0; width: auto; aspect-ratio: var(--r); }
+    .town-photos--whole .town-photo:hover img { transform: none; }
+    @media (max-width: 760px) {
+      #communePhotos .town-photo:nth-child(n) { flex-basis: calc(50% - 5px); }
+      #communePhotos .town-photo:nth-child(3) { flex-basis: 100%; }
+    }
+    .pcdt-photos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     .pcdt-mail { font-size: 16px; color: var(--fern); overflow-wrap: anywhere; }
     @media (max-width: 760px) { .pcdt-head { grid-template-columns: minmax(0, 1fr); gap: 20px; } .pcdt-logo { max-width: 360px; } }
     /* Centred PCDT-R blocks (Kyle, 9 Dec 2026: "center this text and center the listing for
@@ -3098,13 +3107,13 @@
            other three below it; they also appear in the Photo gallery. -->
       <section class="wrap stack g-24" style="padding-top: 56px; padding-bottom: 64px;" aria-labelledby="commune-photos-h">
         <h2 id="commune-photos-h" class="display d-44" data-i18n="communePhotosHeading" data-i18n-html>The <em>town hall</em></h2>
-        <div class="town-photos town-photos--pair" id="communePhotosTop"></div>
+        <div class="town-photos town-photos--whole" id="communePhotosTop"></div>
         <div class="card-row" data-service-section="commune"></div>
         <div class="soon-box" data-service-empty="commune" hidden>
           <p data-i18n="servicesEmpty">The Commune of Ranomafana is preparing the list of its services, with opening hours and contacts. It will appear here. Until then, the team can pass on your question.</p>
           <a class="btn btn-ghost" href="mailto:pcdt.ranomafana312@gmail.com?subject=Ranomafana%20The Commune" data-team-mail="Ranomafana: The Commune" data-i18n="emailTeamBtn">Email the team</a>
         </div>
-        <div class="town-photos" id="communePhotos"></div>
+        <div class="town-photos town-photos--whole" id="communePhotos"></div>
       </section>
       <section class="wrap stack g-16" style="padding-top: 16px; padding-bottom: 64px;" aria-labelledby="sv-social-h" id="servicesSocial" hidden>
         <h2 id="sv-social-h" class="display d-44" data-i18n="followHeading">Follow Ranomafana</h2>
@@ -7996,16 +8005,16 @@
     }
     /* The Commune's town hall (Kyle's photos, 18 Nov 2026), on The Commune page. */
     const COMMUNE_PHOTOS = [
-      { src: 'images/commune-ranomafana-sign.jpg', alt: 'altCommuneSign' },
-      { src: 'images/commune-suggestion-box.jpg', alt: 'altCommuneBox' },
-      { src: 'images/commune-town-hall.jpg', alt: 'altCommuneHall' },
-      { src: 'images/commune-office-doors.jpg', alt: 'altCommuneDoors' },
-      { src: 'images/commune-meeting-hall.jpg', alt: 'altCommuneMeeting' },
+      { src: 'images/commune-ranomafana-sign.jpg', alt: 'altCommuneSign', w: 1600, h: 1066 },
+      { src: 'images/commune-suggestion-box.jpg', alt: 'altCommuneBox', w: 1066, h: 1600 },
+      { src: 'images/commune-town-hall.jpg', alt: 'altCommuneHall', w: 1066, h: 1600 },
+      { src: 'images/commune-office-doors.jpg', alt: 'altCommuneDoors', w: 1066, h: 1600 },
+      { src: 'images/commune-meeting-hall.jpg', alt: 'altCommuneMeeting', w: 1600, h: 1066 },
     ];
     const communePhotoList = () => COMMUNE_PHOTOS.map((p) => ({ src: p.src, alt: t(p.alt) }));
     function renderCommunePhotos() {
       const tiles = communePhotoList().map((p, i) => `
-        <button type="button" class="town-photo" onclick="openCommunePhotos(${i})" aria-label="${esc(p.alt)}">
+        <button type="button" class="town-photo" style="--r: ${COMMUNE_PHOTOS[i].w / COMMUNE_PHOTOS[i].h}" onclick="openCommunePhotos(${i})" aria-label="${esc(p.alt)}">
           <img src="${esc(p.src)}" alt="" loading="lazy">
         </button>`);
       document.getElementById('communePhotosTop').innerHTML = tiles.slice(0, 2).join('');
