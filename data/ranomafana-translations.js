@@ -1161,22 +1161,22 @@ const LISTING_TRANSLATIONS = {
       },
       "meals": {
         "en": [
-          "The restaurant is not finished yet. Order meals ahead, breakfast too",
+          "Order meals ahead, breakfast too",
           "Breakfast: 20,000–28,000 Ar",
           "Lunch or dinner: 25,000–60,000 Ar"
         ],
         "fr": [
-          "Le restaurant n’est pas encore terminé. Commandez les repas à l’avance, y compris le petit-déjeuner",
+          "Commandez les repas à l’avance, y compris le petit-déjeuner",
           "Petit-déjeuner : 20 000–28 000 Ar",
           "Déjeuner ou dîner : 25 000–60 000 Ar"
         ],
         "de": [
-          "Das Restaurant ist noch nicht fertig. Bestellen Sie die Mahlzeiten im Voraus, auch das Frühstück",
+          "Bestellen Sie die Mahlzeiten im Voraus, auch das Frühstück",
           "Frühstück: 20.000–28.000 Ar",
           "Mittag- oder Abendessen: 25.000–60.000 Ar"
         ],
         "mg": [
-          "Mbola tsy vita ny trano fisakafoana. Baikoy mialoha ny sakafo, anisan'izany ny sakafo maraina",
+          "Baikoy mialoha ny sakafo, anisan'izany ny sakafo maraina",
           "Sakafo maraina: 20 000–28 000 Ar",
           "Sakafo antoandro na hariva: 25 000–60 000 Ar"
         ]
@@ -5957,10 +5957,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Tahirin'ny fiaraha-monina Ambohimagneva"
       },
       "desc": {
-        "en": "A 75-hectare reserve bordering the national park, run by the local community association, VOI An-tsaha Magneva Miray, under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
-        "fr": "Une réserve de 75 hectares gérée par la communauté, en bordure du parc national, administrée par le VOI An-tsaha Magneva Miray dans le cadre de la loi malgache GELOSE, avec des guides agréés par MNP et des recherches menées avec le Centre ValBio. Des sentiers et une cascade sur la rivière sont en cours d’ouverture aux visiteurs. Les droits payés par les visiteurs vont directement au village et à ses habitants.",
-        "de": "Ein 75 Hektar großes, von der Gemeinde verwaltetes Reservat am Rand des Nationalparks, geführt vom Gemeindeverein VOI An-tsaha Magneva Miray nach Madagaskars GELOSE-Gesetz, mit von MNP zertifizierten Guides und Forschungszusammenarbeit mit dem Centre ValBio. Wege und ein Wasserfall am Fluss werden für Besucher geöffnet. Die Besuchergebühren gehen direkt an das Dorf und seine Bewohner.",
-        "mg": "Tahiry 75 hektara tantanan'ny fiaraha-monina, mifanila amin'ny valan-javaboahary, tantanan'ny VOI An-tsaha Magneva Miray araka ny lalàna GELOSE eto Madagasikara, misy mpitari-dalana nahazo fahazoan-dalana avy amin'ny MNP ary fiaraha-miasa amin'ny Centre ValBio amin'ny fikarohana. Efa sokafana ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano. Mankany amin'ny tanàna sy ny mponina ao aminy mivantana ny saran'ny mpitsidika."
+        "en": "A 75-hectare reserve bordering the national park, run by the local community association, VOI An-tsaha Magneva Miray, under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are open to visitors. Visitor fees go directly to the village and the people who live there.",
+        "fr": "Une réserve de 75 hectares gérée par la communauté, en bordure du parc national, administrée par le VOI An-tsaha Magneva Miray dans le cadre de la loi malgache GELOSE, avec des guides agréés par MNP et des recherches menées avec le Centre ValBio. Des sentiers et une cascade sur la rivière sont ouverts aux visiteurs. Les droits payés par les visiteurs vont directement au village et à ses habitants.",
+        "de": "Ein 75 Hektar großes, von der Gemeinde verwaltetes Reservat am Rand des Nationalparks, geführt vom Gemeindeverein VOI An-tsaha Magneva Miray nach Madagaskars GELOSE-Gesetz, mit von MNP zertifizierten Guides und Forschungszusammenarbeit mit dem Centre ValBio. Wege und ein Wasserfall am Fluss sind für Besucher geöffnet. Die Besuchergebühren gehen direkt an das Dorf und seine Bewohner.",
+        "mg": "Tahiry 75 hektara tantanan'ny fiaraha-monina, mifanila amin'ny valan-javaboahary, tantanan'ny VOI An-tsaha Magneva Miray araka ny lalàna GELOSE eto Madagasikara, misy mpitari-dalana nahazo fahazoan-dalana avy amin'ny MNP ary fiaraha-miasa amin'ny Centre ValBio amin'ny fikarohana. Misokatra ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano. Mankany amin'ny tanàna sy ny mponina ao aminy mivantana ny saran'ny mpitsidika."
       },
       "price": {
         "en": "Entry 35,000 Ar per person (Malagasy visitors 2,000 Ar), plus a guide from 35,000 Ar per group of 1–4",
@@ -6252,19 +6252,19 @@ const LISTING_TRANSLATIONS = {
       "tips": {
         "en": [
           "Access on foot, roughly 3 km from town",
-          "Contact them first: visitor access is still being set up"
+          "Contact them before you go"
         ],
         "fr": [
           "Accès à pied, à environ 3 km du village",
-          "Prenez contact avant de venir — l’accueil des visiteurs est encore en cours de mise en place"
+          "Prenez contact avant de venir"
         ],
         "de": [
           "Zu Fuß erreichbar, etwa 3 km vom Ort",
-          "Vorher Kontakt aufnehmen – der Besucherbetrieb wird noch aufgebaut"
+          "Vorher Kontakt aufnehmen"
         ],
         "mg": [
           "Azo andehanana an-tongotra, 3 km eo ho eo miala ny tanàna",
-          "Mifandraisa mialoha — mbola eo am-panomanana ny fandraisana mpitsidika"
+          "Mifandraisa mialoha"
         ]
       },
       "gallery[].alt": {
@@ -7390,7 +7390,7 @@ const LISTING_TRANSLATIONS = {
           "## VOI Mitsinjo, Ambatolahy",
           "Run by VOI Ambatolahy, this community-managed forest reserve offers day and night walks with community guides, and the fees go straight to the village rather than to the national park. No park ticket is needed.",
           "## Ambohimagneva Community Reserve",
-          "Run by VOI An-tsaha Magneva Miray, a 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are being opened to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio. Access is still being set up, so ask before you go.",
+          "Run by VOI An-tsaha Magneva Miray, a 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are open to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio.",
           "Visiting a community reserve puts money directly into the hands of the people who look after the forest."
         ],
         "fr": [
@@ -7398,7 +7398,7 @@ const LISTING_TRANSLATIONS = {
           "## VOI Mitsinjo, Ambatolahy",
           "Gérée par le VOI Ambatolahy, cette réserve forestière communautaire propose des balades de jour et de nuit avec des guides communautaires, et les droits vont directement au village plutôt qu’au parc national. Pas besoin de billet du parc.",
           "## Réserve communautaire d’Ambohimagneva",
-          "Gérée par le VOI An-tsaha Magneva Miray, une réserve de 75 hectares en bordure du parc national, à environ 3 km du village à pied. Des sentiers et une cascade sur la rivière sont en cours d’ouverture aux visiteurs, avec des guides agréés par Madagascar National Parks et des liens de recherche avec le Centre ValBio. L’accueil est encore en cours de mise en place : renseignez-vous avant de partir.",
+          "Gérée par le VOI An-tsaha Magneva Miray, une réserve de 75 hectares en bordure du parc national, à environ 3 km du village à pied. Des sentiers et une cascade sur la rivière sont ouverts aux visiteurs, avec des guides agréés par Madagascar National Parks et des liens de recherche avec le Centre ValBio.",
           "Visiter une réserve communautaire, c’est mettre de l’argent directement entre les mains de ceux qui prennent soin de la forêt."
         ],
         "de": [
@@ -7406,7 +7406,7 @@ const LISTING_TRANSLATIONS = {
           "## VOI Mitsinjo, Ambatolahy",
           "Dieses gemeindeverwaltete Waldreservat wird von VOI Ambatolahy geführt und bietet Tag- und Nachtwanderungen mit Gemeinde-Guides an; die Gebühren gehen direkt an das Dorf statt an den Nationalpark. Ein Parkticket ist nicht nötig.",
           "## Gemeindereservat Ambohimagneva",
-          "Ein 75 Hektar großes Reservat des VOI An-tsaha Magneva Miray am Rand des Nationalparks, etwa 3 km zu Fuß vom Ort. Wege und ein Wasserfall am Fluss werden für Besucher geöffnet, mit von Madagascar National Parks zertifizierten Guides und Forschungsverbindungen zum Centre ValBio. Der Zugang wird noch eingerichtet, also fragen Sie vorher.",
+          "Ein 75 Hektar großes Reservat des VOI An-tsaha Magneva Miray am Rand des Nationalparks, etwa 3 km zu Fuß vom Ort. Wege und ein Wasserfall am Fluss sind für Besucher geöffnet, mit von Madagascar National Parks zertifizierten Guides und Forschungsverbindungen zum Centre ValBio.",
           "Wer ein Gemeindereservat besucht, gibt das Geld direkt den Menschen, die sich um den Wald kümmern."
         ],
         "mg": [
@@ -7414,7 +7414,7 @@ const LISTING_TRANSLATIONS = {
           "## VOI Mitsinjo, Ambatolahy",
           "Tantanan'ny VOI Ambatolahy, ity ala tahiry tantanan'ny fiaraha-monina ity dia manolotra fitsangatsanganana atoandro sy alina miaraka amin'ny mpitari-dalana avy amin'ny fiaraha-monina, ary mankany amin'ny tanàna mivantana ny sarany fa tsy any amin'ny valan-javaboahary. Tsy ilaina ny tapakilan'ny valan-javaboahary.",
           "## Tahirin'ny fiaraha-monina Ambohimagneva",
-          "Tahiry 75 hektara tantanan'ny VOI An-tsaha Magneva Miray, mifanila amin'ny valan-javaboahary, 3 km eo ho eo an-tongotra miala ny tanàna. Efa sokafana ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano, miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana avy amin'ny Madagascar National Parks ary fifandraisana amin'ny Centre ValBio amin'ny fikarohana. Mbola eo am-panomanana ny fidirana, ka manontania alohan'ny handehananao.",
+          "Tahiry 75 hektara tantanan'ny VOI An-tsaha Magneva Miray, mifanila amin'ny valan-javaboahary, 3 km eo ho eo an-tongotra miala ny tanàna. Misokatra ho an'ny mpitsidika ny lalana sy riandrano iray eo amin'ny renirano, miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana avy amin'ny Madagascar National Parks ary fifandraisana amin'ny Centre ValBio amin'ny fikarohana.",
           "Ny fitsidihana tahirin'ny fiaraha-monina dia mametraka vola mivantana eo an-tanan'ireo olona mikarakara ny ala."
         ]
       }

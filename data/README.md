@@ -187,14 +187,15 @@ A title or description in the last two may be plain English or
 - `verified: true` — confirmed against a published source (FHORM, the Ministry of
   Tourism register, Tripadvisor, Petit Futé, Booking.com, or the property's own
   site) or on the ground.
-- `verified: false` — the modal shows a small "details unconfirmed" note.
+- `verified: false` — still to be checked. Visitors see no note (Kyle, 31 Dec 2026);
+  `npm run check:gaps` lists these, and an unverified event stays off the home page
+  and When to visit.
 
 An empty `contact` renders as "no published contact details yet" rather than a
 guessed number. That is deliberate: leave a field blank rather than fill it with
 something unconfirmed.
 
-This is deliberate: it is better to show a listing with an honest caveat than
-to publish a phone number nobody has dialled. Flip the flag to `true` and delete
+Flip the flag to `true` and delete
 the `sourceNote` once you have checked the listing locally.
 
 `photoNeeded: true` marks listings still using one of the site's own generic

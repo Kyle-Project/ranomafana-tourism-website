@@ -16,8 +16,9 @@
      img         card image — a path under images/
      sourceNote  where the facts came from (kept out of the UI)
      verified    true  = confirmed against a published source or on the ground
-                 false = needs local verification before launch (shows a
-                         small "details unconfirmed" note in the modal)
+                 false = still to be checked locally. Visitors see no note;
+                         npm run check:gaps lists these, and an unverified
+                         event stays off the home page and When to visit
 
    stays        type: 'eco' | 'hotel' | 'guest'
                 price (the short range shown on the card), wifi, hotWater,
@@ -488,7 +489,7 @@ const stayData = [
       { type: "Studio for 2, with kitchen", price: "250,000 Ar" },
       { type: "Extra bed", price: "40,000 Ar" }
     ],
-    meals: ["The restaurant is not finished yet. Order meals ahead, breakfast too", "Breakfast: 20,000–28,000 Ar", "Lunch or dinner: 25,000–60,000 Ar"],
+    meals: ["Order meals ahead, breakfast too", "Breakfast: 20,000–28,000 Ar", "Lunch or dinner: 25,000–60,000 Ar"],
     features: ["Sister hotel in Antsirabe"],
     contact: { phone: "+261 34 65 653 26 / +261 37 41 016 24", email: "soa_guesthouse@outlook.com", website: "", social: "", note: "Wi-Fi can be intermittent." }
   },
@@ -1464,11 +1465,11 @@ const doData = [
     price: "Entry 35,000 Ar per person (Malagasy visitors 2,000 Ar), plus a guide from 35,000 Ar per group of 1–4",
     rating: "—",
     duration: "Half day",
-    status: "coming-soon",
+    status: "open",
     img: "images/voi-ambohimagneva-waterfall-ambony.jpg",
-    verified: false,
+    verified: true,
     photoNeeded: false,
-    sourceNote: "Project in development, not yet a published visitor attraction. Replaces the earlier 'Reserve Ambohimaneva' entry. Photos added 2026-09-12 from a site visit, and four more waterfall photos on 2026-10-11 (Kyle confirmed they were taken here). Two tree-frog photos and a waterfall from Kyle on 2026-10-20; the frogs are not named. That visitor fees go directly to the village and its people is from Kyle, 20 Oct 2026. Spelling corrected to 'Ambohimagneva' 2026-09-12 per Kyle. Renamed from 'VOI Ambohimagneva Community Reserve' to 'Ambohimagneva Community Reserve' on 10 Dec 2026 per Kyle, who gave the VOI's name as VOI An-tsaha Magneva Miray. Map pin from 'Ambohimaneva Reserve' on Google Maps (checked 23 Oct 2026): a park listing with its own photo and phone number, where the forest starts on the north edge of town, so probably the way in; 'roughly 3 km from town' may describe the walk to the circuits. A Google search for the listing's name pinned the national park offices. The phone (034 31 153 32) is that Google listing's; Kyle confirmed it is correct on 23 Oct 2026. Kyle also settled the size that day as 75 hectares; the VOI Ambohimagneva review pack in his source folder says 120. Entry and guide fees from the reserve's own fee sign, as copied into Kyle's brochure review pack (VOI_Ambohimagneva_Review_Pack.docx, source folder), added 27 Oct 2026; no website for the reserve was found. Kyle confirmed the same day that these fees are current. Two cells on the sign are blank (night entry for researchers, filming at night). Five wildlife photos from Kyle on 2026-11-01 (a boa, a moth, a longhorn beetle, a mantis, a freshwater crab); none is named to species, as the photos don't make them certain.",
+    sourceNote: "Open and accepting visitors (Kyle, 31 Dec 2026: all things on the site are open now and accepting guests). Replaces the earlier 'Reserve Ambohimaneva' entry. Photos added 2026-09-12 from a site visit, and four more waterfall photos on 2026-10-11 (Kyle confirmed they were taken here). Two tree-frog photos and a waterfall from Kyle on 2026-10-20; the frogs are not named. That visitor fees go directly to the village and its people is from Kyle, 20 Oct 2026. Spelling corrected to 'Ambohimagneva' 2026-09-12 per Kyle. Renamed from 'VOI Ambohimagneva Community Reserve' to 'Ambohimagneva Community Reserve' on 10 Dec 2026 per Kyle, who gave the VOI's name as VOI An-tsaha Magneva Miray. Map pin from 'Ambohimaneva Reserve' on Google Maps (checked 23 Oct 2026): a park listing with its own photo and phone number, where the forest starts on the north edge of town, so probably the way in; 'roughly 3 km from town' may describe the walk to the circuits. A Google search for the listing's name pinned the national park offices. The phone (034 31 153 32) is that Google listing's; Kyle confirmed it is correct on 23 Oct 2026. Kyle also settled the size that day as 75 hectares; the VOI Ambohimagneva review pack in his source folder says 120. Entry and guide fees from the reserve's own fee sign, as copied into Kyle's brochure review pack (VOI_Ambohimagneva_Review_Pack.docx, source folder), added 27 Oct 2026; no website for the reserve was found. Kyle confirmed the same day that these fees are current. Two cells on the sign are blank (night entry for researchers, filming at night). Five wildlife photos from Kyle on 2026-11-01 (a boa, a moth, a longhorn beetle, a mantis, a freshwater crab); none is named to species, as the photos don't make them certain.",
     mapPin: "-21.2563,47.4570",   // Google Maps "Ambohimaneva Reserve", the forest edge north of town
     entryFees: [   // per person, from the reserve's fee sign; for: intl / mg / all drives the price switch
       { for: "intl", who: "Foreign visitor, day or night", price: "35,000 Ar" },
@@ -1502,8 +1503,8 @@ const doData = [
       { src: "images/voi-ambohimagneva-mantis.jpg", alt: "A brown mantis on a visitor's hand at Ambohimagneva Community Reserve" },
       { src: "images/voi-ambohimagneva-crab.jpg", alt: "A small freshwater crab on a wet rock at Ambohimagneva Community Reserve" }
     ],
-    desc: "A 75-hectare reserve bordering the national park, run by the local community association, VOI An-tsaha Magneva Miray, under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are being opened to visitors. Visitor fees go directly to the village and the people who live there.",
-    tips: ["Access on foot, roughly 3 km from town", "Contact them first: visitor access is still being set up"],
+    desc: "A 75-hectare reserve bordering the national park, run by the local community association, VOI An-tsaha Magneva Miray, under Madagascar's community forest-management law, GELOSE. Its guides are certified by Madagascar National Parks, and it has research links to Centre ValBio. Trails and a river waterfall are open to visitors. Visitor fees go directly to the village and the people who live there.",
+    tips: ["Access on foot, roughly 3 km from town", "Contact them before you go"],
     contact: { phone: "+261 34 31 153 32", email: "", website: "", social: "" }
   },
   {
@@ -1517,7 +1518,7 @@ const doData = [
     img: "images/voi-mitsinjo-waterfall.jpg",
     verified: false,
     photoNeeded: false,
-    sourceNote: "Local knowledge, from Kyle on the ground in Ranomafana. NOT the same as Association Mitsinjo at Andasibe, ~600 km north \u2014 do not \u2018correct\u2019 this entry away on that basis, as an earlier pass wrongly did. Entry rates and hours still to be confirmed with the association. Photos of the waterfall, its viewing shelter and the path from Kyle, received 20 Oct 2026; the wildlife slot is still waiting for a photo. Waterfall access (a 30-minute walk from Ambatolahy village, or a four-hour hike through the forest) from Kyle, 20 Oct 2026. Size (around 150 hectares of forest) from Kyle, 23 Oct 2026. Phone from Kyle, 31 Dec 2026. The map is pinned to Ambatolahy village (OpenStreetMap) because a Google search for the name lands on Parc Mitsinjo at Andasibe.",
+    sourceNote: "Local knowledge, from Kyle on the ground in Ranomafana. NOT the same as Association Mitsinjo at Andasibe, ~600 km north \u2014 do not \u2018correct\u2019 this entry away on that basis, as an earlier pass wrongly did. Entry rates and hours still to be confirmed with the association. Photos of the waterfall, its viewing shelter and the path from Kyle, received 20 Oct 2026; the wildlife slot is still waiting for a photo. Waterfall access (a 30-minute walk from Ambatolahy village, or a four-hour hike through the forest) from Kyle, 20 Oct 2026. Size (around 150 hectares of forest) from Kyle, 23 Oct 2026. Phone, also on WhatsApp, from Kyle, 31 Dec 2026. The map is pinned to Ambatolahy village (OpenStreetMap) because a Google search for the name lands on Parc Mitsinjo at Andasibe.",
     mapPin: "-21.2501,47.4300",   // Ambatolahy village; searching the name finds Andasibe
     desc: "Community-managed forest reserve of around 150 hectares at Ambatolahy, run by VOI Ambatolahy \u2014 the local community association that holds the forest management transfer. Guided day and night walks with community guides, with fees going directly to the village rather than to the national park. The reserve's twin waterfall is a 30-minute walk from Ambatolahy village, or a four (4)-hour hike through the forest.",
     tips: [
@@ -1535,7 +1536,7 @@ const doData = [
       { src: "images/voi-mitsinjo-community.jpg", alt: "Three men clearing the path down to the waterfall, VOI Mitsinjo Reserve" },
       { src: "images/voi-mitsinjo-wildlife.jpg", fallback: "images/placeholder-voi-mitsinjo.jpg", alt: "Wildlife at VOI Mitsinjo Reserve" }
     ],
-    contact: { phone: "+261 34 74 938 10", email: "", website: "", social: "", note: "Managed by VOI Ambatolahy." }
+    contact: { phone: "+261 34 74 938 10", whatsapp: "+261 34 74 938 10", email: "", website: "", social: "", note: "Managed by VOI Ambatolahy." }
   },
   {
     slug: "mahakaty-reserve",
@@ -2375,7 +2376,7 @@ const blogData = [
       "## VOI Mitsinjo, Ambatolahy",
       "Run by VOI Ambatolahy, this community-managed forest reserve offers day and night walks with community guides, and the fees go straight to the village rather than to the national park. No park ticket is needed.",
       "## Ambohimagneva Community Reserve",
-      "Run by VOI An-tsaha Magneva Miray, a 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are being opened to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio. Access is still being set up, so ask before you go.",
+      "Run by VOI An-tsaha Magneva Miray, a 75-hectare reserve bordering the national park, about 3 km from town on foot. Trails and a river waterfall are open to visitors, with guides certified by Madagascar National Parks and research links to Centre ValBio.",
       "Visiting a community reserve puts money directly into the hands of the people who look after the forest."
     ]
   }
@@ -2465,10 +2466,10 @@ const municipalData = [
       mg: "Laharana maika an’ny Zandarimariam-pirenena: 119"
     },
     desc: {
-      en: "In an emergency, call the Gendarmerie on 119. The Ranomafana post’s address, hours and own phone number are not confirmed yet.",
-      fr: "En cas d’urgence, appelez la Gendarmerie au 119. L’adresse, les horaires et le numéro du poste de Ranomafana ne sont pas encore confirmés.",
-      de: "Im Notfall rufen Sie die Gendarmerie unter 119 an. Adresse, Zeiten und eigene Telefonnummer des Postens in Ranomafana sind noch nicht bestätigt.",
-      mg: "Raha misy maika, antsoy ny Zandarimariam-pirenena amin’ny 119. Mbola tsy voamarina ny adiresy, ny ora ary ny laharan-telefaonin’ny toby ao Ranomafana."
+      en: "In an emergency, call the Gendarmerie on 119.",
+      fr: "En cas d’urgence, appelez la Gendarmerie au 119.",
+      de: "Im Notfall rufen Sie die Gendarmerie unter 119 an.",
+      mg: "Raha misy maika, antsoy ny Zandarimariam-pirenena amin’ny 119."
     },
     where: "",
     hours: "",

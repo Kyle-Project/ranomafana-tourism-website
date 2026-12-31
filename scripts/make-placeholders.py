@@ -94,7 +94,7 @@ def wrap(draw, text, font, max_w):
     return lines
 
 
-def make(slug, name, kind, note):
+def make(slug, name, kind):
     tint = TINTS[int(hashlib.md5(slug.encode()).hexdigest(), 16) % len(TINTS)]
     img = Image.new("RGB", (W, H), FLOOR)
     d = ImageDraw.Draw(img)
@@ -138,21 +138,20 @@ def make(slug, name, kind, note):
 
     d.text((W // 2, m + 100), kind.upper(), font=kind_font, fill=EMBER, anchor="ma")
 
-    # Rule + honest label so the gap is legible rather than disguised.
+    # Rule under the name.
     ry = y + 26
     d.line([(W // 2 - 90, ry), (W // 2 + 90, ry)], fill=GOLD, width=2)
-    d.text((W // 2, ry + 26), note, font=note_font, fill=LICHEN, anchor="ma")
     d.text((W // 2, H - m - 78), "Ranomafana", font=note_font, fill=LICHEN, anchor="ma")
 
     return img
 
 
-# The printed words, per language. Keep "note" in step with photoSoon in index.html.
+# The printed words, per language.
 WORDS = {
-    "en": {"stays": "Where to stay", "eat": "Where to eat", "do": "What to do", "note": "Photograph coming soon"},
-    "fr": {"stays": "Où dormir", "eat": "Où manger", "do": "À faire", "note": "Photo à venir"},
-    "de": {"stays": "Übernachten", "eat": "Essen", "do": "Erleben", "note": "Foto folgt"},
-    "mg": {"stays": "Toerana hatoriana", "eat": "Toerana hisakafoana", "do": "Zavatra atao", "note": "Ho avy ny sary"},
+    "en": {"stays": "Where to stay", "eat": "Where to eat", "do": "What to do"},
+    "fr": {"stays": "Où dormir", "eat": "Où manger", "do": "À faire"},
+    "de": {"stays": "Übernachten", "eat": "Essen", "do": "Erleben"},
+    "mg": {"stays": "Toerana hatoriana", "eat": "Toerana hisakafoana", "do": "Zavatra atao"},
 }
 
 
@@ -181,7 +180,7 @@ def main():
                 if dry:
                     print(f"  would write {os.path.relpath(path, ROOT)}  ({name})")
                 else:
-                    make(row["slug"], name, WORDS[lang][key], WORDS[lang]["note"]).save(
+                    make(row["slug"], name, WORDS[lang][key]).save(
                         path, "JPEG", quality=86, optimize=True, progressive=True)
                     print(f"  {os.path.relpath(path, ROOT)}  ({name})")
                 written += 1

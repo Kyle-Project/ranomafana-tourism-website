@@ -239,7 +239,7 @@ been removed — the charge exists but isn't published anywhere.
 
 ## 6. Still unverified — 8 items needing you on the ground
 
-Everything below shows a "details unconfirmed" note on the page. (Mirary Hotel, the
+None of this shows on the page since 31 Dec 2026 (Kyle had the "details unconfirmed" notes removed). (Mirary Hotel, the
 thermal massage and the Jirama Waterfall Hike came off this list in October 2026 —
 see sections 0 and 7.)
 
@@ -250,12 +250,12 @@ see sections 0 and 7.)
    site currently says Saturday at the village centre.
 3. **Centre ValBio Conservation Series** — confirm the talks still run Wednesday
    evenings and whether visitors can attend.
-4. **VOI Ambohimagneva** — your own project; marked coming-soon until access opens.
+4. **VOI Ambohimagneva** — your own project; open to visitors (you, 31 Dec 2026).
    Its entry and guide fees went on the site on 27 Oct 2026, copied from the reserve's
    fee sign as set out in your brochure review pack (no website for the reserve was
    found; send its address if it has one). You confirmed on 27 Oct 2026 that they are
-   current. Still to check: the two blank cells on the sign (night entry for researchers, filming at night); whether it
-   is now open, so "coming soon" can go; and its size — the brochure says 120 ha and
+   current. Still to check: the two blank cells on the sign (night entry for researchers, filming at night)
+   and its size — the brochure says 120 ha and
    five circuits, the site says 75 ha.
 5. **VOI Mitsinjo Reserve** — entry and guide rates, and opening arrangements, to be
    confirmed with VOI Ambatolahy.
@@ -712,7 +712,7 @@ listings; the phone +261 33 15 629 50 stays as it was. The signs in the photos a
 
 Every photo-less listing now has a **designed placeholder** (`images/placeholder-<slug>.jpg`)
 rather than sharing one of two landscapes. They are obviously graphics — property name
-on a colour panel, "Photograph coming soon" — so nobody mistakes one for a picture of
+on a colour panel — so nobody mistakes one for a picture of
 the place. Regenerate them any time with `npm run photos:placeholders`.
 
 **Every gallery slot is already wired.** Each listing's `gallery` array names the exact

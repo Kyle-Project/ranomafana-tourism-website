@@ -298,7 +298,7 @@ cards — every fact taken from elsewhere on the site, with a Sources line. Serv
 town hall, Monday–Friday 09:00–11:30 and 14:00–16:30, the mayor Jose Rabemiafara
 (+261 32 91 327 11) and the deputy mayor (+261 34 90 404 60), as `contact.phones`
 (each with a label, one per line); under it, "The town hall", five of Kyle's photos
-(`COMMUNE_PHOTOS`, also in the Photo gallery under Village & culture; originals in
+(`COMMUNE_PHOTOS`; since 31 Dec 2026 the first two, the sign and the suggestion box, side by side above the card and the other three below it, as Kyle asked; also in the Photo gallery under Village & culture; originals in
 `photo-originals/2026-11-18 Commune/`). The Gendarmerie has only its 119 emergency number (below). Never fill the Gendarmerie or hospital with unconfirmed numbers.
 **Hospital** (`#hospital`, 2 Dec 2026, Kyle: "add these photos and information about
 the hospital"): Ranomafana's public health centre is a CSB II (Centre de Santé de Base
@@ -358,7 +358,8 @@ Ranomafana. Whether Ranomafana changes money (Takalo) isn't known; the card says
 (Ranomafana Development Plan) and `investors` (Investor information) share a tab bar (the Regional Tourism Plan page was removed 12 Nov 2026 at Kyle's request),
 and a fourth footer column, "Documents", beside Explore, Plan and About (with a link to
 the Commune's public documents too). Each lists the `documentData` rows whose
-`section` names it; until then it says the document is on its way. The Tourism
+`section` names it; with none, the "Documents to download" heading hides and Investor
+information shows only its "Email the team" box. The Tourism
 Development Plan 2026–2030 (PDT, English and French, converted from Kyle's Word files
 on 8 Dec 2026) is on the Ranomafana Development Plan page (`section: "development-plan"`;
 Kyle, 8 Dec 2026: "change the location for the development plan to the ranomafana
@@ -396,7 +397,7 @@ asks: contrast, new sections, partner logos, social media, birdwatching):
   pre-wired slots are left out. Filters reuse the Things-to-do layers plus "Stays &
   food". Since 24 Nov 2026 (Kyle: "one image after a time that people can click
   through or a carousel") it is a **slideshow** in `#galleryShow`: one photo large,
-  moving on every 6 s (the gold timer bar's CSS animation; its end calls the next
+  moving on every 3 s (6 s until 31 Dec 2026, Kyle) (the gold timer bar's CSS animation; its end calls the next
   photo), with arrows, swipe, arrow keys, a Pause/Play button and a strip of small
   pictures. It pauses under the mouse, on keyboard focus and behind a pop-up, and
   starts paused for visitors who ask for reduced motion. A slot whose file is missing
@@ -409,7 +410,7 @@ asks: contrast, new sections, partner logos, social media, birdwatching):
 - **Municipal services** (`#services`, header tab "Commune"): the Commune's services
   (`municipalData`) and **public documents** (`documentData`, files in `documents/`,
   which the publish workflow now copies), plus a "Follow Ranomafana" block. Both
-  lists started empty, so the page shows "on its way" notes; never fill them with
+  lists started empty; never fill them with
   guessed offices, hours or numbers.
 - **Social links** (`SOCIAL_LINKS`) and **extra partner logos** (`PARTNER_LOGOS`,
   pre-wired file names) are settings at the top of the data file; see
@@ -472,7 +473,9 @@ photos with credits printed under the card (in `images/PHOTO-CREDITS.md`). Cotis
 Kyle sent on 9 Dec 2026; who took it isn't recorded. Soatrans's (`transport-soatrans.jpg`, a
 minibus among rice terraces) is the company's own promo photo, also from Kyle. Step 1 is
 ordered regular public transport (taxi-brousse), then premium public transport: Cotisse and
-Soatrans share one wide card (`.way-card-wide`, two photos side by side), at Kyle's request. Soatrans Plus's own site and that photo give +261 32 23 909 00 and
+Soatrans share one wide card (`.way-card-wide`, two photos side by side), at Kyle's request. The charter
+plane card (`.way-card-full`) fills the rest of its row: a wide photo with the text below it
+(Kyle, 31 Dec 2026). Soatrans Plus's own site and that photo give +261 32 23 909 00 and
 Orange Money payment; on Kyle's word (9 Dec 2026) the card uses them, replacing his notes'
 +261 32 11 905 00 and pay-in-person. The fare to Fianarantsoa is the site's "dès 55 000 Ar"
 (was 45,000 Ar in Kyle's notes; changed on his word, 9 Dec 2026).
@@ -521,9 +524,10 @@ kind (green park, ember VOI, white elsewhere). A tap opens the photo full screen
 (`#photoView`, `openPhotoView()`; Kyle, 8 Dec 2026: "the thumbnail should fill the full screen
 and show the location"), whole, with its place tag, description, arrows/swipe/arrow keys and a
 "Read about it" button to the listing or page; the About tiles open the same way. Only one drone
-shot (the village from the air): keep it that way. CSS columns show every photo whole; its
-images must not get `sizes="auto"` (Chrome squashes them to 300 × 150), so `offer()` skips it
-for `.home-shot`.
+shot (the village from the air): keep it that way. Since 31 Dec 2026 (Kyle: "make the bottom flat and that all pictures line up on a laptop") both sets are one even
+grid, four across (two up to 900 px): a wide photo fills one row, a tall one (`tall: true`) two, cropped slightly to fit.
+Wide photos plus twice the tall ones must come to a multiple of 4 (both sets are 20 now), or the bottom edge won't be flat; nor will it if a tall
+photo comes last, so keep tall ones earlier in the list.
 The same day (Kyle: "for the about page add in some of the shots for the home page and show the
 main products and attractions") About Ranomafana got "What to see and do", after the village
 photos and before "The valley of hot water": one tile per main attraction (16, `ABOUT_SHOTS`,
@@ -674,8 +678,8 @@ real photo (Kyle, 26 Oct 2026): once one real photo is in, `galleryHTML()` leave
 every slot still waiting for its file (and any placeholder image), and leads with the
 first real photo. A pre-wired slot still lights up by itself when its file arrives.
 
-On listing cards a photo-less listing shows a CSS placeholder (dark panel, name,
-"Photo coming soon") and quietly tries its first gallery slot on top, so a newly
+On listing cards a photo-less listing shows a CSS placeholder (dark panel with its
+name) and quietly tries its first gallery slot on top, so a newly
 dropped-in photo lights up the card as well as the pop-up.
 
 **Station Thermale and Hotel Thermal are two different places.** The public bathhouse
@@ -695,9 +699,21 @@ extend it to a hotel or restaurant slot: a generic rainforest shot on a hotel ca
 misrepresents that hotel. It writes `images/PHOTO-CREDITS.md`; **attribution is a
 licence condition and those credits must appear on the site before publishing.**
 
-**`verified: false` is a feature, not a TODO.** It renders a "details unconfirmed"
-note on the listing. Prefer publishing with the caveat over publishing a guess or
-dropping the listing.
+**No "coming soon" or "details unconfirmed" messages** (31 Dec 2026, Kyle: "remove
+coming soon and details confirmed messages across the site"). The badges, pop-up notes,
+event note, "Photo coming soon" line (also printed on the placeholder cards) and the
+"not confirmed yet" / "will be listed here" sentences (Gendarmerie, post office hours,
+Investor information) are gone. Don't bring them back. `verified: false`
+stays in the data as our own record, shown to no one:
+`npm run check:gaps` lists unverified rows, and an unverified event stays off the home
+page and When to visit. Still never publish a guess: leave the detail out, or word it
+as advice ("call ahead"). Kept, as a fact and not a caveat: Trail Ranomafana 2027's "dates
+to be confirmed". The same day Kyle confirmed that everything on the site is open and
+accepting guests, so Ambohimagneva is `status: "open"` and `verified: true`, and its
+"being opened" / "access is still being set up" wording is gone everywhere. Soa Guest Lodge's
+"restaurant is not finished yet" went too; it says to order meals ahead, and `restaurant`
+stays false until Kyle or the lodge says the restaurant itself is open. Mahakajy's
+bungalows still open in April 2027.
 
 **Name is the lookup key.** `openStayModal(name)` / `openEatModal(name)` /
 `openDoModal(name)` find rows by `name`. Two rows sharing a name means the second is
@@ -840,7 +856,7 @@ listings — was written without a native speaker and should be checked by one.
   based on the date"). `renderEvents()` sorts by `nextOccurrence()`: a weekly event
   by its next weekday (`dayBadge`), a season by its next month, or first with a
   "This month" badge while it is on; a `date` that has passed moves to the same
-  month next year as "exact date to be confirmed" (`evDateTbc`) until the data gets
+  month next year ("October 2027", `evMonthYear`) until the data gets
   the new date.
 - **Itinerary stops are `"When — what"`.** The text before ` — ` shows as the time.
   A stop naming a listed place gets a link via `STOP_LINKS` in the script.
@@ -1276,7 +1292,7 @@ October 2026): 10,000 Ar / residents 2,000 Ar, pool closed Tuesdays. It has **no
 details of its own** — never fill them with Hotel Thermal's, which is what the site
 did until 11 October 2026.
 
-Open editorial work is tracked in `PHOTO-AND-DATA-GAPS.md`: 7 unconfirmed listings,
+Open editorial work is tracked in `PHOTO-AND-DATA-GAPS.md`: 6 unconfirmed listings,
 16 entries awaiting a real photograph (66 individual photo slots, all pre-wired),
 and the conflicts listed in its section 0. The placeholder team profiles were removed
 from the Contact page on 2 Dec 2026 (it is PCDT-R only now). Kyle's notes had headings for a donation link and a town map with no
