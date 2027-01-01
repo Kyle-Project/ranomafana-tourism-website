@@ -315,7 +315,7 @@ numbers and the 147 poster. Questions in section 7 of `PHOTO-AND-DATA-GAPS.md`.
 **Gendarmerie** (2 Dec 2026, Kyle): one `municipalData` row (section `gendarmerie`) giving
 the emergency number **119** (Kyle's word), also at the end of Know before you go's Safety
 text and in the page intro, in all four languages. The post's address, hours and own phone
-are not known. Above the card is the badge Kyle sent as "the Gendarmerie logo"
+are not known. Since 31 Dec 2026 (Kyle) the card is one line: badge, text, then "Is this an emergency?" with a gold "Call now: 119" button (`emergency: true` and `badge` on the row; `.sos-card`; the button drops below on phones). The badge is the one Kyle sent as "the Gendarmerie logo"
 (`images/madagascar-64-years-badge.png`, corners made transparent): it is in fact Madagascar's
 64th independence anniversary emblem (1960–2024), used at his request, and its alt text says
 what it shows. Swap it if the Gendarmerie's own logo arrives.
@@ -534,6 +534,24 @@ photos and before "The valley of hot water": one tile per main attraction (16, `
 mostly the home page's photos), drawn by the same `renderShots()` and the same tags and key,
 with a "Things to do" button under it. A tile with a listing (`do`) is tagged with the
 listing's name, even when its kind is park (Birdwatching).
+
+**Village and nature reserves on the home page** (31 Dec 2026, Kyle: "add information about
+the VOI's and nature reserves on the home page"): a section between the From-canopy-to-hot-springs
+layers and the photos, with what a VOI is (`resIntro`) and three cards (`RESERVES`,
+`renderReserves()`): VOI Mitsinjo, Ambohimagneva and Domaine de Mahakajy, each opening its
+listing. Name, photo, phone and fees are read from the listing; the short text, place (`res…` keys,
+four languages) and size (`ha`) are not, so change those with the listing. Mitsinjo's fees aren't
+known: its card says to call, and shows them by itself once the listing has `entryFees` (add
+`mg: 'resMalagasy'` to its `RESERVES` row then). The arboretum is a garden, so it isn't there.
+
+**Community reserves in the itineraries** (1 Jan 2027, Kyle: "integrate visits to the VOI's and
+community reserves into the recommended itineraries and plans"): five of the six plans have one.
+VOI Mitsinjo is an afternoon stop in the 2-day plan and a night-walk choice in the 1-day,
+half-day and family plans (no rates known, so it shows as "price on request", outside the total);
+Ambohimagneva is the third morning of the 3-day plan (Cascade–EVA circuit, in the total) and an
+optional morning in the half-day plan (Picnic circuit). Birders' Two Days has none: no source says
+what birds the reserves hold. A stop that names a reserve gets its own link (`RESERVE_LINKS`), and
+a cost entry `guide:<slug>/<circuit>` reads that reserve's `guideFees`.
 
 **The case for Ranomafana is the site's message.** Kyle's rationale ("Why Ranomafana —
 Tourism Rationale", 15 Oct 2026) was worked into the site on 16 Oct 2026.

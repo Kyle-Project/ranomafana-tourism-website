@@ -935,6 +935,16 @@
     .hub-card-desc { font-size: 15px; line-height: 1.55; color: var(--lichen); }
     .hub-card-go { margin-top: auto; color: var(--gold); font-weight: 600; font-size: 15px; }
     .hub-card:hover .hub-card-go { color: var(--gold-hi); }
+    /* Home: the village and nature reserves. Hub cards, with a few facts under the text. */
+    .hub-card .res-photo { height: 240px; }
+    #homeReserves { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (max-width: 1000px) { #homeReserves { grid-template-columns: repeat(2, minmax(0, 1fr)); } #homeReserves .hub-card:last-child { grid-column: 1 / -1; } }
+    @media (max-width: 680px) { #homeReserves { grid-template-columns: minmax(0, 1fr); } }
+    .res-facts { display: flex; flex-direction: column; margin: auto 0 6px; padding-top: 6px; }
+    .res-facts > span { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--moss); font-size: 15px; line-height: 1.45; }
+    .res-facts .k { color: var(--lichen); }
+    .res-facts small { display: block; font-size: 14px; color: var(--lichen); }
+    .res-facts + .hub-card-go { margin-top: 0; }
     .plan-tabs .wrap { display: flex; gap: 0 32px; overflow-x: auto; scrollbar-width: none; }
     .plan-tabs .wrap::-webkit-scrollbar { display: none; }
     .pt { flex: none; color: var(--lichen); text-decoration: none; font-weight: 600; font-size: 15px; padding: 18px 4px; border-bottom: 2px solid transparent; }
@@ -1103,7 +1113,19 @@
     /* PCDT-R's office on the Contact page. The logo carries its own cream ground. */
     .pcdt-head { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 40px; align-items: center; }
     .pcdt-logo { width: 100%; height: auto; border-radius: 6px; }
-    .gend-badge { width: 200px; max-width: 60%; height: auto; }
+    /* Emergency card (Gendarmerie): badge, text and call button on one line. */
+    .sos-card { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 20px 36px; }
+    .sos-badge { width: 150px; height: auto; }
+    .sos-text { display: flex; flex-direction: column; gap: 10px; }
+    .sos-call { display: flex; flex-direction: column; align-items: center; gap: 12px; padding-left: 36px; border-left: 1px solid var(--moss-2); }
+    .info-card .sos-ask { font-size: 18px; font-weight: 600; line-height: 1.35; color: var(--bright); text-align: center; }
+    .sos-btn { min-height: 56px; padding: 16px 30px; font-size: 18px; white-space: nowrap; }
+    @media (max-width: 900px) {
+      .sos-card { grid-template-columns: auto minmax(0, 1fr); gap: 20px; }
+      .sos-badge { width: 96px; }
+      .sos-call { grid-column: 1 / -1; align-items: stretch; padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--moss-2); }
+    }
+    @media (max-width: 520px) { .sos-card { padding: 22px 20px; gap: 18px 16px; } .sos-badge { width: 76px; } .sos-card h3 { font-size: 23px; } }
     .pcdt-card { gap: 8px; }
     .pcdt-card h3 { font-size: 26px; }
     .pcdt-card a, .pcdt-mail a { font-weight: 600; color: var(--gold); }
@@ -1747,6 +1769,16 @@
             <div class="layer-media zoom"><img src="images/station-thermale-pool.jpg" alt="The open-air pool at Station Thermale" data-i18n-alt="altThermalePool" loading="lazy" onerror="this.onerror=null; this.src=localImage('images/placeholder-station-thermale.jpg')"></div>
           </article>
         </div>
+      </section>
+
+      <!-- Village and nature reserves (Kyle, 31 Dec 2026: "add information about the VOI's and
+           nature reserves on the home page"). RESERVES in the script; facts from the listings. -->
+      <section class="wrap pad-b" aria-labelledby="rs-h">
+        <div class="section-head">
+          <h2 id="rs-h" class="display d-64" data-i18n="resHeading">Village and nature reserves</h2>
+          <p class="lede" data-i18n="resIntro">The national park is not the only forest you can walk in. A VOI is a local association that manages its village’s forest under Madagascar’s community forest-management law. Two (2) VOI reserves welcome visitors here, and their fees go straight to the village. Domaine de Mahakajy is a private estate with its own nature park.</p>
+        </div>
+        <div class="hub-grid" id="homeReserves"></div>
       </section>
 
       <!-- Photos from around Ranomafana (Kyle, 8 Dec 2026: "add some beautiful nature shots to
@@ -3134,7 +3166,6 @@
       </div>
 
       <section class="wrap stack g-24" style="padding-top: 56px; padding-bottom: 40px;" aria-labelledby="gendarmerie-h">
-        <img class="gend-badge" src="images/madagascar-64-years-badge.png" alt="Gold badge for Madagascar’s 64 years of independence, 1960–2024, with the national flag" width="400" height="368" loading="lazy" data-i18n-alt="altGendBadge">
         <div class="card-row" data-service-section="gendarmerie"></div>
         <div class="soon-box" data-service-empty="gendarmerie" hidden>
           <p data-i18n="gendarmerieEmpty">The Gendarmerie’s details have not been confirmed yet, so none are shown. In an emergency, your guide or your hotel can help you reach it.</p>
@@ -3649,6 +3680,24 @@
         doorStay: "Stay", doorStaySub: "{stays} lodges, hotels & guesthouses", doorStayShort: "{stays} places",
         doorEat: "Eat", doorEatSub: "{eats} restaurants & snack bars", doorEatShort: "{eats} places",
         doorDo: "Do", doorDoSub: "{dos} trails, springs & visits", doorDoShort: "{dos} things",
+        // home: village and nature reserves
+        resHeading: "Village and nature reserves",
+        resIntro: "The national park is not the only forest you can walk in. A VOI is a local association that manages its village’s forest under Madagascar’s community forest-management law. Two (2) VOI reserves welcome visitors here, and their fees go straight to the village. Domaine de Mahakajy is a private estate with its own nature park.",
+        resKindPrivate: "Private nature reserve",
+        resSize: "Size",
+        resWhere: "Where",
+        resHa: "{n} hectares",
+        resHaAbout: "About {n} hectares",
+        resMalagasy: "Malagasy visitors:",
+        resResidents: "Residents:",
+        resGuideFrom: "Plus a guide, from {fee} per group",
+        resCall: "Call for rates",
+        resMitsinjoText: "Run by VOI Ambatolahy. Community guides lead day and night walks, and the twin waterfall is 30 minutes on foot from Ambatolahy village. You don’t need a park ticket.",
+        resMitsinjoWhere: "Ambatolahy, near the park entrance",
+        resAmbohiText: "Run by VOI An-tsaha Magneva Miray, on the edge of the national park. Trails lead to a river waterfall, with guides certified by Madagascar National Parks.",
+        resAmbohiWhere: "About 3 km from town, on foot",
+        resMahakajyText: "Centrest Hôtel’s estate, open every day from 07:00 to 17:00. A forest trail climbs stone steps to a view of the river, and there is a pool, a play area and picnic chalets.",
+        resMahakajyWhere: "9 km east of Ranomafana",
         photoViewMore: "Read about it", shotsHeading: "Photos from around Ranomafana", shotsIntro: "Each photo says where it was taken. Tap one to see it full screen.", shotsKindPark: "National park", shotsKindVoi: "VOI community reserve", shotsKindOther: "In and around the village", shotsTagPark: "Ranomafana National Park", shotsTagVillage: "Ranomafana from the air", shotsTagNamorona: "Namorona River", aboutShotsHeading: "What to see and do", aboutShotsIntro: "The main attractions in and around Ranomafana, each named on its photo. Tap one to see it full screen.",
         layersEyebrow: "Things to do", layersHeading: "From the canopy to the hot springs",
         layer1Label: "Canopy", layer1Title: "Lemurs in the canopy", layer1Short: "Lemurs",
@@ -4115,6 +4164,7 @@
         altCommuneMeeting: "The town hall’s meeting room, its wall painted with the crest of the Commune and the logos of its partners",
         altCommuneBox: "A locked box at the town hall for complaints and suggestions",
         gendarmerieIntro: "The Gendarmerie nationale is the police force in rural Madagascar, Ranomafana included. Its emergency number is 119.",
+        sosAsk: "Is this an emergency?", sosCall: "Call now:",
         gendarmerieEmpty: "The Gendarmerie’s details have not been confirmed yet, so none are shown. In an emergency, your guide or your hotel can help you reach it.",
         hospitalIntro: "Ranomafana’s public health centre, the CSB II, is in the village. It sees patients Monday to Friday, and a notice on its door says the care is free.",
         hospitalEmpty: "The hospital’s details have not been confirmed yet, so none are shown. If you fall ill, your guide or your hotel can take you there.",
@@ -4373,6 +4423,24 @@
         doorStay: "Dormir", doorStaySub: "{stays} lodges, hôtels et maisons d’hôtes", doorStayShort: "{stays} adresses",
         doorEat: "Manger", doorEatSub: "{eats} restaurants et snacks", doorEatShort: "{eats} adresses",
         doorDo: "Faire", doorDoSub: "{dos} sentiers, sources et visites", doorDoShort: "{dos} idées",
+        // home: village and nature reserves
+        resHeading: "Réserves villageoises et naturelles",
+        resIntro: "Le parc national n’est pas la seule forêt où marcher. Un VOI est une association locale qui gère la forêt de son village dans le cadre de la loi malgache sur la gestion communautaire des forêts. Ici, deux (2) réserves VOI accueillent les visiteurs, et leurs droits d’entrée vont directement au village. Le Domaine de Mahakajy est un domaine privé avec son propre parc naturel.",
+        resKindPrivate: "Réserve naturelle privée",
+        resSize: "Superficie",
+        resWhere: "Lieu",
+        resHa: "{n} hectares",
+        resHaAbout: "Environ {n} hectares",
+        resMalagasy: "Visiteurs malgaches :",
+        resResidents: "Résidents :",
+        resGuideFrom: "Plus un guide, à partir de {fee} par groupe",
+        resCall: "Tarifs par téléphone",
+        resMitsinjoText: "Gérée par le VOI Ambatolahy. Des guides communautaires mènent des balades de jour et de nuit, et la double cascade est à 30 minutes à pied du village d’Ambatolahy. Pas besoin de billet du parc.",
+        resMitsinjoWhere: "Ambatolahy, près de l’entrée du parc",
+        resAmbohiText: "Gérée par le VOI An-tsaha Magneva Miray, en bordure du parc national. Des sentiers mènent à une cascade sur la rivière, avec des guides agréés par Madagascar National Parks.",
+        resAmbohiWhere: "À environ 3 km du village, à pied",
+        resMahakajyText: "Le domaine du Centrest Hôtel, ouvert tous les jours de 7 h à 17 h. Un sentier en forêt monte par des marches de pierre jusqu’à une vue sur la rivière ; il y a aussi une piscine, une aire de jeux et des chalets de pique-nique.",
+        resMahakajyWhere: "À 9 km à l’est de Ranomafana",
         photoViewMore: "En savoir plus", shotsHeading: "Photos des environs de Ranomafana", shotsIntro: "Chaque photo indique où elle a été prise. Touchez-en une pour la voir en plein écran.", shotsKindPark: "Parc national", shotsKindVoi: "Réserve communautaire VOI", shotsKindOther: "Au village et alentour", shotsTagPark: "Parc national de Ranomafana", shotsTagVillage: "Ranomafana vu du ciel", shotsTagNamorona: "Rivière Namorona", aboutShotsHeading: "Que voir et que faire", aboutShotsIntro: "Les principaux sites de Ranomafana et des environs, chacun nommé sur sa photo. Touchez-en un pour le voir en plein écran.",
         layersEyebrow: "À faire", layersHeading: "De la canopée aux sources chaudes",
         layer1Label: "Canopée", layer1Title: "Les lémuriens dans la canopée", layer1Short: "Lémuriens",
@@ -4831,6 +4899,7 @@
         altCommuneMeeting: "La salle de réunion de la mairie, son mur peint aux armes de la Commune et aux logos de ses partenaires",
         altCommuneBox: "Une boîte fermée à clé, à la mairie, pour les plaintes et les suggestions",
         gendarmerieIntro: "La Gendarmerie nationale assure la police dans les zones rurales de Madagascar, dont Ranomafana. Son numéro d’urgence est le 119.",
+        sosAsk: "Est-ce une urgence ?", sosCall: "Appelez le",
         gendarmerieEmpty: "Les coordonnées de la Gendarmerie ne sont pas encore confirmées, aucune n’est donc indiquée. En cas d’urgence, votre guide ou votre hôtel peut vous aider à la joindre.",
         hospitalIntro: "Le centre de santé public de Ranomafana, le CSB II, est dans le village. Il reçoit les patients du lundi au vendredi, et un avis sur sa porte indique que les soins sont gratuits.",
         hospitalEmpty: "Les coordonnées de l’hôpital ne sont pas encore confirmées, aucune n’est donc indiquée. Si vous tombez malade, votre guide ou votre hôtel peut vous y conduire.",
@@ -5088,6 +5157,24 @@
         doorStay: "Schlafen", doorStaySub: "{stays} Lodges, Hotels & Gästehäuser", doorStayShort: "{stays} Orte",
         doorEat: "Essen", doorEatSub: "{eats} Restaurants & Imbisse", doorEatShort: "{eats} Orte",
         doorDo: "Erleben", doorDoSub: "{dos} Wege, Quellen & Besuche", doorDoShort: "{dos} Ideen",
+        // home: village and nature reserves
+        resHeading: "Dorf- und Naturreservate",
+        resIntro: "Der Nationalpark ist nicht der einzige Wald, in dem Sie wandern können. Ein VOI ist ein örtlicher Verein, der den Wald seines Dorfes nach Madagaskars Gesetz über die gemeinschaftliche Waldverwaltung betreut. Zwei (2) VOI-Reservate empfangen hier Besucher, und ihre Gebühren gehen direkt an das Dorf. Die Domaine de Mahakajy ist ein Privatgelände mit eigenem Naturpark.",
+        resKindPrivate: "Privates Naturreservat",
+        resSize: "Größe",
+        resWhere: "Lage",
+        resHa: "{n} Hektar",
+        resHaAbout: "Rund {n} Hektar",
+        resMalagasy: "Madagassische Besucher:",
+        resResidents: "Einheimische:",
+        resGuideFrom: "Dazu ein Guide, ab {fee} pro Gruppe",
+        resCall: "Preise telefonisch erfragen",
+        resMitsinjoText: "Geführt von VOI Ambatolahy. Gemeinde-Guides leiten Tag- und Nachtwanderungen, und der doppelte Wasserfall liegt 30 Gehminuten vom Dorf Ambatolahy entfernt. Ein Parkticket brauchen Sie nicht.",
+        resMitsinjoWhere: "Ambatolahy, nahe dem Parkeingang",
+        resAmbohiText: "Geführt von VOI An-tsaha Magneva Miray, am Rand des Nationalparks. Wege führen zu einem Wasserfall am Fluss, mit von Madagascar National Parks zertifizierten Guides.",
+        resAmbohiWhere: "Etwa 3 km zu Fuß vom Ort",
+        resMahakajyText: "Das Gelände des Centrest Hôtel, täglich von 7 bis 17 Uhr geöffnet. Ein Waldpfad führt über Steinstufen zu einem Blick auf den Fluss; dazu gibt es ein Schwimmbecken, einen Spielplatz und Picknickhütten.",
+        resMahakajyWhere: "9 km östlich von Ranomafana",
         photoViewMore: "Mehr dazu", shotsHeading: "Fotos rund um Ranomafana", shotsIntro: "Jedes Foto zeigt, wo es entstanden ist. Tippen Sie auf eines, um es bildschirmfüllend zu sehen.", shotsKindPark: "Nationalpark", shotsKindVoi: "VOI-Gemeindereservat", shotsKindOther: "Im Ort und in der Umgebung", shotsTagPark: "Nationalpark Ranomafana", shotsTagVillage: "Ranomafana aus der Luft", shotsTagNamorona: "Fluss Namorona", aboutShotsHeading: "Sehen und erleben", aboutShotsIntro: "Die wichtigsten Sehenswürdigkeiten in und um Ranomafana, jede auf ihrem Foto benannt. Tippen Sie auf eine, um sie bildschirmfüllend zu sehen.",
         layersEyebrow: "Erleben", layersHeading: "Vom Kronendach bis zu den heißen Quellen",
         layer1Label: "Kronendach", layer1Title: "Lemuren im Kronendach", layer1Short: "Lemuren",
@@ -5546,6 +5633,7 @@
         altCommuneMeeting: "Der Sitzungssaal des Rathauses, die Wand bemalt mit dem Wappen der Gemeinde und den Logos ihrer Partner",
         altCommuneBox: "Ein abgeschlossener Kasten im Rathaus für Beschwerden und Vorschläge",
         gendarmerieIntro: "Die Gendarmerie nationale ist die Polizei im ländlichen Madagaskar, auch in Ranomafana. Ihr Notruf ist 119.",
+        sosAsk: "Ist das ein Notfall?", sosCall: "Jetzt anrufen:",
         gendarmerieEmpty: "Die Angaben zur Gendarmerie sind noch nicht bestätigt und werden deshalb nicht gezeigt. Im Notfall hilft Ihnen Ihr Guide oder Ihr Hotel, sie zu erreichen.",
         hospitalIntro: "Das öffentliche Gesundheitszentrum von Ranomafana, das CSB II, liegt im Ort. Es behandelt Patienten von Montag bis Freitag, und laut einem Aushang an der Tür ist die Behandlung kostenlos.",
         hospitalEmpty: "Die Angaben zum Krankenhaus sind noch nicht bestätigt und werden deshalb nicht gezeigt. Wenn Sie krank werden, bringt Sie Ihr Guide oder Ihr Hotel dorthin.",
@@ -5803,6 +5891,24 @@
         doorStay: "Hatoriana", doorStaySub: "Lodge, hotely ary trano fandraisam-bahiny {stays}", doorStayShort: "Toerana {stays}",
         doorEat: "Hisakafoana", doorEatSub: "Trano fisakafoanana sy sakafo maivana {eats}", doorEatShort: "Toerana {eats}",
         doorDo: "Hatao", doorDoSub: "Lalana, loharano ary fitsidihana {dos}", doorDoShort: "Zavatra {dos}",
+        // home: village and nature reserves
+        resHeading: "Tahirin'ny tanàna sy tahiry voajanahary",
+        resIntro: "Tsy ny valan-javaboahary ihany no ala azo itsangatsanganana. Ny VOI dia fikambanana eto an-toerana mitantana ny alan'ny tanànany araka ny lalàna malagasy momba ny fitantanana ny ala ataon'ny fiaraha-monina. Misy tahiry VOI roa (2) mandray mpitsidika eto, ary mankany amin'ny tanàna mivantana ny sarany. Toerana tsy miankina manana ny valan-javaboahariny manokana ny Domaine de Mahakajy.",
+        resKindPrivate: "Tahiry voajanahary tsy miankina",
+        resSize: "Velarana",
+        resWhere: "Toerana",
+        resHa: "{n} hektara",
+        resHaAbout: "{n} hektara eo ho eo",
+        resMalagasy: "Mpitsidika malagasy:",
+        resResidents: "Mponina eto an-toerana:",
+        resGuideFrom: "Miampy mpitari-dalana, manomboka amin'ny {fee} isaky ny vondrona",
+        resCall: "Antsoy raha hahalala ny sarany",
+        resMitsinjoText: "Tantanan'ny VOI Ambatolahy. Mpitari-dalana avy amin'ny fiaraha-monina no mitarika fitsangatsanganana atoandro sy alina, ary 30 minitra an-tongotra avy ao an-tanànan'Ambatolahy ny riandrano kambana. Tsy mila tapakila ho an'ny valan-javaboahary.",
+        resMitsinjoWhere: "Ambatolahy, akaikin'ny fidirana amin'ny valan-javaboahary",
+        resAmbohiText: "Tantanan'ny VOI An-tsaha Magneva Miray, mifanila amin'ny valan-javaboahary. Misy lalana mankany amin'ny riandrano eo amin'ny renirano, miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana avy amin'ny Madagascar National Parks.",
+        resAmbohiWhere: "3 km eo ho eo miala ny tanàna, an-tongotra",
+        resMahakajyText: "Toeran'ny Centrest Hôtel, misokatra isan'andro amin'ny 07:00 ka hatramin'ny 17:00. Misy lalankely anaty ala miakatra amin'ny tohatra vato mankany amin'ny toerana ahitana ny renirano, ary misy dobo filomanosana, toerana filalaovan'ny ankizy ary trano kely fanaovana pique-nique.",
+        resMahakajyWhere: "9 km atsinanan'i Ranomafana",
         photoViewMore: "Hamaky bebe kokoa", shotsHeading: "Sary manodidina an'i Ranomafana", shotsIntro: "Samy milaza ny toerana nakana azy ny sary tsirairay. Tsindrio ny iray raha hijery azy amin'ny efijery feno.", shotsKindPark: "Valan-javaboahary", shotsKindVoi: "Tahiry iombonana VOI", shotsKindOther: "Ao an-tanàna sy ny manodidina", shotsTagPark: "Valan-javaboaharin'i Ranomafana", shotsTagVillage: "Ranomafana jerena avy eny ambony", shotsTagNamorona: "Renirano Namorona", aboutShotsHeading: "Izay hojerena sy hatao", aboutShotsIntro: "Ireo toerana tsara indrindra ao Ranomafana sy ny manodidina, samy voasoratra eo amin'ny sariny ny anarany. Tsindrio ny iray raha hijery azy amin'ny efijery feno.",
         layersEyebrow: "Zavatra atao", layersHeading: "Avy eny an-tampon'ny hazo ka hatrany amin'ny rano mafana",
         layer1Label: "Tampon'ny ala", layer1Title: "Gidro eny an-tampon'ny hazo", layer1Short: "Gidro",
@@ -6262,6 +6368,7 @@
         altCommuneMeeting: "Ny efitrano fivoriana ao amin’ny Lapan’ny Tanàna, voaloko amin’ny tandindon’ny Kaominina sy ny sarin’ireo mpiara-miasa aminy ny rindrina",
         altCommuneBox: "Boaty mihidy ao amin’ny Lapan’ny Tanàna hametrahana fitarainana sy soso-kevitra",
         gendarmerieIntro: "Ny Zandarimariam-pirenena no polisy any ambanivohitr'i Madagasikara, anisan'izany i Ranomafana. 119 ny laharana maika.",
+        sosAsk: "Maika ve izany?", sosCall: "Antsoy izao:",
         gendarmerieEmpty: "Mbola tsy voamarina ny momba ny Zandarimariam-pirenena, ka tsy misy aseho. Raha misy maika, afaka manampy anao hifandray aminy ny mpitari-dalanao na ny hotelinao.",
         hospitalIntro: "Ao an-tanàna ny toeram-pitsaboana ho an’ny daholobe ao Ranomafana, ny CSB II. Mandray marary izy Alatsinainy ka hatramin’ny Zoma, ary voalaza amin’ny taratasy eo am-baravarany fa maimaimpoana ny fitsaboana.",
         hospitalEmpty: "Mbola tsy voamarina ny momba ny hopitaly, ka tsy misy aseho. Raha marary ianao, afaka mitondra anao any ny mpitari-dalanao na ny hotelinao.",
@@ -7267,13 +7374,17 @@
       [/Jirama/i, { slug: 'jirama-waterfall-hike' }],
       [/\b(lunch|dinner)\b/i, { page: 'eat' }]
     ];
+    /* Community reserves get their own link, by name, beside any link above. */
+    const RESERVE_LINKS = [[/VOI Mitsinjo/i, 'voi-mitsinjo'], [/Ambohimagneva/i, 'voi-ambohimagneva']];
     function parseStop(stop, enStop = stop) {
       const cut = stop.indexOf(' — ');
       const what = cut > -1 ? stop.slice(cut + 3) : stop;
       // The link is chosen from the English stop, so it survives translation.
       const enCut = enStop.indexOf(' — ');
-      const hit = STOP_LINKS.find(([pattern]) => pattern.test(enCut > -1 ? enStop.slice(enCut + 3) : enStop));
-      return { when: cut > -1 ? stop.slice(0, cut) : '', what, link: hit ? hit[1] : null };
+      const enWhat = enCut > -1 ? enStop.slice(enCut + 3) : enStop;
+      const hit = STOP_LINKS.find(([pattern]) => pattern.test(enWhat));
+      const reserves = RESERVE_LINKS.filter(([pattern]) => pattern.test(enWhat)).map(([, slug]) => slug);
+      return { when: cut > -1 ? stop.slice(0, cut) : '', what, link: hit ? hit[1] : null, reserves };
     }
     function stopLink(link) {
       if (!link) return '';
@@ -7281,6 +7392,9 @@
       if (link.page === 'eat') return `<a class="text-link tl-link" href="#eat">${esc(t('linkEat'))}</a>`;
       return `<a class="text-link tl-link" href="#do" onclick="return openDoBySlug('${link.slug}')">${esc(t('linkDo'))}</a>`;
     }
+
+    const reserveLinks = (slugs) => slugs.map((slug) => bySlug(doData, slug)).filter(Boolean)
+      .map((row) => `<a class="text-link tl-link" href="#do" onclick="return openDoBySlug('${row.slug}')">${esc(row.name)}</a>`).join('');
 
     let selectedItinerary = 'two-day-classic';
 
@@ -7324,7 +7438,7 @@
           <h2 class="display d-64">${esc(it.title)}</h2>
           <p class="lede-serif">${esc(it.desc)}</p>
           <ol class="timeline">
-            ${stops.map((s) => `<li><span class="tl-dot"></span>${s.when ? `<span class="tl-when">${esc(s.when)}</span>` : ''}<span class="tl-what">${esc(s.what)}</span>${stopLink(s.link)}</li>`).join('')}
+            ${stops.map((s) => `<li><span class="tl-dot"></span>${s.when ? `<span class="tl-when">${esc(s.when)}</span>` : ''}<span class="tl-what">${esc(s.what)}</span>${stopLink(s.link)}${reserveLinks(s.reserves)}</li>`).join('')}
           </ol>
           ${itineraryCostHTML(it)}
         </article>
@@ -7347,7 +7461,8 @@
 
     /* What a plan costs per adult, from its `costs` list in the data file:
        "park" = one day's park entry and community fee; "guide:<circuit>" or
-       "specialist" = one guide fee, shared by the group; "do:<slug>" = that
+       "specialist" = one guide fee, shared by the group ("guide:<slug>/<circuit>" for a
+       reserve with its own guide fees); "do:<slug>" = that
        activity's price per person. A "?" in front marks an optional extra, listed
        but not added up. Everything is read from the fees in the data, so the
        totals follow any change to them. */
@@ -7355,10 +7470,12 @@
       if (key === 'park') return { label: t('costParkDay'), each: arAmount(PARK.entryFee) + arAmount(PARK.communityFee), shared: 0 };
       if (key === 'specialist') return { label: t('costSpecialist'), each: 0, shared: arAmount(PARK.specialistFee) };
       if (key.startsWith('guide:')) {
-        const en = english(PARK, 'guideFees') || [];
-        const i = en.findIndex((fee) => fee.walk.startsWith(key.slice(6)));
-        const fee = (PARK.guideFees || [])[i];
-        return i >= 0 && fee ? { label: t('costGuide').replace('{walk}', fee.walk), each: 0, shared: arAmount(en[i].price) } : null;
+        const [walk, slug] = key.slice(6).split('/').reverse();
+        const row = slug ? bySlug(doData, slug) || {} : PARK;
+        const en = english(row, 'guideFees') || [];
+        const i = en.findIndex((fee) => fee.walk.startsWith(walk));
+        const fee = (row.guideFees || [])[i];
+        return i >= 0 && fee ? { label: t('costGuide').replace('{walk}', slug ? fee.walk.split(' · ')[0] : fee.walk), each: 0, shared: arAmount(en[i].price) } : null;
       }
       if (key.startsWith('do:')) {
         const row = bySlug(doData, key.slice(3));
@@ -7397,7 +7514,7 @@
             </div>
             <ul class="cost-lines">${included.map((r) => `<li><span>${label(r)}</span><span>${amount(r)}</span></li>`).join('')}</ul>
             ${asks.length ? `<p class="small-muted">${esc(t('costAsk'))}: ${asks.map((r) => esc(r.label)).join(' · ')}</p>` : ''}
-            ${extras.length ? `<p class="small-muted">${esc(t('costOptional'))}: ${extras.map((r) => `${esc(r.label)} ${esc(r.shared ? formatAr(r.shared) : formatAr(r.each))}`).join(' · ')}</p>` : ''}
+            ${extras.length ? `<p class="small-muted">${esc(t('costOptional'))}: ${extras.map((r) => `${esc(r.label)} ${amount(r)}`).join(' · ')}</p>` : ''}
             <p class="small-muted">${esc(t('costNotIncluded'))}${it.costs.includes('park') ? ` ${esc(fill(t('costChildren')))}` : ''} ${esc(fill(t('costFeesAsOf')))}</p>
           </section>`;
     }
@@ -7536,6 +7653,7 @@
       document.getElementById('paceKinds').innerHTML = PACE.map(([id, key]) =>
         `<button type="button" class="kind-btn" data-kind="${id}" aria-pressed="${id === paceChoice}" onclick="pickPace('${id}')">${esc(t(key))}</button>`).join('');
       renderPacePlan();
+      renderReserves();
       renderHomeShots();
 
       const stays = FEATURED_STAYS.map((slug) => bySlug(stayData, slug)).filter(Boolean);
@@ -7826,6 +7944,41 @@
       { src: 'images/park-entrance-craft-shop-goods.jpg', kind: 'other', do: 'park-entrance-craft-shop' },
       { src: 'images/namorona-farm-terraced-fields.jpg', kind: 'other', do: 'namorona-farm' },
     ];
+    /* The home page's reserves: names, photos, phone and fees come from the listings; the
+       short texts are the res… keys. mg: whose lower price the second fee is. */
+    const RESERVES = [
+      { slug: 'voi-mitsinjo', key: 'resMitsinjo', kind: 'voi', ha: 150, about: true },
+      { slug: 'voi-ambohimagneva', key: 'resAmbohi', kind: 'voi', ha: 75, mg: 'resMalagasy' },
+      { slug: 'mahakaty-reserve', key: 'resMahakajy', kind: 'other', ha: 7, mg: 'resResidents' }
+    ];
+    function renderReserves() {
+      document.getElementById('homeReserves').innerHTML = RESERVES.map((r) => {
+        const row = bySlug(doData, r.slug);
+        if (!row) return '';
+        const fee = (who) => localNumbers((row.entryFees || []).find((f) => f.for === who)?.price || '');
+        const guides = (english(row, 'guideFees') || []).filter((f) => f.for === 'all').map((f) => arAmount(f.price)).filter(Boolean);
+        const phone = row.contact?.phone;
+        const entry = fee('intl')
+          ? `${esc(fee('intl'))}<small>${esc(t(r.mg))} ${esc(fee('mg'))}</small>${guides.length ? `<small>${esc(t('resGuideFrom').replace('{fee}', formatAr(Math.min(...guides))))}</small>` : ''}`
+          : `${esc(t('resCall'))}${phone ? `<small>${esc(phone)}</small>` : ''}`;
+        const fact = (label, value) => `<span><span class="k">${esc(t(label))}</span><span>${value}</span></span>`;
+        return `
+          <a class="hub-card" href="#do/${r.slug}" onclick="return openDoBySlug('${r.slug}')">
+            <img class="res-photo" src="${esc(row.img)}" alt=""${row.imgPosition ? ` style="object-position: ${esc(row.imgPosition)}"` : ''} loading="lazy" sizes="(max-width: 700px) 100vw, 33vw">
+            <span class="hub-card-body">
+              <span class="shot-kind shot-kind--${r.kind}">${esc(t(r.kind === 'voi' ? 'shotsKindVoi' : 'resKindPrivate'))}</span>
+              <span class="hub-card-title">${esc(row.name)}</span>
+              <span class="hub-card-desc">${esc(t(r.key + 'Text'))}</span>
+              <span class="res-facts">
+                ${fact('resSize', esc(t(r.about ? 'resHaAbout' : 'resHa').replace('{n}', r.ha)))}
+                ${fact('resWhere', esc(t(r.key + 'Where')))}
+                ${fact('entry', entry)}
+              </span>
+              <span class="hub-card-go">${esc(t('photoViewMore'))}</span>
+            </span>
+          </a>`;
+      }).join('');
+    }
     function renderHomeShots() {
       renderShots(HOME_SHOTS, 'homeShots');
       renderShots(ABOUT_SHOTS, 'aboutShots');
@@ -8544,6 +8697,21 @@
       // Each page (The Commune, Gendarmerie, Hospital) lists the rows filed under it.
       const card = (m) => {
         const c = m.contact || {};
+        if (m.emergency) {
+          const n = c.phones[0].number;
+          return `
+        <article class="info-card sos-card">
+          <img class="sos-badge" src="${esc(m.badge)}" alt="${esc(t('altGendBadge'))}" width="400" height="368" loading="lazy">
+          <div class="sos-text">
+            <h3>${esc(localText(m.title))}</h3>
+            <p>${esc(localText(m.desc))}</p>
+          </div>
+          <div class="sos-call">
+            <p class="sos-ask">${esc(t('sosAsk'))}</p>
+            <a class="btn btn-gold sos-btn" href="tel:${esc(n)}">${icon('phone', 20)} ${esc(t('sosCall'))} ${esc(n)}</a>
+          </div>
+        </article>`;
+        }
         const tel = (n) => `<a href="tel:${esc(n.replace(/[^\d+]/g, ''))}">${esc(n)}</a>`;
         // phones: [{ label, number }] puts each named number on its own line.
         const named = (c.phones || []).filter((x) => x.number).map((x) => `<span class="service-phone">${x.label ? `${esc(localText(x.label))}: ` : ''}${tel(x.number)}</span>`).join('');

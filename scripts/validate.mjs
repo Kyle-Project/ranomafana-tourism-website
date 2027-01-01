@@ -147,10 +147,12 @@ for (const [key, meta] of Object.entries(COLLECTIONS)) {
   for (const it of DATA.itineraries ?? []) {
     for (const raw of it.costs ?? []) {
       const key = raw.replace(/^\?/, '');
+      const [walk, slug] = key.slice(6).split('/').reverse();
+      const guideRow = slug ? (DATA.do ?? []).find((d) => d.slug === slug) : park;
       const ok = key === 'park' || key === 'specialist'
-        || (key.startsWith('guide:') && (park.guideFees ?? []).some((g) => g.walk.startsWith(key.slice(6))))
+        || (key.startsWith('guide:') && (guideRow?.guideFees ?? []).some((g) => g.walk.startsWith(walk)))
         || (key.startsWith('do:') && (DATA.do ?? []).some((d) => d.slug === key.slice(3)));
-      if (!ok) err(`Itinerary "${it.title}" costs entry "${raw}" matches no fee — use park, specialist, guide:<walk> or do:<slug>`);
+      if (!ok) err(`Itinerary "${it.title}" costs entry "${raw}" matches no fee — use park, specialist, guide:<walk>, guide:<slug>/<walk> or do:<slug>`);
     }
   }
 }

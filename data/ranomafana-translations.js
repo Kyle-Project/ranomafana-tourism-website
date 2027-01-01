@@ -6364,25 +6364,25 @@ const LISTING_TRANSLATIONS = {
           "08:00 — Talatakely circuit with a certified guide (book the night before; the park opens at 07:00)",
           "12:30 — Lunch at Chez Gaspard or the park entrance restaurant",
           "14:30 — Station Thermale public pool",
-          "18:30 — Optional guided night walk on the forest edge (you need a car)"
+          "18:30 — Optional night walk, on the forest edge or with the community guides of VOI Mitsinjo Reserve (arrange it ahead; you need a car)"
         ],
         "fr": [
           "08:00 — Circuit Talatakely avec un guide agréé (réservez la veille ; le parc ouvre à 07:00)",
           "12:30 — Déjeuner chez Gaspard ou au restaurant de l’entrée du parc",
           "14:30 — Piscine publique de la Station Thermale",
-          "18:30 — En option, balade nocturne guidée en lisière de forêt (il faut une voiture)"
+          "18:30 — En option, balade nocturne en lisière de forêt ou avec les guides communautaires de la réserve VOI Mitsinjo (à réserver ; il faut une voiture)"
         ],
         "de": [
           "08:00 — Talatakely-Rundweg mit einem zertifizierten Guide (am Vorabend buchen; der Park öffnet um 07:00)",
           "12:30 — Mittagessen bei Chez Gaspard oder im Restaurant am Parkeingang",
           "14:30 — Öffentliches Becken der Station Thermale",
-          "18:30 — Optional: geführte Nachtwanderung am Waldrand (Auto nötig)"
+          "18:30 — Optional: Nachtwanderung am Waldrand oder mit den Gemeinde-Guides des Reservats VOI Mitsinjo (vorher vereinbaren; Auto nötig)"
         ],
         "mg": [
           "08:00 — Lalana Talatakely miaraka amin'ny mpitari-dalana nahazo fahazoan-dalana (mamandriha ny alina teo aloha; misokatra amin'ny 07:00 ny valan-javaboahary)",
           "12:30 — Sakafo antoandro ao Chez Gaspard na ao amin'ny trano fisakafoana eo am-bavahadin'ny valan-javaboahary",
           "14:30 — Dobo ho an'ny besinimaro ao amin'ny Station Thermale",
-          "18:30 — Raha tianao, fitsangatsanganana amin'ny alina eo amin'ny sisin'ala (ilaina ny fiara)"
+          "18:30 — Raha tianao, fitsangatsanganana amin'ny alina eo amin'ny sisin'ala na miaraka amin'ny mpitari-dalana ao amin'ny tahiry VOI Mitsinjo (alaharo mialoha; ilaina ny fiara)"
         ]
       }
     },
@@ -6413,10 +6413,10 @@ const LISTING_TRANSLATIONS = {
         "mg": "Eny, andro roa (2)"
       },
       "desc": {
-        "en": "One (1) short circuit and one (1) deeper into primary forest, with the thermal springs, a night walk, and the arboretum in between.",
-        "fr": "Un (1) circuit court et un (1) autre plus loin dans la forêt primaire, avec entre les deux (2) les sources thermales, une balade nocturne et l’arboretum.",
-        "de": "Ein (1) kurzer Rundweg und einer (1) tiefer in den Primärwald, dazwischen die Thermalquellen, eine Nachtwanderung und das Arboretum.",
-        "mg": "Lalana fohy iray (1) sy lalana iray (1) miditra lalina kokoa ao amin'ny ala voalohany, miaraka amin'ny loharano mafana, fitsangatsanganana amin'ny alina ary ny arboretum eo anelanelany."
+        "en": "One (1) short circuit and one (1) deeper into primary forest, then an afternoon in a reserve run by its own village, with the arboretum, a night walk and the thermal springs around them.",
+        "fr": "Un (1) circuit court et un (1) autre plus loin dans la forêt primaire, puis un après-midi dans une réserve gérée par son village, avec aussi l’arboretum, une balade nocturne et les sources thermales.",
+        "de": "Ein (1) kurzer Rundweg und einer (1) tiefer in den Primärwald, danach ein Nachmittag in einem vom Dorf geführten Reservat, dazu das Arboretum, eine Nachtwanderung und die Thermalquellen.",
+        "mg": "Lalana fohy iray (1) sy lalana iray (1) miditra lalina kokoa ao amin'ny ala voalohany, avy eo tolakandro ao amin'ny tahiry tantanan'ny fokonolona, miaraka amin'ny arboretum, fitsangatsanganana amin'ny alina ary loharano mafana."
       },
       "stops": {
         "en": [
@@ -6424,6 +6424,7 @@ const LISTING_TRANSLATIONS = {
           "Day 1 pm — Ranomafana Arboretum",
           "Day 1 evening — Guided night walk",
           "Day 2 morning — Vatoharanana circuit into primary forest (3–4 hrs)",
+          "Day 2 afternoon — VOI Mitsinjo Reserve with a community guide: the twin waterfall is a 30-minute walk from Ambatolahy village, near the park entrance (call ahead)",
           "Day 2 evening — A soak in Hotel Thermal’s hot-spring pools (book ahead), then dinner at Grenat or Setam Lodge"
         ],
         "fr": [
@@ -6431,6 +6432,7 @@ const LISTING_TRANSLATIONS = {
           "Jour 1, après-midi — Arboretum de Ranomafana",
           "Jour 1, soir — Balade nocturne guidée",
           "Jour 2, matin — Circuit Vatoharanana dans la forêt primaire (3 à 4 h)",
+          "Jour 2, après-midi — Réserve VOI Mitsinjo avec un guide de la communauté : la double cascade est à 30 minutes à pied du village d’Ambatolahy, près de l’entrée du parc (appelez avant)",
           "Jour 2, soir — Bain dans les bassins thermaux de l’Hôtel Thermal (sur réservation), puis dîner au Grenat ou au Setam Lodge"
         ],
         "de": [
@@ -6438,6 +6440,7 @@ const LISTING_TRANSLATIONS = {
           "Tag 1 nachmittags — Arboretum Ranomafana",
           "Tag 1 abends — Geführte Nachtwanderung",
           "Tag 2 vormittags — Vatoharanana-Rundweg in den Primärwald (3–4 Std.)",
+          "Tag 2 nachmittags — Reservat VOI Mitsinjo mit einem Gemeinde-Guide: Der Zwillingswasserfall liegt 30 Minuten zu Fuß vom Dorf Ambatolahy, nahe dem Parkeingang (vorher anrufen)",
           "Tag 2 abends — Bad in den Thermalbecken des Hotel Thermal (vorher buchen), dann Abendessen im Grenat oder in der Setam Lodge"
         ],
         "mg": [
@@ -6445,6 +6448,7 @@ const LISTING_TRANSLATIONS = {
           "Andro 1 tolakandro — Arboretum Ranomafana",
           "Andro 1 hariva — Fitsangatsanganana amin'ny alina miaraka amin'ny mpitari-dalana",
           "Andro 2 maraina — Lalana Vatoharanana ao amin'ny ala voalohany (adiny 3–4)",
+          "Andro 2 tolakandro — Tahiry VOI Mitsinjo miaraka amin'ny mpitari-dalana ao an-toerana: 30 minitra an-tongotra avy ao an-tanànan'Ambatolahy, akaikin'ny fidirana amin'ny valan-javaboahary, ny riandrano kambana (miantsoa mialoha)",
           "Andro 2 hariva — Fandroana ao amin'ny dobo rano mafana ao amin'ny Hotel Thermal (mamandriha mialoha), avy eo sakafo hariva ao Grenat na Setam Lodge"
         ]
       }
@@ -6471,35 +6475,35 @@ const LISTING_TRANSLATIONS = {
       },
       "parkTicket": { "en": "Yes, days 1–2", "fr": "Oui, jours 1 et 2", "de": "Ja, Tag 1–2", "mg": "Eny, andro 1–2" },
       "desc": {
-        "en": "Three (3) days lets you reach the quieter forest, meet the people doing the conservation work, and still have a rest afternoon.",
-        "fr": "Trois (3) jours permettent d’atteindre la forêt la plus calme, de rencontrer ceux qui font le travail de conservation et de garder un après-midi de repos.",
-        "de": "In drei (3) Tagen erreichen Sie den ruhigeren Wald, lernen die Menschen hinter der Naturschutzarbeit kennen und haben trotzdem einen freien Nachmittag.",
-        "mg": "Ny andro telo (3) dia ahafahanao mahatratra ny ala mangina kokoa, mihaona amin'ireo olona manao ny asa fiarovana, ary mbola manana tolakandro fialan-tsasatra."
+        "en": "Three (3) days lets you reach the quieter forest, walk in a reserve run by its own village, meet the people doing the conservation work, and still have a rest afternoon.",
+        "fr": "Trois (3) jours permettent d’atteindre la forêt la plus calme, de marcher dans une réserve gérée par son village, de rencontrer ceux qui font le travail de conservation et de garder un après-midi de repos.",
+        "de": "In drei (3) Tagen erreichen Sie den ruhigeren Wald, wandern in einem vom Dorf geführten Reservat, lernen die Menschen hinter der Naturschutzarbeit kennen und haben trotzdem einen freien Nachmittag.",
+        "mg": "Ny andro telo (3) dia ahafahanao mahatratra ny ala mangina kokoa, mandeha an-tongotra ao amin'ny tahiry tantanan'ny fokonolona, mihaona amin'ireo olona manao ny asa fiarovana, ary mbola manana tolakandro fialan-tsasatra."
       },
       "stops": {
         "en": [
           "Day 1 — Talatakely circuit, then Centre ValBio campus tour (arrange a day ahead)",
           "Day 2 — The Valohoaka trek (5–7 hrs), or the two (2)-day Vohiparara route to the sacred lake",
-          "Day 3 am — Cascade Andriamamovoka or Namorona kayaking",
-          "Day 3 pm — Studio oloNala and the village artisan market"
+          "Day 3 am — Ambohimagneva Community Reserve: the three (3)-hour Cascade–EVA circuit with a community guide (about 3 km from town on foot; call ahead)",
+          "Day 3 pm — Studio oloNala and the village artisan market, or Cascade Andriamamovoka or Namorona kayaking"
         ],
         "fr": [
           "Jour 1 — Circuit Talatakely, puis visite du campus du Centre ValBio (à réserver la veille)",
           "Jour 2 — La randonnée de Valohoaka (5 à 7 h), ou l’itinéraire de deux jours par Vohiparara jusqu’au lac sacré",
-          "Jour 3, matin — Cascade Andriamamovoka ou kayak sur la Namorona",
-          "Jour 3, après-midi — Studio oloNala et le marché artisanal du village"
+          "Jour 3, matin — Réserve communautaire d’Ambohimagneva : le circuit Cascade–EVA, trois (3) heures avec un guide de la communauté (à environ 3 km du village à pied ; appelez avant)",
+          "Jour 3, après-midi — Studio oloNala et le marché artisanal du village, ou la Cascade Andriamamovoka ou le kayak sur la Namorona"
         ],
         "de": [
           "Tag 1 — Talatakely-Rundweg, dann Führung über den Campus des Centre ValBio (einen Tag vorher vereinbaren)",
           "Tag 2 — Die Valohoaka-Wanderung (5–7 Std.) oder die zweitägige Route über Vohiparara zum heiligen See",
-          "Tag 3 vormittags — Cascade Andriamamovoka oder Kajakfahren auf der Namorona",
-          "Tag 3 nachmittags — Studio oloNala und der Kunsthandwerksmarkt im Ort"
+          "Tag 3 vormittags — Gemeindereservat Ambohimagneva: der dreistündige Rundweg Cascade–EVA mit einem Gemeinde-Guide (etwa 3 km zu Fuß vom Ort; vorher anrufen)",
+          "Tag 3 nachmittags — Studio oloNala und der Kunsthandwerksmarkt im Ort, oder Cascade Andriamamovoka oder Kajakfahren auf der Namorona"
         ],
         "mg": [
           "Andro 1 — Lalana Talatakely, avy eo fitsidihana ny campus Centre ValBio (alaharo iray andro mialoha)",
           "Andro 2 — Ny dia lavitra Valohoaka (adiny 5–7), na ny lalana andro roa amin'ny Vohiparara mankany amin'ny farihy masina",
-          "Andro 3 maraina — Cascade Andriamamovoka na kayak eny amin'ny Namorona",
-          "Andro 3 tolakandro — Studio oloNala sy ny tsenan'ny asa-tanana ao an-tanàna"
+          "Andro 3 maraina — Tahirin'ny fiaraha-monina Ambohimagneva: ny lalana Cascade–EVA, adiny telo (3) miaraka amin'ny mpitari-dalana ao an-toerana (3 km eo ho eo an-tongotra avy ao an-tanàna; miantsoa mialoha)",
+          "Andro 3 tolakandro — Studio oloNala sy ny tsenan'ny asa-tanana ao an-tanàna, na Cascade Andriamamovoka, na kayak eny amin'ny Namorona"
         ]
       }
     },
@@ -6579,35 +6583,35 @@ const LISTING_TRANSLATIONS = {
       },
       "parkTicket": { "en": "Not needed", "fr": "Pas nécessaire", "de": "Nicht nötig", "mg": "Tsy ilaina" },
       "desc": {
-        "en": "The things to do in Ranomafana that need no park ticket and no certified guide: a good option if you arrive late or leave early.",
-        "fr": "Tout ce qui vaut la peine à Ranomafana sans droit d’entrée ni guide agréé — une bonne option si vous arrivez tard ou partez tôt.",
-        "de": "Alles Sehenswerte in Ranomafana, das weder Parkeintritt noch zertifizierten Guide braucht – gut, wenn Sie spät ankommen oder früh abreisen.",
-        "mg": "Izay rehetra mendrika atao eto Ranomafana nefa tsy mila saram-pidirana amin'ny valan-javaboahary na mpitari-dalana nahazo fahazoan-dalana — safidy tsara raha tara ianao vao tonga na hiala aloha."
+        "en": "The things to do in Ranomafana that need no park ticket, with a village-run reserve if you want a guided forest walk: a good option if you arrive late or leave early.",
+        "fr": "Ce qu’on peut faire à Ranomafana sans billet du parc, avec une réserve gérée par son village si vous voulez une marche guidée en forêt : une bonne option si vous arrivez tard ou partez tôt.",
+        "de": "Was man in Ranomafana ohne Parkticket unternehmen kann, mit einem vom Dorf geführten Reservat für alle, die eine geführte Waldwanderung möchten – gut, wenn Sie spät ankommen oder früh abreisen.",
+        "mg": "Izay azo atao eto Ranomafana nefa tsy mila tapakilan'ny valan-javaboahary, miaraka amin'ny tahiry tantanan'ny fokonolona raha te handeha an'ala miaraka amin'ny mpitari-dalana ianao — safidy tsara raha tara ianao vao tonga na hiala aloha."
       },
       "stops": {
         "en": [
-          "Morning — Jirama waterfall walk, upriver from the public pool",
+          "Morning — Jirama waterfall walk, upriver from the public pool, or the two (2)-hour Picnic circuit at Ambohimagneva Community Reserve with a community guide (about 3 km from town on foot; call ahead)",
           "Midday — Lunch at Manja or Coin d'or",
           "Afternoon — Station Thermale pool and Studio oloNala",
-          "Evening — Night walk on the forest edge (no park ticket, but you need a car)"
+          "Evening — Night walk on the forest edge, or with the community guides of VOI Mitsinjo Reserve (no park ticket, but you need a car)"
         ],
         "fr": [
-          "Matin — Balade jusqu’à la cascade de la Jirama, en amont de la piscine publique",
+          "Matin — Balade jusqu’à la cascade de la Jirama, en amont de la piscine publique, ou le circuit Picnic de deux (2) heures à la réserve communautaire d’Ambohimagneva, avec un guide de la communauté (à environ 3 km du village à pied ; appelez avant)",
           "Midi — Déjeuner au Manja ou au Coin d’or",
           "Après-midi — Piscine de la Station Thermale et Studio oloNala",
-          "Soir — Balade nocturne en lisière de forêt (sans billet du parc, mais il faut une voiture)"
+          "Soir — Balade nocturne en lisière de forêt, ou avec les guides communautaires de la réserve VOI Mitsinjo (sans billet du parc, mais il faut une voiture)"
         ],
         "de": [
-          "Vormittags — Wanderung zum Jirama-Wasserfall, flussaufwärts vom öffentlichen Bad",
+          "Vormittags — Wanderung zum Jirama-Wasserfall, flussaufwärts vom öffentlichen Bad, oder der zweistündige Rundweg Picnic im Gemeindereservat Ambohimagneva mit einem Gemeinde-Guide (etwa 3 km zu Fuß vom Ort; vorher anrufen)",
           "Mittags — Mittagessen im Manja oder im Coin d’or",
           "Nachmittags — Becken der Station Thermale und Studio oloNala",
-          "Abends — Nachtwanderung am Waldrand (kein Parkticket, aber Auto nötig)"
+          "Abends — Nachtwanderung am Waldrand oder mit den Gemeinde-Guides des Reservats VOI Mitsinjo (kein Parkticket, aber Auto nötig)"
         ],
         "mg": [
-          "Maraina — Dia an-tongotra mankany amin'ny riandranon'i Jirama, miakatra avy eo amin'ny dobo ho an'ny besinimaro",
+          "Maraina — Dia an-tongotra mankany amin'ny riandranon'i Jirama, miakatra avy eo amin'ny dobo ho an'ny besinimaro, na ny lalana Picnic adiny roa (2) ao amin'ny tahirin'ny fiaraha-monina Ambohimagneva miaraka amin'ny mpitari-dalana ao an-toerana (3 km eo ho eo an-tongotra avy ao an-tanàna; miantsoa mialoha)",
           "Mitataovovonana — Sakafo antoandro ao Manja na Coin d'or",
           "Tolakandro — Dobon'ny Station Thermale sy Studio oloNala",
-          "Hariva — Fitsangatsanganana amin'ny alina eo amin'ny sisin'ala (tsy mila tapakila, fa ilaina ny fiara)"
+          "Hariva — Fitsangatsanganana amin'ny alina eo amin'ny sisin'ala, na miaraka amin'ny mpitari-dalana ao amin'ny tahiry VOI Mitsinjo (tsy mila tapakila, fa ilaina ny fiara)"
         ]
       }
     },
@@ -6643,25 +6647,25 @@ const LISTING_TRANSLATIONS = {
           "08:00 — Short Talatakely loop (ask the guide for the two (2)-hour version)",
           "11:00 — Ranomafana Arboretum (feed a chameleon)",
           "13:00 — Thermal pool",
-          "18:30 — Night walk — the chameleons are the winner with kids"
+          "18:30 — Night walk on the forest edge — the chameleons are the winner with kids. VOI Mitsinjo Reserve runs guided night walks too (call ahead)"
         ],
         "fr": [
           "08:00 — Petite boucle de Talatakely (demandez au guide la version de deux heures)",
           "11:00 — Arboretum de Ranomafana (nourrir un caméléon)",
           "13:00 — Piscine thermale",
-          "18:30 — Balade nocturne — les caméléons font l’unanimité chez les enfants"
+          "18:30 — Balade nocturne en lisière de forêt — les caméléons font l’unanimité chez les enfants. La réserve VOI Mitsinjo propose aussi des balades nocturnes guidées (appelez avant)"
         ],
         "de": [
           "08:00 — Kurze Talatakely-Runde (den Guide nach der zweistündigen Variante fragen)",
           "11:00 — Arboretum Ranomafana (ein Chamäleon füttern)",
           "13:00 — Thermalbecken",
-          "18:30 — Nachtwanderung – bei Kindern gewinnen die Chamäleons"
+          "18:30 — Nachtwanderung am Waldrand – bei Kindern gewinnen die Chamäleons. Auch das Reservat VOI Mitsinjo bietet geführte Nachtwanderungen an (vorher anrufen)"
         ],
         "mg": [
           "08:00 — Lalana fohy Talatakely (angataho amin'ny mpitari-dalana ilay adiny roa)",
           "11:00 — Arboretum Ranomafana (manome sakafo tana)",
           "13:00 — Dobo rano mafana",
-          "18:30 — Fitsangatsanganana amin'ny alina — ny tana no tian'ny ankizy indrindra"
+          "18:30 — Fitsangatsanganana amin'ny alina eo amin'ny sisin'ala — ny tana no tian'ny ankizy indrindra. Manao fitsangatsanganana amin'ny alina miaraka amin'ny mpitari-dalana koa ny tahiry VOI Mitsinjo (miantsoa mialoha)"
         ]
       }
     }

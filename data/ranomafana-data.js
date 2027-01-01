@@ -1971,13 +1971,13 @@ const itineraryData = [
     level: "Easy",
     bestFor: "First visit, tight schedule, RN25 road-trippers",
     parkTicket: "Yes",
-    costs: ["park", "guide:Talatakely", "do:station-thermale", "?do:night-walk"],
+    costs: ["park", "guide:Talatakely", "do:station-thermale", "?do:night-walk", "?do:voi-mitsinjo"],
     desc: "The classic single day: mid-morning lemur tracking on the Talatakely circuit, lunch in the village, and an afternoon soak in the thermal pool.",
     stops: [
       "08:00 — Talatakely circuit with a certified guide (book the night before; the park opens at 07:00)",
       "12:30 — Lunch at Chez Gaspard or the park entrance restaurant",
       "14:30 — Station Thermale public pool",
-      "18:30 — Optional guided night walk on the forest edge (you need a car)"
+      "18:30 — Optional night walk, on the forest edge or with the community guides of VOI Mitsinjo Reserve (arrange it ahead; you need a car)"
     ]
   },
   {
@@ -1987,14 +1987,15 @@ const itineraryData = [
     days: 2,
     level: "Moderate",
     bestFor: "Most visitors — the recommended minimum stay",
-    desc: "One (1) short circuit and one (1) deeper into primary forest, with the thermal springs, a night walk, and the arboretum in between.",
+    desc: "One (1) short circuit and one (1) deeper into primary forest, then an afternoon in a reserve run by its own village, with the arboretum, a night walk and the thermal springs around them.",
     parkTicket: "Yes, both days",
-    costs: ["park", "park", "guide:Talatakely", "guide:Vatoharanana", "do:ranomafana-arboretum", "do:night-walk", "do:hotel-thermal-pools"],
+    costs: ["park", "park", "guide:Talatakely", "guide:Vatoharanana", "do:ranomafana-arboretum", "do:night-walk", "do:voi-mitsinjo", "do:hotel-thermal-pools"],
     stops: [
       "Day 1 am — Talatakely circuit",
       "Day 1 pm — Ranomafana Arboretum",
       "Day 1 evening — Guided night walk",
       "Day 2 morning — Vatoharanana circuit into primary forest (3–4 hrs)",
+      "Day 2 afternoon — VOI Mitsinjo Reserve with a community guide: the twin waterfall is a 30-minute walk from Ambatolahy village, near the park entrance (call ahead)",
       "Day 2 evening — A soak in Hotel Thermal’s hot-spring pools (book ahead), then dinner at Grenat or Setam Lodge"
     ]
   },
@@ -2006,13 +2007,13 @@ const itineraryData = [
     level: "Demanding",
     bestFor: "Photographers, naturalists, slow travellers",
     parkTicket: "Yes, days 1–2",
-    costs: ["park", "park", "guide:Talatakely", "guide:Valohoaka", "do:centre-valbio-tour", "?do:namorona-kayaking"],
-    desc: "Three (3) days lets you reach the quieter forest, meet the people doing the conservation work, and still have a rest afternoon.",
+    costs: ["park", "park", "guide:Talatakely", "guide:Valohoaka", "do:centre-valbio-tour", "do:voi-ambohimagneva", "guide:voi-ambohimagneva/Cascade", "?do:namorona-kayaking"],
+    desc: "Three (3) days lets you reach the quieter forest, walk in a reserve run by its own village, meet the people doing the conservation work, and still have a rest afternoon.",
     stops: [
       "Day 1 — Talatakely circuit, then Centre ValBio campus tour (arrange a day ahead)",
       "Day 2 — The Valohoaka trek (5–7 hrs), or the two (2)-day Vohiparara route to the sacred lake",
-      "Day 3 am — Cascade Andriamamovoka or Namorona kayaking",
-      "Day 3 pm — Studio oloNala and the village artisan market"
+      "Day 3 am — Ambohimagneva Community Reserve: the three (3)-hour Cascade–EVA circuit with a community guide (about 3 km from town on foot; call ahead)",
+      "Day 3 pm — Studio oloNala and the village artisan market, or Cascade Andriamamovoka or Namorona kayaking"
     ]
   },
   {
@@ -2040,13 +2041,13 @@ const itineraryData = [
     level: "Easy",
     bestFor: "Travellers passing through, or a rest day between circuits",
     parkTicket: "Not needed",
-    costs: ["do:station-thermale", "?do:night-walk"],
-    desc: "The things to do in Ranomafana that need no park ticket and no certified guide: a good option if you arrive late or leave early.",
+    costs: ["do:station-thermale", "?do:voi-ambohimagneva", "?guide:voi-ambohimagneva/Picnic", "?do:night-walk", "?do:voi-mitsinjo"],
+    desc: "The things to do in Ranomafana that need no park ticket, with a village-run reserve if you want a guided forest walk: a good option if you arrive late or leave early.",
     stops: [
-      "Morning — Jirama waterfall walk, upriver from the public pool",
+      "Morning — Jirama waterfall walk, upriver from the public pool, or the two (2)-hour Picnic circuit at Ambohimagneva Community Reserve with a community guide (about 3 km from town on foot; call ahead)",
       "Midday — Lunch at Manja or Coin d'or",
       "Afternoon — Station Thermale pool and Studio oloNala",
-      "Evening — Night walk on the forest edge (no park ticket, but you need a car)"
+      "Evening — Night walk on the forest edge, or with the community guides of VOI Mitsinjo Reserve (no park ticket, but you need a car)"
     ]
   },
   {
@@ -2057,13 +2058,13 @@ const itineraryData = [
     level: "Easy",
     bestFor: "Families with children who won't manage a six (6)-hour circuit",
     parkTicket: "Yes",
-    costs: ["park", "guide:Talatakely", "do:ranomafana-arboretum", "do:station-thermale", "do:night-walk"],
+    costs: ["park", "guide:Talatakely", "do:ranomafana-arboretum", "do:station-thermale", "do:night-walk", "?do:voi-mitsinjo"],
     desc: "Short walks, warm water, and animals you can actually count on seeing, sequenced so nobody is hiking through the hottest part of the day.",
     stops: [
       "08:00 — Short Talatakely loop (ask the guide for the two (2)-hour version)",
       "11:00 — Ranomafana Arboretum (feed a chameleon)",
       "13:00 — Thermal pool",
-      "18:30 — Night walk — the chameleons are the winner with kids"
+      "18:30 — Night walk on the forest edge — the chameleons are the winner with kids. VOI Mitsinjo Reserve runs guided night walks too (call ahead)"
     ]
   }
 ];
@@ -2459,6 +2460,8 @@ const municipalData = [
   {
     slug: "gendarmerie-emergency",
     section: "gendarmerie",
+    emergency: true, // drawn as one line: badge, text, "Call now" button (first number in phones)
+    badge: "images/madagascar-64-years-badge.png",
     title: {
       en: "Gendarmerie emergency number: 119",
       fr: "Numéro d’urgence de la Gendarmerie : 119",

@@ -40,7 +40,7 @@ each one in all four languages (`placeholder-<slug>.jpg`, `-fr.jpg`, `-de.jpg`,
 | `stayData` | 25 | Places to stay |
 | `eatData` | 17 | Places to eat |
 | `doData` | 18 | Things to do (the national park entry also feeds the National Park page) |
-| `itineraryData` | 7 | Itineraries, and the "What kind of traveller are you?" picker on the home page |
+| `itineraryData` | 6 | Itineraries, and the "What kind of traveller are you?" picker on the home page |
 | `eventData` | 8 | What's on, the home page, and the When to visit month picker |
 | `blogData` | 10 | Stories, and "Field notes" on the home page |
 
@@ -134,7 +134,8 @@ the design canvas — see "Stories and the design canvas" in `CLAUDE.md`.
   and shown per adult (alone, and with 2 or 4 sharing a guide):
   `costs: ["park", "guide:Talatakely", "do:station-thermale", "?do:night-walk"]`.
   `"park"` is one day's entry and community fee (write it once per park day);
-  `"guide:Talatakely"` names a row of the park's `guideFees` by how its walk starts;
+  `"guide:Talatakely"` names a row of the park's `guideFees` by how its walk starts
+  (`"guide:voi-ambohimagneva/Cascade"` does the same for a reserve with its own list);
   `"specialist"` is the specialist guide fee; `"do:<slug>"` is that thing to do's
   price per person (one with no number, "Contact for rates", shows as "price on
   request"). A `?` in front lists it as optional, outside the total. The totals
